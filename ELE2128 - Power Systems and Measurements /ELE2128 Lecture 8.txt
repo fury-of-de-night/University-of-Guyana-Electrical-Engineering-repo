@@ -1,0 +1,7888 @@
+00:00 auxiliaries. This is an addition
+00:02 
+
+00:02 additional contact there and
+00:06 
+
+00:06 they use that contact for monitoring.
+00:07 
+
+00:07 You use that contact to feedback to
+00:09 
+
+00:09 other circuits. All right. They require
+00:11 
+
+00:11 the circuit required to know whenever
+00:13 
+
+00:13 the contactctor is on or off. You can
+00:14 
+
+00:14 pass the wire through that auxiliary
+00:16 
+
+00:16 contact. All right. And you can send
+00:19 
+
+00:19 those signals as required. So when you
+00:21 
+
+00:21 deal with contacts, you need to know the
+00:23 
+
+00:23 current rating, the voltage. If you need
+00:25 
+
+00:25 additional auxiliary contact, you know,
+00:26 
+
+00:26 this is not you don't have to get that.
+00:29 
+
+00:29 All right.
+00:30 
+
+00:30 But what we deal you also have in
+00:32 
+
+00:32 contacttors the coil voltage. All right.
+00:35 
+
+00:35 The coil voltage can be different and
+00:37 
+
+00:37 the coil voltage would basically come
+00:39 
+
+00:39 from your control circuit. And that's
+00:41 
+
+00:41 we're going to get into a little bit
+00:42 
+
+00:42 more today. Your control circuit.
+00:45 
+
+00:45 All right? Because when you're
+00:47 
+
+00:47 controlling the contact, you're
+00:48 
+
+00:48 controlling the coil. Similarly, like a
+00:50 
+
+00:50 relay, you contract you you control when
+00:53 
+
+00:53 the power goes to the relay coil and
+00:55 
+
+00:55 when the relay is energized and the
+00:57 
+
+00:57 contacts change position. Open contacts
+00:59 
+
+00:59 go closed, closed contacts go open. All
+01:02 
+
+01:02 right.
+01:03 
+
+01:03 So basically this is this will be
+01:05 
+
+01:05 dealing with contacttors. You must know
+01:07 
+
+01:07 when you're dealing with contacttors the
+01:08 
+
+01:08 current rating based on the motor that
+01:10 
+
+01:10 is going to be controlling. All right.
+01:12 
+
+01:12 The voltage if you need a auxilary
+01:14 
+
+01:14 contact and you also know need to know
+01:16 
+
+01:16 this voltage and this is this could be
+01:18 
+
+01:18 two different voltages. This can be that
+01:21 
+
+01:21 you're running at 415 volts threephase.
+01:24 
+
+01:24 All right. AC. But these voltages here
+01:28 
+
+01:28 is your coil voltage.
+01:31 
+
+01:31 All right? Your coil voltage can or
+01:34 
+
+01:34 cannot or necessarily be the same as the
+01:36 
+
+01:36 voltage for your main contacttor. So
+01:39 
+
+01:39 what I'm trying to say here is
+01:42 
+
+01:42 if you have a contacttor, if we're going
+01:44 
+
+01:44 to draw a example of something that is
+01:46 
+
+01:46 square representing a contacttor like in
+01:48 
+
+01:48 your screen, all right, you have your
+01:51 
+
+01:51 your main voltage coming in here. All
+01:54 
+
+01:54 right, this is your L1, L2, L3
+01:59 
+
+01:59 or your red, your yellow and your blue
+02:01 
+
+02:01 faces. All right, and out of this here,
+02:03 
+
+02:03 let's say the the conttor is used to
+02:06 
+
+02:06 control a motor m.
+02:09 
+
+02:09 All right. What's important is
+02:13 
+
+02:13 the voltage of this motor can be rated
+02:15 
+
+02:15 at 415 volts AC three-phase. All right,
+02:21 
+
+02:21 that's your motor voltage rating.
+02:24 
+
+02:24 But then your your contacttor control
+02:28 
+
+02:28 voltage here there's a coil on the
+02:30 
+
+02:30 conttor right this is your coil you just
+02:33 
+
+02:33 represent here and you have terminals
+02:34 
+
+02:34 typically labeled A1
+02:37 
+
+02:37 A2
+02:38 
+
+02:38 and these basically when you send power
+02:41 
+
+02:41 to these A1 and A2. All right this is
+02:44 
+
+02:44 your coil
+02:48 
+
+02:48 voltage. This is a control
+02:52 
+
+02:52 that when you want to control when the
+02:54 
+
+02:54 inductor is energized or deenergized.
+02:57 
+
+02:57 Yeah. So this is your coil voltage and
+02:59 
+
+02:59 your voltage this coil voltage as I
+03:01 
+
+03:01 mentioned can be at 24 volts DC. I'm
+03:03 
+
+03:03 going to repeat that 24 volt AC 1240 AC.
+03:09 
+
+03:09 All right. You can have 15 volt AC. You
+03:13 
+
+03:13 can have 240 220 volt AC. This coil
+03:17 
+
+03:17 voltage here. But your motor is rated
+03:20 
+
+03:20 for 415 volt. It means that through here
+03:23 
+
+03:23 when the contacts are made all right
+03:26 
+
+03:26 when the contactctor is energized all
+03:28 
+
+03:28 right across these here phases all right
+03:32 
+
+03:32 will be 415 volts
+03:35 
+
+03:35 415 volts AC across the phases
+03:41 
+
+03:41 will be 415 volts AC because that's what
+03:43 
+
+03:43 the motor rated at and that's what
+03:45 
+
+03:45 you're going to be sending in from your
+03:46 
+
+03:46 main supply here 415 volts AC so I want
+03:50 
+
+03:50 you to draw the difference is that your
+03:52 
+
+03:52 coil what the coil of the contactor
+03:55 
+
+03:55 don't necessarily have to be your your
+03:57 
+
+03:57 main line voltage
+04:02 
+
+04:02 easier it could be even 480 but just
+04:05 
+
+04:05 stopping at 450
+04:09 
+
+04:09 in in in some European countries you
+04:11 
+
+04:11 have 480 volts you also have some 380
+04:14 
+
+04:14 volts also 380 volts AC three-phase so I
+04:18 
+
+04:18 want to differentiate that so this
+04:20 
+
+04:20 connection here on represented on the
+04:22 
+
+04:22 conttor that's a coil you're applying
+04:25 
+
+04:25 power to the coil. So when you apply any
+04:27 
+
+04:27 of these source this this this here
+04:29 
+
+04:29 voltage to the coil of the contacttor
+04:31 
+
+04:31 what happens is that these contacts here
+04:34 
+
+04:34 is made between top and bottom.
+04:37 
+
+04:37 If you deenergize or remove the voltage
+04:39 
+
+04:39 from the coil of the conttor there's no
+04:41 
+
+04:41 power
+04:45 
+
+04:45 the motor. So basically in the key point
+04:48 
+
+04:48 in controlling all right your circuit is
+04:51 
+
+04:51 to control
+04:53 
+
+04:53 voltage. All right that's what you're
+04:55 
+
+04:55 doing you're controlling the coil
+04:56 
+
+04:56 voltage and you control when power goes
+04:58 
+
+04:58 to the motor. So you're controlling when
+05:01 
+
+05:01 this guy turns on or off. All right. So
+05:07 
+
+05:07 an example of a contactctor as I said
+05:09 
+
+05:09 this is typically used in motor control
+05:11 
+
+05:11 circuit. You can see A1 A2 here. the A1
+05:14 
+
+05:14 and A2 is where the coil voltages. All
+05:16 
+
+05:16 right.
+05:18 
+
+05:18 Then
+05:19 
+
+05:19 in addition as I mentioned you can have
+05:21 
+
+05:21 what you call auxiliary contact and
+05:24 
+
+05:24 auxiliary contact for example if it's
+05:26 
+
+05:26 connected to the side of the contacttor
+05:28 
+
+05:28 and in this case that I have if you look
+05:31 
+
+05:31 on your picture
+05:33 
+
+05:33 to the right and you guys are seeing a
+05:34 
+
+05:34 picture on screen. Yes. Of a contactor.
+05:38 
+
+05:38 >> Yes sir.
+05:40 
+
+05:40 >> Right. Right. Now these here L1, L2 and
+05:44 
+
+05:44 L3 the main line voltage as it's going
+05:48 
+
+05:48 to go through the contactor when you
+05:50 
+
+05:50 energize this is going to go in is going
+05:52 
+
+05:52 to go you're going to clamp down is the
+05:53 
+
+05:53 electromagnet you're creating current is
+05:55 
+
+05:55 going to flow from here through that
+05:58 
+
+05:58 through that point there through that
+05:60 
+
+05:60 point there through that point there and
+06:01 
+
+06:01 this is basically where your motor is
+06:03 
+
+06:03 going to be all right your motor is
+06:05 
+
+06:05 going to be here connected
+06:07 
+
+06:07 now the auxiliary contact I'm going to
+06:09 
+
+06:09 circle here.
+06:11 
+
+06:11 All right. This portion here, you see a
+06:14 
+
+06:14 N O. All right. What N O means based on
+06:18 
+
+06:18 what we have done on relay so far. What
+06:20 
+
+06:20 do you think N O means?
+06:22 
+
+06:22 >> Normally open.
+06:23 
+
+06:23 >> Normally open.
+06:27 
+
+06:27 >> Yes. Excellent. It's normally open.
+06:30 
+
+06:30 Right. And here is where your coil
+06:31 
+
+06:31 voltage A1 and A2. This is the coil
+06:33 
+
+06:33 here. All right. But it's not clear what
+06:35 
+
+06:35 the voltage is represented on this
+06:37 
+
+06:37 contacttor. But that's where your coil
+06:39 
+
+06:39 voltage is. Coil that's the actual
+06:41 
+
+06:41 contact your coil voltage. Now norm N O
+06:46 
+
+06:46 is normally open and that's your
+06:48 
+
+06:48 auxiliary and we can refer to as an
+06:50 
+
+06:50 auxiliary.
+06:52 
+
+06:52 You can use this contact for any reason.
+06:55 
+
+06:55 Auxiliary an auxiliary contact. I'm just
+06:58 
+
+06:58 going to shorten that word there. And
+06:60 
+
+06:60 and in this case it is marked N O. All
+07:03 
+
+07:03 right. Meaning that this contact the
+07:06 
+
+07:06 contact on this auxiliary here this here
+07:10 
+
+07:10 is normally open. It's only is close
+07:15 
+
+07:15 when the contactctor because it's linked
+07:17 
+
+07:17 to the contactctor. When you have coil
+07:18 
+
+07:18 voltage and contact
+07:22 
+
+07:22 energize, then this contact
+07:27 
+
+07:27 open to close contact. Not normally
+07:30 
+
+07:30 close, but close or normally open to
+07:34 
+
+07:34 close. And you can use the signal here
+07:38 
+
+07:38 on this auxiliary for input to other
+07:42 
+
+07:42 parts of your circuitry your your your
+07:44 
+
+07:44 machine for it's like a feedback signal
+07:48 
+
+07:48 right and I'll give you an example here
+07:50 
+
+07:50 and let's say this is a contacttor and
+07:52 
+
+07:52 I'm using it to start a motor on a
+07:53 
+
+07:53 machine all right and I pass a wire
+07:56 
+
+07:56 through here through here I'm connecting
+07:58 
+
+07:58 a wire here I'm connecting the wire here
+08:01 
+
+08:01 all right let me use a different color
+08:02 
+
+08:02 ink just to illustrate this a little bit
+08:04 
+
+08:04 better. I'm connecting a wire and this
+08:07 
+
+08:07 wire I'm passing through this wire. I'm
+08:10 
+
+08:10 passing 24 volts DC. All right, that's a
+08:14 
+
+08:14 direct current. 24 volts is direct
+08:16 
+
+08:16 current DC. So I have a positive and I
+08:20 
+
+08:20 have I could know just I'm just passing
+08:22 
+
+08:22 only a positive through it. All right,
+08:24 
+
+08:24 contact. It can't be a
+08:27 
+
+08:27 contact is closed is basically one
+08:29 
+
+08:29 circuit. You don't want to short it out.
+08:30 
+
+08:30 Okay, it's not a coil that can sink is
+08:33 
+
+08:33 like a load that can sink current
+08:34 
+
+08:34 through it. It's just a contact. You
+08:36 
+
+08:36 have just one wire. So, what I'm doing
+08:38 
+
+08:38 here and what
+08:42 
+
+08:42 I use this auxiliary contacts on
+08:44 
+
+08:44 contacttor for is like a feedback
+08:46 
+
+08:46 signal. I use it like a a feedback.
+08:51 
+
+08:51 I got some new markers today. All right.
+08:53 
+
+08:53 Uh, use it as a feedback
+08:56 
+
+08:56 or we call it a feedback signal.
+08:59 
+
+08:59 I'm just going to use a term there.
+09:01 
+
+09:01 That's one example, right? One example.
+09:04 
+
+09:04 Not always the case.
+09:06 
+
+09:06 Now, where where are we using that
+09:09 
+
+09:09 feedback signal? What's the reason for
+09:10 
+
+09:10 using that feedback signal? All right.
+09:13 
+
+09:13 So, in using the feedback signal, the
+09:15 
+
+09:15 the point here is I'm going to just
+09:18 
+
+09:18 create some space here. I'm going to
+09:20 
+
+09:20 make this motor a little bit smaller
+09:21 
+
+09:21 here.
+09:23 
+
+09:23 M because I need to draw something here.
+09:25 
+
+09:25 Now typically on machines that are PLC
+09:28 
+
+09:28 control that's programmable logic
+09:31 
+
+09:31 controller. All right, you want that PLC
+09:35 
+
+09:35 is controlling that machine and that
+09:36 
+
+09:36 machine has multiple motors and and
+09:39 
+
+09:39 pieces and parts and pneumatics and
+09:41 
+
+09:41 sensors and all things that is that's
+09:44 
+
+09:44 part of the operation
+09:46 
+
+09:46 of the machine. So what happens is that
+09:49 
+
+09:49 in your PLC rack right I'm going to draw
+09:52 
+
+09:52 it here. I'm going to divide it. You
+09:54 
+
+09:54 know I have a I have a CPU central
+09:57 
+
+09:57 processing unit. I can have a digital
+09:59 
+
+09:59 input card which is we're going to do at
+10:01 
+
+10:01 the end of the course. We do a bit of
+10:02 
+
+10:02 PLC. You have an opportunity in lab to
+10:04 
+
+10:04 do some programming a digital output.
+10:07 
+
+10:07 I'm not going to expand this to analog
+10:09 
+
+10:09 inputs and analog outputs. This is
+10:10 
+
+10:10 sufficient for what we are doing right
+10:12 
+
+10:12 now.
+10:13 
+
+10:13 Now in your PLC digital input
+10:18 
+
+10:18 right in this case your digital input
+10:20 
+
+10:20 signal is a 24volt DC. This is rated.
+10:22 
+
+10:22 This PLC is rated for that. So what you
+10:25 
+
+10:25 do is to wire in this signal. All right.
+10:28 
+
+10:28 That is passing through here and you get
+10:30 
+
+10:30 it into one of the inputs on your
+10:31 
+
+10:31 digital input here. For example, and
+10:34 
+
+10:34 that signal basically you have to write
+10:36 
+
+10:36 a PLC program that could state for
+10:39 
+
+10:39 example and just go draw a quick ladder
+10:41 
+
+10:41 logic for this here. All right. I have
+10:44 
+
+10:44 here open contacts. I'm just going to
+10:48 
+
+10:48 boil here. This is one rung on a PLC
+10:50 
+
+10:50 semens up say for example we use semens
+10:52 
+
+10:52 I could use a close contact here and
+10:55 
+
+10:55 this here of course this is basic you
+10:58 
+
+10:58 have to do addressing and all these
+10:60 
+
+10:60 things so I'm just going to make this
+11:01 
+
+11:01 very basic this is input let's say this
+11:03 
+
+11:03 input is is I 0.0
+11:07 
+
+11:07 here and I call this moto M1 so this in
+11:11 
+
+11:11 the in the PLC in the ladder logic
+11:13 
+
+11:13 you're going to put this M1 in the
+11:15 
+
+11:15 symbol table I0.0 zero here. Let's let's
+11:19 
+
+11:19 think this is just a coil. You'll
+11:21 
+
+11:21 eventually get to learn what those are
+11:22 
+
+11:22 later on. That's a simple one rung in
+11:25 
+
+11:25 your PLC. All right. And what this
+11:28 
+
+11:28 really is telling you that you can make
+11:30 
+
+11:30 use of this here and there could be
+11:32 
+
+11:32 other condition that will be in that
+11:36 
+
+11:36 logic
+11:38 
+
+11:38 program that you're writing.
+11:40 
+
+11:40 So what this telling us? Let's see when
+11:43 
+
+11:43 I apply voltage here. Let's say we put
+11:44 
+
+11:44 24 volts. Let me use a different voltage
+11:47 
+
+11:47 to show you that you can have very three
+11:49 
+
+11:49 different voltage in one circuit. If I
+11:51 
+
+11:51 use my coil, the coil voltage is this
+11:54 
+
+11:54 this contacttor is rated at 120 volts.
+11:57 
+
+11:57 That's the coil voltage. All right. AC,
+11:60 
+
+11:60 that's my coil. You're going to state
+12:01 
+
+12:01 that. And I apply 120 volt here. Live
+12:05 
+
+12:05 neutral. [snorts] All right. Volts AC,
+12:08 
+
+12:08 that's my coil voltage. My contacttor is
+12:10 
+
+12:10 energized. coming through here is 415
+12:14 
+
+12:14 volts through to the motor is 415 volts.
+12:17 
+
+12:17 All right, you're passing all you're
+12:19 
+
+12:19 doing is that you're using these
+12:20 
+
+12:20 contacts here inside of the contactor as
+12:23 
+
+12:23 a pathway to send current to the motor.
+12:27 
+
+12:27 All right, that's your pathway and
+12:29 
+
+12:29 you're controlling that pathway. when
+12:31 
+
+12:31 you energize the contacts are closed.
+12:34 
+
+12:34 All right? And current passes and the
+12:36 
+
+12:36 415 volts which is your basically that
+12:39 
+
+12:39 force that we're dealing with your
+12:40 
+
+12:40 voltage
+12:42 
+
+12:42 goes to the motor. But then in my
+12:45 
+
+12:45 auxiliary circuit that I need as a
+12:47 
+
+12:47 feedback to my PLC programmable logic
+12:50 
+
+12:50 controller I'm sending a 24volt DC
+12:53 
+
+12:53 signal through that. All right. That's a
+12:55 
+
+12:55 volt we call it signal in this case 24vt
+12:58 
+
+12:58 DC. So this is what happens. So I have a
+13:01 
+
+13:01 voltage here through the auxiliary
+13:02 
+
+13:02 contact that's 24 volt DC. I have main
+13:06 
+
+13:06 power power
+13:08 
+
+13:08 at 415 volts to the motor and then I
+13:12 
+
+13:12 have a coil voltage that is different.
+13:14 
+
+13:14 So I have three different voltage here
+13:16 
+
+13:16 on one contacttor and they all has their
+13:19 
+
+13:19 own function.
+13:21 
+
+13:21 This is a feedback now. So how is it
+13:23 
+
+13:23 work basically? So when I apply
+13:26 
+
+13:26 124 volt AC to the coil in the
+13:28 
+
+13:28 contactctor there's a electromagnet
+13:30 
+
+13:30 there basically energize that coil
+13:32 
+
+13:32 closes the contact here current flows to
+13:35 
+
+13:35 here and this normally open contact here
+13:37 
+
+13:37 will close all right so this contact
+13:39 
+
+13:39 will close and this 24vt signal passes
+13:42 
+
+13:42 through that contact and it goes to the
+13:45 
+
+13:45 input one of the input of my PLC card
+13:47 
+
+13:47 here
+13:51 
+
+13:51 that's eight inputs here all All right.
+13:54 
+
+13:54 At a bit position 0.0. Now when this
+13:57 
+
+13:57 happens and this contact close basically
+13:60 
+
+13:60 what happens is this this round here is
+14:01 
+
+14:01 closed and it provided a pathway through
+14:04 
+
+14:04 that circuit and it and it internally in
+14:06 
+
+14:06 the ladder logic which is a software. It
+14:08 
+
+14:08 energizes a coil as an internal coil and
+14:11 
+
+14:11 you can make use of this and this coil
+14:14 
+
+14:14 will go maybe on a panel. You have an
+14:17 
+
+14:17 output here. Now it's going to wired.
+14:19 
+
+14:19 This is the output here. output
+14:22 
+
+14:22 for example going to wire up to let's
+14:25 
+
+14:25 say this is a panel I'm getting a little
+14:27 
+
+14:27 bit complicated here but you need to
+14:28 
+
+14:28 understand contacttors this is a
+14:31 
+
+14:31 indicator lamp
+14:36 
+
+14:36 lamp that state moto
+14:39 
+
+14:39 on and this is wired in to this lamp of
+14:43 
+
+14:43 course you have the negative and this is
+14:44 
+
+14:44 the positive here so this is basically a
+14:48 
+
+14:48 simple circuit where you'll be use of an
+14:51 
+
+14:51 auxiliary contact.
+14:53 
+
+14:53 All you do is pass the 24 volt through
+14:55 
+
+14:55 there. When the contacttor is energized,
+14:57 
+
+14:57 the contact closes. You send that 24
+14:59 
+
+14:59 volt into bit position zero. All right?
+15:02 
+
+15:02 In this address here, 0 point position
+15:04 
+
+15:04 zero, address zero.
+15:07 
+
+15:07 The relay logic that you write in the
+15:08 
+
+15:08 circuit will generate an output here.
+15:10 
+
+15:10 This output here is going to come out of
+15:12 
+
+15:12 this here. And let's say this is a uh
+15:17 
+
+15:17 PQ 0.1
+15:20 
+
+15:20 on the on your addressing state.
+15:23 
+
+15:23 All right. And this goes out. This this
+15:25 
+
+15:25 basically going to be sent 24VT DC out.
+15:29 
+
+15:29 And this go to this this lamp here. This
+15:31 
+
+15:31 is a lamp here. And what does tell you
+15:34 
+
+15:34 on the electrical panel that your
+15:36 
+
+15:36 contacttor is on and your motor is
+15:37 
+
+15:37 running. That's basically how you can
+15:39 
+
+15:39 make use of an auxiliary contact. very
+15:42 
+
+15:42 common in these cases to tell you that
+15:44 
+
+15:44 your motor is running. All right. If
+15:46 
+
+15:46 somebody look at the panel and they say
+15:48 
+
+15:48 motor on M let's say M1 this is M1
+15:52 
+
+15:52 you put M1 label here and you see the
+15:55 
+
+15:55 the light on it means that the
+15:57 
+
+15:57 contactctor is closed and the motor is
+15:59 
+
+15:59 running. That's a simple indicator of an
+16:00 
+
+16:00 auxiliary contact function.
+16:03 
+
+16:03 All right. Any question
+16:07 
+
+16:07 up to this point here?
+16:10 
+
+16:10 question.
+16:13 
+
+16:13 >> Sorry.
+16:15 
+
+16:15 >> All right.
+16:18 
+
+16:18 So, in contacttors, as I mentioned
+16:20 
+
+16:20 again, in contacttors, you control the
+16:22 
+
+16:22 coil voltage. Now, I need to expand a
+16:25 
+
+16:25 little bit here now into something
+16:27 
+
+16:27 that's very important. All right. When
+16:30 
+
+16:30 you started to move into contactors, all
+16:32 
+
+16:32 right, we we did touch a little bit on
+16:34 
+
+16:34 it last week, which we talked about
+16:35 
+
+16:35 power.
+16:39 
+
+16:39 circuit and I'm going to come here and
+16:41 
+
+16:41 say control
+16:45 
+
+16:45 circuit. All right, they all has its own
+16:47 
+
+16:47 distinct use
+16:49 
+
+16:49 in any system. So we have power circuit
+16:52 
+
+16:52 and we have a control circuit. Now if I
+16:56 
+
+16:56 put back a contacttor in the middle
+16:57 
+
+16:57 here, I'm just going to draw a block
+16:59 
+
+16:59 diagram again as I did before just you
+17:02 
+
+17:02 know to emphasize this point here. I
+17:04 
+
+17:04 have here my my my main power my line
+17:08 
+
+17:08 power and this here this contacttor is
+17:11 
+
+17:11 connected to a motor M for example three
+17:14 
+
+17:14 phases let me say call them red yellow
+17:16 
+
+17:16 and blue something interchange between
+17:18 
+
+17:18 L1 L2 and L3 same as red yellow blue
+17:22 
+
+17:22 phases
+17:24 
+
+17:24 now this is your 415 volt threephase 50
+17:29 
+
+17:29 Hz
+17:30 
+
+17:30 all right
+17:33 
+
+17:33 Now
+17:36 
+
+17:36 your power circuit is this part here.
+17:41 
+
+17:41 Your main power that will eventually
+17:44 
+
+17:44 when the contactctor is energized that
+17:46 
+
+17:46 goes to the motor. All right, that's
+17:48 
+
+17:48 your power circuit.
+17:50 
+
+17:50 This guy here, your control circuit
+17:54 
+
+17:54 is going to start to involve this where
+17:57 
+
+17:57 I'm going to put out a little square
+17:58 
+
+17:58 black block here to represent your coil.
+18:01 
+
+18:01 C O I L coil
+18:05 
+
+18:05 your control circuit will be from that
+18:07 
+
+18:07 coil. All right. Or if I have an
+18:10 
+
+18:10 auxiliary contact AUX,
+18:15 
+
+18:15 all this can make up your control
+18:18 
+
+18:18 circuit. All right, they're distinct.
+18:21 
+
+18:21 And we'll get down to that now as we go
+18:23 
+
+18:23 through this electrical drawing in a
+18:25 
+
+18:25 minute. We have a power circuit. That's
+18:27 
+
+18:27 where the main power is flowing. your
+18:29 
+
+18:29 control all you're doing in a control
+18:32 
+
+18:32 circuit because when you start to
+18:33 
+
+18:33 interpret the electrical drawings for D
+18:37 
+
+18:37 starter which is you did in the
+18:39 
+
+18:39 assignment your star delta starter all
+18:43 
+
+18:43 right and other electrical drawings you
+18:46 
+
+18:46 will find that you have to understand
+18:49 
+
+18:49 your control circuit
+18:51 
+
+18:51 to understand why when you press a start
+18:54 
+
+18:54 button the motor doesn't run. All right.
+18:58 
+
+18:58 And let me let me let me emphasize that
+19:01 
+
+19:01 a little bit more. Let's say for example
+19:03 
+
+19:03 my this is your operator here. He goes
+19:06 
+
+19:06 on the panel and this panel is what
+19:08 
+
+19:08 controlling this motor here. And this is
+19:10 
+
+19:10 my start and my stop. There are two
+19:14 
+
+19:14 buttons. Every morning he will go and he
+19:17 
+
+19:17 will press when he start up the plant in
+19:19 
+
+19:19 the morning or this machine in the
+19:20 
+
+19:20 morning. He go and he press start.
+19:23 
+
+19:23 He's expecting when he press start based
+19:25 
+
+19:25 on all the circuitry on that machine the
+19:27 
+
+19:27 motor will turn and you do something
+19:29 
+
+19:29 whatever it's connected to. But this day
+19:32 
+
+19:32 he come and he press start and nothing
+19:35 
+
+19:35 happens there. The motor didn't turn on.
+19:37 
+
+19:37 He didn't see any indicator light here
+19:38 
+
+19:38 on the panel and the motor turns on
+19:40 
+
+19:40 because the auxiliary contact
+19:43 
+
+19:43 didn't close and something gone wrong.
+19:45 
+
+19:45 And you need to start to troubleshoot
+19:48 
+
+19:48 your circuit. Why did the motor not
+19:50 
+
+19:50 start?
+19:52 
+
+19:52 All right. So, the first thing you do,
+19:56 
+
+19:56 all right, you open the electrical panel
+19:58 
+
+19:58 and start to touch your wires there.
+20:00 
+
+20:00 Yes. Start fiddle with your wires.
+20:03 
+
+20:03 That's the first thing you do to
+20:04 
+
+20:04 troubleshoot your circuit.
+20:07 
+
+20:07 Is that correct, Nathan Chung?
+20:11 
+
+20:11 Nathan, is that the first thing you
+20:12 
+
+20:12 would do?
+20:14 
+
+20:14 >> Fill with the circuit. No, sir.
+20:16 
+
+20:16 >> What would you do first if you want to
+20:18 
+
+20:18 troubleshoot the circuit? Why when you
+20:20 
+
+20:20 press start the motor didn't run? Well,
+20:22 
+
+20:22 would you go open the panel and start
+20:24 
+
+20:24 fiddling with the wires then?
+20:26 
+
+20:26 >> Well, first I would deenergize it and
+20:28 
+
+20:28 then well I'll deenergize and then run
+20:32 
+
+20:32 up potential grounds so that it
+20:33 
+
+20:33 discharge and then test
+20:36 
+
+20:36 >> right
+20:37 
+
+20:37 >> or we could the the answer I was looking
+20:39 
+
+20:39 for who can give me a second answer
+20:41 
+
+20:41 here. What do you first thing you look
+20:44 
+
+20:44 for?
+20:48 
+
+20:48 You look for the you look for the
+20:49 
+
+20:49 electrical drawing, right?
+20:53 
+
+20:53 Is that not a good way to start?
+20:56 
+
+20:56 >> Yeah.
+20:57 
+
+20:57 >> Yes, sir.
+20:58 
+
+20:58 >> Right. You look for electrical joint.
+20:60 
+
+20:60 Say if you do all what you said, you
+21:01 
+
+21:01 deenergize the circuit. But by
+21:03 
+
+21:03 deenergizing the circuit is may not be
+21:05 
+
+21:05 able to help you much too because
+21:06 
+
+21:06 sometimes you need power in your in your
+21:10 
+
+21:10 control panel for you to understand and
+21:13 
+
+21:13 troubleshoot the circuit. First thing
+21:15 
+
+21:15 you do is look for your electrical
+21:17 
+
+21:17 drawing. First thing you look for
+21:19 
+
+21:19 electrical drawing. All right. Talk to
+21:21 
+
+21:21 the operator. You get some ideas what's
+21:22 
+
+21:22 happening. You look for electrical
+21:24 
+
+21:24 drawing because you now start to
+21:25 
+
+21:25 troubleshoot.
+21:27 
+
+21:27 Yeah, you need to troubleshoot. So, you
+21:29 
+
+21:29 need to know in your control circuit.
+21:31 
+
+21:31 All right. And if I go one slide down on
+21:33 
+
+21:33 my screen here now, if I move this
+21:36 
+
+21:36 screen now on my computer here and just
+21:38 
+
+21:38 bear with me. Let me get this cleaned
+21:40 
+
+21:40 out here.
+21:51 
+
+21:51 All right.
+22:05 
+
+22:05 I'm jumping ahead because I need you to
+22:07 
+
+22:07 understand something here. So I go in
+22:09 
+
+22:09 electrical drawing. I'm just looking at
+22:11 
+
+22:11 a typical control circuit, right? for
+22:16 
+
+22:16 that's for yeah some timers and contact
+22:18 
+
+22:18 us or motor right so basically what you
+22:21 
+
+22:21 say you pick up electrical drawing you
+22:22 
+
+22:22 need to figure out why so you need to
+22:25 
+
+22:25 first if you're going to open the
+22:26 
+
+22:26 electrical drawing before you start to
+22:28 
+
+22:28 do anything else understand why this
+22:30 
+
+22:30 motor is not running you need to trace
+22:33 
+
+22:33 that control circuit and check and see
+22:34 
+
+22:34 if there's power at certain point if the
+22:36 
+
+22:36 contacts are making all the test that
+22:39 
+
+22:39 you required to do safely with your
+22:42 
+
+22:42 multimeter good brand multimeter
+22:44 
+
+22:44 electrical gloves on. Yeah. So you need
+22:47 
+
+22:47 to go into your control circuit. You can
+22:49 
+
+22:49 even first start to make a check you
+22:51 
+
+22:51 know on your contacttors. You can go and
+22:53 
+
+22:53 test your voltage at this point. All
+22:55 
+
+22:55 right. You have voltage present here.
+22:58 
+
+22:58 You go move your multimeter to this
+22:60 
+
+22:60 point here on the on the phases. There's
+23:02 
+
+23:02 no voltage here. It means that the
+23:03 
+
+23:03 contacttor is not energized. You go and
+23:05 
+
+23:05 test your coil voltage. There's no
+23:07 
+
+23:07 voltage to the coil. That's now you need
+23:09 
+
+23:09 to move to your control circuit and you
+23:12 
+
+23:12 need to identify your control circuit
+23:14 
+
+23:14 that controls the power to the coil of
+23:17 
+
+23:17 the of this conttor. Yeah, I need to
+23:21 
+
+23:21 start to go backward and you open the
+23:23 
+
+23:23 page to the control circuit and you
+23:24 
+
+23:24 start to look at the electrical diagram
+23:27 
+
+23:27 and see hey listen what what are the
+23:29 
+
+23:29 condition that are required for voltage
+23:32 
+
+23:32 to get to the coil of my motor. All
+23:35 
+
+23:35 right. So, what we going to do now? We
+23:37 
+
+23:37 we we pause here and we go on this on
+23:40 
+
+23:40 the screen.
+23:42 
+
+23:42 All right.
+23:45 
+
+23:45 All right. Before we go on screen, I
+23:46 
+
+23:46 need to cover timers first. I'm going to
+23:49 
+
+23:49 make a jump here and I'm going to cover
+23:50 
+
+23:50 timers because it's important to be
+23:52 
+
+23:52 understands first before we interpret
+23:54 
+
+23:54 that drawing. So, let me just clean this
+23:57 
+
+23:57 out here
+23:59 
+
+23:59 quickly and I put down here.
+24:04 
+
+24:04 So we did relays
+24:07 
+
+24:07 we talk about contacttors
+24:10 
+
+24:10 common
+24:13 
+
+24:13 gadgets we call
+24:16 
+
+24:16 with use in in in machines. All right
+24:20 
+
+24:20 and we're going to deal with now timers.
+24:22 
+
+24:22 So what are what functions of timers?
+24:24 
+
+24:24 Timers is very very important especially
+24:26 
+
+24:26 in motor start circuits. They're not
+24:29 
+
+24:29 only used in motor start circuit were
+24:32 
+
+24:32 very common in motor start circuits
+24:34 
+
+24:34 especially in star delta circuits. You
+24:36 
+
+24:36 have timers. There are different types
+24:38 
+
+24:38 of timers. We only deal with one type
+24:40 
+
+24:40 for this class here. On delay on delay
+24:43 
+
+24:43 timer there off delay in your notes said
+24:45 
+
+24:45 you have two types of off delay. All
+24:48 
+
+24:48 right.
+24:50 
+
+24:50 And and you have on delay. There are
+24:52 
+
+24:52 other types of timers but we deal with
+24:55 
+
+24:55 just two here. Very common. for the
+24:58 
+
+24:58 content for this course here.
+25:00 
+
+25:00 An ondelay timer. All right. Basically,
+25:04 
+
+25:04 what that on delay timer does is that
+25:06 
+
+25:06 when you energize, when energized,
+25:10 
+
+25:10 it delays
+25:13 
+
+25:13 for that time that you set on it before
+25:17 
+
+25:17 the contact changes.
+25:20 
+
+25:20 All right? You energize it. You delay
+25:23 
+
+25:23 for that time say 10 seconds then before
+25:26 
+
+25:26 the contacts
+25:29 
+
+25:29 are made or break but it be open because
+25:32 
+
+25:32 timers do have also normally open a and
+25:34 
+
+25:34 normally closed contact.
+25:38 
+
+25:38 Off delay timer is different. When you
+25:40 
+
+25:40 when you deenergize the the the off
+25:43 
+
+25:43 delay timer, it delays after you
+25:46 
+
+25:46 deenergize that for X X time say 10
+25:50 
+
+25:50 seconds before the contact changes.
+25:56 
+
+25:56 All right. A little bit different in
+25:59 
+
+25:59 principle. So I just stick with for now
+26:02 
+
+26:02 on delay timer.
+26:04 
+
+26:04 So if I have a timer in a circuit,
+26:08 
+
+26:08 Yes.
+26:09 
+
+26:09 >> Um, you said all delay timers they
+26:12 
+
+26:12 deenergize and then they change.
+26:14 
+
+26:14 >> Yes.
+26:15 
+
+26:15 >> Okay. Thank you so much.
+26:18 
+
+26:18 >> Right. So on delay you when you energize
+26:21 
+
+26:21 it the contacts doesn't switch over
+26:24 
+
+26:24 until it times out. You put it listen to
+26:26 
+
+26:26 the word is on. That means you're
+26:29 
+
+26:29 energized
+26:31 
+
+26:31 and then you delay by the time you set
+26:34 
+
+26:34 it at x seconds. I say you know
+26:37 
+
+26:37 sometimes it go depends on the type of
+26:39 
+
+26:39 timer it can go into minutes. All right
+26:41 
+
+26:41 on then you delay for that time and then
+26:45 
+
+26:45 the contact changes. So the purpose of a
+26:48 
+
+26:48 time in a circuit is to basically do
+26:50 
+
+26:50 what it says. You can either delay when
+26:52 
+
+26:52 you energize the coil or you can delay
+26:54 
+
+26:54 when you deenergize the coil for those
+26:56 
+
+26:56 two type that we're dealing with. All
+26:58 
+
+26:58 right.
+26:60 
+
+26:60 So if I'm using an on delay timer
+27:02 
+
+27:02 basically in my circuit.
+27:05 
+
+27:05 All right. And I apply a timer also has
+27:08 
+
+27:08 a coil by the way. All right. Similar
+27:11 
+
+27:11 thing and you have contacts. So as long
+27:14 
+
+27:14 you understand coil and contacts
+27:16 
+
+27:16 it becomes easy for relays, contacttors
+27:18 
+
+27:18 and timers and you can interpret
+27:20 
+
+27:20 electrical drawings. Same principle
+27:22 
+
+27:22 applies. All right. So if I put example
+27:25 
+
+27:25 if I draw a circuit here and I put
+27:32 
+
+27:32 let's say this is a a DC Hammer.
+27:53 
+
+27:53 All right. So, we call it T1.
+27:57 
+
+27:57 This is T1 here.
+28:00 
+
+28:00 T2.
+28:02 
+
+28:02 All right. And let's say this is 24
+28:04 
+
+28:04 volts
+28:07 
+
+28:07 DC. Yeah.
+28:12 
+
+28:12 So in 24 volt DC timer we're dealing
+28:14 
+
+28:14 with
+28:16 
+
+28:16 basically what this is telling you is
+28:18 
+
+28:18 that when I energize the coil of my
+28:20 
+
+28:20 timer here, if I turn the switch S1, if
+28:24 
+
+28:24 I close switch S1, I provided a pathway.
+28:28 
+
+28:28 All right. Where I have now on my timer
+28:30 
+
+28:30 coil basically is energized and it is a
+28:33 
+
+28:33 on delay
+28:36 
+
+28:36 timer. Because it's a on delay timer, I
+28:40 
+
+28:40 set the timing and sometimes you take a
+28:42 
+
+28:42 there are certain um potentiometer like
+28:45 
+
+28:45 you know with some needles arrows and
+28:47 
+
+28:47 you have different settings in terms of
+28:49 
+
+28:49 times on on some of the physical timers.
+28:51 
+
+28:51 Some of it has a knob can turn and in
+28:54 
+
+28:54 PLC you actually programming times into
+28:56 
+
+28:56 these things here. Let's say it's a
+28:58 
+
+28:58 physical timer and let's say I put it to
+29:00 
+
+29:00 20 seconds here. That's my setting
+29:03 
+
+29:03 initially before even I energize it. I
+29:05 
+
+29:05 want 20 seconds delay on my timer. When
+29:08 
+
+29:08 I close the switch here,
+29:11 
+
+29:11 I have of course my neutral end was my
+29:14 
+
+29:14 negative was fine. But then I now send a
+29:16 
+
+29:16 positive to the coil. The coil is
+29:17 
+
+29:17 energized. When the coil is energized
+29:20 
+
+29:20 after 20 seconds countdown. All right.
+29:24 
+
+29:24 After 20 seconds countdown the contacts
+29:27 
+
+29:27 will change. And which contact will
+29:30 
+
+29:30 change here? Uh Shimar
+29:34 
+
+29:34 which contact will change T1 T2 both
+29:38 
+
+29:38 one. Yaris,
+29:41 
+
+29:41 tell me when this is energized
+29:45 
+
+29:45 and delay for 20 seconds, what happens
+29:48 
+
+29:48 to the contact T1 T2
+29:55 
+
+29:55 Jit Sharma
+29:59 
+
+29:59 sir? T1 close
+30:03 
+
+30:03 and T2.
+30:05 
+
+30:05 T1 close and T2 open.
+30:10 
+
+30:10 Seion Smith,
+30:23 
+
+30:23 you agree? Sadiki Duncan,
+30:31 
+
+30:31 Joshua Thomas, what happens,
+30:34 
+
+30:34 >> sir? T1 will close and T2 will open. T1
+30:38 
+
+30:38 closed. T2 open.
+30:42 
+
+30:42 Um,
+30:45 
+
+30:45 Tusan Blair.
+30:49 
+
+30:49 >> I agree with Chit.
+30:51 
+
+30:51 >> What's that?
+30:52 
+
+30:52 >> I agree with Chit.
+30:54 
+
+30:54 >> Elisha Clark.
+31:00 
+
+31:00 Jason Sing. Um,
+31:01 
+
+31:01 >> I agree with Joshua, sir.
+31:03 
+
+31:03 >> Okay. Jason
+31:09 
+
+31:09 Clyde
+31:11 
+
+31:11 Robertson Robertson
+31:14 
+
+31:14 >> same sir think one position T2 will open
+31:18 
+
+31:18 >> Trevon
+31:19 
+
+31:19 Mintosh
+31:23 
+
+31:23 >> you want close and T2 open
+31:26 
+
+31:26 >> Christina Singh
+31:28 
+
+31:28 don't be afraid to disagree with these
+31:30 
+
+31:30 guys Christina Singh
+31:33 
+
+31:33 >> sir I Thank you one will close and
+31:35 
+
+31:35 teacher will open.
+31:38 
+
+31:38 >> Anybody has any different answer
+31:42 
+
+31:42 in the class? Anyone with a different
+31:44 
+
+31:44 answer?
+31:48 
+
+31:48 T1 closed, T2 open.
+31:51 
+
+31:51 Anyone in the class with a different
+31:53 
+
+31:53 answer? Last. This is a last opportunity
+31:56 
+
+31:56 here for for for somebody else to speak
+31:57 
+
+31:57 up. No. Everybody agree. Team one.
+32:01 
+
+32:01 Close. Uh question.
+32:04 
+
+32:04 >> The the coil for the timer. What? I
+32:06 
+
+32:06 can't really see what it says. Does it
+32:07 
+
+32:07 say T alone or T1?
+32:11 
+
+32:11 >> The coil for the timer is T here. Is it
+32:16 
+
+32:16 too small in the board?
+32:19 
+
+32:19 >> Sometimes you can't really see sometimes
+32:20 
+
+32:20 clear.
+32:21 
+
+32:21 >> Sir, honestly, we can't really see the
+32:23 
+
+32:23 drawing properly.
+32:28 
+
+32:28 sir in that case only T1 will close and
+32:32 
+
+32:32 stadium
+32:38 
+
+32:38 >> right you guys are seeing the drawing
+32:40 
+
+32:40 now we're going to change the color
+32:41 
+
+32:41 marker maybe that pink is not working
+32:43 
+
+32:43 out
+32:45 
+
+32:45 all right any any answer that is
+32:47 
+
+32:47 different
+32:48 
+
+32:48 >> yes T1 alone
+32:49 
+
+32:49 >> T1 alone
+32:51 
+
+32:51 >> T1 alone with close
+32:53 
+
+32:53 >> correct sir
+32:54 
+
+32:54 >> so we're changing the answer what
+32:56 
+
+32:56 happens to T2
+32:58 
+
+32:58 >> it remains as um controlled by a
+33:01 
+
+33:01 separate coil a different coil
+33:04 
+
+33:04 >> right so I give you guys some
+33:06 
+
+33:06 opportunity there to realize that
+33:08 
+
+33:08 remember we we're talking about what
+33:10 
+
+33:10 applies to relays in a in electrical
+33:12 
+
+33:12 diagram applies to contacttors in
+33:15 
+
+33:15 electrical diagram applies to timers in
+33:18 
+
+33:18 electrical diagram applies to sensors
+33:20 
+
+33:20 also all right your symbol
+33:25 
+
+33:25 symbol is important, right? Very, very
+33:28 
+
+33:28 important. You must match the contacts
+33:32 
+
+33:32 must match the symbol for the coil to
+33:35 
+
+33:35 know if that coil controls that contact.
+33:39 
+
+33:39 All right? So, in this case, I have a T2
+33:41 
+
+33:41 here and I have a T1.
+33:43 
+
+33:43 The T1 only will be
+33:49 
+
+33:49 here because this is this contact
+33:51 
+
+33:51 belongs to this timer here. This contact
+33:53 
+
+33:53 belongs to a different timer that is
+33:55 
+
+33:55 labeled T2. Yeah, it will not be
+33:58 
+
+33:58 affected. If I energize this coil of
+33:60 
+
+34:00 this timer, it counts down 10 seconds.
+34:03 
+
+34:03 The condition of T2 will not change
+34:06 
+
+34:06 because the symbol is not related to
+34:08 
+
+34:08 this timer here. Don't forget that guys.
+34:11 
+
+34:11 Remember that. Yeah. Clear.
+34:16 
+
+34:16 >> Christina Sing.
+34:18 
+
+34:18 >> Sadiki Duncan
+34:20 
+
+34:20 James. Yeah. You clear with that
+34:26 
+
+34:26 >> as is an
+34:28 
+
+34:28 >> all right.
+34:29 
+
+34:29 >> Yes sir.
+34:30 
+
+34:30 >> Right. So the point I was going to make
+34:32 
+
+34:32 was was just just to put in what we
+34:34 
+
+34:34 learned from the last session to test
+34:35 
+
+34:35 that. But really what I want to
+34:36 
+
+34:36 emphasize here is that an on delay timer
+34:40 
+
+34:40 is when I close this switch here and I
+34:42 
+
+34:42 apply power to the coil of this timer
+34:45 
+
+34:45 here it start to countd down. It's delay
+34:47 
+
+34:47 start to delay. It's on is energized.
+34:50 
+
+34:50 All right. And then it start to delay by
+34:52 
+
+34:52 this time here. And when that time times
+34:55 
+
+34:55 out only then would this contact change
+34:57 
+
+34:57 from open to close. And we have a
+34:59 
+
+34:59 pathway through here also. All right.
+35:03 
+
+35:03 They will not affect this circuit here
+35:05 
+
+35:05 part of the circuit. That T2 contact is
+35:08 
+
+35:08 coming from a different timer cuz the
+35:10 
+
+35:10 symbol is not the same. All right. We
+35:12 
+
+35:12 clear with that?
+35:14 
+
+35:14 >> Yeah. Good.
+35:15 
+
+35:15 >> Yes sir.
+35:16 
+
+35:16 >> Good. So let's move on. So we want to
+35:19 
+
+35:19 interpret now a little bit more
+35:21 
+
+35:21 complicated drawing. Now that we have
+35:22 
+
+35:22 done some timers, we have dealt with
+35:25 
+
+35:25 relays,
+35:27 
+
+35:27 contacttors,
+35:30 
+
+35:30 timers. Let's put them all together into
+35:32 
+
+35:32 a circuit and see if we can start to
+35:35 
+
+35:35 interpret a little bit more complicated
+35:37 
+
+35:37 drawing. All right.
+35:39 
+
+35:39 So if I go back on my computer here, I'm
+35:42 
+
+35:42 going to try to reproduce this drawing
+35:44 
+
+35:44 on the board. So bear with me as I try
+35:47 
+
+35:47 to do that. Tell me if you're not seeing
+35:50 
+
+35:50 clearly. Yeah.
+35:52 
+
+35:52 I need a space here.
+35:59 
+
+35:59 So I have here a stop switch.
+36:07 
+
+36:07 I have here start switch.
+36:15 
+
+36:15 They go through a timer here
+36:18 
+
+36:18 which is a close.
+36:21 
+
+36:21 I shouldn't say that. Go through a timer
+36:23 
+
+36:23 here.
+36:24 
+
+36:24 Timer one.
+36:32 
+
+36:32 Oh, to this contact here. I gone over to
+36:45 
+
+36:45 Come over here. I have here
+36:52 
+
+36:52 one
+36:56 
+
+36:56 all across here. I'm going to bring this
+36:58 
+
+36:58 circuit in now on my neutral.
+37:06 
+
+37:06 That's my
+37:16 
+
+37:16 contactctor
+37:18 
+
+37:18 and that contactor is coming out of
+37:23 
+
+37:23 all these neutrals are connected here.
+37:27 
+
+37:27 Here
+37:55 
+
+37:55 Oh, it's all messed up.
+37:58 
+
+37:58 Let me start over. I got this all wrong.
+38:38 
+
+38:38 coming down for that to I have a open
+38:40 
+
+38:40 here
+38:42 
+
+38:42 out of the open. I have another coil
+38:45 
+
+38:45 here
+38:49 
+
+38:49 connected like that. And then I have a
+38:53 
+
+38:53 Yeah, I think I got this here now.
+38:56 
+
+38:56 Right. So, this is live. This is
+38:58 
+
+38:58 neutral.
+38:60 
+
+38:60 Start. Stop. I have timer one.
+39:06 
+
+39:06 Timer two.
+39:12 
+
+39:12 Contacttor
+39:18 
+
+39:18 timer one
+39:24 
+
+39:24 timer two.
+39:31 
+
+39:31 All right.
+39:33 
+
+39:33 So eventually use one phase here. One
+39:35 
+
+39:35 phase as my neutral.
+39:39 
+
+39:39 Stop start timer dot dot dot. Yeah,
+39:42 
+
+39:42 good. And on my timer, I have
+39:45 
+
+39:45 10 seconds on timer one,
+39:49 
+
+39:49 10 seconds on timer two. All right, so
+39:52 
+
+39:52 let's see what's happening here. First
+39:54 
+
+39:54 before I even ask any question to class,
+39:56 
+
+39:56 let's go through at least one circuit.
+39:58 
+
+39:58 So we got to get a a good idea. So
+40:01 
+
+40:01 what's happening in this circuit?
+40:10 
+
+40:10 All right. So at this point here, this
+40:13 
+
+40:13 is current flow. You guys are seeing the
+40:14 
+
+40:14 drawing clear on the board. It's not the
+40:16 
+
+40:16 best drawing, but you you guys are
+40:19 
+
+40:19 seeing the drawing on the board.
+40:22 
+
+40:22 >> Yes.
+40:24 
+
+40:24 >> All right.
+40:26 
+
+40:26 Let me see if I can tidy this up now
+40:28 
+
+40:28 that I got all the circuits where
+40:30 
+
+40:30 they're supposed to be.
+40:36 
+
+40:36 Yeah.
+40:38 
+
+40:38 All right. So let's trace the circuit
+40:40 
+
+40:40 here. Now I have
+40:43 
+
+40:43 current voltage up to this point here.
+40:46 
+
+40:46 All right. You go to a stop switch. A
+40:48 
+
+40:48 stop switch. Usually electrical circuit
+40:50 
+
+40:50 the stop switch is normally across a
+40:52 
+
+40:52 normally closed contact. All right.
+40:55 
+
+40:55 That's very common stop. So when you
+40:58 
+
+40:58 press the stop the close contact opens
+40:60 
+
+41:00 and they break the circuit. That's why
+41:02 
+
+41:02 name stop. So current is coming up to
+41:05 
+
+41:05 the point and it stopped here because
+41:07 
+
+41:07 there's a break here between your start
+41:10 
+
+41:10 button on your panel electrical panel
+41:12 
+
+41:12 and this is a control
+41:15 
+
+41:15 circuit CCT control circuit. All right.
+41:19 
+
+41:19 So current stop here. So when I press
+41:22 
+
+41:22 the start switch here and I close this I
+41:25 
+
+41:25 press this this comes this way. I close
+41:27 
+
+41:27 the contact here. All right. in my
+41:30 
+
+41:30 control circuit. This is a control. I'm
+41:32 
+
+41:32 controlling power to the coil. This is a
+41:36 
+
+41:36 coil here for a contactor. This is a
+41:38 
+
+41:38 coil here for a timer. This is a coil
+41:40 
+
+41:40 here for another timer. I'm controlling
+41:43 
+
+41:43 in my control circuit. When power goes
+41:46 
+
+41:46 to the coil of my timer and my
+41:49 
+
+41:49 contacttor,
+41:50 
+
+41:50 I when I press the start button,
+41:53 
+
+41:53 current flows through here. This really
+41:56 
+
+41:56 this arrow tells me what that across the
+42:00 
+
+42:00 contact here. All right. When you got
+42:03 
+
+42:03 across there, that tells you it is a
+42:05 
+
+42:05 normally
+42:09 
+
+42:09 closed
+42:12 
+
+42:12 contact. When you see got that there, it
+42:14 
+
+42:14 shows a pathway.
+42:16 
+
+42:16 It's not open like this. That's a
+42:17 
+
+42:17 normally open.
+42:19 
+
+42:19 This is closed.
+42:22 
+
+42:22 So what happens? Because the close
+42:23 
+
+42:23 contact current will still come through
+42:25 
+
+42:25 here. You come up to this point here. It
+42:27 
+
+42:27 will also flow in this direction and it
+42:30 
+
+42:30 comes to this point here. Then the
+42:32 
+
+42:32 neutral is here. Current up to this
+42:35 
+
+42:35 point here. It cannot move here. Goes
+42:38 
+
+42:38 up. It cannot come to this coil. Neither
+42:40 
+
+42:40 this because of this open um contact
+42:43 
+
+42:43 that is here. But it can when I press
+42:46 
+
+42:46 the start button it goes to timer two
+42:49 
+
+42:49 coil because it's passed through a
+42:51 
+
+42:51 normally closed contact on timer one.
+42:55 
+
+42:55 This contact timer one is operated by
+42:59 
+
+42:59 this coil for this timer. This is timer
+43:01 
+
+43:01 one. This contact is associated with
+43:03 
+
+43:03 this timer. Timer two coil. This is a
+43:06 
+
+43:06 coil. This contact here is associated
+43:09 
+
+43:09 with this timer here. So when this is
+43:12 
+
+43:12 energized and it has 10 seconds
+43:15 
+
+43:15 countdown, it's on delay timer. Press
+43:18 
+
+43:18 the start button. Current flows through
+43:20 
+
+43:20 here. Go through the normally closed
+43:21 
+
+43:21 contact of timer one. That's fine. You
+43:25 
+
+43:25 stop here. Cannot go for down to these
+43:28 
+
+43:28 two coils. Okay, this is an open contact
+43:31 
+
+43:31 here. You come across here. It goes to
+43:33 
+
+43:33 the contact of timer two. The coil sorry
+43:36 
+
+43:36 of timer two. And because the neutral is
+43:38 
+
+43:38 already connected here according to this
+43:40 
+
+43:40 drawing timer two coil is energized. I
+43:44 
+
+43:44 press the start button.
+43:46 
+
+43:46 Timer two coil is energized. When it
+43:49 
+
+43:49 energize because it's an on delay timer.
+43:53 
+
+43:53 It counts down 10 9 8 5 4 2 1 zero. When
+44:02 
+
+44:02 it does that the contacts on timer two
+44:04 
+
+44:04 changes position.
+44:07 
+
+44:07 your close contact will change to open
+44:10 
+
+44:10 and your open contact to close.
+44:14 
+
+44:14 So what happens now? Because I've just
+44:16 
+
+44:16 energized timer two and it counts down
+44:21 
+
+44:21 which contact will change um state this
+44:24 
+
+44:24 contact here or this contact here. Which
+44:26 
+
+44:26 one of the contact will change state?
+44:29 
+
+44:29 This one here
+44:30 
+
+44:30 >> two.
+44:31 
+
+44:31 >> Number two because timer two contact is
+44:34 
+
+44:34 associated with this timer here. So what
+44:36 
+
+44:36 happens to this contact here? It will
+44:38 
+
+44:38 now become closed after countdown 10
+44:40 
+
+44:40 seconds. The state of timer two contacts
+44:43 
+
+44:43 will reverse. It will change states. So
+44:46 
+
+44:46 when this happens, it provides a pathway
+44:49 
+
+44:49 because it now becomes closed for
+44:51 
+
+44:51 current to flow to the coil of the
+44:54 
+
+44:54 contactor and it also provided a pathway
+44:57 
+
+44:57 for it to flow to the coil of the timer
+45:01 
+
+45:01 T1. And this is also on delay timer set
+45:03 
+
+45:03 for 10 seconds.
+45:06 
+
+45:06 So let's see what happens there.
+45:08 
+
+45:08 The contacttor is energized when timer
+45:11 
+
+45:11 T2 times out 10 seconds. The contact
+45:15 
+
+45:15 closes here.
+45:17 
+
+45:17 Timer T2, right? Contact closes here.
+45:20 
+
+45:20 Current flows to the coil of the
+45:22 
+
+45:22 contacttor. The contacttor is energized.
+45:24 
+
+45:24 It also at the same time energize the
+45:26 
+
+45:26 coil of timer one. Timer one counts down
+45:30 
+
+45:30 for 10 seconds. After 10 seconds, the
+45:34 
+
+45:34 contact associated with timer one will
+45:37 
+
+45:37 change state. And which contact
+45:39 
+
+45:39 associated with timer one? Is this
+45:41 
+
+45:41 contact here?
+45:43 
+
+45:43 >> Yes, sir.
+45:44 
+
+45:44 >> Right. So what happens? The closed
+45:46 
+
+45:46 contact changes to open.
+45:49 
+
+45:49 What happens to the circuit?
+45:54 
+
+45:54 The contactctor will be still remain
+45:55 
+
+45:55 energized or would it be deenergized?
+45:59 
+
+45:59 >> Energized sir.
+46:00 
+
+46:00 >> Deenergized.
+46:02 
+
+46:02 So the contact contactor coil will be
+46:05 
+
+46:05 dangerous because you just break the
+46:07 
+
+46:07 circuit here after T1 times out after 10
+46:10 
+
+46:10 seconds. T1 this contact is associated
+46:13 
+
+46:13 with time at T1. All right, it becomes
+46:16 
+
+46:16 the change of state from closed normally
+46:18 
+
+46:18 closed now becomes open and there's no
+46:21 
+
+46:21 more current flowing anywhere up to
+46:23 
+
+46:23 these points here.
+46:25 
+
+46:25 All right. So it deenergizes the circuit
+46:29 
+
+46:29 and that's what happens in this simple
+46:31 
+
+46:31 timer circuit.
+46:34 
+
+46:34 Are we clear up to this point? Do we
+46:37 
+
+46:37 understand what happened in this
+46:38 
+
+46:38 circuit?
+46:39 
+
+46:39 >> Yes sir.
+46:42 
+
+46:42 >> Any question?
+46:52 
+
+46:52 >> Thank you sir. Um
+46:54 
+
+46:54 what in what situation would we use a
+46:56 
+
+46:56 cir would we use a circuit like this
+47:01 
+
+47:01 >> what's that
+47:02 
+
+47:02 >> um in what situation would would you use
+47:04 
+
+47:04 a circuit um like this all right
+47:07 
+
+47:07 >> when it turns off after a while
+47:11 
+
+47:11 >> uh in motor control circuit do star
+47:14 
+
+47:14 delta we get down to that deepening into
+47:17 
+
+47:17 this this section here today I want to
+47:18 
+
+47:18 finish
+47:20 
+
+47:20 star delta circuit but I need to get
+47:23 
+
+47:23 past timers and contact us before we get
+47:25 
+
+47:25 to start delta circuit and we'll see
+47:26 
+
+47:26 where these timers come into play.
+47:28 
+
+47:28 >> Yeah, we get there in a few minutes. But
+47:31 
+
+47:31 I need you to understand the simple
+47:32 
+
+47:32 circuit first before we can move on to
+47:35 
+
+47:35 more complicated interpreting more
+47:37 
+
+47:37 complicated. The idea here is just to
+47:38 
+
+47:38 associate at this point in time is just
+47:41 
+
+47:41 to associate the symbol here and the
+47:43 
+
+47:43 timer function with the contacts here.
+47:46 
+
+47:46 All right, associated with the contacts.
+47:47 
+
+47:47 I I I took out a contact somewhere.
+47:52 
+
+47:52 timer one
+47:54 
+
+47:54 >> timer one right was right here
+47:59 
+
+47:59 right
+48:02 
+
+48:02 so this timer one this is just
+48:03 
+
+48:03 associated with timer coil the circles
+48:05 
+
+48:05 are the coil and the associated contacts
+48:07 
+
+48:07 associated with the coil all right
+48:09 
+
+48:09 there's our actual physical wire these
+48:11 
+
+48:11 lines are actual physical electrical
+48:14 
+
+48:14 wires connecting onto these circuits
+48:17 
+
+48:17 here in open a panel these strokes here
+48:20 
+
+48:20 are represent actual electrical wires,
+48:22 
+
+48:22 all right, that are physically connected
+48:24 
+
+48:24 onto the timers.
+48:27 
+
+48:27 So,
+48:29 
+
+48:29 I want to ask a question again. I want
+48:30 
+
+48:30 to a review of this here.
+48:34 
+
+48:34 So I'm going to ask
+48:40 
+
+48:40 a question to somebody in the class
+48:44 
+
+48:44 from one of the guys who was not
+48:48 
+
+48:48 familiar before we start this session on
+48:50 
+
+48:50 electrical electrical drawings is there
+48:54 
+
+48:54 Darren not Darren not you're in class
+48:57 
+
+48:57 today let me see
+48:60 
+
+48:60 Hello.
+49:05 
+
+49:05 Frank.
+49:07 
+
+49:07 Where's Frank?
+49:10 
+
+49:10 Oh, Frank today.
+49:14 
+
+49:14 Leon Passad. Is there Leon Passad? No.
+49:17 
+
+49:17 Leon Passad. Jude. Is there a Jude in
+49:20 
+
+49:20 class today? These are the guys who said
+49:23 
+
+49:23 they didn't familiar with electrical
+49:25 
+
+49:25 drawings. They should have really been
+49:26 
+
+49:26 in class today.
+49:29 
+
+49:29 Um, Chris Christina.
+49:32 
+
+49:32 Yeah, you're here in class today. Yes.
+49:36 
+
+49:36 >> Yes, sir.
+49:38 
+
+49:38 >> Christina, would you volunteer to
+49:41 
+
+49:41 explain this circuit what we just went
+49:44 
+
+49:44 through one more time?
+49:50 
+
+49:50 >> Um, sir, you can quite ready to do that
+49:52 
+
+49:52 yet.
+49:53 
+
+49:53 >> You're not ready to do that.
+49:58 
+
+49:58 Punra
+50:01 
+
+50:01 Yogashir,
+50:04 
+
+50:04 you want to give it a try? If I press
+50:06 
+
+50:06 the start switch, can you take the
+50:07 
+
+50:07 circuit through for me?
+50:12 
+
+50:12 Joshua Thomas.
+50:15 
+
+50:15 >> Yes, sir.
+50:16 
+
+50:16 >> Great. So, tell me Joshua Thomas, brave
+50:19 
+
+50:19 guy, tell me what you learn here. Now, I
+50:21 
+
+50:21 press the start switch. At this point,
+50:23 
+
+50:23 I'm my circuit is deenergized. I'm
+50:26 
+
+50:26 looking at my circuit deenergize here.
+50:29 
+
+50:29 Yeah,
+50:30 
+
+50:30 it's on a little scrappy circuit, but it
+50:32 
+
+50:32 it it will do what we want it to do.
+50:35 
+
+50:35 It's deenergized. I know I'm going to
+50:38 
+
+50:38 press start. I have power being the
+50:40 
+
+50:40 coils are deenergized. I have power
+50:43 
+
+50:43 present up to the start switch. All
+50:45 
+
+50:45 right. So, tell me what happens when I
+50:48 
+
+50:48 press the start switch here,
+50:50 
+
+50:50 Joshua.
+50:52 
+
+50:52 What happens? I press a start switch. Go
+50:54 
+
+50:54 through the circuit with me,
+50:55 
+
+50:55 >> sir. Sir, once you press the start
+50:57 
+
+50:57 switch, it allows current to flow up to
+50:59 
+
+50:59 that point. And since timer one is a
+51:02 
+
+51:02 normally closed contact,
+51:04 
+
+51:04 >> Uh-huh.
+51:05 
+
+51:05 >> it flows through there.
+51:07 
+
+51:07 >> And when it reaches the timer two
+51:08 
+
+51:08 contact, which is normally open, it it
+51:10 
+
+51:10 can't pass there. So, it go
+51:14 
+
+51:14 >> um flow the other way through and go to
+51:16 
+
+51:16 the coil of timer two. Uhhuh. And once
+51:19 
+
+51:19 it reaches the coil of timer two, you're
+51:21 
+
+51:21 going to switch it. Once it's energized,
+51:23 
+
+51:23 you're going to switch the normally open
+51:26 
+
+51:26 contact for timer two.
+51:28 
+
+51:28 >> Hold on a second. Remember, one missed
+51:30 
+
+51:30 one here. We on delay seconds.
+51:32 
+
+51:32 >> It's a on delay timer we're dealing
+51:34 
+
+51:34 with. Yeah.
+51:35 
+
+51:35 >> So, I energize the coil at timer two.
+51:37 
+
+51:37 What happens again? Continue.
+51:39 
+
+51:39 >> Then it would um delay for 10 seconds,
+51:42 
+
+51:42 >> right?
+51:42 
+
+51:42 >> And it will countd down for 10 seconds.
+51:45 
+
+51:45 Once the 10 seconds pass then um the
+51:48 
+
+51:48 contact will change state from normally
+51:50 
+
+51:50 open to a closed contact.
+51:52 
+
+51:52 >> Which contact would change?
+51:54 
+
+51:54 >> Two time two contact change from open to
+51:57 
+
+51:57 close.
+51:58 
+
+51:58 >> Yeah.
+51:59 
+
+51:59 >> Yes.
+51:60 
+
+51:60 >> And then
+52:00 
+
+52:00 >> Uhhuh.
+52:02 
+
+52:02 >> current flow through to um timer two to
+52:06 
+
+52:06 timer one foil
+52:08 
+
+52:08 >> and to the contactctor.
+52:10 
+
+52:10 >> Uhhuh. And it could change a state for
+52:13 
+
+52:13 timer one. Contact
+52:14 
+
+52:14 >> timer one. You jump in a step here.
+52:16 
+
+52:16 Remember it's a on delay timer.
+52:19 
+
+52:19 >> On delay. I energize it. You will not
+52:22 
+
+52:22 change state right away. What has what
+52:23 
+
+52:23 has to happen?
+52:24 
+
+52:24 >> You wait 10 seconds. Wait 10 seconds.
+52:27 
+
+52:27 >> Yeah. You count down 10 seconds.
+52:28 
+
+52:28 Basically
+52:28 
+
+52:28 >> count 10 seconds.
+52:30 
+
+52:30 >> Yes.
+52:30 
+
+52:30 >> And then the um the contact timer one
+52:34 
+
+52:34 will change.
+52:35 
+
+52:35 >> This contact here will change.
+52:36 
+
+52:36 >> Yes.
+52:37 
+
+52:37 >> And we change from what to what? from
+52:39 
+
+52:39 normally closed to um open contact.
+52:42 
+
+52:42 >> And when that happens, what happen?
+52:44 
+
+52:44 >> The entire system will be deenergized
+52:47 
+
+52:47 again. Well, that that part.
+52:50 
+
+52:50 >> Beautiful. All right. So, Joshua, I'm
+52:52 
+
+52:52 going to strike your name off of this
+52:53 
+
+52:53 list and I will call you a veteran now.
+52:56 
+
+52:56 All right. So, you understand what we're
+52:57 
+
+52:57 dealing with. Excellent. Great. All
+53:00 
+
+53:00 right. All right. So basically that what
+53:01 
+
+53:01 that was how what happens if you trace a
+53:03 
+
+53:03 circuit and I if I change this up here
+53:06 
+
+53:06 you don't necessarily has to be this
+53:08 
+
+53:08 circuit [bell] you know I can put any
+53:10 
+
+53:10 other circuit
+53:12 
+
+53:12 and similar here I could put let me use
+53:15 
+
+53:15 the black marker L1 you know I can use
+53:19 
+
+53:19 again a stop
+53:27 
+
+53:27 start
+53:30 
+
+53:30 I I can go through
+53:32 
+
+53:32 normally close contact here.
+53:36 
+
+53:36 I can even add coils here. I can do
+53:39 
+
+53:39 anything what I wanted here,
+53:41 
+
+53:41 right?
+53:50 
+
+53:50 And I could add
+53:52 
+
+53:52 contact here.
+53:54 
+
+53:54 Add contact here.
+53:57 
+
+53:57 Normally close contact. So let's see how
+53:59 
+
+53:59 I can complicate this. Here I have
+54:01 
+
+54:01 contacttor one, contactctor two,
+54:05 
+
+54:05 T1.
+54:09 
+
+54:09 All right.
+54:11 
+
+54:11 T1
+54:24 
+
+54:24 T2
+54:28 
+
+54:28 30 seconds
+54:30 
+
+54:30 5 seconds
+54:34 
+
+54:34 and I need to label one more T1 here T2
+54:40 
+
+54:40 let's put 60 seconds here
+54:56 
+
+54:56 C1.
+55:01 
+
+55:01 This is my stop switch.
+55:06 
+
+55:06 Start
+55:10 
+
+55:10 neutral here.
+55:17 
+
+55:17 Any volunteer on this one here.
+55:30 
+
+55:30 Tusant Blair. Give it a try.
+55:34 
+
+55:34 Start.
+55:36 
+
+55:36 Okay. So once the switch is activated,
+55:41 
+
+55:41 >> which switch? You got to be clear. You
+55:42 
+
+55:42 got to be clear, right?
+55:43 
+
+55:43 >> Huh?
+55:44 
+
+55:44 >> Start switch.
+55:45 
+
+55:45 >> Start switch. All right. So you activate
+55:48 
+
+55:48 means you press the start button. Yes.
+55:50 
+
+55:50 >> Yes.
+55:51 
+
+55:51 >> Good. What happens next?
+55:53 
+
+55:53 energy flows down through the circuit
+55:57 
+
+55:57 and it would reach
+56:00 
+
+56:00 uh
+56:02 
+
+56:02 T1
+56:04 
+
+56:04 >> T1
+56:06 
+
+56:06 >> after 5 seconds of delay T1 on the
+56:10 
+
+56:10 switch
+56:13 
+
+56:13 T1 on the other side by the contact
+56:16 
+
+56:16 >> before we get there before we get there
+56:18 
+
+56:18 look carefully you go to T1
+56:22 
+
+56:22 that's a current flow go to any other
+56:24 
+
+56:24 coil in this circuit. Look carefully.
+56:27 
+
+56:27 That's correct. It goes to T1.
+56:30 
+
+56:30 >> Yes.
+56:30 
+
+56:30 >> Does it go to any other coil in the
+56:32 
+
+56:32 circuit?
+56:34 
+
+56:34 >> It goes to C2 and C1.
+56:37 
+
+56:37 >> C2. You sure? Because C2 has an open
+56:41 
+
+56:41 contact here. Yes.
+56:43 
+
+56:43 >> Yes.
+56:44 
+
+56:44 >> So, it cannot go to C2. Yeah.
+56:46 
+
+56:46 >> Yes. So, it goes to C1.
+56:50 
+
+56:50 >> Why would it goes to C1? Why would it
+56:52 
+
+56:52 flow to C1?
+56:53 
+
+56:53 >> C1's contact is closed,
+56:56 
+
+56:56 >> right? There's a closed contact. That is
+56:58 
+
+56:58 correct. So, we energize you energize uh
+57:02 
+
+57:02 contactor. C1 is contactor. Basically,
+57:05 
+
+57:05 this is contactor
+57:09 
+
+57:09 contactctor C2.
+57:11 
+
+57:11 Right. So, you energize contacttor C1
+57:14 
+
+57:14 coil.
+57:15 
+
+57:15 Yes. What else? You're not finished yet.
+57:17 
+
+57:17 Look at the circuit carefully.
+57:19 
+
+57:19 >> Yes. And as it goes down, it then
+57:22 
+
+57:22 reaches to T2.
+57:26 
+
+57:26 >> Right? But listen to that term that you
+57:28 
+
+57:28 just mentioned there. You said as it
+57:29 
+
+57:29 goes down. But remember this is
+57:32 
+
+57:32 instantaneous. Yeah. Just remember this
+57:35 
+
+57:35 here. When you close that start switch,
+57:38 
+
+57:38 it doesn't just flow this way and then
+57:40 
+
+57:40 wait and then come back this way. You
+57:42 
+
+57:42 got to just understand one thing. If I
+57:44 
+
+57:44 hit the start switch,
+57:46 
+
+57:46 every possible coil that can be
+57:48 
+
+57:48 energized, the current will reach them
+57:49 
+
+57:49 at the same time. Yeah.
+57:53 
+
+57:53 >> Right. It will reach the same time T2 as
+57:55 
+
+57:55 in T1 as in C1. Same time. Yes.
+57:60 
+
+57:60 >> Yes.
+58:00 
+
+58:00 >> He doesn't only flow here and then wait
+58:02 
+
+58:02 until you know. No, it flows to get
+58:05 
+
+58:05 there to the at the same time. Right.
+58:07 
+
+58:07 You must remember that. So tell me now
+58:09 
+
+58:09 that you you have how many coils
+58:11 
+
+58:11 energize when you press the start
+58:13 
+
+58:13 switch?
+58:14 
+
+58:14 >> How many coils?
+58:16 
+
+58:16 >> Three energize at the moment.
+58:18 
+
+58:18 >> Name the three again.
+58:20 
+
+58:20 >> T1, C1, and T2.
+58:23 
+
+58:23 >> Great. Good. C1,
+58:27 
+
+58:27 T1, and T2. These are the three calls.
+58:30 
+
+58:30 Two timers and one contacttor.
+58:32 
+
+58:32 >> Yes.
+58:33 
+
+58:33 >> Good. So good job so far to Nathan Chung
+58:38 
+
+58:38 tells me what happened next after that.
+58:41 
+
+58:41 Nathan, give it a try.
+58:45 
+
+58:45 I want you guys to understand before we
+58:46 
+
+58:46 move on to more complicated circuit
+58:51 
+
+58:51 Draj
+58:53 
+
+58:53 Gansam.
+58:56 
+
+58:56 Um
+58:59 
+
+58:59 so
+59:01 
+
+59:01 after
+59:03 
+
+59:03 five seconds
+59:06 
+
+59:06 the coil on T1 would cause the
+59:12 
+
+59:12 connection on
+59:17 
+
+59:17 the to oh my god
+59:21 
+
+59:21 after 5 seconds the T1 that's next to
+59:25 
+
+59:25 the contactctor would open
+59:28 
+
+59:28 and
+59:31 
+
+59:31 send power to cut off power to C1
+59:36 
+
+59:36 and what?
+59:38 
+
+59:38 >> Cut off power to C1,
+59:40 
+
+59:40 >> right? And what happens after that?
+59:44 
+
+59:44 >> After that's cut off, the other C1 would
+59:48 
+
+59:48 close. There it is.
+59:50 
+
+59:50 Sending power to C2.
+59:53 
+
+59:53 All
+59:57 
+
+59:57 right. We're missing we're missing one
+60:00 
+
+60:00 one coil here that that to not pick up.
+60:06 
+
+60:06 So you you you you get to a point which
+60:09 
+
+60:09 is good up to now. You you you count
+60:11 
+
+60:11 down here. The terms I would like to use
+60:13 
+
+60:13 you like you to use is that when T1 de
+60:17 
+
+60:17 um energizes they call it energizes. All
+60:20 
+
+60:20 right. It counts down after 5 seconds.
+60:22 
+
+60:22 the contact after 5 seconds would change
+60:24 
+
+60:24 that's associated with T1 that is fine
+60:27 
+
+60:27 but initially all right if you look back
+60:30 
+
+60:30 at this circuit here when I press the
+60:32 
+
+60:32 start button current flows to the coil
+60:36 
+
+60:36 of contacttor C1 the contacttor be the
+60:39 
+
+60:39 coil becomes energized what what did not
+60:42 
+
+60:42 mentioned earlier is that when the coil
+60:45 
+
+60:45 for contacttor C1 is energized the
+60:47 
+
+60:47 contact
+60:48 
+
+60:48 associated with C1 will also to close at
+60:52 
+
+60:52 the same time. So this contact would
+60:54 
+
+60:54 then close according to flow here to the
+60:58 
+
+60:58 contactor coil C2.
+61:01 
+
+61:01 All right. So in this initial state we
+61:04 
+
+61:04 don't have to put in here C2 coil will
+61:08 
+
+61:08 also be energized. Right? That's even
+61:10 
+
+61:10 before we start to countd down here.
+61:14 
+
+61:14 By time you hit that start button. Let's
+61:17 
+
+61:17 go back again through this here. I hit
+61:19 
+
+61:19 the start button. Current flows
+61:21 
+
+61:21 energizes here. Current comes he stop
+61:24 
+
+61:24 here but at the same time he was went
+61:26 
+
+61:26 through this normally closed contact
+61:28 
+
+61:28 here and it energizes contacttor. So we
+61:30 
+
+61:30 press start this energize this contact
+61:32 
+
+61:32 closes and when this closes here C2 the
+61:36 
+
+61:36 coil for contacttor C2 is energized.
+61:39 
+
+61:39 This countd down 5 seconds the contacts
+61:42 
+
+61:42 of T1 changes state. This contact opens.
+61:45 
+
+61:45 It deenergizes C1. This contact will now
+61:47 
+
+61:47 be open. C2 is deenergized. The only
+61:50 
+
+61:50 coil that remains in circuit will be T2.
+61:53 
+
+61:53 All right, that'll still remain in
+61:55 
+
+61:55 circuit and this contact will remain
+61:56 
+
+61:56 there because that was in the initial
+61:58 
+
+61:58 state.
+61:60 
+
+61:60 Any question on this here?
+62:04 
+
+62:04 We're getting clearer on this
+62:06 
+
+62:06 interpretation.
+62:08 
+
+62:08 >> Yes, sir. Clear.
+62:10 
+
+62:10 >> Yes, sir.
+62:12 
+
+62:12 >> All right. Let me go back through
+62:16 
+
+62:16 a simple and see if I can get a simpler
+62:19 
+
+62:19 circuit before we get to more
+62:20 
+
+62:20 complicated circuit. Let me have another
+62:22 
+
+62:22 example here.
+62:27 
+
+62:27 Oh yes.
+62:30 
+
+62:30 So I have a control circuit and I have a
+62:33 
+
+62:33 power circuit label here.
+62:36 
+
+62:36 All right. So if you guys give me an
+62:38 
+
+62:38 opportunity to again try to draw this
+62:42 
+
+62:42 on screen so we can review this circuit
+62:47 
+
+62:47 because as we get the circuits get a
+62:50 
+
+62:50 little bit more complicated. All right
+62:51 
+
+62:51 and the basic concept is what we're
+62:53 
+
+62:53 trying to get there remain the same. You
+62:55 
+
+62:55 see do starters get a little more
+62:57 
+
+62:57 complicated and then we start the timers
+62:59 
+
+62:59 here for
+63:01 
+
+63:01 what we just did.
+63:04 
+
+63:04 So more timer circuits start delta start
+63:06 
+
+63:06 to get complicated here. Yeah.
+63:10 
+
+63:10 So but the principle remain the same.
+63:12 
+
+63:12 You'll see how simple those circuits are
+63:14 
+
+63:14 to interpret
+63:16 
+
+63:16 when we pass through this stage here.
+63:19 
+
+63:19 So let me get back to where I was. I had
+63:22 
+
+63:22 a simple circuit here. Yeah, I will draw
+63:25 
+
+63:25 this on board and we'll review this.
+63:27 
+
+63:27 Here
+63:30 
+
+63:30 I have my line power.
+63:36 
+
+63:36 I'm topping off. This is our main supply
+63:38 
+
+63:38 here. This line means our main supply
+63:40 
+
+63:40 line here. And it's threephase
+63:44 
+
+63:44 4 and 15 volts. L1, L2, L3.
+63:50 
+
+63:50 I'm topping off of that. And I go on to
+63:52 
+
+63:52 our breaker here.
+63:58 
+
+63:58 through
+63:60 
+
+63:60 a contact here. Let me see how that
+64:03 
+
+64:03 Yeah, that's like this here.
+64:11 
+
+64:11 Overload really
+64:16 
+
+64:16 more to M.
+64:20 
+
+64:20 All right. Then I have a control circuit
+64:23 
+
+64:23 on this side. This is my power circuit.
+64:26 
+
+64:26 I have a control circuit here.
+64:29 
+
+64:29 And in the control circuit, they're
+64:31 
+
+64:31 smart. They wired it through a fuse F1.
+64:36 
+
+64:36 Yep. Protection for your circuit
+64:39 
+
+64:39 going through a stop.
+64:49 
+
+64:49 Stop switch.
+64:51 
+
+64:51 Emergency stop switch. Then another stop
+64:53 
+
+64:53 switch. You have a contact here. Pull
+64:56 
+
+64:56 R1.
+65:01 
+
+65:01 And this is my my stop switch here.
+65:05 
+
+65:05 Regular stop.
+65:08 
+
+65:08 Then I go to a start.
+65:12 
+
+65:12 I have a latching circuit here.
+65:23 
+
+65:23 I have a lamp here.
+65:26 
+
+65:26 I have a relay here. Oil
+65:33 
+
+65:33 and then cross here.
+65:36 
+
+65:36 K1 close.
+65:45 
+
+65:45 R1
+65:54 
+
+65:54 have a light here.
+65:58 
+
+65:58 Good. I think I got what I wanted here.
+66:08 
+
+66:08 All right. So, let's put some label.
+66:11 
+
+66:11 Make sure that we got that right. R1.
+66:16 
+
+66:16 K1.
+66:18 
+
+66:18 This is K1.
+66:26 
+
+66:26 Oh, sorry.
+66:29 
+
+66:29 L2.
+66:32 
+
+66:32 L3
+66:37 
+
+66:37 L1
+66:40 
+
+66:40 K1.
+66:45 
+
+66:45 This is a stop.
+66:48 
+
+66:48 Emergency stop.
+66:52 
+
+66:52 K1
+66:55 
+
+66:55 start.
+67:21 
+
+67:21 Good. This is Q1 here.
+67:26 
+
+67:26 K1
+67:28 
+
+67:28 is here.
+67:32 
+
+67:32 R1 here.
+67:37 
+
+67:37 And there are on the side here. Let me
+67:39 
+
+67:39 leave that off for now. We're going to
+67:41 
+
+67:41 explain that a little bit later. Good.
+67:42 
+
+67:42 So let's see what happens here on board.
+67:46 
+
+67:46 All right. I have here represented a
+67:48 
+
+67:48 representing here. This is a control
+67:49 
+
+67:49 circuit.
+67:53 
+
+67:53 And this is my power circuit here.
+67:58 
+
+67:58 So the power circuit is basically as I
+68:00 
+
+68:00 mentioned your main supply voltage.
+68:04 
+
+68:04 That's where your power main power is
+68:06 
+
+68:06 controlled when it goes to the motor. M.
+68:09 
+
+68:09 This is motor here. M O T O R. You're
+68:13 
+
+68:13 controlling the main power on the main
+68:17 
+
+68:17 supply from your bus bar, your subreer
+68:20 
+
+68:20 panel. All right. You're controlling it
+68:24 
+
+68:24 when it gets to the motor by this
+68:26 
+
+68:26 control circuit here. All this have
+68:29 
+
+68:29 physical wires and and and switches
+68:31 
+
+68:31 inside the electrical panel. So all
+68:33 
+
+68:33 these lines are representing physical
+68:35 
+
+68:35 wires. Yes.
+68:39 
+
+68:39 So so
+68:47 
+
+68:47 I added here the circuit has here R1. We
+68:52 
+
+68:52 talk about this a little bit later not
+68:54 
+
+68:54 to distract from what we're doing now.
+68:56 
+
+68:56 So
+68:58 
+
+68:58 that's your overload relay. We deal with
+69:00 
+
+69:00 that later on.
+69:02 
+
+69:02 So K is a contactor here. This is a
+69:06 
+
+69:06 breaker that you can turn on and off.
+69:09 
+
+69:09 This guy here right now is on and power
+69:12 
+
+69:12 is coming through here through the
+69:14 
+
+69:14 breaker
+69:16 
+
+69:16 stopping
+69:18 
+
+69:18 up to the contactor. This is your
+69:20 
+
+69:20 contactor here.
+69:23 
+
+69:23 Okay, it's labeled K1.
+69:26 
+
+69:26 All right.
+69:29 
+
+69:29 Now on the control circuit
+69:35 
+
+69:35 where is a contactor K1 represented on
+69:38 
+
+69:38 the control circuit
+69:45 
+
+69:45 we have two representation here. Now I
+69:48 
+
+69:48 want to point something out. Sometimes
+69:49 
+
+69:49 you rep some drawing represent a contact
+69:51 
+
+69:51 like that.
+69:53 
+
+69:53 contact associated with a contact or a
+69:56 
+
+69:56 relay and in this case they represented
+69:58 
+
+69:58 like this here a open contact like this
+70:00 
+
+70:00 here
+70:02 
+
+70:02 open it let me draw it as you get it
+70:08 
+
+70:08 this is also a contact represent a
+70:10 
+
+70:10 contact that's open this is also
+70:12 
+
+70:12 represent a contact that is open all
+70:14 
+
+70:14 right
+70:16 
+
+70:16 so this contactor here
+70:21 
+
+70:21 in the this is the power circuit It is a
+70:23 
+
+70:23 physical contacttor here and the wiring
+70:26 
+
+70:26 for this conttor here is represented in
+70:28 
+
+70:28 this circuit here and the conttor is
+70:32 
+
+70:32 represented here and this is for the
+70:33 
+
+70:33 contactctor. What is this here? The
+70:35 
+
+70:35 contactctor what?
+70:39 
+
+70:39 That rectangle represent the contactctor
+70:41 
+
+70:41 >> relay coils. The coil
+70:44 
+
+70:44 >> coil
+70:45 
+
+70:45 >> contactctor coil
+70:47 
+
+70:47 >> coil.
+70:48 
+
+70:48 >> All right. That's a coil. The rectangle
+70:51 
+
+70:51 represent the coil because the symbol is
+70:53 
+
+70:53 K1. That's K1 here. This in the control
+70:57 
+
+70:57 circuit it represented the coil for this
+71:00 
+
+71:00 contactor.
+71:02 
+
+71:02 What else is represented on this control
+71:05 
+
+71:05 circuit for this conttor?
+71:08 
+
+71:08 You have what? What else is represented
+71:10 
+
+71:10 here?
+71:12 
+
+71:12 Jason sing
+71:19 
+
+71:19 on this control circuit. What else is
+71:21 
+
+71:21 represented on the control circuit for
+71:23 
+
+71:23 this conttor K1?
+71:27 
+
+71:27 Madonna Alstein,
+71:34 
+
+71:34 Nathan Chong,
+71:41 
+
+71:41 >> anyone?
+71:43 
+
+71:43 Come on, guys. Let's
+71:44 
+
+71:44 >> have contact.
+71:49 
+
+71:49 We have um on the control circuit. We
+71:53 
+
+71:53 have a normally
+71:54 
+
+71:54 >> we have a normally open contact. K1,
+71:57 
+
+71:57 >> right?
+71:58 
+
+71:58 >> We have a normally open
+72:00 
+
+72:00 >> contact K1 from this contacttor. It's
+72:03 
+
+72:03 little K1. That's an open contact there
+72:06 
+
+72:06 from this contactor in the control
+72:08 
+
+72:08 circuit. So on the control circuit, I
+72:11 
+
+72:11 have a K1 will represent the coil for
+72:13 
+
+72:13 this conttor. This part here is my power
+72:16 
+
+72:16 circuit. From here on, this is my power
+72:19 
+
+72:19 circuit. This is my control circuit.
+72:20 
+
+72:20 This is wired up with a physical wire to
+72:23 
+
+72:23 a breaker. All right. circuit breaker.
+72:26 
+
+72:26 It's wired to a contactor here. It's
+72:28 
+
+72:28 wired to overload relay. It's wired to a
+72:30 
+
+72:30 motor. Physical wire. They're all
+72:32 
+
+72:32 physical. These are all wires here in my
+72:34 
+
+72:34 control circuit.
+72:36 
+
+72:36 This contacttor K1 by symbol is
+72:40 
+
+72:40 represented here by the K1 coil K1
+72:43 
+
+72:43 is also represented in this control
+72:45 
+
+72:45 circuit. An open contact here. You see
+72:47 
+
+72:47 this is an open contact. Sometimes I
+72:49 
+
+72:49 mention some diagram represented like
+72:51 
+
+72:51 that. That's an open contact. And in
+72:54 
+
+72:54 this case they're represented like that.
+72:55 
+
+72:55 This open contact here. All right.
+72:60 
+
+72:60 So we have the contctor represented
+73:02 
+
+73:02 twice here. Q1 which is a breaker
+73:06 
+
+73:06 circuit breaker.
+73:08 
+
+73:08 Uh that's not represented here.
+73:11 
+
+73:11 I have
+73:17 
+
+73:17 L1. That's okay. This is basically a
+73:19 
+
+73:19 light. Let me I thought this was a coil.
+73:22 
+
+73:22 This is a light here.
+73:27 
+
+73:27 L1.
+73:31 
+
+73:31 Now I have
+73:34 
+
+73:34 L2. Okay. You see this is a light. This
+73:37 
+
+73:37 is not a coil. This a light here. Lamp.
+73:42 
+
+73:42 All right. So if I go through this
+73:44 
+
+73:44 circuit here,
+73:46 
+
+73:46 any volunteer for us want to go through
+73:50 
+
+73:50 the circuit.
+73:53 
+
+73:53 Wait.
+73:56 
+
+73:56 >> Yes. Go ahead.
+73:57 
+
+73:57 >> So you press your start button and
+73:60 
+
+73:60 >> All right. Hold on. You got to go slow.
+74:02 
+
+74:02 I press the start button here.
+74:05 
+
+74:05 So first of all, I have
+74:08 
+
+74:08 >> close the socket.
+74:12 
+
+74:12 This is closed here. Basically, this is
+74:14 
+
+74:14 this is closed. My overload relay is
+74:16 
+
+74:16 closed, right? So, I press start here.
+74:18 
+
+74:18 But first of all, I have current flowing
+74:20 
+
+74:20 through the fuse because I'm taking one
+74:23 
+
+74:23 phase here. This is Live and my neutral
+74:25 
+
+74:25 here. So, let's see what happens.
+74:28 
+
+74:28 Current go through the emergency stop.
+74:29 
+
+74:29 That gets a close contact. It goes
+74:30 
+
+74:30 through the overload relay. It goes
+74:32 
+
+74:32 through the stop and it stop here. So, I
+74:35 
+
+74:35 press start. This open circuit. Nothing
+74:38 
+
+74:38 else flow. I press start. What happens?
+74:41 
+
+74:41 >> Corn goes through the um start switch to
+74:46 
+
+74:46 the
+74:48 
+
+74:48 coil K1.
+74:49 
+
+74:49 >> Yeah. which energizes and the force K1
+74:53 
+
+74:53 contact which is above L1 would switch
+74:57 
+
+74:57 from normally close
+75:00 
+
+75:00 >> normally open sorry not normally open to
+75:03 
+
+75:03 um close contact which um would
+75:05 
+
+75:05 illuminate the light L1 which shows that
+75:09 
+
+75:09 our
+75:10 
+
+75:10 >> our motor is starting up.
+75:12 
+
+75:12 >> Yes. Um at the same time the second
+75:15 
+
+75:15 contact which is a normally closed
+75:17 
+
+75:17 contact K1 would switch to a open
+75:23 
+
+75:23 contact turning off the
+75:27 
+
+75:27 the um L2 light.
+75:33 
+
+75:33 Also the other contacts on our motor
+75:36 
+
+75:36 side, the K1
+75:39 
+
+75:39 contacts on L1, 2 and L3 would switch
+75:43 
+
+75:43 from normally open to a closed contact.
+75:48 
+
+75:48 >> Wait, wait, wait, wait, hold it, hold.
+75:50 
+
+75:50 You lost me there. Run, run that last
+75:53 
+
+75:53 sentence again.
+75:55 
+
+75:55 >> Good, sir. So, at the same time, because
+75:58 
+
+75:58 um the the contacts on our moto circuit.
+76:03 
+
+76:03 K1 are also controlled by the coil K1.
+76:07 
+
+76:07 So when that coil powers up those
+76:09 
+
+76:09 normally open contacts would switch to
+76:13 
+
+76:13 closed contacts.
+76:14 
+
+76:14 >> You already went through that. Yes.
+76:15 
+
+76:15 >> Yes.
+76:17 
+
+76:17 >> Yes.
+76:18 
+
+76:18 >> And after that what happens? The lamp
+76:20 
+
+76:20 goes off. This motor lamp comes on. What
+76:23 
+
+76:23 happens?
+76:24 
+
+76:24 >> And the on the motor side sir.
+76:28 
+
+76:28 >> Yes. The K1 contacts closed
+76:34 
+
+76:34 >> when this is this is the contactor here.
+76:37 
+
+76:37 I want you to say
+76:38 
+
+76:38 >> when you go through the control circuit
+76:40 
+
+76:40 when you go through the control circuit
+76:42 
+
+76:42 when K1 the coil for the contacttor is
+76:45 
+
+76:45 energized.
+76:46 
+
+76:46 >> This contacttor here this is a coil for
+76:48 
+
+76:48 this contacttor. So this contacttor is
+76:50 
+
+76:50 energized. Yes
+76:51 
+
+76:51 >> correct sir.
+76:52 
+
+76:52 >> Right. So current going to flow through
+76:55 
+
+76:55 here. This contacts are closed. Go
+76:57 
+
+76:57 through the overload relay and the motor
+76:59 
+
+76:59 will start to run. Yes.
+77:01 
+
+77:01 >> Right.
+77:01 
+
+77:01 >> Correct sir.
+77:03 
+
+77:03 >> Yes. So very good. Excellent. So what
+77:06 
+
+77:06 happens now when I press the stop
+77:07 
+
+77:07 button? I want to stop. And that's not
+77:10 
+
+77:10 for you. You done your part. I want to
+77:13 
+
+77:13 stop this motor here. Now the motor is
+77:16 
+
+77:16 running.
+77:18 
+
+77:18 When I press the stop button here, when
+77:20 
+
+77:20 you press a stop, you're basically
+77:22 
+
+77:22 separating the contacts here. All right,
+77:26 
+
+77:26 you're separating the contacts here. I
+77:28 
+
+77:28 didn't I I I didn't say much about K1,
+77:31 
+
+77:31 but we talk about K1 a little bit later
+77:33 
+
+77:33 on because those are we call latching
+77:36 
+
+77:36 circuit, but we talk about that later on
+77:37 
+
+77:37 as we get to understand these. First, I
+77:39 
+
+77:39 press the stop button here. Who
+77:41 
+
+77:41 volunteered to explain to me how the
+77:42 
+
+77:42 circuit function from there on?
+77:48 
+
+77:48 Joshua Thomas,
+77:51 
+
+77:51 I press the stop button.
+77:54 
+
+77:54 Sir, you would um you would lose power
+77:58 
+
+77:58 to the entire circuit after you press
+78:01 
+
+78:01 the stop because
+78:02 
+
+78:02 >> when I press the stop button, what
+78:03 
+
+78:03 happens? I lose power to the entire
+78:05 
+
+78:05 circuit.
+78:07 
+
+78:07 >> So K well everything becomes deenergized
+78:10 
+
+78:10 and it switch back the states
+78:16 
+
+78:16 >> that become deenergized. to the coil for
+78:19 
+
+78:19 K1. This a contacttor coil becomes
+78:22 
+
+78:22 deenergized
+78:22 
+
+78:22 >> guys and it goes back to normally open.
+78:25 
+
+78:25 >> This goes back to open
+78:27 
+
+78:27 >> open.
+78:28 
+
+78:28 >> What happens? What happens next? This
+78:31 
+
+78:31 breaks the circuit here because this
+78:32 
+
+78:32 coil for the contacttor is deenergized.
+78:35 
+
+78:35 Circuit opens. No current is going to
+78:37 
+
+78:37 flow.
+78:38 
+
+78:38 >> What happens to the lamp? This lamp was
+78:42 
+
+78:42 off or on?
+78:43 
+
+78:43 >> Off.
+78:44 
+
+78:44 >> Off. What happens to this one here?
+78:46 
+
+78:46 >> Yeah. off as well. Well,
+78:48 
+
+78:48 >> no, no, it's on.
+78:50 
+
+78:50 >> No, but listen. Listen. What initially
+78:53 
+
+78:53 this contact here was closed? Yes. K1
+78:56 
+
+78:56 was a closed contact. Yes.
+78:58 
+
+78:58 >> Yes.
+78:59 
+
+78:59 >> As a normally it was normally closed,
+79:02 
+
+79:02 right? Normally closed when the system
+79:05 
+
+79:05 is deened. It was normally closed. So
+79:06 
+
+79:06 when you deenergize this relay coil,
+79:09 
+
+79:09 this will go back from open. Remember
+79:10 
+
+79:10 initially when you energize it, right?
+79:13 
+
+79:13 This was open. And the off light, the
+79:15 
+
+79:15 off light tells you that the motor is
+79:17 
+
+79:17 either on or the motor is off. Right?
+79:21 
+
+79:21 When this here was not energized, this
+79:23 
+
+79:23 contact was closed. Yeah. Current was
+79:26 
+
+79:26 flowing through that and the off light
+79:28 
+
+79:28 was on. That tells you that the motor
+79:29 
+
+79:29 was off. Yes. Because remember current
+79:33 
+
+79:33 doesn't flow here. It goes here. It goes
+79:34 
+
+79:34 to that point. Go through here to the
+79:37 
+
+79:37 lamp. So without you starting the motor
+79:40 
+
+79:40 right here, this would have been
+79:43 
+
+79:43 glowing. And it tells you that this
+79:46 
+
+79:46 motor is off. Yeah.
+79:48 
+
+79:48 >> Yes sir.
+79:49 
+
+79:49 >> When you energize it and the coil is
+79:52 
+
+79:52 energized, the contact here reverses. So
+79:55 
+
+79:55 this close contact becomes open. The off
+79:58 
+
+79:58 light goes off. This contact closes and
+80:01 
+
+80:01 the on light comes on. This light will
+80:04 
+
+80:04 flow because you have a pathway now
+80:06 
+
+80:06 through here. Yeah.
+80:08 
+
+80:08 >> Yes sir.
+80:09 
+
+80:09 >> Good.
+80:14 
+
+80:14 Is everybody following Chideshwar? I
+80:18 
+
+80:18 hardly see you in class. Darren North
+80:19 
+
+80:19 not, you're late for class, Darren. You
+80:21 
+
+80:21 missed quite a bit.
+80:23 
+
+80:23 >> Yes, sir. Sorry, but I'm following, sir.
+80:27 
+
+80:27 >> Leon Pad, you're late also. You're
+80:29 
+
+80:29 following what's happening here?
+80:30 
+
+80:30 >> Yes, sir. My apologies for being late.
+80:33 
+
+80:33 Following
+80:33 
+
+80:33 >> Merchant Adwell Merchant.
+80:38 
+
+80:38 >> Yes, sir. Gil Kamadiel Gil.
+80:44 
+
+80:44 >> Yes, sir.
+80:45 
+
+80:45 >> Seion Smith
+80:51 
+
+80:51 Henry Javier. Henry.
+80:55 
+
+80:55 >> Um, so far actually yes sir.
+81:00 
+
+81:00 >> Sona Sing.
+81:04 
+
+81:04 Oh sir.
+81:07 
+
+81:07 Christina Singh somewhere around.
+81:12 
+
+81:12 >> Follow me, sir.
+81:13 
+
+81:13 >> Jayen Singh.
+81:20 
+
+81:20 >> Yes, sir.
+81:21 
+
+81:21 >> Elisha Clark.
+81:26 
+
+81:26 >> Yes, sir.
+81:28 
+
+81:28 >> Shimar Yaris.
+81:34 
+
+81:34 Yaris.
+81:36 
+
+81:36 Aziz Anoir Aziz.
+81:39 
+
+81:39 >> Yes, sir. Following
+81:40 
+
+81:40 >> Droj.
+81:43 
+
+81:43 >> Yes, sir. Following.
+81:46 
+
+81:46 >> All right. So, I can safely say we can
+81:49 
+
+81:49 we got a better grip of what's
+81:50 
+
+81:50 happening. We got to we're going to go
+81:51 
+
+81:51 on to a little more complicated circuit.
+81:54 
+
+81:54 So, I just want to make sure that we
+81:55 
+
+81:55 understand the simple ones. Is there
+81:57 
+
+81:57 anyone in the class
+82:00 
+
+82:00 who would like to review
+82:03 
+
+82:03 some simple circuit before we move on to
+82:05 
+
+82:05 next complicated circuit? Just indicate
+82:07 
+
+82:07 by your hand on screen if you don't want
+82:08 
+
+82:08 to see. Yeah. Anyone in the class who
+82:12 
+
+82:12 want to review any one of the circuit
+82:14 
+
+82:14 simple circuit before we move on. It's
+82:15 
+
+82:15 starting to get a little bit complicated
+82:16 
+
+82:16 from here on.
+82:24 
+
+82:24 Um sir
+82:26 
+
+82:26 >> yes
+82:27 
+
+82:27 >> if you will be reviewing it no problem
+82:29 
+
+82:29 sir because I not too long reach home so
+82:33 
+
+82:33 I was driving anyone
+82:39 
+
+82:39 >> is that possible
+82:40 
+
+82:40 >> what repeat that Javier what you saying
+82:44 
+
+82:44 >> sorry um I not long reach home I was
+82:47 
+
+82:47 basically driving coming home from work
+82:49 
+
+82:49 and I
+82:50 
+
+82:50 >> I got the basic understanding of the
+82:52 
+
+82:52 last one But the others, no, I was just
+82:56 
+
+82:56 listening. I didn't get to actually see.
+82:60 
+
+82:60 >> Anyone else in the class who want to
+83:02 
+
+83:02 review Eddie circuit? Just put a thumbs
+83:04 
+
+83:04 up on your screen. If you don't want to
+83:05 
+
+83:05 say
+83:08 
+
+83:08 apart from Henry,
+83:12 
+
+83:12 Dron, Josiah,
+83:14 
+
+83:14 Adwell,
+83:16 
+
+83:16 anyone else?
+83:21 
+
+83:21 No. Fine. All right. So this is what
+83:23 
+
+83:23 we're going to do. We're going to review
+83:24 
+
+83:24 for those persons cuz it's important
+83:26 
+
+83:26 that you understand and you're crystal
+83:28 
+
+83:28 clear again before we move on. I'm going
+83:30 
+
+83:30 to do this one here on screen as we go.
+83:33 
+
+83:33 All right. This drawing that we have
+83:35 
+
+83:35 here. So just follow you're seeing on
+83:38 
+
+83:38 screen. The drawing is clear. Yeah.
+83:42 
+
+83:42 Timers. Yes. No.
+83:45 
+
+83:45 >> Yes sir.
+83:47 
+
+83:47 >> All right. So look at what happens here.
+83:48 
+
+83:48 Now I have my control circuit. This
+83:50 
+
+83:50 section
+83:52 
+
+83:52 of my circuit is a wiring in my
+83:55 
+
+83:55 electrical panel to control this motor
+83:59 
+
+83:59 here.
+84:01 
+
+84:01 This guy here. And this is a power
+84:03 
+
+84:03 circuit. This entire circuit here is a
+84:05 
+
+84:05 we call a power circuit. And we are
+84:08 
+
+84:08 controlling when this motor is going to
+84:10 
+
+84:10 run.
+84:12 
+
+84:12 Right? That's the idea here. We are
+84:14 
+
+84:14 controlling when the motor is going to
+84:17 
+
+84:17 run.
+84:19 
+
+84:19 So how do we do that?
+84:25 
+
+84:25 So we did wired up everything here with
+84:26 
+
+84:26 a stop switch, a start switch. We have
+84:29 
+
+84:29 two timers in in in circuit here. We
+84:32 
+
+84:32 have a timer with a coil represented
+84:34 
+
+84:34 here called timer T1. Timer one. Sorry,
+84:36 
+
+84:36 not T1, timer one. A coil here called
+84:40 
+
+84:40 timer two.
+84:42 
+
+84:42 I have a contact associated with timer
+84:45 
+
+84:45 two here. And I have a contact
+84:47 
+
+84:47 associated with timer one here. And I
+84:51 
+
+84:51 have a coil in my control circuit
+84:54 
+
+84:54 associated with this contctor here. See
+84:56 
+
+84:56 the word contactor and the word
+84:58 
+
+84:58 contactor. So I have a coil with this
+85:01 
+
+85:01 contctor here.
+85:04 
+
+85:04 Apart from that all I have is a start
+85:06 
+
+85:06 switch and a stop switch. Yeah. So
+85:10 
+
+85:10 that's basically my circuit layout.
+85:13 
+
+85:13 So how does the circuit work? Simple. We
+85:16 
+
+85:16 can go through this again.
+85:21 
+
+85:21 >> Yes sir.
+85:22 
+
+85:22 >> If I press they have power coming
+85:25 
+
+85:25 through my phase is a single phase. All
+85:28 
+
+85:28 right. This is 240 volt. That's a single
+85:30 
+
+85:30 phase. This motor here is 440 volt.
+85:33 
+
+85:33 Three-phase. Line one, line two, line
+85:35 
+
+85:35 three. All right. So it means that my
+85:38 
+
+85:38 contactctor coil voltage here. What's
+85:40 
+
+85:40 the coil voltage of my contact? By
+85:43 
+
+85:43 looking at my control circuit
+85:45 
+
+85:45 anyone what's the contactctor coil
+85:48 
+
+85:48 voltage
+85:49 
+
+85:49 >> 240 volt sir
+85:51 
+
+85:51 >> 240
+85:53 
+
+85:53 volts because in my control circuit I
+85:56 
+
+85:56 must energize the coil with this voltage
+85:59 
+
+85:59 here 240 volt and that's what's going to
+86:02 
+
+86:02 go to the coil of my contacttor my main
+86:05 
+
+86:05 power circuit voltage is 440 volts
+86:08 
+
+86:08 three-phase line one
+86:11 
+
+86:11 line two On line three, the coil voltage
+86:15 
+
+86:15 of my contacttor is 240 volt because my
+86:17 
+
+86:17 control circuit coil voltage is 240. You
+86:22 
+
+86:22 must get that clear. So we going to move
+86:25 
+
+86:25 on smartly.
+86:27 
+
+86:27 So identify that. That's very important
+86:30 
+
+86:30 to understand your coil voltage and what
+86:31 
+
+86:31 you're testing for.
+86:35 
+
+86:35 So power is coming here.
+86:38 
+
+86:38 All right. And I press my start switch.
+86:40 
+
+86:40 All right. This shows as closed here but
+86:42 
+
+86:42 it was open. I press the start switch.
+86:44 
+
+86:44 When I press start switch, power flows
+86:47 
+
+86:47 through the normally closed. You see
+86:49 
+
+86:49 this this cross line here? It show that
+86:52 
+
+86:52 the contact is made between these two
+86:54 
+
+86:54 here. That's what it means. That's
+86:55 
+
+86:55 normally closed. That's a closed
+86:58 
+
+86:58 contact.
+86:59 
+
+86:59 So it means a current will pass through
+87:01 
+
+87:01 a closed contact. It will stop here
+87:04 
+
+87:04 because that's an open contact.
+87:07 
+
+87:07 And at the same time it comes over here
+87:09 
+
+87:09 and goes to the timer T. The timer T,
+87:14 
+
+87:14 timer two, sorry. The neutral is already
+87:17 
+
+87:17 hardwired into here. It stopped there.
+87:20 
+
+87:20 Circuit is not complete because you see
+87:22 
+
+87:22 the top here because of the break in the
+87:25 
+
+87:25 circuit. The one side of the contacttor
+87:27 
+
+87:27 coil, there's no current flowing to it.
+87:30 
+
+87:30 There's a break here in the circuit. You
+87:32 
+
+87:32 guys are seeing that breaking circuit.
+87:35 
+
+87:35 >> Yes, sir.
+87:37 
+
+87:37 Right? There's a break here. So it means
+87:39 
+
+87:39 that no current is flowing to the coil
+87:40 
+
+87:40 of timer T1 either. But this circuit is
+87:43 
+
+87:43 complete here. You see both sides I have
+87:46 
+
+87:46 my my my live and I have my neutral on
+87:49 
+
+87:49 the coil
+87:51 
+
+87:51 connected there. So timer T1 is the coil
+87:55 
+
+87:55 is energized
+87:57 
+
+87:57 and assuming that it is an on delay
+87:60 
+
+87:60 timer.
+88:01 
+
+88:01 It means after 10 seconds I'm energized
+88:04 
+
+88:04 and I count them down 10 seconds.
+88:07 
+
+88:07 After 10 seconds all the contacts
+88:11 
+
+88:11 associated with timer T2 changes change
+88:15 
+
+88:15 the state. All right. Right now the
+88:17 
+
+88:17 motor is not running because why the the
+88:20 
+
+88:20 motor is not running. Who can say why
+88:22 
+
+88:22 this motor is not running at this stage?
+88:27 
+
+88:27 If I press a start button, that's a
+88:29 
+
+88:29 question for the class. Yes, Gil, is it
+88:32 
+
+88:32 when I press the start switch here and
+88:35 
+
+88:35 this timer is energized, would this
+88:37 
+
+88:37 motor run, Gil?
+88:42 
+
+88:42 >> No sir.
+88:43 
+
+88:43 >> Why not? Tell me.
+88:45 
+
+88:45 >> Because the contactor on the
+88:50 
+
+88:50 other side isn't closed as yet. Isn't
+88:53 
+
+88:53 energized as yet.
+88:54 
+
+88:54 >> The conttor was the correct word? The
+88:56 
+
+88:56 conttor. This is representing what?
+88:58 
+
+88:58 >> The contactctor coil.
+88:60 
+
+88:60 >> Coil. Excellent. It's representing the
+89:02 
+
+89:02 contactctor coil. It is not energized as
+89:05 
+
+89:05 yet. So the motor will not run. This
+89:07 
+
+89:07 contact is here is still open. Current
+89:10 
+
+89:10 is at this point up to here on the three
+89:13 
+
+89:13 phases.
+89:15 
+
+89:15 It's up to here. But because the coil
+89:18 
+
+89:18 associated with this contacttor here,
+89:21 
+
+89:21 that coil is not energized. Even though
+89:24 
+
+89:24 timer two coil is energized, the Komoto
+89:27 
+
+89:27 will not run. Yeah. Are we clear with
+89:30 
+
+89:30 that?
+89:31 
+
+89:31 >> Yes sir.
+89:35 
+
+89:35 >> So
+89:39 
+
+89:39 now this timer counts down 10 seconds
+89:41 
+
+89:41 has passed. The condition of the
+89:44 
+
+89:44 contacts for timer T2 will change. So if
+89:48 
+
+89:48 the T2 in this case had a normally open
+89:51 
+
+89:51 contact,
+89:53 
+
+89:53 it means that after this timers out,
+89:55 
+
+89:55 this contact would change the state and
+89:57 
+
+89:57 it will change from open to.
+90:02 
+
+90:02 And when this contact here associated
+90:04 
+
+90:04 with this timer is closed, what happens
+90:08 
+
+90:08 to the power coming down here? Would it
+90:09 
+
+90:09 flow this way? Yes or no?
+90:16 
+
+90:16 >> Yes. Okay. He was stopping here. Yes.
+90:19 
+
+90:19 So when this timers out, this contact
+90:22 
+
+90:22 closes here. The contact coil is
+90:25 
+
+90:25 energized. The timer coil is energized.
+90:28 
+
+90:28 Yes.
+90:30 
+
+90:30 >> Yes sir.
+90:31 
+
+90:31 >> Yes sir.
+90:31 
+
+90:31 >> And what happens to the motor? Will the
+90:33 
+
+90:33 motor run at this point in time? When
+90:35 
+
+90:35 the conttor is the coil is energized
+90:38 
+
+90:38 with this contacttor close here and this
+90:40 
+
+90:40 current will flow here. Will the motor
+90:41 
+
+90:41 run?
+90:44 
+
+90:44 >> Yes or no?
+90:47 
+
+90:47 Uh I would assume so. Yes, sir.
+90:52 
+
+90:52 >> Right. So the motor will be running up
+90:54 
+
+90:54 to the point where
+90:57 
+
+90:57 what happens when timer T1 times out
+91:00 
+
+91:00 after 10 seconds.
+91:06 
+
+91:06 When timer T1 times out, what happens to
+91:08 
+
+91:08 this normally close contact here?
+91:12 
+
+91:12 Okay, remember it's energized. is
+91:13 
+
+91:13 counting down. The motor is running 10
+91:17 
+
+91:17 seconds after what happens to this
+91:19 
+
+91:19 normally closed contact on timer T1. It
+91:22 
+
+91:22 becomes
+91:23 
+
+91:23 >> open contact.
+91:24 
+
+91:24 >> Open
+91:25 
+
+91:25 >> open. All right. And when that contact
+91:28 
+
+91:28 is open is basically break that
+91:31 
+
+91:31 you break the circuit. All right. So
+91:36 
+
+91:36 it opens it basically disengage
+91:38 
+
+91:38 everything that's below here. All right.
+91:40 
+
+91:40 The conttor is deenergized.
+91:43 
+
+91:43 The motor stopped running
+91:47 
+
+91:47 at this point. There's no power to the
+91:48 
+
+91:48 motor because there's a break in the
+91:50 
+
+91:50 circuit here. Seeing that timer T1 times
+91:55 
+
+91:55 out after 10 seconds, the closed contact
+91:59 
+
+91:59 becomes open and it breaks our circuit.
+92:05 
+
+92:05 Clear?
+92:07 
+
+92:07 >> Yes, sir. Indeed.
+92:13 
+
+92:13 Gil.
+92:16 
+
+92:16 >> Yes, sir. Clear.
+92:17 
+
+92:17 >> Merchant.
+92:23 
+
+92:23 Adwell. Merchant. Are you clear? What
+92:26 
+
+92:26 was happening here?
+92:28 
+
+92:28 >> Yes, sir.
+92:29 
+
+92:29 >> Great.
+92:31 
+
+92:31 All right.
+92:33 
+
+92:33 I think everybody's more comfortable in
+92:34 
+
+92:34 interpreting these circuits here as we
+92:36 
+
+92:36 go on.
+92:40 
+
+92:40 Yes, sir.
+92:41 
+
+92:41 >> All right. So, let's get down to
+92:45 
+
+92:45 to a little bit more complicated
+92:47 
+
+92:47 circuit. I'm going to move down
+92:54 
+
+92:54 on my screen.
+93:09 
+
+93:09 No, no, no.
+93:12 
+
+93:12 I'm in a star delta. The question was
+93:14 
+
+93:14 asked by one person in the class. The
+93:18 
+
+93:18 function for
+93:20 
+
+93:20 timer.
+93:23 
+
+93:23 All right.
+93:25 
+
+93:25 What the function of a timer in a
+93:27 
+
+93:27 circuit? Of course it you can use a on
+93:30 
+
+93:30 delay
+93:32 
+
+93:32 and you can use off delays and there are
+93:36 
+
+93:36 few others other type of timers that
+93:39 
+
+93:39 we're not going to deal with. This is
+93:41 
+
+93:41 only good enough for us for the session
+93:44 
+
+93:44 in a start delta circuit. All right. And
+93:47 
+
+93:47 this is a motor start circuit for those
+93:50 
+
+93:50 who do not know you did your assignment.
+93:52 
+
+93:52 The reason why I give you that to
+93:56 
+
+93:56 research
+93:57 
+
+93:57 different motor starts circuit is to get
+94:02 
+
+94:02 us to this point so you get some basic
+94:04 
+
+94:04 understanding what you put down on your
+94:06 
+
+94:06 paper to interpret those information now
+94:09 
+
+94:09 hopefully becomes a lot easier. I have a
+94:12 
+
+94:12 do and I have what we call I'm just
+94:14 
+
+94:14 going to pick two of them star delta
+94:19 
+
+94:19 and these here are moto
+94:24 
+
+94:24 start
+94:27 
+
+94:27 circuit
+94:29 
+
+94:29 circuits.
+94:31 
+
+94:31 All right. There are few manufacturing
+94:35 
+
+94:35 plant industry
+94:37 
+
+94:37 that do not have a motor that is
+94:40 
+
+94:40 involved in its operation.
+94:44 
+
+94:44 So there's a
+94:46 
+
+94:46 high probability
+94:48 
+
+94:48 that when you graduate from university,
+94:51 
+
+94:51 you get into an a industry, you'll be
+94:54 
+
+94:54 working or a manufacturing plant, oil
+94:56 
+
+94:56 and gas, anywhere, you'll be dealing
+94:58 
+
+94:58 with moto. As long you deal with a moto
+95:02 
+
+95:02 in a plant and operation, you have to
+95:04 
+
+95:04 deal with the start circuit for
+95:06 
+
+95:06 troubleshooting. All right? And it's
+95:08 
+
+95:08 also common that you do have issues with
+95:12 
+
+95:12 motor start circuits. They either be
+95:14 
+
+95:14 over a period of time for different
+95:15 
+
+95:15 reasons,
+95:17 
+
+95:17 right? A motor motor could fail,
+95:20 
+
+95:20 a contacttor could burn, an overload
+95:23 
+
+95:23 could trip, a fuse in the panel could
+95:25 
+
+95:25 burn out, a contact on a contactctor
+95:27 
+
+95:27 could burn out. These are very common
+95:31 
+
+95:31 problems. All right, you need to
+95:33 
+
+95:33 diagnose these circuits.
+95:36 
+
+95:36 And how to do that? You pick up your
+95:38 
+
+95:38 electrical drawing and you try to
+95:41 
+
+95:41 interpret the power circuit, the control
+95:43 
+
+95:43 circuit and see why the motor is not
+95:46 
+
+95:46 running. So in motor start circuit, a
+95:50 
+
+95:50 motor can be connected to different
+95:51 
+
+95:51 things. It can connect to a pump, it can
+95:53 
+
+95:53 connect to fan, it can connect to part
+95:54 
+
+95:54 of a machine that turns on a conveyor.
+95:58 
+
+95:58 All right, very common
+96:01 
+
+96:01 and two common circuit of course you
+96:03 
+
+96:03 have now variable frequency drive start
+96:06 
+
+96:06 soft starters resistance starters there
+96:09 
+
+96:09 are various type we only going to focus
+96:10 
+
+96:10 on a on two of them for now
+96:14 
+
+96:14 and the reason why you have a direct
+96:17 
+
+96:17 online start circuit for a motor
+96:22 
+
+96:22 all right you really do not want to
+96:25 
+
+96:25 connect all All right. So, I'm going to
+96:28 
+
+96:28 take this out.
+96:30 
+
+96:30 You really do not want to connect. All
+96:32 
+
+96:32 right. This is what I'm going to show
+96:34 
+
+96:34 you here. If you have a motor here, a do
+96:38 
+
+96:38 motor
+96:42 
+
+96:42 really
+96:45 
+
+96:45 this is your power here and this is your
+96:47 
+
+96:47 motor here.
+96:50 
+
+96:50 You this suppose this is a circuit
+96:52 
+
+96:52 breaker that you have. You really do not
+96:53 
+
+96:53 want to just turn this on.
+96:56 
+
+96:56 turn that on and let the motor run by
+96:60 
+
+96:60 itself. And assuming there is a motor
+97:02 
+
+97:02 that is a small motor
+97:05 
+
+97:05 and when I we're going to mention the
+97:06 
+
+97:06 word small, I would refer to say less
+97:09 
+
+97:09 than five kilowatt.
+97:12 
+
+97:12 That's 5,000 watts of motor.
+97:16 
+
+97:16 You just don't want to turn on this
+97:18 
+
+97:18 breaker and send 415 volts down here
+97:22 
+
+97:22 and let the motor run and you leave it
+97:24 
+
+97:24 there. come back the next day if you're
+97:26 
+
+97:26 finished with what you're doing, turn it
+97:27 
+
+97:27 off. [snorts] You want to build some
+97:29 
+
+97:29 protection
+97:31 
+
+97:31 into the circuit.
+97:33 
+
+97:33 This motor can be connected to a pump
+97:37 
+
+97:37 that's pumping water
+97:39 
+
+97:39 and the bearings on this pump can fail.
+97:41 
+
+97:41 The bearings on the motor can fail. It
+97:44 
+
+97:44 can seize up and the motor can seize
+97:46 
+
+97:46 basically and all you're going to happen
+97:48 
+
+97:48 is your current is going to be flowing
+97:49 
+
+97:49 here. All right? And this motor
+97:52 
+
+97:52 eventually is going to burn.
+97:56 
+
+97:56 and you lost basically a lot of money if
+97:58 
+
+97:58 you don't build protection
+98:01 
+
+98:01 into your system.
+98:04 
+
+98:04 And also you need to control
+98:07 
+
+98:07 when you're dealing with motor start you
+98:08 
+
+98:08 need to control very important your
+98:11 
+
+98:11 start current
+98:14 
+
+98:14 I
+98:17 
+
+98:17 your initial current when you press a
+98:20 
+
+98:20 start button on the motor
+98:23 
+
+98:23 can be as high as three times your rated
+98:27 
+
+98:27 current. So for a 5 kW motor, let's say
+98:30 
+
+98:30 your current in this case was 7.5 amps.
+98:35 
+
+98:35 When you turn this on, because remember
+98:38 
+
+98:38 the motor has to start from zero, get
+98:40 
+
+98:40 over that inertia to get that torque on
+98:43 
+
+98:43 that shaft to turn this current can go
+98:46 
+
+98:46 as high as 3 * 7.5
+98:50 
+
+98:50 amps.
+98:52 
+
+98:52 That's 21 20 about 22 amps. That's the
+98:56 
+
+98:56 current you're going to draw. from your
+98:58 
+
+98:58 bus bar.
+99:01 
+
+99:01 And as the motor get bigger or greater
+99:04 
+
+99:04 than 5 kilowatt,
+99:07 
+
+99:07 you want to control
+99:09 
+
+99:09 this starting current because remember
+99:13 
+
+99:13 when we did a generator system as you
+99:17 
+
+99:17 increase the excitation current, one of
+99:20 
+
+99:20 the reason could be that you also have
+99:22 
+
+99:22 an increase all right in reactive
+99:25 
+
+99:25 current demand. for your motor
+99:29 
+
+99:29 and you're increasing your reactive
+99:31 
+
+99:31 current demand your power factor goes
+99:33 
+
+99:33 low.
+99:35 
+
+99:35 All right, that's one. But also when
+99:38 
+
+99:38 you're increasing the starting current
+99:39 
+
+99:39 with greater than 5 kilowatt, you just
+99:41 
+
+99:41 make you know press start and suddenly
+99:44 
+
+99:44 you pull 150 amps from the bus bar. You
+99:48 
+
+99:48 got a lot of unstability
+99:50 
+
+99:50 your system spikes and all these things
+99:53 
+
+99:53 go through your current waveform and got
+99:56 
+
+99:56 damage sensitive instrument.
+99:59 
+
+99:59 Why we're saying all that?
+100:02 
+
+100:02 Why you want to control the motor start?
+100:05 
+
+100:05 Why you want to control the start
+100:07 
+
+100:07 starting current? All right, you need to
+100:10 
+
+100:10 design to do that you need to design.
+100:14 
+
+100:14 All right. Moto start circuit. For
+100:17 
+
+100:17 example, a motor in a stock
+100:19 
+
+100:19 configuration.
+100:21 
+
+100:21 All right.
+100:25 
+
+100:25 This is your coil.
+100:27 
+
+100:27 A motor coil in a star configuration.
+100:30 
+
+100:30 This is phase one coil. Phase two coil
+100:35 
+
+100:35 phase three coil.
+100:38 
+
+100:38 That's a star
+100:40 
+
+100:40 configuration.
+100:42 
+
+100:42 in a delta configuration.
+100:45 
+
+100:45 I'm going to expand away from electrical
+100:46 
+
+100:46 drawing for you to understand this
+100:48 
+
+100:48 principle first
+100:51 
+
+100:51 of motor start circuit in a delta
+100:53 
+
+100:53 configuration again you can have your
+100:55 
+
+100:55 phase one here coil
+100:58 
+
+100:58 phase two coil phase three coil
+101:06 
+
+101:06 in
+101:08 
+
+101:08 the principle of motor operation
+101:13 
+
+101:13 all right When a motor is configured
+101:17 
+
+101:17 in a star configuration,
+101:21 
+
+101:21 your windings are configured like this.
+101:23 
+
+101:23 Say the wires are joined up like this
+101:24 
+
+101:24 with a neutral point in
+101:29 
+
+101:29 your starting current
+101:33 
+
+101:33 can be very high
+101:39 
+
+101:39 in a delta configuration.
+101:44 
+
+101:44 Your current
+101:46 
+
+101:46 your running current of the motor can be
+101:49 
+
+101:49 lower than in star.
+101:56 
+
+101:56 In next session we're going to do a
+101:57 
+
+101:57 little bit to explain that in a little
+101:59 
+
+101:59 more detail. So if I put here
+102:04 
+
+102:04 this is my line voltage here across the
+102:08 
+
+102:08 coil.
+102:10 
+
+102:10 This is across here. Across here, I have
+102:14 
+
+102:14 415 volts. That's for my main power
+102:17 
+
+102:17 source.
+102:19 
+
+102:19 Across this coil here, that's this under
+102:21 
+
+102:21 this is 415 volts.
+102:26 
+
+102:26 All right.
+102:31 
+
+102:31 This guy here and this guy here is also
+102:33 
+
+102:33 415 volts. If I bring this this one dot
+102:37 
+
+102:37 dot dot. If I come out here,
+102:49 
+
+102:49 415 volts.
+102:52 
+
+102:52 When I apply that voltage in a star
+102:55 
+
+102:55 configured mode,
+102:57 
+
+102:57 this voltage, if you notice here, these
+103:00 
+
+103:00 are my wires here.
+103:04 
+
+103:04 the three wires that's coming out of my
+103:05 
+
+103:05 motor
+103:07 
+
+103:07 and I apply those voltages
+103:11 
+
+103:11 for my main power to a star configure
+103:15 
+
+103:15 motor.
+103:18 
+
+103:18 I'm applying it across phase one and
+103:21 
+
+103:21 phase two.
+103:27 
+
+103:27 So the wires are connected because this
+103:28 
+
+103:28 is a star configure in the coils.
+103:31 
+
+103:31 There's a common point here in the coils
+103:33 
+
+103:33 of the motor. They all join here and the
+103:36 
+
+103:36 coils are joined up on one side.
+103:39 
+
+103:39 And then when I apply 415 volts to a
+103:42 
+
+103:42 motor, I'm applying that across one coil
+103:45 
+
+103:45 here and across one coil here. On this
+103:47 
+
+103:47 set of phases here is going across this
+103:49 
+
+103:49 coil and this coil. That's here and
+103:51 
+
+103:51 here. If I pull from here and this one
+103:54 
+
+103:54 here, you're going to be across this
+103:56 
+
+103:56 coil and this coil. That's 415 volts.
+103:59 
+
+103:59 is split again against two coils.
+104:04 
+
+104:04 That's how star configured moto is in a
+104:09 
+
+104:09 delta configurated motor which is the
+104:11 
+
+104:11 wires are connect the w the coils of the
+104:14 
+
+104:14 motor internally they're wired up like
+104:17 
+
+104:17 this here.
+104:21 
+
+104:21 If I apply my power my my line power or
+104:26 
+
+104:26 line voltage to a delta this is a delta
+104:30 
+
+104:30 configured
+104:32 
+
+104:32 this is star configured wiring
+104:36 
+
+104:36 if I apply
+104:38 
+
+104:38 power or voltage the delta configured
+104:42 
+
+104:42 winding I'm applying that 450 volt this
+104:45 
+
+104:45 is it three pair L1 L2 L3 so this is L1
+104:50 
+
+104:50 L1, L2,
+104:53 
+
+104:53 L3 or red, yellow, blue. All right.
+104:57 
+
+104:57 Phases coming from the generator from
+105:01 
+
+105:01 the bus bar
+105:03 
+
+105:03 on a delta configured
+105:06 
+
+105:06 motor. When I apply 415 volts across L1
+105:11 
+
+105:11 and L2 and I connect that, it is applied
+105:14 
+
+105:14 across one coil only.
+105:18 
+
+105:18 Similarly here, this is the nature of
+105:21 
+
+105:21 the winding is across one coil.
+105:25 
+
+105:25 All right. And between here
+105:30 
+
+105:30 and here and I have this guy here.
+105:35 
+
+105:35 One, two,
+105:42 
+
+105:42 right? L1. Yeah, this one here. I also
+105:45 
+
+105:45 apply that across
+105:48 
+
+105:48 one coil. Here
+105:51 
+
+105:51 I'm split my voltage is split
+105:55 
+
+105:55 between
+105:57 
+
+105:57 two coils
+105:60 
+
+105:60 in regular
+106:03 
+
+106:03 power
+106:04 
+
+106:04 for three-phase system power
+106:07 
+
+106:07 calculation. And I'm not putting this
+106:10 
+
+106:10 down because it's look good. There's a
+106:12 
+
+106:12 reason in calculating power in
+106:15 
+
+106:15 three-phase system your power is equal
+106:19 
+
+106:19 to your roo<unk>3
+106:22 
+
+106:22 IIL
+106:23 
+
+106:23 V L and your power factor here.
+106:28 
+
+106:28 If I change this around, I have my
+106:30 
+
+106:30 current here IIL
+106:33 
+
+106:33 is equal to power
+106:36 
+
+106:36 divided by my <unk>3 V L cos 5. Okay.
+106:45 
+
+106:45 All right. That's my line current.
+106:55 
+
+106:55 the current or that voltage when you
+106:57 
+
+106:57 apply across these two coil
+107:02 
+
+107:02 remember you have a when you apply on a
+107:06 
+
+107:06 delta configured motor is this coil that
+107:09 
+
+107:09 have a greater current that's going to
+107:12 
+
+107:12 apply to it.
+107:15 
+
+107:15 So in delta configuration,
+107:18 
+
+107:18 all right, you're going to produce more
+107:19 
+
+107:19 torque,
+107:21 
+
+107:21 but because you're applying that power
+107:23 
+
+107:23 across the same coil here against in
+107:26 
+
+107:26 this case here, you're splitting all
+107:28 
+
+107:28 right, that current across this coil
+107:30 
+
+107:30 here and this coil here.
+107:37 
+
+107:37 There's a difference.
+107:41 
+
+107:41 Now, having said that, I'm going to stop
+107:43 
+
+107:43 here and go back to
+107:48 
+
+107:48 we're going to establish this a little
+107:49 
+
+107:49 bit when we get to moto a little bit
+107:51 
+
+107:51 more in detail in the reason why I put
+107:54 
+
+107:54 the current formula down there.
+107:57 
+
+107:57 So,
+107:60 
+
+107:60 the idea is to control your motor start
+108:05 
+
+108:05 current. So, we have to have a control
+108:08 
+
+108:08 circuit. Again, going back
+108:11 
+
+108:11 And I have a power circuit
+108:14 
+
+108:14 and I'm going to control a motor that's
+108:16 
+
+108:16 greater than 5 kilowatt. And in this
+108:19 
+
+108:19 case a greater than 5 kilowatt I'm
+108:21 
+
+108:21 moving away from a direct online start.
+108:25 
+
+108:25 And I want to start the motor in what we
+108:28 
+
+108:28 call a star
+108:33 
+
+108:33 delta
+108:35 
+
+108:35 configuration.
+108:38 
+
+108:38 making use of the fact that
+108:42 
+
+108:42 when I start in
+108:45 
+
+108:45 star,
+108:48 
+
+108:48 I will start with a lower current and
+108:51 
+
+108:51 after I get up to speed of my motor
+108:55 
+
+108:55 revs, I'm going to switch over to delta.
+109:03 
+
+109:03 All right. So I'm going to start the
+109:05 
+
+109:05 motor using the configuration that like
+109:08 
+
+109:08 this here the winding in that format
+109:12 
+
+109:12 and when I get up to a certain speed
+109:14 
+
+109:14 because of the reduced starting current
+109:18 
+
+109:18 I'm going to then switch over to my
+109:20 
+
+109:20 winding into a delta format.
+109:26 
+
+109:26 All right. This is a coil here.
+109:29 
+
+109:29 And to do that switching from star so
+109:33 
+
+109:33 that you can have a lower starting
+109:38 
+
+109:38 current.
+109:41 
+
+109:41 I need to configure my control circuit.
+109:47 
+
+109:47 So when I want to say I going to put the
+109:51 
+
+109:51 windings in a configuration in star for
+109:54 
+
+109:54 say X seconds I let the motor get up to
+109:57 
+
+109:57 speed at a lower starting current.
+110:02 
+
+110:02 Then when I get up to speed I going to
+110:04 
+
+110:04 switch over to delta. At that time my
+110:08 
+
+110:08 starting current has been reduced. So my
+110:10 
+
+110:10 stark delta configuration in motor start
+110:13 
+
+110:13 circuit allows you to reduce this is a
+110:17 
+
+110:17 key point here allows you to reduce your
+110:22 
+
+110:22 starting current and when we're dealing
+110:24 
+
+110:24 with motor
+110:26 
+
+110:26 in range of 75 kilowatt 100 kilowatt all
+110:30 
+
+110:30 right and this motor deals with 100
+110:32 
+
+110:32 kilowatt
+110:34 
+
+110:34 170 amps
+110:36 
+
+110:36 all right and multiply by three which is
+110:38 
+
+110:38 going to be a typical starting current 3
+110:40 
+
+110:40 kn 3721 32
+110:43 
+
+110:43 510 amps. Imagine you're pulling
+110:48 
+
+110:48 from one motor in a in an operation for
+110:51 
+
+110:51 instant
+110:53 
+
+110:53 510 amps.
+110:57 
+
+110:57 All right, that's put a lot of strain on
+110:59 
+
+110:59 your system. High reactive current
+111:01 
+
+111:01 demand.
+111:03 
+
+111:03 So what you're trying to do is to
+111:05 
+
+111:05 control this starting current here. And
+111:07 
+
+111:07 the reason why in motor start circuit
+111:11 
+
+111:11 you can have things like VFD drives,
+111:14 
+
+111:14 soft starters, resistance starters. All
+111:17 
+
+111:17 right, start delta starters.
+111:21 
+
+111:21 The whole aim is to control this guy
+111:23 
+
+111:23 here for big motors and also for motors
+111:26 
+
+111:26 I would say greater than 5 kilowatt as a
+111:28 
+
+111:28 as a rule of thumb for me. Yeah. So
+111:33 
+
+111:33 remember then when I apply voltage L1,
+111:38 
+
+111:38 L2,
+111:40 
+
+111:40 L3 and a start circuit, I'm applying the
+111:42 
+
+111:42 voltage directly across this coil here.
+111:45 
+
+111:45 But when I use a star configured circuit
+111:47 
+
+111:47 and I apply my line voltage here, I'm
+111:50 
+
+111:50 splitting L1
+111:54 
+
+111:54 across two coils.
+111:56 
+
+111:56 Right? Whenever I go between L1 and L2,
+112:00 
+
+112:00 L1 and L3, L2 and L3,
+112:05 
+
+112:05 I'm splitting across two coils.
+112:09 
+
+112:09 Here I'm going across one coil.
+112:15 
+
+112:15 Higher torque, more current
+112:19 
+
+112:19 gets us to the point that I need. Now,
+112:22 
+
+112:22 as I'm going back, I just went backward
+112:24 
+
+112:24 there. I'm going now to the point where
+112:26 
+
+112:26 we need to control our circuit a motor
+112:29 
+
+112:29 start circuit and to control that we
+112:33 
+
+112:33 have used and we're using timers to do
+112:36 
+
+112:36 that we're using conttors
+112:41 
+
+112:41 making use of timers and contacttors to
+112:44 
+
+112:44 control a motor say I'm dealing with a
+112:47 
+
+112:47 100 kilowatt motor
+112:49 
+
+112:49 how I'm starting this motor to so I'm
+112:52 
+
+112:52 reducing I want to reduce the start
+112:55 
+
+112:55 current by starting it in a
+112:58 
+
+112:58 configuration we call star
+113:01 
+
+113:01 delta
+113:03 
+
+113:03 configuration knowing some principle
+113:05 
+
+113:05 that in a star configuration
+113:10 
+
+113:10 I have a reduced starting current
+113:13 
+
+113:13 against when I'm in a delta
+113:14 
+
+113:14 configuration.
+113:16 
+
+113:16 So there's a lot of things need to
+113:17 
+
+113:17 happen to do that and I have to make use
+113:20 
+
+113:20 of timers and this where timers come
+113:22 
+
+113:22 into circuit. I will say listen I'm
+113:24 
+
+113:24 going to start in the timer in the star
+113:26 
+
+113:26 mode for 10 seconds for example
+113:30 
+
+113:30 and after 10 seconds I want to switch
+113:32 
+
+113:32 out to star and main well I didn't
+113:35 
+
+113:35 introduce this here yet but I'm going
+113:38 
+
+113:38 switch out to the star configuration and
+113:39 
+
+113:39 then I will go to delta and main
+113:44 
+
+113:44 by that time my motors already get up to
+113:46 
+
+113:46 speed I've overcome all this inertia
+113:49 
+
+113:49 there's I'm applying torque to my my my
+113:52 
+
+113:52 rotor of the motor and I'm I'm I've
+113:55 
+
+113:55 reduced my starting current and I'm
+113:56 
+
+113:56 making use of timers and contactctors
+113:58 
+
+113:58 and there's where my control circuit
+114:02 
+
+114:02 is key. So in my control circuit and
+114:08 
+
+114:08 then I have to go on screen because it's
+114:10 
+
+114:10 going to take a while. We're going to
+114:11 
+
+114:11 eventually draw that diagram on the
+114:12 
+
+114:12 board but I need to go on screen for
+114:14 
+
+114:14 this one here. So if you go back to your
+114:16 
+
+114:16 computer and everybody has your computer
+114:19 
+
+114:19 screen on there now. Any question up to
+114:22 
+
+114:22 this point?
+114:26 
+
+114:26 No
+114:33 
+
+114:33 question. Anoir
+114:37 
+
+114:37 Schumar? No sir.
+114:40 
+
+114:40 Luther
+114:42 
+
+114:42 Clyde Robert.
+114:47 
+
+114:47 Clear sir.
+114:48 
+
+114:48 >> Robertson.
+114:51 
+
+114:51 >> Clear sir.
+114:54 
+
+114:54 >> Good. Darren
+114:58 
+
+114:58 >> clear sir.
+115:00 
+
+115:00 >> All right. So now I'm looking at a start
+115:04 
+
+115:04 delta motor start circuit.
+115:08 
+
+115:08 And in a motor start circuit start delta
+115:12 
+
+115:12 I have employed threeactors
+115:15 
+
+115:15 in my this is my power circuit by
+115:21 
+
+115:21 way I have a main contacttor
+115:26 
+
+115:26 I have a delta contactor
+115:28 
+
+115:28 star contactor so I have three
+115:31 
+
+115:31 contacttors now to start this motor and
+115:34 
+
+115:34 this is how the windings the wires are
+115:37 
+
+115:37 connected to the motor windings in that
+115:40 
+
+115:40 configuration.
+115:41 
+
+115:41 This is the Moto M here. Moto, that's
+115:44 
+
+115:44 the guy here. I have three contactors.
+115:50 
+
+115:50 I have a main circuit breaker.
+115:53 
+
+115:53 All right. But with the main circuit
+115:55 
+
+115:55 breaker on, this nothing can happen if I
+115:58 
+
+115:58 turn on this main circuit breaker
+115:59 
+
+115:59 because this these contacttors are not
+116:02 
+
+116:02 energized.
+116:03 
+
+116:03 I need to control
+116:11 
+
+116:11 when this motor run. So I'm going to
+116:13 
+
+116:13 control when I energize these contactors
+116:16 
+
+116:16 here. And to do that I have to design a
+116:19 
+
+116:19 control circuit
+116:22 
+
+116:22 that will do that. So we briefly run
+116:23 
+
+116:23 through this control circuit here.
+116:32 
+
+116:32 And now this circuit here control
+116:34 
+
+116:34 circuit
+116:38 
+
+116:38 I have a few questions I want to ask to
+116:41 
+
+116:41 the class.
+116:49 
+
+116:49 How many
+116:51 
+
+116:51 chideshwar how many coils are
+116:54 
+
+116:54 represented in this control circuit?
+116:57 
+
+116:57 Just tell me how many coils not
+116:59 
+
+116:59 specific. What are the coils?
+117:03 
+
+117:03 Chideshwar the guy just dropped offline
+117:06 
+
+117:06 when I call his name.
+117:09 
+
+117:09 Say you want to sing. Saya get her name
+117:13 
+
+117:13 correct. Saya how many coils are in this
+117:15 
+
+117:15 control circuit that we are looking at
+117:16 
+
+117:16 on screen.
+117:28 
+
+117:28 Sing
+117:32 
+
+117:32 Josiah.
+117:34 
+
+117:34 How many coils
+117:38 
+
+117:38 are shown in this control circuit?
+117:42 
+
+117:42 Shima
+117:45 
+
+117:45 Orthur
+117:47 
+
+117:47 or coils.
+117:52 
+
+117:52 >> Or
+117:54 
+
+117:54 Christina.
+118:03 
+
+118:03 >> Thomas,
+118:05 
+
+118:05 sir.
+118:07 
+
+118:07 >> Name the four.
+118:09 
+
+118:09 You
+118:09 
+
+118:09 >> are the main contact file.
+118:12 
+
+118:12 on the timer coil,
+118:14 
+
+118:14 >> the star contacttor coil and the delta
+118:16 
+
+118:16 contacttor coil.
+118:18 
+
+118:18 >> Right? So that should have been simple
+118:20 
+
+118:20 because the circle
+118:23 
+
+118:23 represent the coil in this control
+118:26 
+
+118:26 circuit. That's one there. That's
+118:28 
+
+118:28 another one there.
+118:30 
+
+118:30 And this is another one there. How many
+118:33 
+
+118:33 contacts do I have in this control
+118:37 
+
+118:37 circuit?
+118:40 
+
+118:40 Clyde Robertson.
+118:42 
+
+118:42 Robertson, how many contacts are there?
+118:44 
+
+118:44 >> Three. Three, sir.
+118:46 
+
+118:46 Two.
+118:47 
+
+118:47 >> Three contacts. Are you sure?
+118:50 
+
+118:50 >> Sir, can I get a go? Sorry about just
+118:54 
+
+118:54 >> Sorry. Sorry. Sorry. Four.
+118:56 
+
+118:56 >> Four. Sir,
+118:59 
+
+118:59 >> I would say five.
+119:06 
+
+119:06 >> Five. One.
+119:08 
+
+119:08 Can you name the five for me?
+119:13 
+
+119:13 >> So, okay. So, the main contactctor
+119:16 
+
+119:16 um
+119:18 
+
+119:18 the timer
+119:19 
+
+119:19 >> I'm talking about contacts here, right?
+119:21 
+
+119:21 I'm talking about contacts. So, main
+119:23 
+
+119:23 contacttor
+119:25 
+
+119:25 main contractor. Hold a second. Let me
+119:27 
+
+119:27 just reduce this the size of this here
+119:29 
+
+119:29 again to see make sure that we're on the
+119:31 
+
+119:31 same page.
+119:45 
+
+119:45 Right. Continue. You're saying there are
+119:46 
+
+119:46 five five contacts.
+119:49 
+
+119:49 I'm talking about contacts here. Right.
+119:51 
+
+119:51 You said five contacts. Name them.
+119:54 
+
+119:54 >> So the main contact are the um on delay
+119:58 
+
+119:58 timer contacts.
+120:02 
+
+120:02 It has the delta. Um,
+120:08 
+
+120:08 and I see the
+120:10 
+
+120:10 star contacttor
+120:14 
+
+120:14 four.
+120:17 
+
+120:17 >> Four.
+120:19 
+
+120:19 >> You sure don't want to stay with five?
+120:21 
+
+120:21 >> Um,
+120:27 
+
+120:27 >> okay. Main contacttor on delay timer
+120:30 
+
+120:30 contacttor um delta star
+120:33 
+
+120:33 >> on oh hold on hold on delay on delay
+120:37 
+
+120:37 time contact not contact
+120:38 
+
+120:38 >> contact
+120:41 
+
+120:41 >> uhhuh
+120:42 
+
+120:42 >> right
+120:44 
+
+120:44 >> I have that's two
+120:49 
+
+120:49 is this one a delta uh this a delta
+120:51 
+
+120:51 contact
+120:55 
+
+120:55 yes the one that just started There
+120:58 
+
+120:58 >> contact,
+121:01 
+
+121:01 >> right? Delta contacttor contact. This
+121:05 
+
+121:05 one here is an on delay timer
+121:07 
+
+121:07 >> contact. Yes,
+121:09 
+
+121:09 >> contact.
+121:10 
+
+121:10 >> And this here is
+121:11 
+
+121:11 >> star contactctor contact.
+121:17 
+
+121:17 >> That's correct. So there are five
+121:19 
+
+121:19 contacts. This one is kind of
+121:20 
+
+121:20 misleading, but this is also a contact
+121:23 
+
+121:23 here from the main contact. Are you
+121:25 
+
+121:25 correct? So there are five contacts and
+121:27 
+
+121:27 there are four coils.
+121:30 
+
+121:30 All right. So to deal with this part of
+121:32 
+
+121:32 the circuit, I I deliberately didn't
+121:34 
+
+121:34 mention too much about that part of the
+121:37 
+
+121:37 circuit, but I guess I can talk about
+121:38 
+
+121:38 that quickly. We're out of time. All
+121:41 
+
+121:41 right. Usually, all right,
+121:44 
+
+121:44 in a circuit, we have your start button
+121:48 
+
+121:48 here
+121:50 
+
+121:50 and then parallel to that, you have a
+121:52 
+
+121:52 contact.
+121:53 
+
+121:53 All right, let's let's draw the contact
+121:55 
+
+121:55 like this here in parallel.
+121:59 
+
+121:59 Whenever you have a contact like that in
+122:01 
+
+122:01 parallel with your start
+122:05 
+
+122:05 button and I will show you some of these
+122:07 
+
+122:07 here the next session. This here
+122:09 
+
+122:09 basically what you call that your
+122:12 
+
+122:12 latching contact a latching
+122:17 
+
+122:17 contact. And in this case, your main
+122:20 
+
+122:20 contacttor contact that's on screen
+122:22 
+
+122:22 there is used as a latching contact
+122:24 
+
+122:24 because in most of the
+122:28 
+
+122:28 panels and the motor starters instead of
+122:32 
+
+122:32 a knob that you turn and it stays in
+122:34 
+
+122:34 position. This is spring loaded here.
+122:38 
+
+122:38 Basically when you press the start
+122:40 
+
+122:40 button it makes contact here.
+122:44 
+
+122:44 Close the circuit. But when you release
+122:47 
+
+122:47 your finger from the button, the contact
+122:51 
+
+122:51 opens again. So what happens is that you
+122:54 
+
+122:54 don't want a a operator to stand up and
+122:57 
+
+122:57 put his finger on a button the entire
+122:60 
+
+123:00 time that the motor is running. So
+123:03 
+
+123:03 that's the reason why they have a
+123:05 
+
+123:05 something called a latching contact. So
+123:08 
+
+123:08 that when the contact is made all right
+123:11 
+
+123:11 it provide a pathway for current to flow
+123:14 
+
+123:14 to the coil of say the main contacttor
+123:16 
+
+123:16 here and this main contactor has a
+123:20 
+
+123:20 contact associated with it. So when the
+123:22 
+
+123:22 current flows when you momentary you
+123:25 
+
+123:25 close the the start switch current flows
+123:28 
+
+123:28 through here energize the coil of the
+123:31 
+
+123:31 main contact
+123:35 
+
+123:35 the contact associated with the main
+123:38 
+
+123:38 contacttor this contact would close. So
+123:41 
+
+123:41 when you remove your finger and the the
+123:44 
+
+123:44 spring pushes back this button you have
+123:46 
+
+123:46 a separate pathway to keep the motor in
+123:50 
+
+123:50 play. Yeah. So you call a latching
+123:53 
+
+123:53 contact and that main contacttor there,
+123:54 
+
+123:54 the one in the red of the circle is for
+123:57 
+
+123:57 the use of that is called a latching
+123:59 
+
+123:59 contact. And in your lab, you'll have an
+124:02 
+
+124:02 opportunity to program these latching
+124:05 
+
+124:05 contacts in your PLC programming.
+124:08 
+
+124:08 All right, any question up to this
+124:10 
+
+124:10 point? I think I exceeded my time and we
+124:12 
+
+124:12 gone past that. It's not too good. So
+124:14 
+
+124:14 any question before we wrap up here? We
+124:17 
+
+124:17 need to continue with this circuit. This
+124:19 
+
+124:19 is the last circuit that we in terms of
+124:20 
+
+124:20 circuit diagrams and interpretation of
+124:23 
+
+124:23 electrical diagram. So by this end of
+124:25 
+
+124:25 this star delta
+124:29 
+
+124:29 diagram everybody should or must be let
+124:32 
+
+124:32 me take out the word should must be able
+124:34 
+
+124:34 to interpret or read an electrical
+124:37 
+
+124:37 drawing. Am I clear?
+124:40 
+
+124:40 >> Yes sir.
+124:41 
+
+124:41 >> Yes sir.
+124:43 
+
+124:43 >> Any question at this point before as we
+124:45 
+
+124:45 wrap up here?
+124:46 
+
+124:46 >> No sir. No sir.
+124:49 
+
+124:49 >> All right. See you guys next week.

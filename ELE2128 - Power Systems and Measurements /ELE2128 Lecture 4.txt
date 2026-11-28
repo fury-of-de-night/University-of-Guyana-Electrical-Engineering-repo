@@ -1,0 +1,7306 @@
+00:00 reactive power just use RP right and
+00:03 
+
+00:03 this is a to your true power or your
+00:05 
+
+00:05 kilowatts all right or your real power
+00:10 
+
+00:10 uh let's put just to make sure that
+00:12 
+
+00:12 difference here true power here all
+00:15 
+
+00:15 right so
+00:17 
+
+00:17 as the deviation increases
+00:20 
+
+00:20 all right meaning that from your voltage
+00:22 
+
+00:22 and the current and the angle gets wider
+00:25 
+
+00:25 your reactive power demand increases
+00:29 
+
+00:29 basically there more more demand for
+00:33 
+
+00:33 reactive power and that reactive power I
+00:36 
+
+00:36 I sometimes I switch between current and
+00:39 
+
+00:39 power but your element of this power
+00:42 
+
+00:42 total power has element of current in it
+00:46 
+
+00:46 and that current you can have current
+00:48 
+
+00:48 that supplies your
+00:51 
+
+00:51 magnetizing field and the current that
+00:54 
+
+00:54 actually do work on a motor. All right.
+00:59 
+
+00:59 So that element of the current that is
+01:03 
+
+01:03 creating the magnetic field the stored
+01:05 
+
+01:05 energy is what's creating that lagging
+01:09 
+
+01:09 power factor the deviation deviation
+01:11 
+
+01:11 from your voltage out to be becoming out
+01:14 
+
+01:14 of sync. All right. So I I explained
+01:18 
+
+01:18 that and I was using an illustration and
+01:21 
+
+01:21 if I use a copper cable and this is just
+01:23 
+
+01:23 an illustration here and in this copper
+01:26 
+
+01:26 cable has a fixed cross-sectional area.
+01:29 
+
+01:29 This copper cable is supplying from my
+01:30 
+
+01:30 generator is connected from my
+01:31 
+
+01:31 generator. Um supplying power to the bus
+01:35 
+
+01:35 bar. Let's say this is the bus bar here.
+01:37 
+
+01:37 Boss bar. I just show a picture because
+01:40 
+
+01:40 I need to explain a couple things here.
+01:42 
+
+01:42 And this is a copper bar that supplies
+01:43 
+
+01:43 power. I have a fix. This is a circuit
+01:45 
+
+01:45 breaker connected. This cable is
+01:47 
+
+01:47 connected. I'm just using as a reference
+01:50 
+
+01:50 CB here.
+01:52 
+
+01:52 And I said this I was using a reference
+01:54 
+
+01:54 of a 50 mm square
+01:56 
+
+01:56 copper cable. That's a cross-sectional
+01:58 
+
+01:58 diameter. All right, that determines the
+02:01 
+
+02:01 amount of copper. Cross-sectional area
+02:05 
+
+02:05 of the cable.
+02:07 
+
+02:07 Higher the cross-sectional area mean
+02:09 
+
+02:09 there's more copper present. All right,
+02:11 
+
+02:11 it means that it can carry more current.
+02:14 
+
+02:14 the more atoms in it of course. All
+02:16 
+
+02:16 right. So on a 50 mm square cable as I
+02:19 
+
+02:19 said that has a fixed amount of current
+02:21 
+
+02:21 I you could carry. There's some
+02:23 
+
+02:23 variations in terms of tolerances.
+02:26 
+
+02:26 But when we start to demand more
+02:28 
+
+02:28 reactive power from the generator the
+02:33 
+
+02:33 utility company then my total power
+02:35 
+
+02:35 let's as an example my my [snorts]
+02:38 
+
+02:38 apparent power here EAP which is a sum
+02:41 
+
+02:41 of your reactive power and your true
+02:43 
+
+02:43 power you have let's say before
+02:46 
+
+02:46 induction motor comes into play I have
+02:49 
+
+02:49 this cable here
+02:51 
+
+02:51 supplying reactive power
+02:55 
+
+02:55 small portion
+02:56 
+
+02:56 And then I have true power here.
+02:60 
+
+02:60 All right, TP true power basically. So
+03:03 
+
+03:03 let's say this cable was carrying
+03:06 
+
+03:06 maximum 150 amps.
+03:09 
+
+03:09 Let's say 90% of that was here just to
+03:13 
+
+03:13 give you an example. 90% of that current
+03:17 
+
+03:17 is in that portion there. And this
+03:18 
+
+03:18 portion is 10%.
+03:20 
+
+03:20 All right. And this is where it's
+03:22 
+
+03:22 actually doing work. And that's for
+03:24 
+
+03:24 reactive power just to supply the
+03:25 
+
+03:25 magnetic field. So when the demand for
+03:30 
+
+03:30 reactive power increases and there's
+03:31 
+
+03:31 more induction motors on the system,
+03:34 
+
+03:34 this this distribution changes. Remember
+03:36 
+
+03:36 your current is fixed. The cable is a
+03:39 
+
+03:39 fixed cross-sectional area.
+03:41 
+
+03:41 So what happens here now is that you
+03:43 
+
+03:43 have an increase in demand for reactive
+03:45 
+
+03:45 power. Just an illustration here. So my
+03:49 
+
+03:49 my division cross-section not that just
+03:52 
+
+03:52 bear in mind it doesn't mean that this
+03:54 
+
+03:54 half of the cable carry current for the
+03:57 
+
+03:57 motor and and this half carry for the
+03:60 
+
+03:60 magneticizing field and this half for
+04:01 
+
+04:01 the motor. It just to show a little
+04:04 
+
+04:04 division illustration how how the
+04:06 
+
+04:06 reactive current
+04:08 
+
+04:08 and the in relationship to
+04:14 
+
+04:14 power factor.
+04:16 
+
+04:16 All right.
+04:18 
+
+04:18 And the need for or the need for demand
+04:20 
+
+04:20 for more reactive power that affects
+04:22 
+
+04:22 power factor. All right. So the cable
+04:24 
+
+04:24 say again the percentage is this gone to
+04:27 
+
+04:27 40%
+04:28 
+
+04:28 of reactive power requirement here and
+04:32 
+
+04:32 now this is now dropped to 60%
+04:35 
+
+04:35 of true power. The total is still fixed.
+04:40 
+
+04:40 All right. 50 mm square. the
+04:42 
+
+04:42 cross-sectional diameter of the cable
+04:43 
+
+04:43 doesn't change as always fixed are
+04:45 
+
+04:45 supplying the load. All right, load is
+04:48 
+
+04:48 connected or inductive loads are
+04:49 
+
+04:49 connected there. So what happens that
+04:51 
+
+04:51 you still need true power or the real
+04:55 
+
+04:55 power to do work. All right, to create
+04:59 
+
+04:59 that torque on that motor rotor for it
+05:02 
+
+05:02 to turn a pump or to turn some fan, some
+05:06 
+
+05:06 compressor element, some piston. All
+05:09 
+
+05:09 right. So you still need that true power
+05:13 
+
+05:13 but you also need the reactive power.
+05:15 
+
+05:15 But this is the bad guy here in terms of
+05:17 
+
+05:17 bad the fact that it takes up space.
+05:21 
+
+05:21 All right in your cable space means that
+05:23 
+
+05:23 that volume or that number electrons on
+05:26 
+
+05:26 that current that is supplying only the
+05:29 
+
+05:29 magnetic field and this is doing work.
+05:32 
+
+05:32 So he's occupying that space there
+05:33 
+
+05:33 that's doing no work but he needed all
+05:36 
+
+05:36 right in the system.
+05:39 
+
+05:39 So what happens is your cable now
+05:40 
+
+05:40 becomes a system where you have demand
+05:43 
+
+05:43 for true power but it cannot deliver
+05:45 
+
+05:45 that current for the true power part
+05:47 
+
+05:47 which is your you know your power is
+05:48 
+
+05:48 equal to again three-phase system root3
+05:51 
+
+05:51 VL IIL
+05:54 
+
+05:54 your course your power factor here. or
+05:58 
+
+05:58 your line current
+05:60 
+
+05:60 still have to supply current to the
+06:01 
+
+06:01 system.
+06:03 
+
+06:03 So
+06:05 
+
+06:05 the effect of this here is
+06:08 
+
+06:08 utility company now basically in the
+06:12 
+
+06:12 cable your capacitor cables as I
+06:13 
+
+06:13 mentioned before is you know is is
+06:16 
+
+06:16 occupied with only supplying that
+06:19 
+
+06:19 portion of power to plants and it's
+06:21 
+
+06:21 taking up space on their cable or your
+06:24 
+
+06:24 transmission lines. All right. And it's
+06:28 
+
+06:28 affecting other consumers. So they put a
+06:30 
+
+06:30 penalty clause as I mentioned the last
+06:31 
+
+06:31 time the demand clause there that they
+06:35 
+
+06:35 charge companies
+06:38 
+
+06:38 for low power factor. We did a a
+06:39 
+
+06:39 calculation on low power factor and how
+06:42 
+
+06:42 we can correct that. There's also where
+06:45 
+
+06:45 you have different
+06:48 
+
+06:48 calculations that could be done. Not
+06:50 
+
+06:50 necessary that you will be asked to you
+06:54 
+
+06:54 know in exam if you asked to move the
+06:58 
+
+06:58 power factor to here what is a reactive
+07:01 
+
+07:01 power reactive virus is re required you
+07:04 
+
+07:04 know to move it from from this
+07:08 
+
+07:08 angle here to this angle from this power
+07:10 
+
+07:10 factor to this power factor they're not
+07:13 
+
+07:13 going to there questions are going to be
+07:15 
+
+07:15 asked for that component of the reactive
+07:17 
+
+07:17 power calculation you can ask a question
+07:19 
+
+07:19 can be asked
+07:21 
+
+07:21 How much useful power
+07:24 
+
+07:24 with the same KVA?
+07:26 
+
+07:26 All right, the same apparent power. How
+07:28 
+
+07:28 much more useful power or true power the
+07:31 
+
+07:31 generator will free up? That means this
+07:32 
+
+07:32 angle here. All right, and that could
+07:36 
+
+07:36 also be a different form of a
+07:37 
+
+07:37 calculation. We're not going to do that.
+07:38 
+
+07:38 Think about it.
+07:41 
+
+07:41 You might see a question like that also.
+07:44 
+
+07:44 So what I want to do today is to move on
+07:46 
+
+07:46 to a
+07:48 
+
+07:48 to we want to complete generation at
+07:50 
+
+07:50 least um move on to photo voltage system
+07:54 
+
+07:54 if we get the time today. Uh I want to
+07:57 
+
+07:57 before we get on to what we call droop
+07:59 
+
+07:59 settings is a promise that we're going
+08:01 
+
+08:01 to do. All right. We want want to do uh
+08:04 
+
+08:04 synchronizing of generators. You need to
+08:05 
+
+08:05 understand that first. S Y N C H R O
+08:13 
+
+08:13 of
+08:17 
+
+08:17 synchronizing
+08:18 
+
+08:18 of gener of generators and remember now
+08:22 
+
+08:22 the word now is generators
+08:24 
+
+08:24 you have more than one but any question
+08:26 
+
+08:26 on power factor before I hit this
+08:29 
+
+08:29 different s um topic here any question
+08:32 
+
+08:32 on power factor any questions so far
+08:34 
+
+08:34 everybody's
+08:38 
+
+08:38 All right.
+08:39 
+
+08:39 So, let's say for example, I have a bus
+08:42 
+
+08:42 bar. I have generators here. I'm looking
+08:44 
+
+08:44 at some illustrators I like to do. I
+08:47 
+
+08:47 have generator one, generator two,
+08:51 
+
+08:51 generator three. Let's use three for
+08:53 
+
+08:53 now. And these generators supplying
+08:55 
+
+08:55 power. And this is my bus bar.
+09:00 
+
+09:00 All right. And of course out of here I
+09:02 
+
+09:02 can supply my subdistribution panels
+09:04 
+
+09:04 here. All right. I have three
+09:07 
+
+09:07 generators. Now we we're dealing with
+09:09 
+
+09:09 single power. We have now generated
+09:11 
+
+09:11 power. We understand what created
+09:13 
+
+09:13 lagging and and leading power factors.
+09:15 
+
+09:15 Uh you know lagging power factors.
+09:18 
+
+09:18 Now we have the case where we have
+09:21 
+
+09:21 multiple generators is generating power.
+09:24 
+
+09:24 What effect does the load have on these
+09:27 
+
+09:27 generator? And how can we put these
+09:29 
+
+09:29 generator
+09:32 
+
+09:32 online and connect it to the bus bar?
+09:35 
+
+09:35 All right, without creating any issue.
+09:38 
+
+09:38 Issue meaning any explosion, any damage,
+09:41 
+
+09:41 any fire because there are there are
+09:43 
+
+09:43 consequences.
+09:46 
+
+09:46 All right. When you have multiple
+09:48 
+
+09:48 generators connected to a system or you
+09:51 
+
+09:51 want to connect multiple generator to a
+09:53 
+
+09:53 bus bar, there are consequences if there
+09:55 
+
+09:55 are certain conditions that are not met.
+09:60 
+
+09:60 All right. And who can tell me one
+10:01 
+
+10:01 condition by thinking that what we have
+10:03 
+
+10:03 done so far that's going to be useful to
+10:06 
+
+10:06 control if you have to put generator
+10:08 
+
+10:08 one, generator 2, generator 3 running
+10:11 
+
+10:11 and supplying one bus bar, one
+10:14 
+
+10:14 controlling factor. Let me use the word
+10:17 
+
+10:17 factor that we need to one thing that we
+10:19 
+
+10:19 need to control if [snorts] you're going
+10:21 
+
+10:21 to put these generator here on a common
+10:23 
+
+10:23 bus bar.
+10:25 
+
+10:25 All right. And this is my consumer here.
+10:27 
+
+10:27 This is my load here. L A.
+10:31 
+
+10:31 All right. This is going out to the
+10:32 
+
+10:32 load. Anyone
+10:34 
+
+10:34 one controlling element, one controlling
+10:36 
+
+10:36 factor
+10:39 
+
+10:39 or um that'll be all
+10:42 
+
+10:42 outputting at the same
+10:44 
+
+10:44 um parts.
+10:46 
+
+10:46 Same scheme.
+10:49 
+
+10:49 >> Same parts. Is that parts?
+10:50 
+
+10:50 >> No. Hearts. Hearts. Hurts. They are
+10:52 
+
+10:52 hearts. Hertz Z.
+10:55 
+
+10:55 >> Hertz. Good. All right, Siobhan. Anyone
+10:57 
+
+10:57 else? We're going to examine these in a
+10:59 
+
+10:59 minute.
+11:00 
+
+11:00 >> Any other voltage?
+11:03 
+
+11:03 >> Voltage V.
+11:06 
+
+11:06 >> Anything else?
+11:10 
+
+11:10 Any other condition factor that we need
+11:11 
+
+11:11 to that need to be considered?
+11:14 
+
+11:14 Um I'm
+11:18 
+
+11:18 not sure how important their um capacity
+11:20 
+
+11:20 is but I'm thinking balancing like
+11:23 
+
+11:23 capacities at least
+11:26 
+
+11:26 at some point I think is um necessary
+11:31 
+
+11:31 like
+11:31 
+
+11:31 >> balancing capacities all right
+11:34 
+
+11:34 >> their overall capacity
+11:36 
+
+11:36 >> capacity art I I I think
+11:40 
+
+11:40 >> in terms
+11:42 
+
+11:42 there let's put it
+11:44 
+
+11:44 capacity. Let's put kilowatt. Let's use
+11:46 
+
+11:46 a rating in kilowatt. Kilowatt. So,
+11:49 
+
+11:49 let's put on kilowatt and let's put a
+11:50 
+
+11:50 question mark because that's going to
+11:52 
+
+11:52 lead us to what we want I want to do
+11:54 
+
+11:54 next. All right. Have we stopped at
+11:56 
+
+11:56 that? Good. Thank you guys for the
+11:57 
+
+11:57 contribution. Now, let's examine those
+12:00 
+
+12:00 three factors here and see how important
+12:02 
+
+12:02 that is. But before I do that, for some
+12:06 
+
+12:06 of you or for maybe most of you or if
+12:08 
+
+12:08 not all,
+12:10 
+
+12:10 anyone have ever seen a bus bar, an
+12:13 
+
+12:13 actual bus bar in a plant,
+12:16 
+
+12:16 in a generating plant, in a company that
+12:19 
+
+12:19 supply power to, you know, generate
+12:21 
+
+12:21 supplying power to a bus bar and then
+12:23 
+
+12:23 distribute that to the entire operation.
+12:25 
+
+12:25 Has everyone had any one had an
+12:27 
+
+12:27 opportunity to see how the bar looks
+12:30 
+
+12:30 like, what the bar looks like? anyone?
+12:34 
+
+12:34 >> No, not not actually physically but
+12:36 
+
+12:36 >> yes I did.
+12:38 
+
+12:38 >> All right Darren not Darren where you
+12:40 
+
+12:40 saw that
+12:42 
+
+12:42 >> sir I am currently technician at Topco
+12:45 
+
+12:45 and there is where I got my um
+12:48 
+
+12:48 experience of seeing a bus bar
+12:51 
+
+12:51 >> Topco that is Dar Distillers Limited.
+12:55 
+
+12:55 >> Yes sir. It's a subsidiary of DL.
+12:58 
+
+12:58 >> Yes. Yes. Yes. I know. I used to work
+12:60 
+
+12:60 there. All right.
+13:02 
+
+13:02 Good. Yeah, they have their own
+13:03 
+
+13:03 generating plant right on that road
+13:04 
+
+13:04 going up the top there on their left.
+13:07 
+
+13:07 Um, great. So, that's what the benefit
+13:10 
+
+13:10 of the class. I want to I I got a few
+13:12 
+
+13:12 pictures here I want to share with you
+13:14 
+
+13:14 guys. Um, let's see if I can get it from
+13:17 
+
+13:17 the beginning. This is where I want to
+13:20 
+
+13:20 get to.
+13:22 
+
+13:22 Right. So, this is one of the panel of a
+13:27 
+
+13:27 bus bar. All right. And you guys could
+13:29 
+
+13:29 see on on on your screen a picture,
+13:32 
+
+13:32 right? A photograph of some red cables.
+13:34 
+
+13:34 >> Yes,
+13:37 
+
+13:37 you guys can see.
+13:38 
+
+13:38 >> Yes, sir. Yes, sir.
+13:39 
+
+13:39 >> Right. So, now this when I talk about a
+13:42 
+
+13:42 bus bar, you see this couple bars here?
+13:45 
+
+13:45 I'm trying to draw something here.
+13:47 
+
+13:47 There's a couple bars here.
+13:50 
+
+13:50 All right. My mouse is kind of sticking
+13:53 
+
+13:53 up. Right. So, these are the couple bars
+13:55 
+
+13:55 here. All right. on this this is an
+13:57 
+
+13:57 example of a bus bar that has two
+14:01 
+
+14:01 generator two caterpillar generator
+14:02 
+
+14:02 connected to it and you also have
+14:07 
+
+14:07 utility power supplying this bus bar and
+14:09 
+
+14:09 that's going to lead us to the what I
+14:11 
+
+14:11 want to also cover today which is
+14:13 
+
+14:13 automatic transfer switches so in this
+14:16 
+
+14:16 bar here you can see cables connected
+14:18 
+
+14:18 all right this one is taped yellow all
+14:22 
+
+14:22 right
+14:24 
+
+14:24 then all this one here you have a a
+14:26 
+
+14:26 black tape on it. It's not a true
+14:28 
+
+14:28 representative. Let me see if I can get
+14:29 
+
+14:29 a better one here. I'm going to explain
+14:32 
+
+14:32 this in a minute as we get through this
+14:34 
+
+14:34 pictures here.
+14:41 
+
+14:41 All right. So, yeah, this this area is I
+14:44 
+
+14:44 probably I got a a a picture here. All
+14:48 
+
+14:48 right. So, this this is a red, a yellow,
+14:51 
+
+14:51 and a blue. And the top is your neutral.
+14:54 
+
+14:54 So this is the three phases here. The
+14:57 
+
+14:57 the tape is representing those colors.
+14:59 
+
+14:59 It's not a good practice of we would
+14:60 
+
+15:00 have put these insulation tape there.
+15:02 
+
+15:02 It's not a good practice. But this is a
+15:03 
+
+15:03 very old bus bar that been back way back
+15:05 
+
+15:05 in the 1960s. But still is not a reason
+15:08 
+
+15:08 for put that because these copper bars
+15:10 
+
+15:10 usually get very hot. Depends on the
+15:13 
+
+15:13 capacity of them and the the capacity of
+15:15 
+
+15:15 these copper bars can melt these tape.
+15:18 
+
+15:18 So this basically these
+15:21 
+
+15:21 copper bars here.
+15:24 
+
+15:24 All right. This is another picture here.
+15:26 
+
+15:26 One, two, three, four. That's three
+15:28 
+
+15:28 phases. All right. Three phases. Your
+15:31 
+
+15:31 red, your yellow, and your blue phase.
+15:34 
+
+15:34 And this here from a generator. If I
+15:36 
+
+15:36 just take this off, I use a single line
+15:39 
+
+15:39 drawing here. All right.
+15:42 
+
+15:42 And I put one generator G1.
+15:46 
+
+15:46 All right. This generator here was
+15:48 
+
+15:48 supply of course by now we know we
+15:50 
+
+15:50 supply red yellow three phases. All
+15:53 
+
+15:53 right coming out from that stator blue
+15:55 
+
+15:55 and we also have a neutral
+15:58 
+
+15:58 in and this is going to be supplying the
+16:01 
+
+16:01 copper bars here. So if I put
+16:04 
+
+16:04 these bars here and I just draw a
+16:06 
+
+16:06 cross-sectional area here. I'll just
+16:08 
+
+16:08 take this out so can make justice of
+16:10 
+
+16:10 this here. So one face is connecting
+16:13 
+
+16:13 here. They're not crossing or touching
+16:15 
+
+16:15 by any chance. I just so you know that.
+16:17 
+
+16:17 All right, that's the right way to do
+16:20 
+
+16:20 it.
+16:24 
+
+16:24 Sorry.
+16:28 
+
+16:28 All right. And I have my No, not the
+16:30 
+
+16:30 neutral. What am I doing here?
+16:36 
+
+16:36 My end. Let's see the end is connected
+16:39 
+
+16:39 just to make it simple. All right. So,
+16:42 
+
+16:42 this is my generator here.
+16:44 
+
+16:44 the physical cable. All right, my red,
+16:47 
+
+16:47 yellow, and blue phases and my neutral.
+16:51 
+
+16:51 This is a copper copper bars.
+16:54 
+
+16:54 All right, they're physically connected
+16:56 
+
+16:56 here. All right, and if you can see,
+16:58 
+
+16:58 this is a physical connections that I've
+16:60 
+
+16:60 done here. And the distribution on the
+17:02 
+
+17:02 right, these are circuit breakers here.
+17:05 
+
+17:05 See here, one mark compressor
+17:08 
+
+17:08 and I'm not sure what the other one is.
+17:10 
+
+17:10 as chiller
+17:13 
+
+17:13 boiler. All right. So, what happens here
+17:16 
+
+17:16 on here is I have connected now my load
+17:20 
+
+17:20 and these are supplying
+17:22 
+
+17:22 I'm just going to pull one out on a
+17:23 
+
+17:23 three-phase breaker circuit breaker CB
+17:27 
+
+17:27 and this is supply. I just use the
+17:29 
+
+17:29 example there a compressor.
+17:35 
+
+17:35 All right. This is a circuit breaker
+17:37 
+
+17:37 here. So the distribution this is like a
+17:40 
+
+17:40 distribution point. That's my bus bar is
+17:42 
+
+17:42 a distribution point. All the power come
+17:45 
+
+17:45 onto these bars and I'm distributing
+17:47 
+
+17:47 here through circuit breaker. That's a
+17:49 
+
+17:49 protection.
+17:51 
+
+17:51 All right. Circuit breaker has a fixed
+17:53 
+
+17:53 current rating. And there's a couple
+17:55 
+
+17:55 things that need to be considered
+17:58 
+
+17:58 on bus bars. Again, these bars here,
+18:00 
+
+18:00 it's not just putting on any copper
+18:02 
+
+18:02 bars. So these these bars, they must be
+18:05 
+
+18:05 rated. This copper, this is actual
+18:08 
+
+18:08 copper here. It must be rated the
+18:10 
+
+18:10 crosssectional area
+18:14 
+
+18:14 must be rated
+18:16 
+
+18:16 at least above
+18:18 
+
+18:18 the demand
+18:20 
+
+18:20 load of your power or your or your plant
+18:24 
+
+18:24 or operation. Let's say your plant
+18:26 
+
+18:26 requires to run 2,000
+18:31 
+
+18:31 amps. Then my copper bar must be rated
+18:35 
+
+18:35 at a question cross-sectional area. All
+18:38 
+
+18:38 right, if you run online, you you go a
+18:40 
+
+18:40 quick check and see what the
+18:41 
+
+18:41 cross-sectional area, the thickness of
+18:43 
+
+18:43 the copper, the width of the copper. All
+18:45 
+
+18:45 right, and that gives you the rating.
+18:47 
+
+18:47 So, this must be greater than each one
+18:50 
+
+18:50 of them must be greater than 2,000 amps
+18:53 
+
+18:53 in terms of that cross-section, the
+18:55 
+
+18:55 thickness of the copper. All right? If
+18:57 
+
+18:57 not, it's going to overheat eventually
+18:60 
+
+18:60 going to you're going to you're going to
+19:02 
+
+19:02 warp and it can short out. You don't
+19:04 
+
+19:04 want these two faces to touch at any
+19:07 
+
+19:07 instance. Do you want these faces to
+19:10 
+
+19:10 touch night in the neutral? You want to
+19:12 
+
+19:12 keep them separated. You want to keep
+19:14 
+
+19:14 them cool, meaning that they have the
+19:16 
+
+19:16 capacity to supply the power because if
+19:18 
+
+19:18 you do not have the cross-sectional area
+19:21 
+
+19:21 cannot handle 2,000 amps, it will start
+19:23 
+
+19:23 overheating.
+19:25 
+
+19:25 All right?
+19:26 
+
+19:26 There's less electrons free that you're
+19:29 
+
+19:29 forcing through those copper bars. All
+19:31 
+
+19:31 right, based on the number of atoms by
+19:33 
+
+19:33 cross-sectional area with free electrons
+19:36 
+
+19:36 and that electromotive force that the
+19:38 
+
+19:38 generator is pushing them, they're not
+19:40 
+
+19:40 so many, you know, there a lot of
+19:41 
+
+19:41 collisions, you know, even to go in one
+19:43 
+
+19:43 direction with all of creating a lot of
+19:46 
+
+19:46 heat. All right, you don't want these
+19:48 
+
+19:48 things to happen. So, you want to rate
+19:50 
+
+19:50 these bars here properly.
+19:52 
+
+19:52 So when we get down to cables, you
+19:54 
+
+19:54 should also know that the cables that
+19:57 
+
+19:57 you're supplying power
+19:60 
+
+19:60 must also be rated properly. You almost
+20:03 
+
+20:03 proper cross-sectional area. These are
+20:05 
+
+20:05 key
+20:07 
+
+20:07 points when you're doing installation.
+20:10 
+
+20:10 All right. So, if my generator has three
+20:12 
+
+20:12 phases, and let's say my generator is is
+20:16 
+
+20:16 rated to deliver 1,000 amps. I have my
+20:20 
+
+20:20 red, my yellow, and my blue phases on a
+20:24 
+
+20:24 on a neutral. That's a four core cables.
+20:26 
+
+20:26 One cable most likely, sometimes it's
+20:28 
+
+20:28 put one or you can have individual
+20:30 
+
+20:30 cables also, single core cable, can also
+20:33 
+
+20:33 have multi-core cable.
+20:35 
+
+20:35 This is telling me that red, yellow,
+20:38 
+
+20:38 blue phases, these three phases here,
+20:42 
+
+20:42 the combination of the three phases was
+20:44 
+
+20:44 1,000 amps. Correct.
+20:48 
+
+20:48 Razar, where is Razar?
+20:54 
+
+20:54 I ask Trevon. He this guy contributes
+20:57 
+
+20:57 often. Trevon. So I'm I'm okay here.
+20:60 
+
+20:60 Yeah. I make sure that my three phases
+21:02 
+
+21:02 is rated for,000 amps.
+21:05 
+
+21:05 Um together all together it'll be a
+21:08 
+
+21:08 thousand.
+21:08 
+
+21:08 >> Yes.
+21:09 
+
+21:09 >> Um
+21:10 
+
+21:10 I'm thinking individually sir.
+21:13 
+
+21:13 >> Right.
+21:13 
+
+21:13 >> Maybe wrong.
+21:15 
+
+21:15 >> Right. By now you should be sure. All
+21:17 
+
+21:17 right. Because we've done this already.
+21:19 
+
+21:19 I want you when we finish today and the
+21:21 
+
+21:21 rest of the class to be sure. All right.
+21:23 
+
+21:23 No thinking only. Keyn
+21:28 
+
+21:28 thinking. Each line provides 1,000 amps.
+21:32 
+
+21:32 >> Sorry.
+21:34 
+
+21:34 >> Each line provides a thousand amps
+21:35 
+
+21:35 there.
+21:36 
+
+21:36 >> Each
+21:38 
+
+21:38 >> each line provides a thousand amps.
+21:40 
+
+21:40 >> Each line, right? So let's let's say all
+21:42 
+
+21:42 right. So remember this class is that
+21:44 
+
+21:44 when we did this already you at this
+21:47 
+
+21:47 point you must be absolutely sure about
+21:50 
+
+21:50 these here. All right. [snorts]
+21:52 
+
+21:52 Each carries a th00and amps.
+22:01 
+
+22:01 That's a current because my generator is
+22:02 
+
+22:02 rated. That means all three phase all
+22:05 
+
+22:05 three wire is supplying a,000 amps. So
+22:08 
+
+22:08 this bar here will have a,000. This will
+22:12 
+
+22:12 have a,000. This will have a,000 amps.
+22:15 
+
+22:15 All right. And my compressor, let's say
+22:17 
+
+22:17 if the compressor I'm just going to take
+22:19 
+
+22:19 this off now. I was talking about
+22:20 
+
+22:20 cross-sectional area. So your cable
+22:24 
+
+22:24 must be rated. The cable of the
+22:26 
+
+22:26 generator is supplying power to the bus
+22:28 
+
+22:28 bar must be rated such that it can your
+22:32 
+
+22:32 crosssectional area of that four core
+22:36 
+
+22:36 cable. All right, must be rated to carry
+22:40 
+
+22:40 a,000 amps.
+22:42 
+
+22:42 All right, the cross-section area of
+22:44 
+
+22:44 those copper wires. It's common now that
+22:46 
+
+22:46 we move away from in typical generation
+22:49 
+
+22:49 in generating um generators we move from
+22:55 
+
+22:55 aluminum cables used in the past I will
+22:57 
+
+22:57 show an example of that when we get to
+22:59 
+
+22:59 cables an issue with that and you must
+23:02 
+
+23:02 ensure that the cross-sectional area
+23:04 
+
+23:04 there are different different
+23:07 
+
+23:07 methods of measurement the English
+23:09 
+
+23:09 system uses mm squared yes KC KC mills
+23:14 
+
+23:14 MS your AWG American water um American
+23:18 
+
+23:18 wire gauge system you you know you have
+23:21 
+
+23:21 a current chart and we say when you get
+23:22 
+
+23:22 down to cables we deal with that you
+23:24 
+
+23:24 look up and see here listen what
+23:26 
+
+23:26 cross-sectional area in terms of if I'm
+23:28 
+
+23:28 using mm square KC mills
+23:32 
+
+23:32 >> I know it's like
+23:34 
+
+23:34 >> no I was at the back I
+23:40 
+
+23:40 >> all right not your mic was open so you
+23:44 
+
+23:44 No, he's not concentrating on what we're
+23:45 
+
+23:45 doing right now. So, my MM square, my KC
+23:49 
+
+23:49 mill, and my AWG.
+23:51 
+
+23:51 All right, you can either use these and
+23:53 
+
+23:53 look up at the chart and see here,
+23:54 
+
+23:54 listen, in this chart. All right, I'm
+23:57 
+
+23:57 just diverting a little bit here.
+24:00 
+
+24:00 You know, I have mm square for example,
+24:04 
+
+24:04 and I have 10, 20, 30, and I have my
+24:08 
+
+24:08 current rating. No, sorry, here my mm
+24:11 
+
+24:11 square if I'm using this here chart.
+24:14 
+
+24:14 20, 40, whatever it is going to go.
+24:16 
+
+24:16 Little list can be long because company
+24:19 
+
+24:19 you they're company that have big
+24:20 
+
+24:20 generators that use basically heavy
+24:22 
+
+24:22 cables. Your current car currenting
+24:24 
+
+24:24 capacity, your voltage drop and and
+24:27 
+
+24:27 basically you also
+24:31 
+
+24:31 carrying capacity based on the inulation
+24:34 
+
+24:34 type. It means that if you run them in
+24:36 
+
+24:36 conjurates, you run them in open air or
+24:39 
+
+24:39 run them underground, the current
+24:40 
+
+24:40 capacity will change. And then you have
+24:43 
+
+24:43 that current rating here you know on
+24:46 
+
+24:46 that chart. So you must follow this
+24:48 
+
+24:48 chart. It's not guesswork when you're
+24:50 
+
+24:50 doing installation. It's not guess work.
+24:52 
+
+24:52 You must follow those chart. Okay. So
+24:55 
+
+24:55 your cable for your distribution to your
+24:56 
+
+24:56 say your compressor is 100 amps
+24:59 
+
+24:59 requirement. All right. He's only taking
+25:01 
+
+25:01 a 100 of out of a th00and. This cable
+25:04 
+
+25:04 size here will be different that and the
+25:07 
+
+25:07 breaker sizing is going to be different
+25:09 
+
+25:09 from the breaker that the generator is
+25:10 
+
+25:10 connected to the bus bar. The main
+25:13 
+
+25:13 circuit breaker that isolates the
+25:15 
+
+25:15 generator from the bus bar. This the
+25:17 
+
+25:17 circuit breaker size is going to be
+25:19 
+
+25:19 different.
+25:21 
+
+25:21 Your circuit breaker size here is going
+25:22 
+
+25:22 to be different. Your cable sizing here
+25:25 
+
+25:25 is going to be different and your cable
+25:26 
+
+25:26 size here is going to be different. Just
+25:28 
+
+25:28 remember that. All right. So, right. So
+25:32 
+
+25:32 this is what a bus bar look like as I
+25:34 
+
+25:34 mentioned. Um you have your
+25:35 
+
+25:35 distribution. Uh we get to that last
+25:38 
+
+25:38 picture in another time. Copper bars and
+25:41 
+
+25:41 then the cables connected here and then
+25:43 
+
+25:43 you have the breaker that's connected to
+25:45 
+
+25:45 each bar. Three-phase breakers circuit
+25:47 
+
+25:47 breakers. All right. They're connected.
+25:50 
+
+25:50 These cables is going with logs and
+25:52 
+
+25:52 they're connected to each bar and supply
+25:55 
+
+25:55 circuit breaker and then distribute this
+25:56 
+
+25:56 go to a subdistribution panel and supply
+25:60 
+
+25:60 to whatever in this case it is a
+26:02 
+
+26:02 compressor.
+26:04 
+
+26:04 All right. So that's what a bus bar look
+26:07 
+
+26:07 like. So when I talking about a bus bar
+26:09 
+
+26:09 remember that that's what it is. So
+26:11 
+
+26:11 let's get back to what I wanted to do.
+26:13 
+
+26:13 Any question?
+26:18 
+
+26:18 >> No sir. tracking.
+26:19 
+
+26:19 >> Good. So,
+26:22 
+
+26:22 we were talking about synchronizing
+26:23 
+
+26:23 generators
+26:26 
+
+26:26 and I had a picture. I'll just use a
+26:28 
+
+26:28 single line drawing again. And this is
+26:30 
+
+26:30 my bus bar.
+26:34 
+
+26:34 And let me use two generator just ease
+26:37 
+
+26:37 of confusion. Generator two. And this is
+26:40 
+
+26:40 three-phase. I'm just using a single
+26:41 
+
+26:41 line drawing. This is three K basic
+26:44 
+
+26:44 three core four cores. You have your
+26:46 
+
+26:46 live a red,
+26:49 
+
+26:49 yellow, blue, and your neutral. All
+26:51 
+
+26:51 right, just to get you understand that
+26:53 
+
+26:53 there three cables supplying power to a
+26:55 
+
+26:55 three-phase bus bar.
+26:57 
+
+26:57 So the question was asked and there were
+26:60 
+
+26:60 a few contributions which was one was
+27:02 
+
+27:02 volts, one was hertz,
+27:06 
+
+27:06 volts, hertz and capacity kilowatt.
+27:10 
+
+27:10 there's three points that the class
+27:12 
+
+27:12 would have contributed
+27:14 
+
+27:14 um that we need to consider when we need
+27:17 
+
+27:17 to put generators running in parallel
+27:20 
+
+27:20 onto a bus bar. So let's examine and see
+27:22 
+
+27:22 what's happening there and and if this
+27:24 
+
+27:24 these conditions are correct. So let's
+27:26 
+
+27:26 examine volts first. All right, if I'm
+27:29 
+
+27:29 going to I'm just going to draw one
+27:31 
+
+27:31 phase just to avoid the clutter on the
+27:33 
+
+27:33 graph.
+27:35 
+
+27:35 All right, this is one cycle means a
+27:38 
+
+27:38 rotor turns around in the state of one
+27:40 
+
+27:40 360 degrees one revolution. All right,
+27:43 
+
+27:43 and for 50 Hz system 50 Hz, it makes 50
+27:47 
+
+27:47 of these revolutions with in internally
+27:50 
+
+27:50 inside that stator. All right, and there
+27:52 
+
+27:52 are three phases. I'm only taking one
+27:54 
+
+27:54 phase. There are three different phases,
+27:56 
+
+27:56 not all starting at this zero point. We
+27:58 
+
+27:58 went through that already. I'm clear.
+28:01 
+
+28:01 >> Yes.
+28:02 
+
+28:02 >> Yes, sir. This is my V here. So
+28:08 
+
+28:08 voltage and let's say this voltage is
+28:10 
+
+28:10 generator one. This guy was offline. All
+28:15 
+
+28:15 right. And generator one was online.
+28:18 
+
+28:18 This is my circuit breaker here. CB that
+28:22 
+
+28:22 circuit breaker is closed. Generator one
+28:24 
+
+28:24 is supplying let's say for for for
+28:27 
+
+28:27 numbers sake 1,000 amps onto this bar.
+28:33 
+
+28:33 Now the load out of this bar here my
+28:37 
+
+28:37 load demand is now greater than is now
+28:40 
+
+28:40 say 995
+28:43 
+
+28:43 amps.
+28:45 
+
+28:45 All right my generator capacity is only
+28:47 
+
+28:47 a th00and it means I'm going to get a
+28:50 
+
+28:50 reach a situation where I'm going to
+28:52 
+
+28:52 have an overurren situation on this
+28:54 
+
+28:54 generator. F more load is turned on.
+28:57 
+
+28:57 Mean mode is turned on in my plant. So
+29:02 
+
+29:02 the operator will turn on generator
+29:04 
+
+29:04 number two. Start generator number two.
+29:07 
+
+29:07 All right. And generator number two. All
+29:10 
+
+29:10 right. When it starts up, remember this
+29:13 
+
+29:13 is already supplying power and this is
+29:16 
+
+29:16 your voltage waveform here. Generator
+29:18 
+
+29:18 number two coming on board. All right.
+29:21 
+
+29:21 can have a situation where
+29:25 
+
+29:25 the voltage
+29:28 
+
+29:28 is not
+29:31 
+
+29:31 all I come prepared with a new one
+29:32 
+
+29:32 today.
+29:37 
+
+29:37 All right, let's say we remember we
+29:39 
+
+29:39 started use a standard of 415 volts.
+29:44 
+
+29:44 My voltage here not necessary. This
+29:47 
+
+29:47 could be 410
+29:49 
+
+29:49 volts. All right. I can also have a
+29:52 
+
+29:52 situation where
+29:55 
+
+29:55 see I have a mismatch in my amplitude
+29:58 
+
+29:58 here in my voltage. I can also have a
+30:00 
+
+30:00 situation where this voltage here I have
+30:02 
+
+30:02 it in phase right now. I can also have a
+30:04 
+
+30:04 situation where the voltage
+30:09 
+
+30:09 is out of phase and is 410 volts. That's
+30:13 
+
+30:13 generator. This is G2. G2. This is guy
+30:16 
+
+30:16 now is coming on. I haven't closed the
+30:18 
+
+30:18 breaker
+30:19 
+
+30:19 to supply power to the bar as yet, but I
+30:22 
+
+30:22 must consider this voltage.
+30:26 
+
+30:26 You have to take that into consideration
+30:27 
+
+30:27 that the voltage that on the generator
+30:29 
+
+30:29 that's coming on the bar
+30:32 
+
+30:32 must have two things must be at you must
+30:34 
+
+30:34 have the same the amplitude must be the
+30:37 
+
+30:37 same. That's a 415 volts and it must be
+30:40 
+
+30:40 no phase displacement. All right, it
+30:42 
+
+30:42 must be in phase. So they I'll put this
+30:45 
+
+30:45 back here.
+30:48 
+
+30:48 for reference
+30:50 
+
+30:50 at this point here. All right,
+30:54 
+
+30:54 there it must be. So this is definitely
+30:56 
+
+30:56 one condition that need to be met. All
+30:60 
+
+30:60 right. The other thing is that your your
+31:02 
+
+31:02 the speed of the generator is very very
+31:06 
+
+31:06 important because your generator one all
+31:10 
+
+31:10 right I'm not as a reference I'm not
+31:12 
+
+31:12 going to show here but your generator
+31:13 
+
+31:13 one going to be running at 50 Hz because
+31:15 
+
+31:15 your bus bar is 50 Hz.
+31:19 
+
+31:19 Generator one will be supplying it's
+31:21 
+
+31:21 been on load
+31:24 
+
+31:24 50 hertz. So your load is seeing 50 Hz.
+31:28 
+
+31:28 That's a demand 50 Hz. Generator 2. Now
+31:31 
+
+31:31 he's coming on load on board, but he's
+31:34 
+
+31:34 there's no load on it. Is 52 Hz.
+31:37 
+
+31:37 All right. The speed is different.
+31:40 
+
+31:40 There's a mismatch in the speed of this
+31:43 
+
+31:43 generator. You cannot
+31:46 
+
+31:46 and must not put this generator online
+31:49 
+
+31:49 with a speed that is 52 hertz on a
+31:52 
+
+31:52 system that is 50 Hz.
+31:56 
+
+31:56 That's a problem. So you must take into
+31:58 
+
+31:58 consideration your hertz that means your
+32:01 
+
+32:01 frequency.
+32:04 
+
+32:04 All right. Kilowatt
+32:08 
+
+32:08 is a subjective
+32:11 
+
+32:11 something because if I have another
+32:12 
+
+32:12 generator here and I'm going to explain
+32:14 
+
+32:14 if this is key in
+32:17 
+
+32:17 and which generator going to are key in
+32:19 
+
+32:19 synchronizing generator onto the onto
+32:22 
+
+32:22 the bus bar. Let's say the demand the
+32:25 
+
+32:25 next demand I'm 995 and the next load
+32:27 
+
+32:27 block might be 100 amps and I may have a
+32:30 
+
+32:30 generator number three here as a smaller
+32:32 
+
+32:32 generator say this is a 500 kilowatt and
+32:35 
+
+32:35 this one here is a one megawatt set and
+32:38 
+
+32:38 you know you only need a 100 amps so
+32:41 
+
+32:41 instead of bringing in number two I can
+32:43 
+
+32:43 bring in number three so this is not key
+32:45 
+
+32:45 and critical but it's just more
+32:47 
+
+32:47 subjective to base on the load demand
+32:49 
+
+32:49 all right but it's critical for the
+32:51 
+
+32:51 operation to prevent an explo explosion,
+32:54 
+
+32:54 prevent any fire. Can these things
+32:56 
+
+32:56 happen? If you do not synchronize the
+32:58 
+
+32:58 generator properly in terms of voltage
+32:60 
+
+32:60 and frequency onto the main bar to match
+33:02 
+
+33:02 the bar frequency and and volt
+33:06 
+
+33:06 this these are the two guys that are
+33:08 
+
+33:08 key. This is not this is more subjective
+33:10 
+
+33:10 based on the load demand. All right. So
+33:12 
+
+33:12 at this point here, this breaker is
+33:15 
+
+33:15 still open here. I'm just going to put
+33:16 
+
+33:16 an open thing here. This breaker is
+33:18 
+
+33:18 still open. So in synchronizing I have a
+33:21 
+
+33:21 few pictures on screen. All right.
+33:25 
+
+33:25 There are different method now that
+33:31 
+
+33:31 I will get these out a little bit.
+33:33 
+
+33:33 Right. So there are different methods of
+33:35 
+
+33:35 synchronizing and I just want to
+33:40 
+
+33:40 let me take this out here.
+33:44 
+
+33:44 Anyone anyone of you guys have worked in
+33:46 
+
+33:46 a show company?
+33:53 
+
+33:53 Anyone?
+33:56 
+
+33:56 No.
+33:57 
+
+33:57 No one
+33:59 
+
+33:59 >> does, but um I don't know. He's probably
+34:02 
+
+34:02 distracted.
+34:04 
+
+34:04 >> All right. So, I give an example again.
+34:07 
+
+34:07 I'm just a practical example. Blair
+34:09 
+
+34:09 Mont. It's a sugar factory that I used
+34:12 
+
+34:12 to work there as an instrument engineer
+34:14 
+
+34:14 way back.
+34:16 
+
+34:16 They had in their powerhouse pipe
+34:19 
+
+34:19 generators.
+34:20 
+
+34:20 All right. Two steam turbines.
+34:25 
+
+34:25 This is one megawatt each megawatt. And
+34:29 
+
+34:29 then you have three diesel generators.
+34:34 
+
+34:34 All right. Right? And I wanted to
+34:35 
+
+34:35 illustrate that here because this is
+34:37 
+
+34:37 this is a good example to to understand
+34:40 
+
+34:40 that why you need you need to
+34:42 
+
+34:42 synchronize generators and we talking
+34:45 
+
+34:45 about speed and
+34:48 
+
+34:48 speed and voltages must be synchronized.
+34:52 
+
+34:52 Now out of the three diesel generator
+34:53 
+
+34:53 there were two very old I say very old
+34:56 
+
+34:56 mean a number of years old that way back
+34:58 
+
+34:58 then. All right. There was a Merly
+35:02 
+
+35:02 Blackstone and this is a Englishmade.
+35:05 
+
+35:05 There are two Merly Blackstone engine. M
+35:07 
+
+35:07 I R L E S. I'm not sure if I get that
+35:09 
+
+35:09 name correct. And then there's one
+35:11 
+
+35:11 Caterpillar.
+35:16 
+
+35:16 Right. These these generators are small.
+35:18 
+
+35:18 This was 600 kilowatt. One of them and
+35:21 
+
+35:21 one was 300 kilowatt. And the
+35:23 
+
+35:23 caterpillar now was a 500
+35:26 
+
+35:26 kilowatt. Now this was three one was
+35:30 
+
+35:30 three 300 one was 160
+35:35 
+
+35:35 160 right and then the caterpillar was
+35:38 
+
+35:38 500 kilowatt this was a new generator
+35:42 
+
+35:42 these are two old generators these are
+35:44 
+
+35:44 steam turbines relatively good condition
+35:47 
+
+35:47 maintained properly maintained very has
+35:51 
+
+35:51 state-of-the-art control had a permanent
+35:54 
+
+35:54 magnet brushless excitation system. All
+35:57 
+
+35:57 right. And these Merles Blackstone was
+35:60 
+
+35:60 were basically using DC excitation. They
+36:03 
+
+36:03 had a commutator strip with brushes and
+36:06 
+
+36:06 batteries to give them the excitation
+36:07 
+
+36:07 current. All right. And they were just
+36:10 
+
+36:10 running this were like 800 RPM I
+36:13 
+
+36:13 remember well. And these guy this guy
+36:15 
+
+36:15 was a,000
+36:17 
+
+36:17 revs per minute. The speed rated speed
+36:20 
+
+36:20 of those generators. And the Merly's
+36:22 
+
+36:22 Blackstone you know those engine just
+36:24 
+
+36:24 keep going going going. But what
+36:26 
+
+36:26 happened here because of the age of
+36:27 
+
+36:27 these here the this Merly these two
+36:30 
+
+36:30 Merly Blackstone engine have two
+36:32 
+
+36:32 mechanical governors and I need to I'm
+36:35 
+
+36:35 running out of space just to write these
+36:37 
+
+36:37 down so we can understand the importance
+36:39 
+
+36:39 when we synchronizing spend a few
+36:40 
+
+36:40 minutes on this but it's important.
+36:43 
+
+36:43 All right. So these guys we have what we
+36:45 
+
+36:45 call mechanical governors.
+36:50 
+
+36:50 And who can say what the governor is
+36:51 
+
+36:51 used for?
+36:56 
+
+36:56 >> Controlling the speed of the generator.
+36:58 
+
+36:58 >> Controlling the speed of the generator.
+37:00 
+
+37:00 And how do you do that?
+37:03 
+
+37:03 By controlling
+37:06 
+
+37:06 >> the prime mover part of it. By
+37:09 
+
+37:09 controlling the prime mover. The speed
+37:11 
+
+37:11 of the prime mover.
+37:12 
+
+37:12 >> Yes. But how how do you do that? Shimar
+37:14 
+
+37:14 was saying something. How do you control
+37:15 
+
+37:15 that prime mover speed
+37:18 
+
+37:18 >> in opening the solenoid valve for the
+37:20 
+
+37:20 fuel?
+37:21 
+
+37:21 >> Yes, it controls the fuel val the
+37:23 
+
+37:23 solenoid valve. The fuel solenoid valve
+37:26 
+
+37:26 by controlling that. All right. It's an
+37:29 
+
+37:29 actuator there and the solenoid by
+37:31 
+
+37:31 controlling that fuel solenoid valve.
+37:33 
+
+37:33 You send in more fuel based on the
+37:35 
+
+37:35 demand to that generator and you control
+37:38 
+
+37:38 the speed. So these governors the
+37:39 
+
+37:39 purpose of governors on the generator is
+37:41 
+
+37:41 to control the speed. All right to
+37:44 
+
+37:44 maintain the speed because that system
+37:45 
+
+37:45 was running at 50 Hz. All right we must
+37:48 
+
+37:48 maintain 50 Hz always and the governor
+37:51 
+
+37:51 the governor does that. So mechanical
+37:53 
+
+37:53 governor and one was an electronic
+37:55 
+
+37:55 governor. All right I'm just I'm not
+37:56 
+
+37:56 dealing with the steam turbine. And
+37:58 
+
+37:58 right away we can now now start to see
+38:01 
+
+38:01 an issue here. I'm go to the bus bar.
+38:03 
+
+38:03 They have a bus bar here.
+38:06 
+
+38:06 All right. And I have three generators.
+38:09 
+
+38:09 I'm a little bit on the board. I'll put
+38:11 
+
+38:11 this one on top here. I have Merly's
+38:14 
+
+38:14 Blackstone. I put put two of them here.
+38:17 
+
+38:17 And I put a 300 kilowatt
+38:21 
+
+38:21 160.
+38:24 
+
+38:24 And I have the Caterpillar at 500
+38:28 
+
+38:28 kilowatt. That's the rating. So all
+38:30 
+
+38:30 basically what happens is that when the
+38:32 
+
+38:32 sugar factory do not grind sugar um
+38:34 
+
+38:34 canes the steam turbines are offline
+38:37 
+
+38:37 there no steam to run these um the prime
+38:40 
+
+38:40 movers there's no steam to move the
+38:41 
+
+38:41 prime movers so the alternator was not
+38:43 
+
+38:43 going to produce any current so offse
+38:46 
+
+38:46 and during maintenance the these guy
+38:48 
+
+38:48 here would do the work basically
+38:52 
+
+38:52 supplying power to the factory and to
+38:54 
+
+38:54 the offices and to all the houses in the
+38:56 
+
+38:56 compound and all all these consumers
+38:58 
+
+38:58 that they initi sugar company that
+39:01 
+
+39:01 consume power only from
+39:07 
+
+39:07 internal generation because
+39:10 
+
+39:10 this sugar asset did not take power from
+39:12 
+
+39:12 the grid self-generating. All right. So
+39:16 
+
+39:16 we had a problem to understand here an
+39:20 
+
+39:20 issue because these are all very old
+39:23 
+
+39:23 generators still going. You're going to
+39:26 
+
+39:26 powerhouse and hear them just going like
+39:28 
+
+39:28 an old tractor. Keep just generate
+39:29 
+
+39:29 running running running limited
+39:31 
+
+39:31 capacity. Mechanical governor. These two
+39:34 
+
+39:34 here. All right.
+39:37 
+
+39:37 Mechanical governor. Meaning that with a
+39:39 
+
+39:39 mechanical governor, what happens is
+39:41 
+
+39:41 that your response time is slower.
+39:43 
+
+39:43 There's a linkage arm on the governor.
+39:45 
+
+39:45 There's a lot of knobs and these things
+39:47 
+
+39:47 on that control and there's a linkage
+39:49 
+
+39:49 arm to the fuel solenoid actuate.
+39:52 
+
+39:52 So
+39:54 
+
+39:54 this by itself that was the technology
+39:57 
+
+39:57 that was at that time that these
+39:58 
+
+39:58 generators were were made. All right.
+40:02 
+
+40:02 Slowing operation that do what they need
+40:04 
+
+40:04 to do. But now we're talking about a bus
+40:06 
+
+40:06 bar where commonly now a new generator
+40:08 
+
+40:08 comes has to be synchronized or
+40:11 
+
+40:11 connected to the same bus bar running in
+40:14 
+
+40:14 parallel with these two guys here. And
+40:18 
+
+40:18 this generator here has an electronic
+40:20 
+
+40:20 governor control system. Faster reaction
+40:24 
+
+40:24 time. All right. The speed of that is
+40:27 
+
+40:27 different. That's fine. You can still
+40:28 
+
+40:28 it's still rated for 50 Hz. All right.
+40:34 
+
+40:34 And we had a series of things that you
+40:37 
+
+40:37 need to overcome in this condition here
+40:38 
+
+40:38 because if you need to synchronize this
+40:40 
+
+40:40 generator online as we're talking now,
+40:42 
+
+40:42 we have to me ensure that all right our
+40:46 
+
+40:46 speed or we said eventually it's going
+40:48 
+
+40:48 to be your hertz in all right and our
+40:52 
+
+40:52 volts. All right. Both of them must be
+40:54 
+
+40:54 equal mean the incoming generator must
+40:57 
+
+40:57 match the busar voltage
+41:01 
+
+41:01 and must must match the busar frequency.
+41:04 
+
+41:04 So in this case our bus bar frequency is
+41:06 
+
+41:06 50 Hz or 15 volts. All right. And what
+41:11 
+
+41:11 happens is that when you start off with
+41:14 
+
+41:14 this generator for example I'm glight
+41:17 
+
+41:17 what happened used to happen in that PL
+41:18 
+
+41:18 in that plant before this generator come
+41:21 
+
+41:21 on board the guys would be running this
+41:23 
+
+41:23 generator breaker close one generator is
+41:25 
+
+41:25 online maintenance 300 kilowatt that is
+41:29 
+
+41:29 fine it's supply no this is not 300
+41:32 
+
+41:32 sorry this was yeah I think 300 right
+41:34 
+
+41:34 that's enough to supply the plant the
+41:38 
+
+41:38 offices the houses in the compound
+41:41 
+
+41:41 with power and usually we have Mondays.
+41:46 
+
+41:46 Every Monday is maintenance the plant
+41:49 
+
+41:49 will stop the factory stop there will be
+41:51 
+
+41:51 a lot of cleaning happening and
+41:55 
+
+41:55 by 5 depends how fast the cleaning done
+41:58 
+
+41:58 by 5:00 p.m.
+42:00 
+
+42:00 6:00 p.m.
+42:03 
+
+42:03 the plant is ready to start up meaning
+42:05 
+
+42:05 the sugar factory is ready to start
+42:06 
+
+42:06 grind or grind cane again.
+42:09 
+
+42:09 Now to to start to grind your cane.
+42:14 
+
+42:14 All right, you need these turbines,
+42:16 
+
+42:16 these steam turbines. All right, you
+42:18 
+
+42:18 need steam for the steam turbine to run.
+42:21 
+
+42:21 One, because you have more load coming
+42:23 
+
+42:23 on board, more pumps, meaning the motors
+42:26 
+
+42:26 that are connected to pumps. You need
+42:28 
+
+42:28 steam to run the turbines that that
+42:32 
+
+42:32 turns the knives that cut the cane into
+42:34 
+
+42:34 pieces. They use a steam to do that on
+42:36 
+
+42:36 the on the blades, the turbine blades.
+42:38 
+
+42:38 So basically you have to have steam.
+42:42 
+
+42:42 For you to get steam you need to start a
+42:45 
+
+42:45 boiler.
+42:48 
+
+42:48 And I mentioned one time there were
+42:49 
+
+42:49 80,000 tons
+42:51 
+
+42:51 steam per hour. Huge boilers. There were
+42:54 
+
+42:54 three of them. Two were 80,000. I think
+42:56 
+
+42:56 one was at 70,000 tons steam per hour.
+42:60 
+
+43:00 To start these boilers,
+43:04 
+
+43:04 you need power.
+43:06 
+
+43:06 Because a boiler, and I just diverted
+43:08 
+
+43:08 this good information for you guys. All
+43:10 
+
+43:10 right, a boiler by itself, I'm just
+43:12 
+
+43:12 going to draw a block here. That's a
+43:13 
+
+43:13 boiler. All right, there's a fan that
+43:16 
+
+43:16 pulls air out, which is induced draft.
+43:21 
+
+43:21 And there's a fan that push air in,
+43:23 
+
+43:23 which is we call force draft.
+43:26 
+
+43:26 And these fans and inside here the bagas
+43:28 
+
+43:28 will come in and they will burn. All
+43:31 
+
+43:31 right, that's exact. This is what the
+43:33 
+
+43:33 main idea is. You're creating a pathway
+43:35 
+
+43:35 for hot gas to pass over tubes. And in
+43:39 
+
+43:39 those tubes, you have
+43:42 
+
+43:42 water inside. And the heat will turn the
+43:45 
+
+43:45 water into steam. And that steam will go
+43:47 
+
+43:47 to a different section of the boiler to
+43:49 
+
+43:49 generate superheated steam where you
+43:51 
+
+43:51 have more hot gases passing through to
+43:53 
+
+43:53 remove all the moisture in there to have
+43:55 
+
+43:55 superheated steam. Now, what is
+43:58 
+
+43:58 important here is my force draft pan.
+44:03 
+
+44:03 and my induced draft pan
+44:06 
+
+44:06 right and these guys here wasn't no
+44:09 
+
+44:09 small motor all right these motors here
+44:13 
+
+44:13 was like one is 100 I can remember well
+44:16 
+
+44:16 100 kilowatt now the small the bigger
+44:18 
+
+44:18 one was ID was 100 this 100 kilowatt
+44:21 
+
+44:21 this was like about 50 kilowatt
+44:23 
+
+44:23 all right and for these size of motor I
+44:27 
+
+44:27 know that's why I said you had an
+44:28 
+
+44:28 assignment to deal with motor starters
+44:31 
+
+44:31 and we'll get down to that A little bit
+44:33 
+
+44:33 later in the course when we go through
+44:34 
+
+44:34 each your motor starters in detail to
+44:38 
+
+44:38 [snorts] interpret the wiring drawings
+44:40 
+
+44:40 very very critical and important for
+44:43 
+
+44:43 engineering student electrical engineers
+44:45 
+
+44:45 to understand and interpret electrical
+44:48 
+
+44:48 drawings. So motor starters in these two
+44:52 
+
+44:52 here have what we call start delta and
+44:55 
+
+44:55 you guys would have done that in your
+44:56 
+
+44:56 assignment
+44:58 
+
+44:58 and a star delta starter.
+45:02 
+
+45:02 All right. So you start the motor this
+45:04 
+
+45:04 fan. All right. It's a motor connected
+45:07 
+
+45:07 to a fan with huge fan blade that forces
+45:09 
+
+45:09 air in. Same here. Huge motor connected
+45:12 
+
+45:12 to a fan that sucks the air out. So it
+45:14 
+
+45:14 creates a draft through the boiler with
+45:16 
+
+45:16 the hot gas passing through the pipes
+45:18 
+
+45:18 and water and then it produces steam.
+45:21 
+
+45:21 The idea here we had a star delta star
+45:24 
+
+45:24 to here star delta star to here for
+45:26 
+
+45:26 these big motors. You start the motor
+45:29 
+
+45:29 with star and star in your main
+45:31 
+
+45:31 contacttors and it switches over to the
+45:33 
+
+45:33 delta main and the run. But the problem
+45:36 
+
+45:36 and we we discussed that briefly with
+45:38 
+
+45:38 one of the points that were raised in
+45:40 
+
+45:40 class by a student where your starting
+45:42 
+
+45:42 current we talking about starting
+45:45 
+
+45:45 current. These huge motor have a very
+45:47 
+
+45:47 high starting current very high starting
+45:50 
+
+45:50 current and right away we talking about
+45:53 
+
+45:53 150 kilowatt and with one generator on
+45:55 
+
+45:55 board we already occupy half of the load
+45:59 
+
+45:59 or the current and the supply from the
+46:01 
+
+46:01 bar is not supplied just to this boiler.
+46:04 
+
+46:04 You still have all the machine shops,
+46:06 
+
+46:06 administrative buildings, all the houses
+46:09 
+
+46:09 in the compound that taking power.
+46:12 
+
+46:12 So
+46:14 
+
+46:14 the operator in that powerhouse
+46:18 
+
+46:18 has to turn on another generator. And to
+46:21 
+
+46:21 get this Caterpillar guy to go on
+46:23 
+
+46:23 online, you have to synchronize it with
+46:26 
+
+46:26 say the Morly Blackstone. All right?
+46:29 
+
+46:29 Depends on if the Caterpillar was first.
+46:30 
+
+46:30 Eventually we got them to do this guy.
+46:33 
+
+46:33 They get confidence in this and
+46:34 
+
+46:34 eventually start to run with the
+46:36 
+
+46:36 Caterpillar
+46:37 
+
+46:37 state-of-the-art electronic controls.
+46:41 
+
+46:41 What happens is that to synchronize the
+46:43 
+
+46:43 Caterpillar to the bus bar. All right.
+46:48 
+
+46:48 You normally be you have what we call
+46:50 
+
+46:50 it's difficult to describe it. I really
+46:52 
+
+46:52 got a picture but on your screen
+46:55 
+
+46:55 is an example of what happens. You have
+46:58 
+
+46:58 a synchroscope.
+46:60 
+
+46:60 All right. A syncoscope is a gauge
+47:02 
+
+47:02 that's you know above the panel you know
+47:04 
+
+47:04 on the again the bus bar you have panels
+47:07 
+
+47:07 with gauges
+47:09 
+
+47:09 it's good that you guys can visit one
+47:10 
+
+47:10 day a power plant so you can understand
+47:13 
+
+47:13 and the syncroscope is when you go
+47:15 
+
+47:15 before this generator go on board the
+47:17 
+
+47:17 breaker closes all right there
+47:23 
+
+47:23 say and you call like a we use like a
+47:25 
+
+47:25 knob you put into the um there's a
+47:28 
+
+47:28 specific part of the panel You you when
+47:30 
+
+47:30 you connect that you call that I always
+47:33 
+
+47:33 use the word knob something they push in
+47:35 
+
+47:35 there especially designed. So if you're
+47:37 
+
+47:37 going to bring in the caterpillar you
+47:39 
+
+47:39 put that in here and the synchroscope
+47:40 
+
+47:40 here will started to show here the speed
+47:44 
+
+47:44 of the generator that started to show on
+47:46 
+
+47:46 the gauge. It means that this generator
+47:48 
+
+47:48 on his panel is coming on board and the
+47:51 
+
+47:51 the operator will start to see how fast
+47:53 
+
+47:53 the generator is moving. All right. See
+47:55 
+
+47:55 there the arrow meaning that it's going
+47:57 
+
+47:57 very fast in one direction and going
+47:58 
+
+47:58 slow.
+48:00 
+
+48:00 You have
+48:02 
+
+48:02 potentiometer on the control panel for
+48:05 
+
+48:05 the caterpillar that you can control the
+48:07 
+
+48:07 speed. You change it the the the
+48:10 
+
+48:10 potentiometer settings is a knob that
+48:12 
+
+48:12 you turn. It changes the speed by
+48:15 
+
+48:15 controlling the fuel solenoid. So you
+48:17 
+
+48:17 increase and decrease it until the
+48:19 
+
+48:19 syncoscope here
+48:22 
+
+48:22 all right is matching. Meaning that the
+48:24 
+
+48:24 incoming generator you have a condition
+48:25 
+
+48:25 like this here you move from a condition
+48:27 
+
+48:27 we have a displacement in in voltage
+48:30 
+
+48:30 that's out of phase and we have a
+48:32 
+
+48:32 condition where the speed is also out of
+48:34 
+
+48:34 phase one while it's going fast but we
+48:36 
+
+48:36 have a condition where we have now both
+48:38 
+
+48:38 at zero this point here. All right.
+48:43 
+
+48:43 When you reach that and the operator
+48:46 
+
+48:46 finds that the voltage is fine, the
+48:48 
+
+48:48 synchroscope is steady and it's on zero.
+48:50 
+
+48:50 There's no difference in speed. That
+48:52 
+
+48:52 means that the hertz on the bar and the
+48:54 
+
+48:54 incoming machine, the breaker is not
+48:56 
+
+48:56 closed as yet. You have to synchronize
+48:58 
+
+48:58 it first
+49:00 
+
+49:00 before you close the breaker and put the
+49:02 
+
+49:02 generator on board. If you don't, you're
+49:04 
+
+49:04 gonna have problems. If the synchroscope
+49:06 
+
+49:06 is not working, you have a outer phase.
+49:08 
+
+49:08 It's going to be explosion. All right,
+49:10 
+
+49:10 it happens already. When it matching the
+49:13 
+
+49:13 speed in the incoming generator is
+49:15 
+
+49:15 matching the bus bar frequency speed and
+49:18 
+
+49:18 the voltage is good. Only then the the
+49:22 
+
+49:22 operator would close the breaker and
+49:24 
+
+49:24 they bring the Caterpillar engine on
+49:26 
+
+49:26 board. All right. So now the condition
+49:29 
+
+49:29 now starts here. The Caterpillar now
+49:31 
+
+49:31 comes on board. All right. And these
+49:34 
+
+49:34 guys are now starting up these boilers.
+49:37 
+
+49:37 Now because of the sensitivity and these
+49:41 
+
+49:41 are old generators and you guys maybe
+49:44 
+
+49:44 can reach a generator that has unre you
+49:47 
+
+49:47 know older governor control system but
+49:49 
+
+49:49 this is just for information here. The
+49:51 
+
+49:51 caterpillar now start to take up the
+49:53 
+
+49:53 load
+49:55 
+
+49:55 from the bus bar and that will lead us
+49:56 
+
+49:56 to what we're going to do next which is
+49:58 
+
+49:58 droop settings because his ex his
+50:01 
+
+50:01 control is an electronic governor
+50:04 
+
+50:04 control. All right, it's reacting
+50:06 
+
+50:06 faster. All right, the bar was supplying
+50:09 
+
+50:09 only 150 amps. I'm just use an example
+50:11 
+
+50:11 here. So most of this now the
+50:13 
+
+50:13 caterpillar will start to take up the
+50:14 
+
+50:14 load from the bar. All right,
+50:18 
+
+50:18 the Marley Blackstone is still supplying
+50:20 
+
+50:20 power. But let's get back to this
+50:22 
+
+50:22 situation here now. All right, so these
+50:25 
+
+50:25 operators over here at the at the sugar
+50:27 
+
+50:27 factory, these are old guys here, you
+50:30 
+
+50:30 know, through the years 30, 40 years
+50:32 
+
+50:32 experience. This fell know only one
+50:35 
+
+50:35 thing. What they do is when they're
+50:36 
+
+50:36 ready to start up the plant on a Monday,
+50:38 
+
+50:38 they go to the forge draft fan. They
+50:40 
+
+50:40 press the start button. The the next
+50:42 
+
+50:42 panel is right next to the forge draft
+50:44 
+
+50:44 pan. So, you know, they're next to each
+50:46 
+
+50:46 other and they go here, press start,
+50:49 
+
+50:49 press bam, bam. So, tell me what could
+50:52 
+
+50:52 happen there.
+50:57 
+
+50:57 you end up with a situation where uh
+50:60 
+
+50:60 you're requiring more more uh current
+51:04 
+
+51:04 than
+51:05 
+
+51:05 you're able to supply cuz both of the
+51:07 
+
+51:07 both of the motors are starting up at
+51:10 
+
+51:10 the same time,
+51:11 
+
+51:11 >> right? So your starting current in doing
+51:13 
+
+51:13 that, right? Your starting current is
+51:15 
+
+51:15 very high. So when you press start here
+51:17 
+
+51:17 on your force draft or your or your
+51:20 
+
+51:20 INDuc fan, your very high starting
+51:23 
+
+51:23 current. So before he switches over
+51:24 
+
+51:24 there's a few seconds before he's moved
+51:27 
+
+51:27 from the star contactor to the delta
+51:29 
+
+51:29 running contacttor in the main your high
+51:31 
+
+51:31 starting current and then the same thing
+51:33 
+
+51:33 happen a huge motor so the starting
+51:35 
+
+51:35 current is very high so when he does
+51:37 
+
+51:37 that he must press start here press
+51:38 
+
+51:38 start here the demand comes straight
+51:41 
+
+51:41 onto the bar and the caterpillar engine
+51:43 
+
+51:43 because he was the guy with the most
+51:45 
+
+51:45 sensitive electronic
+51:48 
+
+51:48 control he used to take up the load the
+51:50 
+
+51:50 fastest and then he would this Same guy
+51:53 
+
+51:53 here. There's another fella. There's
+51:54 
+
+51:54 another boiler man here. Similar. This
+51:57 
+
+51:57 is one. This is two. He will go and he
+51:60 
+
+51:60 will do the same thing. Press start.
+52:02 
+
+52:02 Press start.
+52:04 
+
+52:04 And suddenly we call block load. A huge
+52:08 
+
+52:08 load hits the bus bar. This guy takes up
+52:11 
+
+52:11 the load. Bizles is just running
+52:13 
+
+52:13 running. He's reacting slowly, but he's
+52:15 
+
+52:15 taking up some of the load. Eventually,
+52:18 
+
+52:18 they have a situation where this guy
+52:20 
+
+52:20 tripped out. All right. Because your
+52:22 
+
+52:22 starting current here was so high and
+52:24 
+
+52:24 here you don't start in sequence and
+52:27 
+
+52:27 allow the contact system to switch over
+52:29 
+
+52:29 because these guys here remember they're
+52:30 
+
+52:30 not electrician or electrical engineers
+52:33 
+
+52:33 like you guys. All right. All they do
+52:36 
+
+52:36 their boiler operators. They know press
+52:38 
+
+52:38 start. Press start. Yeah.
+52:41 
+
+52:41 And this engineer trip out because he
+52:43 
+
+52:43 can't handle the sudden block load from
+52:45 
+
+52:45 both huge fans. All right.
+52:49 
+
+52:49 breaker open the Merly's Blackstone at
+52:51 
+
+52:51 300 kilowatt. Right now we right away we
+52:54 
+
+52:54 exceeded all right this here 150 that's
+52:57 
+
+52:57 another 150 that's 300 plus all the
+52:60 
+
+52:60 loads on the plant and this tripped out
+53:03 
+
+53:03 the load went to the Marley's Blackstone
+53:05 
+
+53:05 and this guy tripped out. All right
+53:08 
+
+53:08 so you have a sequent this is a a
+53:11 
+
+53:11 problem that happens even in the utility
+53:14 
+
+53:14 grid right now. All right.
+53:17 
+
+53:17 When somebody decide to, you know,
+53:21 
+
+53:21 cut some transmission wire with some
+53:23 
+
+53:23 excavator or something and and you have
+53:25 
+
+53:25 a effect where, you know, have shortages
+53:28 
+
+53:28 or you have imbalances of load, you
+53:31 
+
+53:31 know, it's a sequence of event where
+53:33 
+
+53:33 power stations start to shut down one
+53:35 
+
+53:35 after the other. Not going to get into
+53:37 
+
+53:37 that. This is more real realistic here.
+53:40 
+
+53:40 Now, when this happens,
+53:42 
+
+53:42 the entire operation shuts down.
+53:46 
+
+53:46 All right. And we have real conditions
+53:47 
+
+53:47 like these here. And these are not when
+53:49 
+
+53:49 this happens, everybody runs into the
+53:52 
+
+53:52 powerhouse want to find out from the
+53:54 
+
+53:54 factory manager down because what
+53:55 
+
+53:55 happens? You have just shut down the
+53:57 
+
+53:57 offices. You shut down all the houses in
+53:60 
+
+53:60 the compound and the general manager and
+54:02 
+
+54:02 everybody's on what's happening. All
+54:05 
+
+54:05 right. So, we had to control this here.
+54:07 
+
+54:07 It happens a few times with a new
+54:09 
+
+54:09 generator coming in on board. It
+54:11 
+
+54:11 required some
+54:13 
+
+54:13 training with these guys here. One, it
+54:17 
+
+54:17 requires some control changes on the
+54:20 
+
+54:20 panel
+54:22 
+
+54:22 for the Caterpillar engine. You know,
+54:25 
+
+54:25 they make you less make them a little
+54:27 
+
+54:27 bit less than you see some tolerances.
+54:29 
+
+54:29 All right. Troop setting changes. All
+54:33 
+
+54:33 right. The way they operate the
+54:35 
+
+54:35 generators, the way these guys start at
+54:37 
+
+54:37 the boiler. All right. And by doing that
+54:42 
+
+54:42 the operators were more comfortable with
+54:43 
+
+54:43 these. These operators work 15 20 years
+54:45 
+
+54:45 in the powerhouse that work with these
+54:47 
+
+54:47 here. They're not too familiar with this
+54:48 
+
+54:48 guy. So they're more wanted to start the
+54:50 
+
+54:50 plant with these two guys here. And the
+54:52 
+
+54:52 capacity of these here as more load was
+54:54 
+
+54:54 added to the plant. They could not
+54:56 
+
+54:56 handle the load and start up on a Monday
+54:58 
+
+54:58 and we used to end up in this situation.
+54:60 
+
+54:60 That's the reason why this generator
+55:01 
+
+55:01 came in. Eventually, they got trained,
+55:04 
+
+55:04 made some changes here on the droop
+55:05 
+
+55:05 control, and you put this generator on
+55:08 
+
+55:08 board. He's get he's the main guy. He's
+55:10 
+
+55:10 the guy that's on board. Set the correct
+55:12 
+
+55:12 droop setting on this here. And then any
+55:14 
+
+55:14 additional load, you bring these guys
+55:16 
+
+55:16 on. All right. And then you can you can
+55:19 
+
+55:19 run these two and that's good enough to
+55:20 
+
+55:20 start up your your boilers. Um when the
+55:23 
+
+55:23 boilers steam pressure reach up to 10
+55:25 
+
+55:25 bars, you bring in the steam turbines.
+55:29 
+
+55:29 And as long the steam turbines come in
+55:31 
+
+55:31 and that's synchronized on the same bar,
+55:33 
+
+55:33 you're kind of happy because those are
+55:34 
+
+55:34 one megawatt system because by the time
+55:37 
+
+55:37 that one hit the bar and you have
+55:38 
+
+55:38 constant steam, you don't know that you
+55:40 
+
+55:40 have enough current supplying this bar.
+55:43 
+
+55:43 So whatever start up after, you're not
+55:44 
+
+55:44 too worried about it of a bus bar shut
+55:46 
+
+55:46 down. But the idea what I'm trying to
+55:48 
+
+55:48 get at is is is the control system.
+55:52 
+
+55:52 Your governor control system. He
+55:53 
+
+55:53 controls the speed. You want to control
+55:55 
+
+55:55 voltage. And when you're synchronizing,
+55:57 
+
+55:57 you must match the speed and your volt
+55:60 
+
+55:60 before you can turn a breaker on, close
+56:02 
+
+56:02 the breaker to bring the incoming engine
+56:03 
+
+56:03 onto the bar. If not, you have a serious
+56:06 
+
+56:06 problem. [snorts]
+56:09 
+
+56:09 And the mismatch in control mechanisms
+56:12 
+
+56:12 between generator does affect the
+56:14 
+
+56:14 operation of the generators in parallel.
+56:17 
+
+56:17 So when we have more than one generator
+56:19 
+
+56:19 supplying a bus bar, we said the
+56:20 
+
+56:20 generators are running in parallel.
+56:25 
+
+56:25 All right. So, when you're running
+56:27 
+
+56:27 generators in parallel, you must have
+56:30 
+
+56:30 what we call droop
+56:32 
+
+56:32 settings to control which generator
+56:37 
+
+56:37 is going to take the incoming load based
+56:39 
+
+56:39 on its capacity.
+56:42 
+
+56:42 All right, let's so for example, let me
+56:43 
+
+56:43 explain again. Let's say this guy here
+56:47 
+
+56:47 was at 290
+56:49 
+
+56:49 kilowatt. He was almost maximum in
+56:51 
+
+56:51 capacity. was taken. You can have gauges
+56:53 
+
+56:53 that show the kilowatt of each generator
+56:55 
+
+56:55 on the on the panel. So you know which
+56:57 
+
+56:57 generator the amps you know with the
+56:59 
+
+56:59 amps capacity you see that on the
+57:01 
+
+57:01 generator panel. So you know that hey
+57:03 
+
+57:03 listen this is 290 the caterpillar is
+57:06 
+
+57:06 only at 200 or 300 kow. So I have 200 kW
+57:10 
+
+57:10 more spare capacity for any additional
+57:13 
+
+57:13 load that come on board.
+57:16 
+
+57:16 So you set the droop setting with
+57:18 
+
+57:18 generators in parallel so that when a
+57:21 
+
+57:21 block load comes on it comes on and the
+57:24 
+
+57:24 generator with the capacity to take the
+57:27 
+
+57:27 load will be the one that takes over
+57:29 
+
+57:29 because what's going to stop the morese
+57:31 
+
+57:31 black stone from taking 150 kilowatt
+57:35 
+
+57:35 he's on the same bar if you understand
+57:37 
+
+57:37 what I'm saying he's at 290 kilowatt
+57:41 
+
+57:41 right now it's running breaker close
+57:43 
+
+57:43 caterpillars on board running these are
+57:45 
+
+57:45 300 kowatt capacity
+57:48 
+
+57:48 at a block load of 100 kow say they come
+57:50 
+
+57:50 on board what stop the merly's black
+57:53 
+
+57:53 stone from taking up 50 of this 100
+57:58 
+
+57:58 kowatt
+58:00 
+
+58:00 what stop it from taking 50 and move it
+58:03 
+
+58:03 from 290 + 50 that's 340 kW right away
+58:07 
+
+58:07 it's going to over current situation
+58:09 
+
+58:09 over the capacity
+58:12 
+
+58:12 and what's stopping the caterpillar from
+58:14 
+
+58:14 not taking 90% of this 100 kowatt that
+58:17 
+
+58:17 is coming on board here with the load
+58:21 
+
+58:21 and move to 390 and just add 10 to the
+58:25 
+
+58:25 caterpillar and keep it at 300
+58:27 
+
+58:27 and this where this condition here comes
+58:29 
+
+58:29 into play in generators in parallel
+58:33 
+
+58:33 your droop settings
+58:35 
+
+58:35 all right so it's very important that
+58:38 
+
+58:38 you do that because if not this
+58:40 
+
+58:40 generator can trip out or we can have a
+58:43 
+
+58:43 situation where you know this guy here
+58:45 
+
+58:45 is at
+58:47 
+
+58:47 450 kilowatt or say 450
+58:51 
+
+58:51 kilowatt we can have a reverse situation
+58:53 
+
+58:53 and this is at 150
+58:56 
+
+58:56 and being this guy with the more
+58:58 
+
+58:58 sensitive electronic control and which
+58:59 
+
+58:59 is what happening in the beginning
+59:02 
+
+59:02 in terms of the governor control system
+59:04 
+
+59:04 electronic governor responding very fast
+59:09 
+
+59:09 what's stopping the caterpillar from
+59:11 
+
+59:11 taking the 100 kowatt that comes on
+59:12 
+
+59:12 board when one of the fan turns on and
+59:15 
+
+59:15 move him from 450 and let's say let's
+59:18 
+
+59:18 say you say take 75 of that that's going
+59:21 
+
+59:21 to be 525
+59:23 
+
+59:23 kilowatt that's over the capacity right
+59:24 
+
+59:24 away 500 is his capacity he's going to
+59:27 
+
+59:27 have overcurren situation he's going to
+59:28 
+
+59:28 trip out
+59:30 
+
+59:30 all right so generator in parallel
+59:33 
+
+59:33 starting first with synchronizing them
+59:36 
+
+59:36 you must have the frequency must have
+59:39 
+
+59:39 the voltage frequency must be the The
+59:42 
+
+59:42 incoming generators match the bus
+59:44 
+
+59:44 frequency. The voltage of the incoming
+59:46 
+
+59:46 generator must match the bus voltage
+59:49 
+
+59:49 before you can close the breaker and put
+59:52 
+
+59:52 the generator on board and they're going
+59:53 
+
+59:53 to be running in parallel and taking the
+59:56 
+
+59:56 load and you call load shearing but
+59:59 
+
+59:59 generator in parallel you come with the
+60:01 
+
+60:01 concept of droop settings on the
+60:03 
+
+60:03 governor and that's what we're going to
+60:05 
+
+60:05 move on to briefly today. Any question?
+60:08 
+
+60:08 I know it's been a lot. So we moving on.
+60:14 
+
+60:14 question. Nobody's
+60:17 
+
+60:17 good.
+60:28 
+
+60:28 Leon Passad,
+60:31 
+
+60:31 >> any question?
+60:34 
+
+60:34 >> Sir, um I got I got a slight one. Um
+60:37 
+
+60:37 >> slight question. Go ahead. Well, what
+60:39 
+
+60:39 what is stopping the generators from um
+60:42 
+
+60:42 balancing the load? Let's say we know
+60:46 
+
+60:46 eventually
+60:47 
+
+60:47 um like in your example, you had the 300
+60:51 
+
+60:51 um megawatt generator, sorry, kilowatt
+60:54 
+
+60:54 generator running
+60:56 
+
+60:56 and then you brought online the 500. All
+60:58 
+
+60:58 right? Because you knew that eventually
+61:00 
+
+61:00 you would have needed more power.
+61:03 
+
+61:03 But um so maybe the 300 megawatt was
+61:07 
+
+61:07 handling a 200
+61:10 
+
+61:10 um load
+61:12 
+
+61:12 >> 300 megawatt.
+61:12 
+
+61:12 >> When that 500 comes when when a 500
+61:16 
+
+61:16 comes online,
+61:18 
+
+61:18 >> does the load automatically split
+61:20 
+
+61:20 between the two or you need to control
+61:23 
+
+61:23 some setting to have that happen?
+61:24 
+
+61:24 >> All right. All right. I want I want to
+61:25 
+
+61:25 go back because we're talking about 300
+61:27 
+
+61:27 megawws here and 500 kilowatt. Sorry.
+61:30 
+
+61:30 >> Not not mega. I I meant kilowatt.
+61:32 
+
+61:32 >> All right. Start back go back from the
+61:35 
+
+61:35 beginning for the benefit of the class
+61:37 
+
+61:37 and myself to understand.
+61:38 
+
+61:38 >> No, I'm saying um you have the 300 the
+61:40 
+
+61:40 the
+61:41 
+
+61:41 >> generator one
+61:44 
+
+61:44 >> 300 kow
+61:45 
+
+61:45 >> 300 kow and then you have the 500
+61:48 
+
+61:48 >> kilowatt generator also
+61:50 
+
+61:50 >> right
+61:51 
+
+61:51 >> so you were running generator one alone
+61:54 
+
+61:54 because your overall power demand when
+61:56 
+
+61:56 the plant wasn't grinding was let's say
+61:59 
+
+61:59 200
+62:02 
+
+62:02 >> kilowatt
+62:04 
+
+62:04 Good. There's a load there.
+62:06 
+
+62:06 >> Good. So when you bring online that that
+62:08 
+
+62:08 that that additional 500 kilowatt
+62:10 
+
+62:10 capacity, you have a total capacity.
+62:13 
+
+62:13 >> You bring on the generator. You put on
+62:15 
+
+62:15 the generator here.
+62:16 
+
+62:16 >> Correct. Onto the bus. Correct.
+62:18 
+
+62:18 >> Synchronized.
+62:20 
+
+62:20 >> Good. So we have a capacity of of 800
+62:22 
+
+62:22 now
+62:23 
+
+62:23 >> kilowatt total and 200 on low demand.
+62:27 
+
+62:27 Right.
+62:28 
+
+62:28 >> Correct. Does that load automatically
+62:29 
+
+62:29 split between the generators?
+62:32 
+
+62:32 Yes. No. Um if not, why not?
+62:35 
+
+62:35 >> Right. So that gets us to the what we're
+62:37 
+
+62:37 going to be doing now. What we call
+62:39 
+
+62:39 droop settings on the generator. I'll
+62:40 
+
+62:40 spend a few minutes on it.
+62:43 
+
+62:43 So there is going to be a sharing in
+62:45 
+
+62:45 generators in parallel.
+62:48 
+
+62:48 All right.
+62:51 
+
+62:51 running when we say in parallel meaning
+62:53 
+
+62:53 that similar situation where we have
+62:56 
+
+62:56 multiple generators connected
+62:60 
+
+62:60 to a bus bar. This is running in
+63:02 
+
+63:02 parallel. Both are supplying at the same
+63:05 
+
+63:05 frequency and voltage power to the bar.
+63:08 
+
+63:08 They're running in parallel. And when
+63:10 
+
+63:10 you're running generators to parallel,
+63:11 
+
+63:11 that's the concept I was trying to
+63:13 
+
+63:13 explain in the sugar factory. You must
+63:15 
+
+63:15 be able to share. You call load sharing.
+63:17 
+
+63:17 You must share the load,
+63:20 
+
+63:20 right?
+63:21 
+
+63:21 But you must share the load because
+63:23 
+
+63:23 there was a
+63:25 
+
+63:25 one of the guy that said kilowatt must
+63:27 
+
+63:27 be considered when you're synchronizing
+63:29 
+
+63:29 generator. But I said that's subjective.
+63:30 
+
+63:30 That's not key and critical for when
+63:32 
+
+63:32 you're synchronizing generator online.
+63:35 
+
+63:35 But kilowatt has to do with how much
+63:38 
+
+63:38 load the generator can handle. All
+63:41 
+
+63:41 right, you more key factor the voltage
+63:43 
+
+63:43 and your frequency. All right, those are
+63:45 
+
+63:45 the key. So your generator is rated
+63:48 
+
+63:48 differently. One is 300. As we go back
+63:50 
+
+63:50 to the reference one is 500
+63:53 
+
+63:53 kilowatt
+63:55 
+
+63:55 when you're running generators in
+63:56 
+
+63:56 parallel and this is going to answer
+63:57 
+
+63:57 your question you must able to set up
+63:60 
+
+63:60 the generator that they can share the
+64:01 
+
+64:01 load.
+64:04 
+
+64:04 So if you have 800 kilowatt on capacity
+64:07 
+
+64:07 on the bar and you had
+64:11 
+
+64:11 what was it? Let's see we had a 100 200
+64:14 
+
+64:14 here was 200 kowatt and we put an
+64:17 
+
+64:17 additional 300 kilowatt on board plus
+64:22 
+
+64:22 that. So you were supplying the load 200
+64:25 
+
+64:25 kow then an additional 300 kow demand
+64:28 
+
+64:28 the load demand from this bar that's
+64:30 
+
+64:30 500. The total is eight. That load must
+64:33 
+
+64:33 be able to sh be shared between these
+64:36 
+
+64:36 two generators here. All right. And how
+64:39 
+
+64:39 you share with that load depends on the
+64:41 
+
+64:41 capacitor generator and your droop
+64:44 
+
+64:44 settings. All right. Your droop control.
+64:49 
+
+64:49 So what is droop control and that's very
+64:51 
+
+64:51 very important. A generator by itself.
+64:54 
+
+64:54 If I take this generator off and I have
+64:57 
+
+64:57 one generator on the bar and he's
+65:00 
+
+65:00 supplying power to the bar, this
+65:03 
+
+65:03 generator speed is constant supplying 50
+65:07 
+
+65:07 Hz.
+65:08 
+
+65:08 All right. And we could say now that the
+65:11 
+
+65:11 governor is controlling the speed on
+65:13 
+
+65:13 this generator
+65:15 
+
+65:15 and controlling it at 50 Hz regardless
+65:18 
+
+65:18 of which load it is coming on board
+65:19 
+
+65:19 here. All right. He's controlling the
+65:22 
+
+65:22 governor is doing that by adjusting the
+65:23 
+
+65:23 fuel controlling the fuel solenoid and
+65:26 
+
+65:26 the actuator that sends fuel into the
+65:27 
+
+65:27 generator that adjust the speed as load
+65:30 
+
+65:30 come on board the sense the the governor
+65:34 
+
+65:34 will sense a drop in the speed of the
+65:36 
+
+65:36 generator sends more fuel and basically
+65:38 
+
+65:38 keep that torque on that shaft rotor
+65:40 
+
+65:40 shaft constant and the revolution
+65:42 
+
+65:42 constant. It happens quickly. You don't
+65:45 
+
+65:45 want fluctuations in frequency when one
+65:48 
+
+65:48 generator is working on the bar. That is
+65:51 
+
+65:51 fine. You call that it is in a what we
+65:53 
+
+65:53 call a isocchronous mode. This is a term
+65:56 
+
+65:56 here. This not to confuse you but that
+65:58 
+
+65:58 is basically iso C H R O N O U S.
+66:03 
+
+66:03 Isocchronous mode. That's when we have
+66:05 
+
+66:05 one generator running and he's the only
+66:08 
+
+66:08 guy that controls the frequency.
+66:11 
+
+66:11 All right. It means that the generator
+66:14 
+
+66:14 the rotor is turning equal basically
+66:17 
+
+66:17 time. It takes 50 revolution the rotor
+66:21 
+
+66:21 goes through the this around the sta 50
+66:24 
+
+66:24 times per second isocronus
+66:27 
+
+66:27 mode one generator and you're
+66:30 
+
+66:30 controlling the frequency here and that
+66:33 
+
+66:33 it's nice and easy. When we move away
+66:36 
+
+66:36 from isocchronous mode that's happens
+66:38 
+
+66:38 when we add a second generator on board.
+66:42 
+
+66:42 All right. And this generator here
+66:46 
+
+66:46 we put on a board. Now we have generator
+66:48 
+
+66:48 now in parallel. We are no longer in can
+66:51 
+
+66:51 operate in an isocchronous mode where
+66:55 
+
+66:55 one generator the governor is
+66:56 
+
+66:56 controlling this generator here and
+66:58 
+
+66:58 we're regulating the bus bar frequency.
+67:02 
+
+67:02 Now we have a second generator and the
+67:05 
+
+67:05 load must be shared between the two
+67:07 
+
+67:07 generator and at the same time I must
+67:10 
+
+67:10 control the frequency and that brings in
+67:14 
+
+67:14 the concept of what we call droop. Droop
+67:16 
+
+67:16 is like there's a drop off in speed. The
+67:19 
+
+67:19 word droop think about it there's a drop
+67:21 
+
+67:21 in the speed. So how do you set droop is
+67:25 
+
+67:25 very important in your generator when
+67:27 
+
+67:27 you're running them in parallel.
+67:29 
+
+67:29 All right. And your droop calculation is
+67:32 
+
+67:32 like this. So your droops
+67:34 
+
+67:34 G R O P. All right. That's equal to your
+67:38 
+
+67:38 no load.
+67:43 
+
+67:43 No load speed
+67:48 
+
+67:48 minus your rated speed.
+67:53 
+
+67:53 All right. Divided by your rated
+67:57 
+
+67:57 speed. And I just going to pull this
+67:59 
+
+67:59 back a little bit more here.
+68:04 
+
+68:04 That's 100 times.
+68:07 
+
+68:07 So your droop setting is calculated like
+68:10 
+
+68:10 this here. 100 times your no load speed
+68:14 
+
+68:14 minus your rate of speed divided by your
+68:17 
+
+68:17 rated speed. So let's explain what rate
+68:20 
+
+68:20 of speed is and what no load speed is.
+68:23 
+
+68:23 All right.
+68:25 
+
+68:25 And I mentioned that the generator one
+68:28 
+
+68:28 when you purchase that generator there's
+68:31 
+
+68:31 a certain statistics
+68:33 
+
+68:33 or or or
+68:38 
+
+68:38 data
+68:39 
+
+68:39 that's associated with that generator.
+68:42 
+
+68:42 One they will tell you the generator
+68:43 
+
+68:43 speed. It's 1,000 RPM
+68:46 
+
+68:46 revs per minute.
+68:49 
+
+68:49 You're rated at 50 Hz,
+68:52 
+
+68:52 415 volts, and it could carry a current
+68:56 
+
+68:56 of,200 amps for example. All right, this
+68:59 
+
+68:59 is I'm just using a
+69:02 
+
+69:02 a reference value here just to tell you
+69:04 
+
+69:04 that it does have a amp rating. Doesn't
+69:06 
+
+69:06 mean the 500 KOW is that. All right, the
+69:08 
+
+69:08 500 KOW is more like close to about 900
+69:12 
+
+69:12 7 8 900 amps somewhere around there.
+69:16 
+
+69:16 This is what the generator is rated at.
+69:19 
+
+69:19 All right. So, your rated speed is
+69:22 
+
+69:22 coming from the name plate of the
+69:24 
+
+69:24 generator. That's this guy here.
+69:27 
+
+69:27 Yeah.
+69:29 
+
+69:29 What is your no load speed?
+69:33 
+
+69:33 To find the no load speed of the
+69:36 
+
+69:36 generator. All right.
+69:39 
+
+69:39 You have to first load up that generator
+69:42 
+
+69:42 to maximum capacity kilowatt.
+69:46 
+
+69:46 When you load up that generator to
+69:47 
+
+69:47 maximum capacity and this is a rated
+69:49 
+
+69:49 speed and you get a hertz out of that
+69:51 
+
+69:51 [snorts] 50 Hz for example. This is
+69:54 
+
+69:54 rated 50 at 1,000 RPM.
+69:59 
+
+69:59 You load up your generator at a,00
+70:02 
+
+70:02 500 sorry kilowatt
+70:05 
+
+70:05 maximum load. You open the breaker. When
+70:08 
+
+70:08 you open this breaker, you look at the
+70:10 
+
+70:10 frequency on your gauge and see what
+70:13 
+
+70:13 that frequency has gone to when there is
+70:16 
+
+70:16 no load. Because when you open this,
+70:18 
+
+70:18 there's no power supply to the bus bar.
+70:22 
+
+70:22 And let's say that frequency moved to 52
+70:25 
+
+70:25 hertz
+70:26 
+
+70:26 because now there's no load. The speed's
+70:28 
+
+70:28 basically increased because there's no
+70:30 
+
+70:30 pressure on the rotor shaft. All right?
+70:32 
+
+70:32 There's no demand there anymore. So that
+70:35 
+
+70:35 speed will go up. It's 52 hertz. no
+70:37 
+
+70:37 load, but it's not supplying load. It's
+70:39 
+
+70:39 by itself, so it's not going to affect
+70:40 
+
+70:40 your bar. It's separated from your bus
+70:42 
+
+70:42 bar.
+70:45 
+
+70:45 All right. So, if I minus 52 from 50 and
+70:48 
+
+70:48 I divide by 50 and times 100,
+70:51 
+
+70:51 what's the value?
+70:58 
+
+70:58 2ide by 50.
+71:01 
+
+71:01 2 / 50 multiply by 100. 150. That's two.
+71:07 
+
+71:07 as four. Yeah, that's correct. Four.
+71:10 
+
+71:10 >> Yes, sir.
+71:11 
+
+71:11 >> Good. So, based on that, I'm going to
+71:14 
+
+71:14 take this out.
+71:17 
+
+71:17 My droop setting in this case is 4%.
+71:21 
+
+71:21 Right? That's my droo four 4%.
+71:24 
+
+71:24 And what does that mean? And so, delve
+71:27 
+
+71:27 into this a little bit deeper.
+71:31 
+
+71:31 And I have here a graph. All right.
+71:36 
+
+71:36 And this is more for you to understand.
+71:39 
+
+71:39 I'm I'm I'm
+71:42 
+
+71:42 not going to ask you to draw a graph of
+71:44 
+
+71:44 a droop setting of a generator. But I
+71:46 
+
+71:46 might ask you a question. What is droop?
+71:48 
+
+71:48 How that comes into play in generator
+71:50 
+
+71:50 operation? I'm going a lot more detail
+71:52 
+
+71:52 right now that this course requires. But
+71:54 
+
+71:54 it's for your benefit. All right.
+71:58 
+
+71:58 Now, let's say for example, I'm rated at
+71:60 
+
+71:60 50 Hz.
+72:02 
+
+72:02 50 Hz is my reference frequency.
+72:08 
+
+72:08 That's what I'm referring to. That's my
+72:09 
+
+72:09 rated speed. All right. 50 Hz.
+72:15 
+
+72:15 And then I have a droop setting at 4%.
+72:20 
+
+72:20 So 4% of 50 going to be what? 52 we had
+72:23 
+
+72:23 just now. This is 52 hertz.
+72:27 
+
+72:27 All right. So what that is telling me is
+72:29 
+
+72:29 that my load at that point
+72:33 
+
+72:33 is here is no load. So I'm going to draw
+72:35 
+
+72:35 a graph that you saw you can see on your
+72:37 
+
+72:37 screen there. So you can interpret that
+72:39 
+
+72:39 graph and at some point here it meets
+72:42 
+
+72:42 here. All right.
+72:45 
+
+72:45 So it means that at 50% I can carry 100%
+72:50 
+
+72:50 of my load
+72:53 
+
+72:53 with a 4% droop setting. And this is the
+72:55 
+
+72:55 deviation from your reference frequency.
+73:02 
+
+73:02 So when you set a generator that's
+73:04 
+
+73:04 running in parallel,
+73:06 
+
+73:06 all right, with a 4% droop setting, he's
+73:10 
+
+73:10 going to look for any variation
+73:13 
+
+73:13 from your reference frequency.
+73:15 
+
+73:15 And the governor is going to control the
+73:18 
+
+73:18 fuel solenoid as the speed drops. he
+73:20 
+
+73:20 going to control our fuel s and he's
+73:22 
+
+73:22 going to send more fuel as load comes on
+73:24 
+
+73:24 board cuz 4% is what I'm set at. I can
+73:28 
+
+73:28 only go to 52%.
+73:30 
+
+73:30 So if you have a group setting of four
+73:33 
+
+73:33 and I have 52% within 502 hertz I have
+73:37 
+
+73:37 some room there to control the load that
+73:40 
+
+73:40 is coming on board if I'm running in
+73:43 
+
+73:43 parallel.
+73:45 
+
+73:45 And I'm going to take on the load until
+73:47 
+
+73:47 it reaches 100% of my load and then I
+73:50 
+
+73:50 will get back to my rated speed.
+73:53 
+
+73:53 So if my droop setting is set to 2% that
+73:56 
+
+73:56 may be around 51 let's say I use 2% of
+73:59 
+
+73:59 that say 51 hertz I have a shorter
+74:02 
+
+74:02 window in terms of the deviation for my
+74:05 
+
+74:05 reference frequency
+74:08 
+
+74:08 to take on and release load from the bus
+74:12 
+
+74:12 bar
+74:13 
+
+74:13 as a generator. So it's always going to
+74:16 
+
+74:16 reference the governor is doing that. So
+74:20 
+
+74:20 let me explain something here because on
+74:22 
+
+74:22 the bus bar I have generator one, I have
+74:25 
+
+74:25 generator two.
+74:28 
+
+74:28 Your bus bar frequency is 50 Hz.
+74:33 
+
+74:33 When we have multiple generators
+74:34 
+
+74:34 connected to a bar, we call it the
+74:36 
+
+74:36 infinite bus.
+74:39 
+
+74:39 All right. Your busback controls
+74:41 
+
+74:41 basically this is the frequency the
+74:43 
+
+74:43 generator must match this frequency
+74:48 
+
+74:48 without droop control.
+74:51 
+
+74:51 Without the droop control the generator
+74:53 
+
+74:53 will be able to take on all the load
+74:55 
+
+74:55 from the bar or in this can release the
+74:59 
+
+74:59 load all the load from the bar or try to
+75:01 
+
+75:01 pull everything when a bloat comes on
+75:02 
+
+75:02 board. If there's no droop control
+75:07 
+
+75:07 this is an infinite bus. The bus bar
+75:09 
+
+75:09 frequency is what the generator must
+75:11 
+
+75:11 maintain. And to maintain that bus bar
+75:14 
+
+75:14 frequency, the governor does that based
+75:16 
+
+75:16 on the droop control settings.
+75:20 
+
+75:20 If a generator do not have droop setting
+75:23 
+
+75:23 on it, I have a zero droop setting and
+75:26 
+
+75:26 there's a block load on the bar that
+75:28 
+
+75:28 comes on say 100 kilowatt.
+75:31 
+
+75:31 Generator speed
+75:34 
+
+75:34 changes. generator one and generator two
+75:37 
+
+75:37 because of that there's a change in the
+75:39 
+
+75:39 speed and he comes in and he said he's
+75:41 
+
+75:41 at 51 hertz
+75:43 
+
+75:43 what he's going to try to do or he will
+75:45 
+
+75:45 try to bring all the the generators in
+75:47 
+
+75:47 this case this generator also to match
+75:50 
+
+75:50 his hertz so he's pulling all the load
+75:53 
+
+75:53 and try generator one to match 51 hertz
+75:56 
+
+75:56 if there's no troop control on it and
+75:58 
+
+75:58 that's impossible because if especially
+75:60 
+
+75:60 if there are big generators on board
+76:03 
+
+76:03 you don't want to do that you're going
+76:04 
+
+76:04 to overload the generator and you can
+76:06 
+
+76:06 trip it out. There's a reason why the
+76:08 
+
+76:08 governor control you have these
+76:10 
+
+76:10 percentage here that is set so that any
+76:13 
+
+76:13 deviation from the reference frequency
+76:15 
+
+76:15 the governor governor controls that
+76:17 
+
+76:17 deviation and increase or decrease the
+76:20 
+
+76:20 fuel fuel into the the combustion engine
+76:22 
+
+76:22 in this case I'm using internal
+76:24 
+
+76:24 combustion engine all right and
+76:27 
+
+76:27 adjusting that frequency of that
+76:28 
+
+76:28 generator at the same time is taking on
+76:31 
+
+76:31 and taking off load because he has that
+76:33 
+
+76:33 control that deviation that he can work
+76:36 
+
+76:36 with
+76:38 
+
+76:38 any change in the speed. All right, he
+76:41 
+
+76:41 recognizes that the governor recognizes
+76:43 
+
+76:43 the change in the speed and he can
+76:45 
+
+76:45 adjust the fuel solenoid to take on the
+76:47 
+
+76:47 load. More fuel means there's more load
+76:50 
+
+76:50 that is taken on but there's a control
+76:53 
+
+76:53 where we can't go beyond certain
+76:55 
+
+76:55 deviations
+76:56 
+
+76:56 and to match that each generator in
+76:60 
+
+76:60 parallel it it's it takes some some good
+77:03 
+
+77:03 experience and specialized knowledge to
+77:05 
+
+77:05 do that all right to generator running
+77:07 
+
+77:07 in parallel so that you have the droop
+77:09 
+
+77:09 settings correct so that case where we
+77:10 
+
+77:10 had just now where and the question was
+77:12 
+
+77:12 asked we have 300 we had 500 we had 800
+77:16 
+
+77:16 on the bus and we have 100 comes in if
+77:19 
+
+77:19 it's going to share. Yes, as long as you
+77:22 
+
+77:22 have your droop setting correctly set on
+77:25 
+
+77:25 your generator.
+77:27 
+
+77:27 All right,
+77:30 
+
+77:30 you will be able to share the load. And
+77:33 
+
+77:33 the key point now is going to be your
+77:35 
+
+77:35 kilowatt reference, your rated
+77:38 
+
+77:38 reference,
+77:40 
+
+77:40 rated capacity of the generator.
+77:44 
+
+77:44 You will want to have the generator with
+77:48 
+
+77:48 the highest capacity. Let's say this was
+77:50 
+
+77:50 500 kilowatt. And let's see who's who's
+77:54 
+
+77:54 going to follow me here. Quick question.
+77:56 
+
+77:56 If I have a 500 kilowatt and a 300 kW um
+77:59 
+
+77:59 generator, which one should I have a
+78:02 
+
+78:02 higher deviation in my droop setting or
+78:04 
+
+78:04 higher droop setting? The G1 or G2?
+78:07 
+
+78:07 Anyone. And why?
+78:10 
+
+78:10 I'm going to test if you guys understand
+78:11 
+
+78:11 this concept.
+78:13 
+
+78:13 Don't be afraid.
+78:17 
+
+78:17 Anyone?
+78:19 
+
+78:19 I have 500 kow and I have 300 kow.
+78:22 
+
+78:22 >> Which one of the two will have the
+78:24 
+
+78:24 higher droop setting?
+78:26 
+
+78:26 >> I'm thinking um
+78:30 
+
+78:30 generator
+78:32 
+
+78:32 one, which is the smaller engine should
+78:35 
+
+78:35 have um this smaller deviation.
+78:41 
+
+78:41 Let me see if I
+78:44 
+
+78:44 um
+78:46 
+
+78:46 well I I probably might need to Well, I
+78:49 
+
+78:49 was going to ask this question. I was
+78:50 
+
+78:50 waiting to see if you um so when the
+78:53 
+
+78:53 when when let's say if you worked out
+78:55 
+
+78:55 that the droop set the the maximum droop
+78:58 
+
+78:58 setting um like we did just now was 4%.
+79:03 
+
+79:03 If we use 2% instead, would that cause
+79:08 
+
+79:08 the generator to take more load or less
+79:09 
+
+79:09 load?
+79:12 
+
+79:12 No, well that's the question I'm asking
+79:13 
+
+79:13 you now.
+79:14 
+
+79:14 >> No, no, no. I mean as in in terms of
+79:16 
+
+79:16 that specific generator in terms of
+79:18 
+
+79:18 >> But if you understand listen here,
+79:20 
+
+79:20 listen. If you understand this concept
+79:21 
+
+79:21 here, if I have a wider deviation here,
+79:25 
+
+79:25 all right, I have 4%. And I have a wider
+79:28 
+
+79:28 deviation
+79:30 
+
+79:30 is that if my reference frequency is
+79:32 
+
+79:32 gone to 52, no, that was 50. Let's say
+79:36 
+
+79:36 53, whatever that value works out to be.
+79:38 
+
+79:38 Let's say this was a three hertz.
+79:40 
+
+79:40 Whatever percentage of droop that works
+79:42 
+
+79:42 out to be deviation in my in my setting
+79:45 
+
+79:45 and my droop control.
+79:47 
+
+79:47 So think about it. This is 100% of the
+79:50 
+
+79:50 load. All right.
+79:50 
+
+79:50 >> So looking at it, sir, I'm thinking that
+79:52 
+
+79:52 the smaller droop setting um causes it
+79:55 
+
+79:55 to take less a lesser share of the load.
+80:00 
+
+80:00 just just um by looking at the graph and
+80:03 
+
+80:03 thinking that the graph is showing you
+80:05 
+
+80:05 how much how how quickly it um re reacts
+80:08 
+
+80:08 to the load. But I I'm thinking it could
+80:09 
+
+80:09 also be the opposite. But I'll go with
+80:11 
+
+80:11 my force answer. I'm thinking um
+80:13 
+
+80:13 generator one would have the the um
+80:17 
+
+80:17 smaller group setting.
+80:20 
+
+80:20 >> All right. So you're Trevon Trevon
+80:22 
+
+80:22 Mintosh.
+80:24 
+
+80:24 >> Yes.
+80:24 
+
+80:24 >> Yeah. All right. So you've been
+80:26 
+
+80:26 contributing well in class. So I just
+80:28 
+
+80:28 awarded you one mark towards your
+80:30 
+
+80:30 coursework. One mark there as a class
+80:33 
+
+80:33 mark for your contribution. I'll make a
+80:36 
+
+80:36 note of that.
+80:38 
+
+80:38 One mark coursework. Trevon Mintosh.
+80:43 
+
+80:43 All right. Good. So you'll be making a
+80:46 
+
+80:46 genuine effort on that and that that the
+80:49 
+
+80:49 the theory is that the deviation
+80:52 
+
+80:52 remember if you open up the droop
+80:53 
+
+80:53 setting you're allowing wider changes in
+80:56 
+
+80:56 the frequency you want if there was a
+80:59 
+
+80:59 smaller generator you want to lock that
+81:01 
+
+81:01 deviation from your reference lock that
+81:03 
+
+81:03 in so that any change you don't want to
+81:05 
+
+81:05 go beyond that you just take a little
+81:07 
+
+81:07 bit load and that's it you just maintain
+81:09 
+
+81:09 it there but if a bigger generator comes
+81:11 
+
+81:11 on board you want to get a wider droop
+81:13 
+
+81:13 setting on that one here So that any
+81:16 
+
+81:16 bigger deviation from this from the from
+81:18 
+
+81:18 this load you can able to accommodate
+81:20 
+
+81:20 more speed more any deviation from the
+81:23 
+
+81:23 reference frequency you could take on
+81:26 
+
+81:26 more load basically. All right. So
+81:28 
+
+81:28 basically that's what you wanted
+81:31 
+
+81:31 on the bigger generator set a wider
+81:33 
+
+81:33 droop setting. Smaller one you want to
+81:35 
+
+81:35 close that in a little bit so you don't
+81:36 
+
+81:36 have too much ref deviation. You lock
+81:39 
+
+81:39 that in there. And again it says the
+81:41 
+
+81:41 generator is all different. It is is is
+81:43 
+
+81:43 it takes some experience to set those.
+81:46 
+
+81:46 It's not difficult either. But you must
+81:48 
+
+81:48 be able to get this correct because if
+81:50 
+
+81:50 you don't get it, you can have
+81:51 
+
+81:51 catastrophic situation where your
+81:52 
+
+81:52 generators are shutting down and and
+81:55 
+
+81:55 basically your entire bus bar goes
+81:57 
+
+81:57 offline and shut down the entire
+81:59 
+
+81:59 community or village or the power system
+82:02 
+
+82:02 that's supplying your plant and
+82:03 
+
+82:03 operation if you have generators running
+82:05 
+
+82:05 in parallel. All right. So the key of
+82:09 
+
+82:09 controlling generators in parallel is
+82:11 
+
+82:11 your droop control setting on your
+82:13 
+
+82:13 governor and that's a deviation from
+82:15 
+
+82:15 your reference frequency. The droop is
+82:17 
+
+82:17 that percent deviation. This is your
+82:20 
+
+82:20 this is what the generator is rated at
+82:22 
+
+82:22 and the deviation from that is what
+82:24 
+
+82:24 accommodates the fluctuation in load
+82:25 
+
+82:25 coming on board for the generator to
+82:27 
+
+82:27 take or release that deviation there
+82:30 
+
+82:30 that you give that generator. All right.
+82:32 
+
+82:32 And wider the deviation means you can
+82:33 
+
+82:33 accommodate more changes in speed. I
+82:35 
+
+82:35 could take on and release this more
+82:37 
+
+82:37 load.
+82:38 
+
+82:38 >> All right.
+82:39 
+
+82:39 >> Sorry. Before we move on, before we move
+82:42 
+
+82:42 on, so um could I think of it as by
+82:45 
+
+82:45 closing in the um the the variation the
+82:49 
+
+82:49 making the J group setting smaller. Um
+82:51 
+
+82:51 it's like I'm telling my generator set
+82:54 
+
+82:54 to take a smaller share of the overall
+82:57 
+
+82:57 load.
+82:59 
+
+82:59 >> Yes, that that's what you're saying.
+83:00 
+
+83:00 Based on based on again that you have to
+83:02 
+
+83:02 know
+83:04 
+
+83:04 the kilowatt, right? The kilowatt
+83:06 
+
+83:06 capacity of the generator.
+83:08 
+
+83:08 >> Yeah. All right. Any other question?
+83:13 
+
+83:13 Yes sir. Um is the droop the the the
+83:16 
+
+83:16 graph for or the curve fit is that is it
+83:18 
+
+83:18 fully linear always or can it be
+83:20 
+
+83:20 different?
+83:22 
+
+83:22 >> It's linear
+83:24 
+
+83:24 sir. So another question. So if um let's
+83:27 
+
+83:27 say the whole um you have one 300 kW
+83:31 
+
+83:31 generator and and the load is um
+83:35 
+
+83:35 150 kW. So so basically um the frequency
+83:40 
+
+83:40 would ride a bit higher than than 50 Hz.
+83:43 
+
+83:43 They would
+83:43 
+
+83:43 >> no no remember remember this here with a
+83:46 
+
+83:46 generator by itself and the load running
+83:48 
+
+83:48 you run that you call that isocchronous
+83:50 
+
+83:50 mode of operation where the bus bar he's
+83:53 
+
+83:53 constantly maintaining isocchronous
+83:55 
+
+83:55 meaning that he's constantly is a
+83:58 
+
+83:58 constant all right or equal time that
+84:01 
+
+84:01 that rotor is turning around and around
+84:04 
+
+84:04 that state in equal time that's why
+84:06 
+
+84:06 you're able to maintain 50 Hz all right
+84:09 
+
+84:09 the governor is going to control this
+84:11 
+
+84:11 generator here you don't need droop
+84:13 
+
+84:13 setting on that. All right, the governor
+84:15 
+
+84:15 that's on this generator is sensing he
+84:17 
+
+84:17 has a feedback mechanism on the shaft.
+84:19 
+
+84:19 There's a sensor there and he senses any
+84:22 
+
+84:22 slight change in that and it's happening
+84:23 
+
+84:23 so quick. He's adjusting that fuel
+84:25 
+
+84:25 solenoid and he's the only guy that is
+84:28 
+
+84:28 controlling this output because it's
+84:30 
+
+84:30 working isocone. You're going to take
+84:32 
+
+84:32 that load by time this load 150 kW hits
+84:35 
+
+84:35 this uh bus bar a slight change in that
+84:39 
+
+84:39 output speed on the shaft. The governor
+84:42 
+
+84:42 already senses it and open up that fuel
+84:45 
+
+84:45 sunlight and he basically supply that
+84:47 
+
+84:47 extra 150 or the 150 that's required but
+84:50 
+
+84:50 maintain that 50 Hz.
+84:53 
+
+84:53 What happens again as a repeat is that
+84:54 
+
+84:54 if you have a second generator coming on
+84:56 
+
+84:56 board who takes the 150 is the question
+85:01 
+
+85:01 and that's where load sharing comes and
+85:02 
+
+85:02 that's where the droop control comes
+85:03 
+
+85:03 into play. But with one generator the
+85:06 
+
+85:06 the governor controls that speed. All
+85:09 
+
+85:09 right. And you're going to maintain 50
+85:10 
+
+85:10 Hz. Even though there's a change, you
+85:12 
+
+85:12 might be a slight change in the shaft
+85:14 
+
+85:14 speed. You may move from 50 to 49.8,
+85:17 
+
+85:17 49.5. All right? Instantaneously, he's
+85:21 
+
+85:21 going to open that. You not see that
+85:23 
+
+85:23 happening. All right? But as soon as the
+85:25 
+
+85:25 load comes in there, senses that speed,
+85:27 
+
+85:27 the response time is very quick. He's
+85:29 
+
+85:29 going to able to pick up that extra
+85:31 
+
+85:31 speed.
+85:34 
+
+85:34 You got to compensate, sorry, for that
+85:36 
+
+85:36 drop in speed, which is maybe 49. Let's
+85:38 
+
+85:38 say for the 9.9 and you you have to
+85:41 
+
+85:41 maintain 50 Hz. You may not notice it
+85:43 
+
+85:43 because if the generator does not
+85:44 
+
+85:44 perform how it's supposed to, you have a
+85:47 
+
+85:47 frequency that's like this here. That is
+85:50 
+
+85:50 what you do not want. You want a
+85:51 
+
+85:51 frequency like that constant. If you got
+85:54 
+
+85:54 a generator that gives you this here,
+85:56 
+
+85:56 sell it. All right? You have to get a
+85:59 
+
+85:59 manufacturer. This is what you want a
+86:00 
+
+86:00 control to maintain 50 Hz, not 52 and
+86:05 
+
+86:05 48. If you have that deviation on your
+86:07 
+
+86:07 on your you're seeing a deviation on
+86:09 
+
+86:09 that on your gauge, you have a problem
+86:11 
+
+86:11 with your fuel solenoid. The filter is
+86:14 
+
+86:14 probably blocked. All right? The
+86:16 
+
+86:16 solenoid that there's always a filter.
+86:19 
+
+86:19 All right? That sends the fuel
+86:22 
+
+86:22 to your engine. All right? So, maybe you
+86:25 
+
+86:25 don't have enough fuel passing here and
+86:27 
+
+86:27 you have a situation like this here. You
+86:29 
+
+86:29 hear the generator ramping up and down,
+86:31 
+
+86:31 up and down, up and down. That's because
+86:32 
+
+86:32 he's starving for fuel. or we have a
+86:35 
+
+86:35 problem with the actuator on the fuel
+86:36 
+
+86:36 solenoid.
+86:40 
+
+86:40 All right? And that's creating that
+86:42 
+
+86:42 condition. You want to do this here.
+86:44 
+
+86:44 This is what you want to maintain. When
+86:46 
+
+86:46 you find a situation like this, you have
+86:48 
+
+86:48 to go and check your filter. Check your
+86:50 
+
+86:50 something's wrong with the actuator, the
+86:52 
+
+86:52 control system from the governor down to
+86:54 
+
+86:54 what's supplying fuel to the generator.
+86:56 
+
+86:56 By the time you see the generators
+86:58 
+
+86:58 fluctuating up and down, you're hearing
+86:59 
+
+86:59 that, you're noticing the speed changes,
+87:01 
+
+87:01 frequency changes. You do not want this
+87:03 
+
+87:03 here. This is very dangerous for
+87:05 
+
+87:05 electronic equipment. All right. This is
+87:07 
+
+87:07 one we maintain. You're not going to
+87:08 
+
+87:08 notice it, but very fast. It responds
+87:10 
+
+87:10 very fast. Opens that solenoid. Fuel
+87:12 
+
+87:12 goes in and it maintains 50 Hz.
+87:14 
+
+87:14 Isocchronous mode with one generator
+87:17 
+
+87:17 running. All right. It's very important
+87:19 
+
+87:19 because you must be able to diagnose why
+87:21 
+
+87:21 your frequency is changing. If your
+87:24 
+
+87:24 frequency is changing, you're not what
+87:25 
+
+87:25 the generator is not responding
+87:29 
+
+87:29 to that change. And it could be that
+87:31 
+
+87:31 this sensor here that is on the shaft of
+87:34 
+
+87:34 the generator that the magnetic pickup
+87:36 
+
+87:36 all right is dirty.
+87:38 
+
+87:38 There's a sensor on the back. Sometimes
+87:40 
+
+87:40 they get into the back of the shafts. Do
+87:41 
+
+87:41 you know different manufacturers getting
+87:43 
+
+87:43 different it's common that you have
+87:44 
+
+87:44 those sensors there. We call we refer to
+87:46 
+
+87:46 them in the old or as a magnetic pickup.
+87:49 
+
+87:49 All right. And he picks up any change in
+87:53 
+
+87:53 in the speed based on the load that is
+87:55 
+
+87:55 coming on board. And this is a control a
+87:57 
+
+87:57 closed loop control. Right? Where he
+88:00 
+
+88:00 controls the governor controls that it
+88:02 
+
+88:02 goes into the governor. The governor
+88:03 
+
+88:03 controls the solenoid.
+88:05 
+
+88:05 All right? And this is what send the
+88:07 
+
+88:07 fuel into the internal combustion
+88:09 
+
+88:09 engine. There's a filter before
+88:12 
+
+88:12 if this is dirty and it's block it's not
+88:14 
+
+88:14 sensitive enough or it's far away.
+88:16 
+
+88:16 There's a gap setting between the shaft.
+88:19 
+
+88:19 If this gap is too wide, the sensors
+88:22 
+
+88:22 become less sensitive. If you understand
+88:24 
+
+88:24 what I'm saying, you have to use a
+88:27 
+
+88:27 recommended gap setting. Sometimes they
+88:29 
+
+88:29 tell you by using a feeler gauge that's
+88:32 
+
+88:32 a metal metal piece of metal that is has
+88:35 
+
+88:35 specific diameters and I can say there
+88:37 
+
+88:37 you want one mm clearance that's what
+88:39 
+
+88:39 the manufacturer says maybe this backed
+88:41 
+
+88:41 off by vibration and over years and it's
+88:44 
+
+88:44 move away and it's now gone to 2 mm
+88:47 
+
+88:47 it's not sensitive enough to pick up and
+88:49 
+
+88:49 notice a change in the speed of the
+88:51 
+
+88:51 generator so you have a fluctuation in
+88:53 
+
+88:53 speed is not responding properly I have
+88:56 
+
+88:56 a problem where I'm have a condition
+88:58 
+
+88:58 like this here. I'm not having enough
+88:59 
+
+88:59 fuel too. You have to go and check your
+89:01 
+
+89:01 filters. Your fuel quality might be bad.
+89:03 
+
+89:03 The diesel might be bad. It's blocked.
+89:06 
+
+89:06 You have to have maintenance. That's why
+89:08 
+
+89:08 in one of the slide I have a
+89:09 
+
+89:09 maintenance.
+89:11 
+
+89:11 I think I have a slide that says
+89:12 
+
+89:12 maintenance on generators. Let me see
+89:15 
+
+89:15 these notes. I'm not going through these
+89:17 
+
+89:17 notes with you. You know, you guys need
+89:18 
+
+89:18 to read that. I'm just going to briefly
+89:20 
+
+89:20 pick out a two that are three that may
+89:23 
+
+89:23 Yeah. generator maintenance. All right.
+89:26 
+
+89:26 fuel system, fuel level change filters.
+89:28 
+
+89:28 You see here
+89:30 
+
+89:30 saw that.
+89:33 
+
+89:33 >> Yes, sir.
+89:34 
+
+89:34 >> Right. So, these can be the reasons why
+89:37 
+
+89:37 you have these problems. You're always
+89:39 
+
+89:39 going to try to maintain as long the
+89:40 
+
+89:40 generator these settings are good. Your
+89:42 
+
+89:42 fuel is okay. It's clean. Actuator is
+89:44 
+
+89:44 good. Governor control set well in
+89:46 
+
+89:46 isocchronous mode, you would always
+89:48 
+
+89:48 maintain 50 Hz on your bus bar. You
+89:50 
+
+89:50 don't have to worry about that. You're
+89:51 
+
+89:51 not going to see a glitch unless there's
+89:52 
+
+89:52 a big a huge block load that is very
+89:54 
+
+89:54 close to the capacity of the generator.
+89:56 
+
+89:56 Maybe 295 kilowatt comes on one time.
+89:60 
+
+89:60 You may be able to notice a slight flick
+90:02 
+
+90:02 in that gauge there. But usually it does
+90:06 
+
+90:06 this graph here 50 Hz straight line. The
+90:08 
+
+90:08 other thing is in
+90:10 
+
+90:10 >> Yes. Go ahead.
+90:11 
+
+90:11 >> Yeah. Yeah. I think you said uh just
+90:14 
+
+90:14 when they get a fluctuation they should
+90:16 
+
+90:16 sell it. Now, as engineers, are we
+90:18 
+
+90:18 supposed to like Well, you said maintain
+90:21 
+
+90:21 it, but is there a way to like get it
+90:23 
+
+90:23 back to a a you know, calm state or
+90:28 
+
+90:28 should we just tell it when when a
+90:30 
+
+90:30 fluctuation occurs?
+90:32 
+
+90:32 >> Hold the Tori, I'm not hearing you
+90:34 
+
+90:34 clear, you know. You can you speak up a
+90:36 
+
+90:36 little bit louder to get a question?
+90:39 
+
+90:39 >> Yeah. Sorry, sir. Sorry, sir. Um, you
+90:40 
+
+90:40 said when there's a fluctuation with the
+90:43 
+
+90:43 generators, you should sell it. Should
+90:45 
+
+90:45 you go about doing that or should you go
+90:48 
+
+90:48 go to go to the pro juries and stuff
+90:50 
+
+90:50 like that before?
+90:51 
+
+90:51 >> I don't mean that was meant to be a a
+90:53 
+
+90:53 that was a a a loose statement if you
+90:56 
+
+90:56 can't control your speed. You don't want
+90:58 
+
+90:58 to go every time you see you know that
+90:60 
+
+91:00 as a engineer you must fix your
+91:02 
+
+91:02 problems.
+91:02 
+
+91:02 >> Good good fix your problems.
+91:05 
+
+91:05 >> If you what a point I was making if you
+91:08 
+
+91:08 buy a generator the point I was making
+91:09 
+
+91:09 if you buy a generator listen to me
+91:11 
+
+91:11 carefully and this is what it's giving.
+91:13 
+
+91:13 You bought a generator that's what you
+91:14 
+
+91:14 supplying against that you sell it.
+91:16 
+
+91:16 That's almost mean it but of course you
+91:18 
+
+91:18 have to maintain a generator.
+91:20 
+
+91:20 >> That's what engineers are for. You must
+91:22 
+
+91:22 do your maintenance on your generator
+91:25 
+
+91:25 battery coolant coolant levels oil
+91:29 
+
+91:29 change your oil you know every 500 hours
+91:31 
+
+91:31 depends on the maker's recommendation.
+91:34 
+
+91:34 Replace your oil filter your fuel filter
+91:38 
+
+91:38 things like that. That's what you're
+91:39 
+
+91:39 responsible for in a plant. Yes. Theory.
+91:42 
+
+91:42 theory.
+91:43 
+
+91:43 >> Yes, sir. Thank you, sir.
+91:45 
+
+91:45 >> And that doesn't mean that every time
+91:47 
+
+91:47 you have a fluctuation, you go and sell
+91:48 
+
+91:48 a generator and buy a new one. It wasn't
+91:49 
+
+91:49 meant to be like that. If you buy a
+91:51 
+
+91:51 generator that gives you that, then
+91:52 
+
+91:52 something is wrong. Take it back to the
+91:54 
+
+91:54 manufacturer. All right. So, another
+91:56 
+
+91:56 thing is that I I want to mention
+91:58 
+
+91:58 something here too also is that you have
+92:00 
+
+92:00 450 volts on your voltmeter on the
+92:03 
+
+92:03 panel, the electronic panel of
+92:05 
+
+92:05 generator, generator one for example,
+92:08 
+
+92:08 that's a rated voltage. We're rated at
+92:10 
+
+92:10 415 volts.
+92:13 
+
+92:13 Another troubleshooting thing that
+92:15 
+
+92:15 quickly that you can probably pick up on
+92:18 
+
+92:18 and when you start the generator and
+92:20 
+
+92:20 there's there's something here that you
+92:21 
+
+92:21 must understand is that in a internal
+92:24 
+
+92:24 combustion engine
+92:26 
+
+92:26 as a prime mover for a generator your
+92:29 
+
+92:29 generator could start. This is a point
+92:31 
+
+92:31 here. Your generator start is running at
+92:34 
+
+92:34 1,000 RPM.
+92:38 
+
+92:38 doesn't mean that because your prime
+92:42 
+
+92:42 mover is running running that rotor at
+92:44 
+
+92:44 1,000 RPM
+92:46 
+
+92:46 all right that you have current I being
+92:50 
+
+92:50 produced
+92:53 
+
+92:53 on your bus bar
+92:56 
+
+92:56 and it doesn't mean that you have 415
+92:58 
+
+92:58 volt you can have 200 volts here showing
+93:02 
+
+93:02 up on the gauge where it's supposed to
+93:04 
+
+93:04 be you know let's say this is 415 when
+93:07 
+
+93:07 you look at that the needle is pointing
+93:10 
+
+93:10 at 200 volts. You should have been
+93:13 
+
+93:13 basically here, but your engine is
+93:16 
+
+93:16 running.
+93:18 
+
+93:18 Your engine is running, but there's 200
+93:21 
+
+93:21 volts from the alternator and zero
+93:22 
+
+93:22 current output from your generator.
+93:26 
+
+93:26 What could be a problem there?
+93:29 
+
+93:29 My engine is running.
+93:31 
+
+93:31 I'm not at my rated volts and I have
+93:34 
+
+93:34 zero current output.
+93:37 
+
+93:37 So there could be a problem with the
+93:39 
+
+93:39 excitation system.
+93:41 
+
+93:41 >> Right? The first thing you got to look
+93:43 
+
+93:43 at is that remember as a main go back to
+93:45 
+
+93:45 the basic that's what I want to ask that
+93:47 
+
+93:47 question is
+93:49 
+
+93:49 you must for you to produce current out
+93:52 
+
+93:52 from your stator your rotor must have
+93:54 
+
+93:54 the DC excitation voltage. You remember
+93:57 
+
+93:57 that current sorry.
+93:59 
+
+93:59 Yeah basic form of
+94:02 
+
+94:02 electricity generation. Your rotor must
+94:05 
+
+94:05 have your your field coil DC current. If
+94:08 
+
+94:08 there is no excitation, your engine can
+94:12 
+
+94:12 be running. Your voltage can be running
+94:15 
+
+94:15 at 200 and you have zero current out.
+94:18 
+
+94:18 Check your excitation system. And the
+94:21 
+
+94:21 checks that you're going to be looking
+94:23 
+
+94:23 at depends on the excitation system.
+94:25 
+
+94:25 You're always going to work safe. Of
+94:26 
+
+94:26 course, check your rectifiers.
+94:29 
+
+94:29 First thing first,
+94:32 
+
+94:32 if you're using permanent magnet or
+94:33 
+
+94:33 rotating diode dials or tyristas, you
+94:37 
+
+94:37 know, brushless system, you check that.
+94:39 
+
+94:39 If you're using DC with brush system or
+94:42 
+
+94:42 AC with brush, all right, you have to
+94:44 
+
+94:44 check if the brush is making contact, it
+94:46 
+
+94:46 worn, whatever, you have to check your
+94:48 
+
+94:48 excitation system. And you don't be
+94:50 
+
+94:50 fooled by the fact that the engine which
+94:54 
+
+94:54 is your prime mover
+94:56 
+
+94:56 PM is turning and hearing that sound and
+95:00 
+
+95:00 get confused what's happening. Check
+95:02 
+
+95:02 your excitation system. You could be one
+95:04 
+
+95:04 of the rectifiers burnt.
+95:08 
+
+95:08 One of the diode well I'm going the more
+95:10 
+
+95:10 common now is tyristas is burnt out or
+95:13 
+
+95:13 two of them is gone and you're not
+95:15 
+
+95:15 getting that excitation voltage as
+95:16 
+
+95:16 required. you check your fuse that
+95:18 
+
+95:18 supplying maybe it's gone through some
+95:20 
+
+95:20 fuse in the excitation system that's
+95:22 
+
+95:22 where electrical wiring diagram when
+95:24 
+
+95:24 you're troubleshooting something always
+95:27 
+
+95:27 work with your electrical diagram and
+95:29 
+
+95:29 you must be able to interpret it and I'm
+95:30 
+
+95:30 expecting that we do a section of that
+95:32 
+
+95:32 in this course that you'll be able to
+95:34 
+
+95:34 have that basic knowledge at least to
+95:36 
+
+95:36 start for those who never had that
+95:38 
+
+95:38 experience all right to interpret
+95:40 
+
+95:40 electrical drawings and you troubleshoot
+95:42 
+
+95:42 it going down that route this doesn't
+95:44 
+
+95:44 mean anything Here you have to check
+95:48 
+
+95:48 your excitation system. There's no
+95:49 
+
+95:49 current going to the field coil. You're
+95:51 
+
+95:51 going to have 200 volt but not 415.
+95:55 
+
+95:55 The electromotive force is not present
+95:57 
+
+95:57 there. All right. So let's move on. I
+95:58 
+
+95:58 think we did everything that is required
+96:03 
+
+96:03 on this topic. Again as I mentioned you
+96:05 
+
+96:05 need to read these notes here. I don't
+96:08 
+
+96:08 want to sit down and go through that. I
+96:09 
+
+96:09 can ask you a question. All right. For
+96:13 
+
+96:13 example, I can say
+96:15 
+
+96:15 you know factors affecting the choice of
+96:18 
+
+96:18 generating generation method or power
+96:21 
+
+96:21 generation method. What are the factors
+96:24 
+
+96:24 you know you must be able to say it's a
+96:26 
+
+96:26 load growth availability of land for
+96:27 
+
+96:27 expansion adaptability of new technology
+96:31 
+
+96:31 you know and this is where we have
+96:33 
+
+96:33 failed GPL has failed the country
+96:35 
+
+96:35 basically to basically load growth new
+96:38 
+
+96:38 housing development new business no new
+96:40 
+
+96:40 generation capacity and we are situation
+96:43 
+
+96:43 where we are today these are very very
+96:45 
+
+96:45 important things to to note all right
+96:48 
+
+96:48 this is notes for you
+96:50 
+
+96:50 expect that you read that through I'm
+96:51 
+
+96:51 not going to go through that with you.
+96:53 
+
+96:53 All right. So I want to move on and not
+96:57 
+
+96:57 necessary now I got to close for today
+96:59 
+
+96:59 and the next session I I'm not going to
+97:01 
+
+97:01 give you the assignment today that I
+97:03 
+
+97:03 wanted. I wanted to start photov
+97:05 
+
+97:05 voltaike system. So that assignment will
+97:07 
+
+97:07 go down to Tuesday. Tuesday at
+97:12 
+
+97:12 5:15 you said you guys said uh 5:15
+97:15 
+
+97:15 we're going to start
+97:17 
+
+97:17 full text system and when I start that I
+97:20 
+
+97:20 will give you your assignment. I I
+97:21 
+
+97:21 wanted the time today, but I spent a
+97:23 
+
+97:23 little bit extra time on explaining this
+97:24 
+
+97:24 here. I believe it's worth it. It's
+97:27 
+
+97:27 beyond what the scope of the course is,
+97:29 
+
+97:29 but it's good good to know certain
+97:30 
+
+97:30 things as you get out there. All right,
+97:32 
+
+97:32 that's it, guys. See you on Tuesday.
+97:35 
+
+97:35 >> Um before we go, before we go, sir.
+97:38 
+
+97:38 >> Yes. Go ahead. Um this is um something I
+97:43 
+
+97:43 taught since we started the course. Um
+97:46 
+
+97:46 what you were talking about in well GPL
+97:50 
+
+97:50 they use both 50 and 60 Hz.
+97:53 
+
+97:53 >> Yes.
+97:54 
+
+97:54 >> And we know well there are some areas
+97:57 
+
+97:57 that get strictly 220 volts and others
+98:00 
+
+98:00 that get both 110 220. Um it's
+98:06 
+
+98:06 it's a lot of questions I have but um
+98:08 
+
+98:08 what just simply put um how do they
+98:11 
+
+98:11 synchronize or ho how how because I know
+98:15 
+
+98:15 um we're we we're basically working
+98:16 
+
+98:16 right now on one interconnected system.
+98:19 
+
+98:19 So I'm I'm wondering how that works. Ho
+98:21 
+
+98:21 how are we um linking up generator sets
+98:24 
+
+98:24 that um well both 50 and 60 generator
+98:27 
+
+98:27 sets onto one system. And um is there
+98:34 
+
+98:34 a specific voltage that um each of these
+98:37 
+
+98:37 system usually give? For example, in the
+98:40 
+
+98:40 areas where we get strictly 220 is that
+98:42 
+
+98:42 because um that may be the 50 Hz area or
+98:47 
+
+98:47 60 Hz area.
+98:49 
+
+98:49 >> All right, that's that's that's some
+98:51 
+
+98:51 part of that question we answer when we
+98:53 
+
+98:53 get on to distribution. But what I can
+98:55 
+
+98:55 tell you now is in Sofia there is a
+98:59 
+
+98:59 frequency converter there where they're
+99:02 
+
+99:02 using two generators basically to
+99:03 
+
+99:03 convert from 50 Hz to 60 Hz before you
+99:08 
+
+99:08 can be able to supply in the dear
+99:10 
+
+99:10 interconnecting grid. There's a in
+99:12 
+
+99:12 Safari I think there's where that
+99:13 
+
+99:13 converter station is. So basically what
+99:16 
+
+99:16 you do is you you're using a two motors
+99:18 
+
+99:18 connected. I think one one is motorizing
+99:21 
+
+99:21 the other one. Uh the exact principle
+99:23 
+
+99:23 you'll have to go back into more details
+99:25 
+
+99:25 on that maybe another day where you have
+99:28 
+
+99:28 two mo generators connected and it's
+99:31 
+
+99:31 moving that frequency from 50 to 60 Hz.
+99:35 
+
+99:35 We call that a frequency converter by
+99:37 
+
+99:37 coupling up two generators together. And
+99:39 
+
+99:39 that's happening at Safar. So you're not
+99:42 
+
+99:42 basically synchronizing 50 and 60 Hz.
+99:44 
+
+99:44 you're actually converting the frequency
+99:46 
+
+99:46 to 50 Hz before you distribute it into
+99:49 
+
+99:49 that interconnecting grid in demar in
+99:51 
+
+99:51 Burbies I know it's 50 Hz the then the
+99:54 
+
+99:54 the transmission lines is a 69 KF
+99:56 
+
+99:56 transition line so before we get to the
+99:60 
+
+99:60 distribution point that frequency is
+100:02 
+
+100:02 already converted from 50 to 60 if
+100:04 
+
+100:04 you're taking power from any other point
+100:06 
+
+100:06 of the grid but in terms of 110 to 20
+100:11 
+
+100:11 and that distribution when we get down
+100:13 
+
+100:13 to that section of the course we go
+100:15 
+
+100:15 through that where you have you can have
+100:18 
+
+100:18 two hot wires basically supplying 210
+100:21 
+
+100:21 and that's common in the demar
+100:22 
+
+100:22 interconnected system and happens that
+100:25 
+
+100:25 the demar connected system is 60 Hz it
+100:28 
+
+100:28 doesn't mean that 60 Hz only will have
+100:30 
+
+100:30 two hot 110 wires that give you the 220
+100:33 
+
+100:33 and 110 meaning that your distribution
+100:35 
+
+100:35 from the transform of the pole all right
+100:38 
+
+100:38 if you look at let me I'm I'm just
+100:39 
+
+100:39 jumping ahead here we are not even close
+100:41 
+
+100:41 to this part of the course yet all
+100:43 
+
+100:43 Right. L1 L2 I said listen 120 120 volts
+100:48 
+
+100:48 two hot wires is coming into your with
+100:50 
+
+100:50 with your your with your neutral
+100:52 
+
+100:52 [snorts] from your pole. All right. And
+100:54 
+
+100:54 that is determined by the transformer in
+100:58 
+
+100:58 that section of the grid that you're
+101:00 
+
+101:00 supplying power. If your transformer has
+101:02 
+
+101:02 a capacity your distribution transform
+101:05 
+
+101:05 from the 11,000 um volts distribution
+101:09 
+
+101:09 you move down from six to 9. Then you
+101:11 
+
+101:11 get a substation. Then they moved down
+101:12 
+
+101:12 to the in the village from the main
+101:14 
+
+101:14 line. So 11,000 the transformer will
+101:16 
+
+101:16 bring that down to these here wires that
+101:18 
+
+101:18 supply one hot wire 120 one hot wire 120
+101:22 
+
+101:22 and your neutral. In this system you can
+101:26 
+
+101:26 have this system in both 50 and 60 Hz
+101:29 
+
+101:29 but it just happened by chance that in a
+101:31 
+
+101:31 new in the dermarity connected system is
+101:33 
+
+101:33 60 Hz and it's common that we have this
+101:35 
+
+101:35 here
+101:37 
+
+101:37 distribution network in most of if not
+101:40 
+
+101:40 all the villages. All right. Burbice is
+101:42 
+
+101:42 50 Hz and it's common in the that at
+101:45 
+
+101:45 that time it was 220 to 40 volts but
+101:48 
+
+101:48 they also 50 Hz to have a hot wire 120
+101:52 
+
+101:52 hotwire 120 can give you both 120 220
+101:56 
+
+101:56 outlet in your home. All right, that has
+101:58 
+
+101:58 to do with the distribution has nothing
+101:60 
+
+101:60 to do with the frequency but your
+102:02 
+
+102:02 frequency in terms of synchronizing to
+102:04 
+
+102:04 answer that part of the question because
+102:05 
+
+102:05 it's it's kind of uh more than one
+102:07 
+
+102:07 points you're making is that you have
+102:09 
+
+102:09 this frequency converter station so fire
+102:11 
+
+102:11 that does the 50 to 60 Hz before you
+102:14 
+
+102:14 distribute to the grid
+102:17 
+
+102:17 the demar interconnecting grid. Yeah.
+102:20 
+
+102:20 >> Okay sir. So basically it's the um we
+102:22 
+
+102:22 deal with um we we make everything one
+102:24 
+
+102:24 by doing frequency conversion and it's
+102:28 
+
+102:28 the distribution on the distribution
+102:30 
+
+102:30 side um
+102:31 
+
+102:31 >> that's where the
+102:32 
+
+102:32 >> the transformers or whatever that that
+102:34 
+
+102:34 would determine the voltage we get in
+102:35 
+
+102:35 the area.
+102:36 
+
+102:36 >> Yes, that is correct the distribution on
+102:37 
+
+102:37 the distribution point.
+102:39 
+
+102:39 >> All right. Thank you sir.
+102:40 
+
+102:40 >> Any other question?
+102:44 
+
+102:44 No we are clear.
+102:47 
+
+102:47 Lyanna Cummings, you're new to the
+102:48 
+
+102:48 class.
+102:52 
+
+102:52 Any question?
+102:54 
+
+102:54 Sadiki Duncan, any question?
+102:56 
+
+102:56 >> Question, sir.
+102:57 
+
+102:57 >> I'm good, sir.
+102:59 
+
+102:59 >> Sana Patil, any question?
+103:03 
+
+103:03 >> No, sir.
+103:05 
+
+103:05 >> Daron Josiah, you're clear. Anything you
+103:08 
+
+103:08 want clarification on close today?
+103:14 
+
+103:14 Tusant Blair.
+103:17 
+
+103:17 >> Hi, sir.
+103:18 
+
+103:18 >> Good. All right.

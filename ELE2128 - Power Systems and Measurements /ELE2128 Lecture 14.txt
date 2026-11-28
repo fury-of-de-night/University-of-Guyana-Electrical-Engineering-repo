@@ -1,0 +1,3368 @@
+00:00 last week Friday.
+Uh I want to continue with cables so we
+00:05 have spent a few minutes on cables
+and then we move on to a new topic which
+00:10 we're going to be in preparation
+um for next week
+00:15 which is a topic called PLC systems.
+All right? We have dealt with the theory
+00:21 and in the lab you will do the
+practical.
+00:24 All right? So we were
+generating some scenes basically
+00:30 last week where
+I was asking the class, you know,
+00:35 based on some theoretical conditions
+the choice of different our choice of
+00:40 cables. All right?
+Um
+00:45 as again I was said that I I I I
+understand that there may be most of you
+00:49 in the class
+we not have dealt with projects before
+00:52 and had to buy cables, run cables
+but the idea was
+00:57 to let you know that you just cannot go
+and pick up any cable that is available
+01:04 for any installation job. That was the
+whole idea.
+01:07 There are specific cable for specific
+purposes
+01:10 and as we're going to go through the the
+the writing you will understand that
+01:16 they are categories of cables. All
+right?
+01:18 And I have an example here of
+I think I
+01:22 mentioned this is also in your picture.
+This is a signal cable. All right?
+01:27 Signal cable he has here this is the
+aluminum foil over it and then you have
+01:31 also the the
+wire
+01:36 this
+over the aluminum foil here. This is the
+01:39 guy
+that you will connect
+01:41 on one end
+basically connect to one end
+01:46 of your system one end connects maybe to
+a sensor, the other end to the PLC and
+01:51 you will ground this one end here.
+That's the reason why they have the wire
+01:55 against the aluminum foil because you
+can't really screw this down. All right?
+01:58 And these these are they could
+multi-core. In this case, it's a four
+02:02 core.
+And as we get onto some sensors today,
+02:05 you'll understand three cores and four
+core cables, right? So this is a signal
+02:10 wire that I'm holding in my hand here.
+Signal wire,
+02:14 right? You cannot substitute a
+a a flex cable. This is your regular
+02:21 cable 2.5 mm square that you connect
+your outlet, your lights, your your
+02:26 outlets,
+right? In electrical insulation, you
+02:29 cannot use this cable here
+even though in this case the size is
+02:33 looking similar, right? You know, too
+too far off, right? You cannot use this
+02:39 here
+as a signal cable to connect, for
+02:42 example, a sensor. This is an old sensor
+that is grabbed here,
+02:46 right?
+So
+02:48 this cannot be used this has a specific
+purpose. This is a power cable, right?
+02:53 And then you have different power
+cables. This is like a single core,
+02:57 single core cable, a power that you
+distribute on a panel,
+03:01 single core copper, right? This is going
+to be used as a a signal cable either.
+03:06 And there are many many different
+categories as I mentioned also we talk
+03:10 about these are power cables here also
+single core
+03:13 power cable,
+right?
+03:16 Then
+we can talk about Ethernet cables,
+03:19 right? Cable that
+with an RJ45 jack,
+03:23 right? And these are very very common.
+You know, you you they also have
+03:28 insulation around that this cable here
+so that
+03:34 prevent
+electromagnetic or stray electric
+03:38 electromagnetic induction
+and causes the change in the current. Of
+03:42 course, this is specific for
+Ethernet and now we have what we call
+03:46 EtherCAT.
+Different different protocols,
+03:50 right? And different protocols and we
+dealt with that a little bit more of of
+03:53 those protocols in in the industrial
+section which we're going to move moving
+03:56 onto,
+[snorts] right?
+03:58 So the idea is that cable has each cable
+has its
+04:02 own purpose. All right, again,
+this are communication cable.
+04:07 All right, two RJ45 jacks
+all right may connect a hub to a
+04:14 PLC network
+and you know the hub will distribute to
+04:17 other parts of the operation.
+So the idea is here
+04:22 is not to confuse you.
+All right,
+04:25 but let you let you understand that you
+just cannot substitute cable
+04:30 you know
+ad hoc or you know
+04:34 pick up a cable and decide that this
+cable going to be used for
+04:38 a sensor or a PLC wiring or this cable
+going to use for power supply. No, all
+04:43 right.
+So quickly as we go through cable, these
+04:46 are things that you will read but they
+are very basically some some general
+04:49 topic here.
+You you you the topic is by type
+04:53 types of cable and there are different
+conductors and as again for example you
+04:57 have aluminum
+and this was a problem where
+05:00 all right you have aluminum one side
+and you have copper on the other side
+05:04 here
+and they will splice here
+05:09 and because of the dissimilar metal
+all right similarly created a hotspot
+05:14 here.
+All right and that hotspot in the
+05:17 picture here when you do when we did a
+thermal
+05:20 imaging uh sorry so on
+on this picture here
+05:26 just wait me a minute. I will show you
+where that hotspot is.
+05:59 Right, so let me get back on track here.
+I just updated this presentation so I
+06:04 was showing you the old one.
+06:11 All right. We're still on cables. And
+this specific cable here, I kept it I
+06:15 remembered
+keeping this cable for this specific
+06:18 purpose
+to let you guys know that when you're
+06:20 doing crimping and you're working with
+cable,
+06:23 all right,
+it's very very important that we do the
+06:26 correct thing so it can be catastrophic
+for the operation. Now,
+06:31 on your screen you're seeing some
+thermographic images.
+06:35 Yes or no?
+06:38 >> Yes, sir.
+>> Yes, sir.
+06:39 >> Yes, sir.
+>> Right.
+06:40 >> Yes, sir.
+>> Now, as I mentioned before, a thermal
+06:43 imaging camera is a very very important
+tool.
+06:48 It has helped me through the years to
+solve several issues, things that you
+06:51 cannot visually see.
+All right?
+06:54 Because on this condition here, this is
+a bus bar. This is inside a bus bar.
+06:58 And in this bus bar had multitudes of
+cable connected to different
+07:02 distribution breakers.
+And we were smelling, you know, burn
+07:07 burning smell coming from the area. And
+you could not detect
+07:11 the specific area
+that it was coming from. So we took a
+07:15 thermal imaging camera
+and I probably would show you an uh an
+07:19 example of one. I keep promising these
+things, but probably will show you an
+07:23 example of one.
+Took the camera
+07:26 and
+in the bus bar. But this was live. Of
+07:28 course, you have to work safe. You don't
+work willy-nilly. You put on an arc
+07:32 flash suit.
+You have your electrical gloves.
+07:36 Uh all right?
+And you open because these are live
+07:39 panels that deal with over 1,000 amps,
+you know, current.
+07:44 And by focusing in this area,
+we got to pick up this hotspot on your
+07:48 left of your screen. And you see this
+hotspot and this I'm circling here right
+07:52 now.
+Yeah?
+07:57 >> Yes, sir.
+>> Right. So that hotspot is this specific
+07:59 cable here.
+And this here is a termination that was
+08:04 done improperly.
+What happened is that through the years,
+08:08 would have did done this installation,
+right?
+08:12 Would have
+for whatever reason had a short the
+08:16 copper cable was short,
+all right? And could not reach the bus
+08:21 bar.
+All right? And this is from the breaker,
+08:25 all right?
+We are talking about a breaker to the
+08:27 bus bar, all right?
+And it No, sorry, this is going to the
+08:31 breaker from the load to the breaker. So
+what happened
+08:36 is that they splice this cable with what
+was on hand, which is a piece of
+08:39 aluminum. If you notice here, this is
+aluminum.
+08:42 Yes?
+Maybe solid piece of You may not notice
+08:45 it, but this is like silver. That's
+aluminum actually.
+08:49 Aluminum is also a good conductor of
+electricity. They use them in in in in
+08:52 the utility wires because they're light.
+On this side here is copper.
+08:56 And this is a splice here with a with a
+with a splicing um kit here they use to
+09:01 splice the cable.
+When you're splicing the similar cable,
+09:06 there are specific compound electrical
+compound that you need to rub on these
+09:10 cables,
+all right?
+09:12 You need to put that in before you pass
+the log through the cable.
+09:16 Yeah.
+The electrical um
+09:19 systems the the catalog will tell you
+that
+09:23 for copper and aluminum you need to use
+a specific compound
+09:27 and you will
+basically rub that on the cable and you
+09:30 use the the correct log and with that
+log then you do the crimping. Of course,
+09:35 this never happened
+and it becomes a slack connection here
+09:38 on the aluminum side,
+all right?
+09:41 And it start to overheat here.
+And that overheating spot was basically
+09:45 280°
+Celsius. That was the return temperature
+09:49 from the thermographic study
+um picture that we took and that could
+09:54 have caused a spontaneous uh
+basically um combustion
+09:58 and that entire electrical bus bar and
+the distribution center could have
+10:03 burned down.
+We caught it just in time.
+10:06 All right? And if you look at the
+contrast onto the right the all the
+10:09 cables regular temperature was around
+39° Celsius.
+10:14 So, it is very important, all right,
+that you choose cable correctly.
+10:18 Because this is in the case of this one
+is a dissimilar metal. It's not that you
+10:22 cannot join dissimilar metals,
+but you have to do it properly. And they
+10:27 are compound that you you coat it with,
+all right,
+10:31 before you do the the crimping.
+10:35 On the sizing of cables can also create
+this problem,
+10:38 all right. So,
+that's that cable there.
+10:44 Uh,
+overheating cable termination point that
+10:48 this is going to jump ahead on this this
+one here as we're on the thermographics.
+10:52 Um, in this image here,
+this image is showing us basically where
+10:58 we have a
+a termination at this point on the
+11:02 main contact of a star delta system.
+And this was overheating because there
+11:06 was a slack connection here.
+All right.
+11:10 When the installation was done, the lugs
+were never tightened properly onto the
+11:13 copper strip of the contactor.
+All right. And it noticed this was
+11:17 returning around
+uh
+11:21 that was the the focus was on this here,
+but this was close to about 70 something
+11:24 degrees when we run that check.
+The thermal imager help us in
+11:29 identifying faults in the circuit.
+Very important.
+11:33 All right. But faults are the stemming
+from improper installation or incorrect
+11:37 use of cable,
+incorrect termination of cable,
+11:41 all right.
+So, if I go back to the top here,
+11:48 on the beginning.
+So, there are different types of cables.
+11:53 And
+11:57 I just put them onto those under some
+categories.
+12:02 Type
+these are the conductor.
+12:05 And
+you can have aluminum as a mentioned.
+12:08 There's nothing wrong with choosing
+aluminum, but these are termination is
+12:11 very important.
+All right. We can have copper which is
+12:14 on the other side here. We have copper.
+You can have gold
+12:18 and silver.
+Of course, the question may be asked is
+12:22 why gold?
+know,
+12:25 you can't risk especially in in in
+Guyana right now to to
+12:30 use gold cable in any installation.
+You know, you lose it faster than you
+12:35 lose the one on the on the bridge,
+all right, for those lights. But gold is
+12:40 used in in semiconductors, [snorts]
+in chip.
+12:44 And the reason why? Because they are
+very good excellent conductor of
+12:48 electricity.
+So on microchip,
+12:51 you know, on a computers, a laptop that
+is connecting to the main the
+12:55 motherboard,
+those chips are coated with gold, all
+12:58 right?
+And
+13:00 the reason for that is because as I
+said, they need
+13:04 uh they are low resistance and very good
+conductor of electricity. And when we
+13:08 talk about speed and data in data
+communication,
+13:12 it it plays a very important role. But
+they're not going to find them in
+13:15 standard cable like a cable like this
+made of gold,
+13:19 you know, but a specific use in the
+semiconductor industry.
+13:22 Now the insulation, we talking about the
+insulation here and this is this
+13:26 insulation we are talking about.
+All right, this is there are different
+13:29 types of insulation.
+All right, this is a different um
+13:33 coating that we have on this cable
+against we have a PVC coating on this
+13:38 power cable here.
+And this is also PVC,
+13:41 all right, but different grade
+for the signal cable here.
+13:46 And you can have them as bare, all
+right?
+13:50 And you can have them as insulated.
+Insulated is what just going through
+13:53 PVC, rubber, XLPE, or shielded,
+all right? So two grouping.
+14:02 Then we can categorize on from
+insulation construction,
+14:06 all right?
+We can say that they are constructed as
+14:09 stranded,
+all right?
+14:12 Again, so because we use a reference
+here,
+14:16 we use them as stranded. We refer a
+stranded cable. There are different
+14:19 cores in it. The stranded cable.
+All right. Different strands.
+14:24 And in case of let's say this guy here,
+all right, it's a single core.
+14:30 All right.
+It is a solid cable here.
+14:33 This is also a solid cable.
+All right. You can have multi core or
+14:38 stranded or you can have solid cable.
+Meaning there's a one conductor.
+14:43 Yeah?
+And of course we have ribbon cables.
+14:46 These are like for example your your
+computer game, your computer and
+14:48 electronic devices as ribbon cable.
+Then under the color coding
+14:56 in IEEE regulation the old color color
+code we used to use the phases as red,
+14:60 yellow, blue.
+They now changed to
+15:03 brown, black and gray. A transformer
+that I showed you guys one of the
+15:07 transformer where the new color code was
+was there.
+15:10 So red, brown, yellow, black, blue,
+gray, black and white. So these are the
+15:15 new color codes that you will find
+cables coming with.
+15:18 All right?
+15:22 And when you're naming cables you name
+them again they when you dealing with
+15:25 cables is
+the size of the cable, shape, the number
+15:29 of cores and insulation. You need to
+take those into consideration when
+15:32 you're
+when you're working with cable.
+15:35 Uh cable rating. You work with a cable
+chart.
+15:38 And an example of a cable chart
+take I showed this to you before.
+15:42 You consult a cable chart. All right?
+It's very useful tool. Always a handy
+15:47 tool whenever you're doing installation.
+And in the example of this chart here if
+15:53 we need to
+uh
+15:58 interpret what what is what is on this
+chart and you guys are seeing a cable
+16:01 chart on your screen. Yes or no?
+>> Yes sir.
+16:04 >> Yes sir.
+>> Yes sir.
+16:06 >> All right. So this section here, cross
+sectional area. Yeah?
+16:11 And this is an English cable chart
+basically using millimeter square. Of
+16:14 course you have AWG. It's It's common
+with this American wire gauge. In this
+16:19 case, we are using mm square, your
+cross-sectional area. And this is your
+16:24 cross-sectional area here. If you're
+dealing with it, that's your cross
+16:27 section, your conductor size here.
+That's your cross-sectional area.
+16:31 And
+and they have different millimeter
+16:34 square of cable. So I guess when they
+did your PV project, you would have
+16:38 consulted one of these chart here.
+And it say that if your current output
+16:42 was 300 amps, 302 amps,
+all right, it's a three-phase system.
+16:47 And you have a voltage drop here
+.36, then you need to choose 120 20
+16:54 millimeter square cable.
+All right?
+16:57 So
+very useful chart, always a useful tool
+17:01 to work with.
+Use reputable ones.
+17:05 And again, you can go 300 mm square. And
+this is when you talk about 3 mm square,
+17:11 you mean you're talking about if there's
+a four-core cable, each core
+17:16 carries a cross-sectional area of a 300
+mm square,
+17:20 not the combination of all three cores.
+Just be aware of that in mind.
+17:24 All right?
+And this is the current rating DC
+17:28 or AC, 541 amps. You see here in this
+rating is amps.
+17:34 Your voltage drop.
+All right?
+17:37 One core, four core, five core cable for
+three phase. This is single, one core,
+17:43 two core. This is single phase. Sorry,
+this is three phase current rating on
+17:46 this side here.
+All right? So for three phase, it's
+17:49 actually 394 amps. For single phase,
+it's 500 and 45 541 amps.
+17:56 And some chart would
+refer to your installation method.
+18:01 All right?
+So
+18:07 your installation method
+meaning
+18:12 how are you installing that cable?
+All right?
+18:16 And
+18:24 >> And that would determine,
+all right,
+18:27 also your current rating.
+So for example,
+18:31 when you're considering
+cables, whether you place it in wall,
+18:36 you clip it direct to the surface, you
+place it in a trunking,
+18:39 you know, on a rock,
+and and these are on a if you're going
+18:42 to rock this the condition of which
+you're going to be how many
+18:46 in the conduit space factor
+per say um
+18:51 position.
+Your installation of the cable will also
+18:55 determine on the cable chart.
+And some chart will give you
+19:00 um your installation method.
+All right?
+19:04 And
+another short column can be onto the
+19:07 right
+that if you're putting them in a
+19:09 trunking or in free air on a open cable
+tray, the current rating is going to
+19:14 change.
+So in this case, this is limited. This
+19:17 not did not give
+the installation
+19:20 method and the correct current rating.
+So meaning that these current ratings
+19:25 that you have here in this column here,
+sorry.
+19:32 All right, for three phase, this current
+rating here, these current ratings,
+19:37 right, can change
+on the installation method.
+19:42 If you're using
+19:46 you know, placing on the wall, clip
+direct to the surface, place in
+19:49 trunking. So when you're working with
+your chart,
+19:52 you must take that into consideration.
+All right, when you're sizing your
+19:56 cable, you consult your chart
+that has those parameters because
+19:60 sometimes you want to run the cable
+underground
+20:02 and enclose trunking and open cable
+tray.
+20:07 All right?
+Please clip it direct to the surface.
+20:10 That will also change your current
+rating and the chart would be able to
+20:14 tell you that. You guys are following
+and understand what I'm saying?
+20:19 >> Yes, sir.
+>> Right.
+20:22 And And the final the the the final
+circuits for cabling, whether you're
+20:25 using it in a ring circuit, a spur
+circuit, or radial circuit. And this is
+20:29 what's going to be your new project that
+I have already set for you guys, a group
+20:34 project for next week.
+All right? When you have to build these
+20:37 circuits, you have to determine the
+correct cable size here.
+20:44 Cable charts we'll give you out. There's
+some pictures here of some
+20:47 of about installation.
+And basically that's it for cable. You
+20:51 know,
+you may be asked a question, you know,
+20:55 when choosing cable, what factors you
+must consider
+20:60 when you're choosing cable?
+All right?
+21:03 And you may say here, listen, I need to
+consider the type of the cable, the
+21:06 insulation,
+you know,
+21:09 um
+I need to consider construction,
+21:14 you know,
+naming, color rating, cable rating,
+21:19 you know,
+I can also ask you when you rate a cable
+21:22 even even a sub topic here.
+If I'm rating a cable,
+21:30 here,
+what are the
+21:33 factors that must be considered?
+All right? For cable rating. Size,
+21:39 current capacity, the method of
+installation,
+21:42 voltage drop, insulation, ambient
+temperature or operating ambient
+21:47 temperature.
+So
+21:49 questions say here, listen, if you're to
+choose a cable, I need to rate a cable
+21:55 for your project.
+Six factors that you need to consider.
+22:01 All right?
+In choosing the correct cable.
+22:05 And you must say that you must consider
+the size of the cable, your current
+22:09 capacity, method of installation,
+voltage drop, insulation,
+22:13 operating temperature. So the point I'm
+trying to make is that this topic is
+22:15 important. There's a possibility they
+may have a part question or a question
+22:19 in your test.
+But just to make sure that you you
+22:21 understand that you need to read this
+here by yourself. There's not how too
+22:24 much I could do with helping you going
+through each point here.
+22:28 Unless you have a question,
+we will stop here on cables.
+22:34 Any question
+concerning cables?
+22:38 >> No, sir.
+22:41 >> We are clear? Crystal clear?
+So don't park this and leave it on
+22:45 Moodle.
+It's already there. Make sure you review
+22:48 this here.
+No question?
+22:52 >> No question.
+>> Good.
+22:55 All right. So let's move on.
+I want you guys again, I going to share
+22:59 these this some of the information is
+already on Moodle.
+23:02 Um
+just some additional pictures need to be
+23:06 placed there.
+We move on to another
+23:10 very important topic. You must pay close
+attention to what's happening here now.
+23:31 At this point, again, ask all the
+questions that you need to.
+23:35 All right?
+You will be you have an opportunity to
+23:39 work
+in your lab with PLC.
+23:43 But from here on
+to your to when we finish this topic
+23:47 will be all theoretical work.
+And there's a possibility and a
+23:51 probability that a question may come in
+your test next week. All right?
+23:56 So ensure that when we finish the
+session today and we finish the session
+24:00 on Friday
+that you're crystal clear
+24:03 up to a point. All right?
+So am I clear with that?
+24:09 >> Yes, sir.
+>> Yes, sir.
+24:10 >> Yep.
+>> Yes, sir.
+24:12 >> Good.
+>> Yes, sir.
+24:13 >> So let me share what I wanted to start
+today. We take take take my time with
+24:18 this here
+because this is new to
+24:21 most people if not all. I'm not sure who
+would have ever done
+24:24 anything on PLC before.
+Is there anyone in the class who have
+24:28 handled PLCs before, programmable logic
+controllers, SCADA systems, DCS systems?
+24:37 Anyone?
+>> Yes sure it's um
+24:40 I wouldn't call it a crash course
+because we we went a little bit more in
+24:44 depth.
+It was a training for
+24:51 Rizar?
+>> Yes sir I did some as well with silo
+24:56 system or traffic light and those stuff.
+>> Oh you're talking about pick controllers
+25:00 then you're talking about these
+little smart things huh?
+25:04 Is that what we're talking about?
+>> With a lot of PLCs sir, a lot of stuff.
+25:09 >> All right.
+Well we're going to be dealing with
+25:11 industrial type PLCs, all right.
+The stuff that you're going to read in
+25:15 manufacturing plant. This is an example
+of the
+25:18 example of a CPU, very simple CPU. It's
+an extender module. You know there's
+25:25 pieces broken from it but um this is
+what you're going to be working with in
+25:28 your lab similar to these here.
+Uh this this here this topic again is
+25:33 strictly
+what you're going to find now in
+25:37 as again most industrial systems. You're
+talking about oil and gas, they're using
+25:41 Siemens,
+uh
+25:43 banks, breweries,
+DDL,
+25:46 you know they're all PLC systems there.
+Your gas assurance project I'm
+25:50 absolutely sure that they also have PLC
+systems there.
+25:54 And this is industrial type PLC. From
+here on is strictly work that is going
+25:58 to be done with industrial systems.
+And I want to start with a very basic.
+26:04 All right I want to skip this first page
+here before before we
+26:08 we go and I hope this makes a little
+more sense to the end we'll come back to
+26:11 this page. This is basically an
+architecture of a of a PLC system but we
+26:16 get back to that.
+Could be a little bit confusing these
+26:19 two pages here we'll skip that
+and that one
+26:23 and get back this is just a picture of
+the PLC we get back to those here and I
+26:27 want to start just about here.
+All right.
+26:31 So
+basically
+26:34 all right?
+In PLC systems, you have
+26:38 on a I will refer to the board and you
+also refer to your
+26:41 to your notes.
+All right?
+26:46 You have your central processing unit
+which I refer to I can't I was going to
+26:51 write this out up a little bit at top of
+the board here.
+26:54 Uh central processing unit, your CPU.
+All right? Holding
+26:59 here on my hand
+is a Siemens CPU
+27:03 and the brand name you are not going to
+see this is CPU 315-2DP.
+27:09 All right? So there is a name associated
+with this here. All right? The CPU has a
+27:13 name.
+All right? Or model
+27:17 number.
+And they are different
+27:21 types of PLC system.
+All right? Let me make that clear,
+27:25 absolutely clear.
+All right? A different brands. All
+27:30 right? Let put brands here. Brands may
+be better word. Brands.
+27:34 You have the American system
+we call Allen Bradley.
+27:41 The German system
+or Siemens. This is
+27:46 worldwide both of them.
+All right? Huge companies.
+27:50 All right? They are different. I would
+just get I would just use another one,
+27:53 Mitsubishi.
+27:58 The point is you will find in industrial
+plants different
+28:03 PLC
+brands.
+28:06 Very common
+Siemens associated number one and you
+28:10 can also find the Allen Bradley American
+system there too.
+28:13 All right? and lesser brands here, other
+brands. All right?
+28:18 What is common
+all right to all these here? You must
+28:22 have a central processing unit. You must
+have inputs and outputs
+28:27 you know
+to your central processing unit.
+28:30 And the ladder logic or the
+we say the structure the program
+28:36 would be different or the syntax used.
+All right, it Allen Bradley maybe a
+28:42 little bit different than the syntax
+used in Siemens.
+28:46 All right?
+So do you understand what I talk about
+28:48 syntax? All right, that's the term that
+they use if you're going to use a
+28:52 command.
+All right, the command for Allen Bradley
+28:56 may not be the same command that you can
+use in Siemens.
+28:59 All right?
+You know, so
+29:06 not to be confused with with with that,
+we're going to be using
+29:11 what we call
+ladder logic.
+29:16 And ladder logic is you can use ladder
+logic in Allen Bradley. You also use
+29:21 ladder logic in Siemens. Both of them
+uses ladder logic.
+29:25 So line of codes or commands,
+all right?
+29:30 And the CPU need to
+interpret the inputs and the outputs or
+29:34 the changing state
+of those commands. So you continuously
+29:38 monitor those the ladders, each ladder
+in that program.
+29:43 So there are difference in the syntax.
+That's fine. Don't worry about it. But
+29:47 what we're going to use is a simple one,
+what we call ladder logic.
+29:51 And we're going to be using
+the the brand that we're going to be
+29:54 dealing with is Siemens.
+All right?
+29:59 So
+again,
+30:02 not not to to get too complicated in it.
+All right?
+30:07 If you understand the program in
+Siemens, you can also be very easy to
+30:11 understand the program in Allen Bradley.
+Like as if you're programming C++,
+30:16 all right? And if you're programming in
+Python,
+30:19 you know, you can't use the syntax in
+Python to program in C++. They're
+30:23 completely different.
+All right? But by understanding your
+30:27 structure, inputs and outputs, you know,
+you can able to
+30:31 do the same in C++ understanding that
+syntax. But similarly in Siemens, you
+30:37 understand lot of lot of logic and the
+commands
+30:41 getting into Allen Bradley can also do
+that
+30:43 and do the programming in Allen Bradley.
+But we
+30:47 we will stay with Siemens and we'll be
+using the programming language
+30:53 uh ladder logic. All right?
+So, am I clear with that? I hope I'm not
+30:59 confusing you, but just to build
+the idea that
+31:04 there are different brands out there,
+different languages, different syntaxes
+31:07 that they use, but the common what we're
+going to working with is ladder logic.
+31:11 Yes? Clear?
+>> Yes, sir.
+31:13 >> Yes, sir.
+>> Programming is fine.
+31:15 Now,
+CPU,
+31:19 all right? It has a name, it has a model
+number, and there's a reason and I
+31:23 established that in the very beginning,
+there's a very there's a reason why, you
+31:27 know, as again, they have that model
+number
+31:30 on on that because in your program,
+in a PLC program, PLC by itself, you can
+31:37 put everything together
+and make a big rack,
+31:41 all right?
+And put it together
+31:44 and it can be a thousands of euros or US
+dollars
+31:47 and it means nothing.
+Meaning nothing that you do not have.
+31:51 This is a hardware. If you do not have
+the software incorporated into it, it is
+31:57 useless.
+Yeah?
+32:01 So, it has to be a interaction between
+the hardware
+32:04 and the software.
+And I want you to think about your
+32:07 computer.
+If you're going to reload a program,
+32:11 your Windows operating system on your
+computer,
+32:15 you need to ensure that you have the
+software, the driver for the sound card,
+32:19 the driver for the video card, your
+graphics card,
+32:23 you know, your driver for your USB port.
+So, you have to have the drivers in that
+32:29 in the operating system.
+For example, if you have a
+32:32 a Windows 10 computer, you have to
+reload
+32:35 the operating system there
+and you say I'm not going to use Windows
+32:38 10 where the computer was that version
+I'm going to use Windows 98.
+32:44 But the software we need Windows 98 do
+not have the drivers for the computer
+32:50 they have that is more recent.
+You don't have the correct driver for
+32:53 the graphics card
+neither the USB
+32:57 neither the sound card.
+So the software cannot support the
+33:00 hardware.
+All right?
+33:03 So you you limit the functionality of
+your computer.
+33:08 In PLC systems again the hardware must
+interact with your software.
+33:14 Each component of your hardware
+has a model number.
+33:21 All right? And when we do some some
+simulations
+33:26 on Friday possible maybe today it
+depends how far we get.
+33:31 You will understand what I'm saying.
+So
+33:36 you have a CPU
+you have input
+33:42 cards
+you have output
+33:47 cards.
+All right?
+33:49 Your input cards can come in the form of
+you have
+33:54 digital
+33:58 inputs
+34:02 and you have analog
+inputs.
+34:07 Similarly
+the output cards
+34:10 you have digital I'll just use DI now
+just put a bracket here DI
+34:15 AI
+and you have analog
+34:23 outputs.
+34:26 All right?
+34:29 You have power supply I'm just building
+a PLC system here I have a power supply.
+34:37 You must supply power
+to to
+34:41 Now basically
+this is just about good enough
+34:45 for me to run an industrial plant,
+basically,
+34:49 because I can have now
+based on the size
+34:54 of the plant,
+I can have multiples of input cards,
+34:59 multiples of output cards with one CPU
+and then I can have
+35:05 extenders or remote we call remote I/Os
+or remote input outputs.
+35:11 All right? And a remote input output
+allows you.
+35:16 All right? I can add here
+remote
+35:20 I/Os.
+Input output. I'm just going to make it
+35:24 short. All right?
+Input and outputs.
+35:28 And this remote I/O can allow
+you to program with one CPU
+35:35 an entire operation.
+All right?
+35:39 Entire manufacturing plant. It could be
+one machine, it could be
+35:44 one CPU per machine
+or it can be like
+35:48 scatter systems or DCS systems.
+One
+35:52 system that runs an operation. Again, it
+depends on the size of the operation.
+35:58 So I'm building now
+the system. So my CPU I must have this
+36:02 is the brain of the operation.
+Central processing unit.
+36:07 All right?
+Each one of these guys have a name
+36:11 and model number. All right?
+36:15 The name input card, output card and
+there's a model number associated with
+36:18 it.
+All right?
+36:23 Having all the hardware
+36:28 means nothing
+if the software cannot interact with it.
+36:33 So this here is hardware. I'm just going
+to keep very simple up to this point.
+36:38 Hardware.
+And I don't no need to build
+36:43 the software.
+Before we get to the software, I need to
+36:47 build the the the electrical
+connections and for you to understand
+36:54 first of all with your hardware
+how these hardware interacts with
+36:59 [snorts]
+you know your
+37:02 relays,
+these fellas here, your circuit
+37:05 breakers,
+your contactors, how this wiring is done
+37:10 and I had a sensor somewhere.
+All right? And these sensors here.
+37:15 All right?
+Now
+37:20 the CPU has to interface with these guys
+here in the field,
+37:25 interpret the data coming from this guy
+here
+37:29 through the software
+and then generate an output based on
+37:34 what the logic
+is stating or asks the PLC to generate.
+37:39 All right? And the logic meaning logic
+output meaning here listen I want to
+37:42 move a robot arm from A to B. I want to
+put a stopper in. I want to speed up a
+37:48 motor.
+You know I want to start a motor. Things
+37:51 like that. Those are you can have output
+condition based on input values.
+37:56 That's the reason why we have digital
+inputs,
+37:59 analog inputs, digital Oh, sorry. Nobody
+mentioned that. That was wrong.
+38:05 Digital
+outputs.
+38:13 All right? Not input. We have inputs
+here already.
+38:15 Output.
+And we have analog output.
+38:20 So we need to interface the field
+instrument
+38:25 and we or these field we call it field
+instrument.
+38:28 All right? These guys here
+with
+38:32 my CPU.
+And then I write a program for us to
+38:35 need to know what the strategy that
+you're going to be working with. You
+38:38 just can't connect up wires and put in
+input cards and output cards and then go
+38:42 to write a program.
+First you need to design your project.
+38:47 And when designing your project, you
+need to know
+38:51 how many inputs,
+how many outputs,
+38:55 all right? And the inputs are do I need
+digital inputs?
+38:59 Do I need analog inputs for my project?
+Do I need digital output? Or do I need
+39:04 analog output?
+You have to write those down on paper
+39:08 and
+build your strategy on paper first.
+39:13 All right? I'm not saying you have to,
+but that's a good way to start.
+39:17 If you want to go straight and start to
+wire it without knowing what your
+39:20 structure is going to be,
+you know, it's
+39:23 it's tendency to make mistakes. And then
+you realize, hey, listen, I need an
+39:26 additional output card. And then you
+have to run back to the supplier out to
+39:30 Germany
+to buy a card when your project deadline
+39:32 is tomorrow.
+All right?
+39:35 So there's a reason why you list all
+your inputs, list all your outputs,
+39:40 and then you know that based on these
+inputs and outputs, I need x number of
+39:43 input cards,
+x number of output cards.
+39:47 You of course you only need one power
+supply, you would need maybe more than
+39:50 one I/Os because a big operation.
+And that remote I/O means it's a
+39:55 different point in the plant and we
+dealt with that a little bit later on.
+39:58 All right? So we're building now the
+electrical connection, the interface
+40:03 between these here
+and your CPU. All right? So if I say
+40:08 that
+40:11 I have here field
+instrument,
+40:20 and this field instrument is interacting
+with my
+40:25 a PLC system.
+All right?
+40:29 It's my field field instrument. And
+inside of this guy here, I have
+40:34 my software
+to interpret the data.
+40:39 Of course, and the software cannot work
+without your hardware.
+40:43 All right?
+40:45 And here is electrical these are at this
+point is an electrical connection.
+40:52 Connections, all right? Physical wires.
+And you may be able to you can use again
+40:58 your
+signal wires.
+41:01 And for your PLC might need a power wire
+to power up your PLC.
+41:06 So,
+41:10 in the PLC we break that down. We need
+inputs and outputs.
+41:14 We need a software and the inputs and
+output it has the cards. That's your
+41:17 hardware. Now we need to interface
+my field instrument
+41:22 like these guys here
+with my PLC.
+41:27 Now
+let's say for example
+41:29 I'm going to take this out. That's a
+general structure.
+41:34 I have a
+a sensor here.
+41:39 I'm just use a general sensor.
+And I have
+41:43 a sensor into a
+digital input card. I'm just going to
+41:46 use DI.
+41:49 Digital input card.
+A sensor connected to a digital input
+41:54 card and this digital input card is of
+course connected to my central
+41:58 processing unit.
+Simple structure.
+42:03 And I have to wire up the sensor
+for the CPU to interpret
+42:09 the signal coming from the sensor.
+42:13 I just cannot go and make a connection
+of wires
+42:17 to my DI
+and assume that my software
+42:24 written
+will interpret
+42:28 the sensor
+signal.
+42:31 And let's say a good example is
+I have sensor one
+42:37 sensor two and in industrial
+applications you have some some
+42:40 operations have hundreds
+of different types of sensors sending
+42:44 back information into your central
+processing unit. Just to let you know
+42:49 it's not only one and two.
+All right?
+42:51 And I have one connected
+to the same digital input card.
+42:57 All right?
+43:01 The question is
+my central processing unit
+43:06 has a software written
+43:10 but when it is scanning
+that software, scanning what the
+43:14 software we call our program now, let's
+call this our program.
+43:19 All right?
+It's scanning.
+43:23 How does that central processing unit
+know
+43:27 but using that program and is scanning
+that program from the top to bottom, to
+43:31 left to right
+top to bottom
+43:34 that I'm seeing data from sensor number
+one
+43:38 and I'm seeing data from sensor number
+two and interpreting those datas.
+43:42 Very important because I can have 100 is
+here
+43:47 feeding information back
+through my wire
+43:50 signal wire.
+All right? And this wire can either be
+43:53 these signal wires here you can have and
+they're different protocols
+43:57 and we dealt with the different
+protocols as we get into the topic
+43:60 meaning
+communication protocols.
+44:03 All right?
+You'll be dealing with one in your lab
+44:07 called Profibus.
+44:11 All right?
+One communication
+44:15 protocol called Profibus and a Profibus
+cable
+44:18 that is connecting
+a CPU with a remote terminal using
+44:23 Profibus and start and stop your motor.
+But let's get back on track here.
+44:30 So
+44:32 the question I was I was getting back to
+is
+44:37 how do you know, how does CPU know
+when it is scanning that program
+44:41 that is sensor one or sensor two
+which one of the signal interpreting.
+44:48 So the key now if you're going to
+connect we just don't connect wires
+44:53 we connect them at specific
+addresses. So now we're introducing the
+44:59 term. We are introduced the term called
+program software and program
+45:02 communication Profibus. I take this out.
+We get back to this later on.
+45:06 All right.
+I introduce now a term called address.
+45:14 The address key
+for this CPU
+45:19 to know whether it's it's interpreting
+data from sensor one
+45:24 or it's interpreting data from sensor
+number two
+45:28 or sensor number 110
+for example.
+45:33 All right.
+So addressing is now critical. So I'm
+45:37 connecting wires to my digital input and
+my CPU in place. I have a program
+45:42 written
+and I need my program when my CPU is
+45:45 scanning
+all right to interpret the data
+45:50 the CPU to interpret the data based on
+my ladder logic and program
+45:54 whether the information is coming from
+sensor one
+45:57 or it's coming from sensor two. So I
+need to address
+46:01 apply an address
+all right to these sensors here.
+46:07 And that's how he's going to know
+that he's speaking to one
+46:11 or he's speaking to two.
+46:14 Up to this point, any question?
+46:21 >> No, sir.
+46:25 >> We are clear
+up to this point. We're going slowly
+46:28 developing this system very slowly.
+Sharma,
+46:33 you're clear up to this point?
+46:36 Good.
+46:39 Leanna Cummings,
+any question?
+46:43 >> No question, sir. Clear.
+>> Right. So now
+46:49 I'm going to start with one card, a
+digital input card.
+46:59 And on this digital paper card,
+I'm going to lay it out.
+47:06 I'm going to put eight circles here on
+this side.
+47:11 1 2 3 4 5 6 7 8 So DI
+All right.
+47:18 And I'm connecting to this card is
+sensor.
+47:25 I need to address this here properly.
+And as I say, I'm using the sensor here.
+47:29 The sensor is a four wire sensor.
+And for information, I'm just going to
+47:36 divert for a few minutes because we need
+to understand something here.
+47:40 Very common. I'm going to If I draw this
+rectangle representing this sensor, this
+47:44 is a photoelectric sensor.
+47:52 All right, there's a photo
+electric.
+47:56 There are different types. We have
+categories of sensors which we're going
+47:60 to be dealing with.
+We introduce them slowly as we go as
+48:03 required.
+And this sensor
+48:06 you can have three wires or four
+wires coming out from the sensor here.
+48:12 We need to wire it up here on this port
+here.
+48:15 This communication
+point here.
+48:19 All right. Let's say we're working with
+three wires, a three wire sensor.
+48:25 Three wires need to be connected here.
+48:30 Industrial application, it is very
+common
+48:34 that the color coding used for these
+sensors are
+48:42 blue.
+48:45 Let's see if I get the colors in.
+Black.
+48:51 And I do not have
+a brown marker, but I 'm going to
+48:55 try to put it properly here on that.
+Brown.
+48:58 All All
+This is a color code
+49:02 of a three wire typical industrial
+wire, all right?
+49:12 Let's going to find that sensor
+49:16 wire to show you, but I will probably
+show you in another session.
+49:20 All right.
+Now each wire color represent
+49:26 something.
+And unless you understand
+49:31 the color code
+for these sensors connection,
+49:36 all right, a four wire sensor will have
+a white on it.
+49:39 But we stick with three for now for make
+it simple for the beginning.
+49:44 And by understanding
+the color code in here, we can
+49:49 be in a better position
+to make the connection
+49:53 to my digital input card.
+49:57 Good.
+I have a blue
+50:01 is my negative.
+50:04 All right.
+Black
+50:07 is my signal.
+50:11 Brown
+is my positive.
+50:14 And this is industrial standard.
+All right.
+50:19 For sensor wiring,
+your negative is a blue.
+50:23 The black is a signal
+and the brown is your positive.
+50:30 The brown
+and the blue
+50:33 is your power.
+50:37 The sensor by itself
+50:40 need power.
+50:43 All right. That's the reason why we
+going to apply power to the sensor. And
+50:48 this sensor here, for example,
+50:52 is 24 volts.
+50:55 It's DC.
+All right.
+50:60 24 volts
+using direct current.
+51:04 That's the reason why we have negative
+and we have positive. If we were using
+51:09 AC,
+you would have been live
+51:12 and neutral.
+Clear?
+51:18 >> Yes, sir.
+>> Right.
+51:21 So
+24 volt DC.
+51:23 So that's my power, my blue and my brown
+is my power and black is my signal.
+51:29 So if I'm using a photoelectric sensor,
+meaning this is sending out a light
+51:34 signal
+and the light signal could come off of a
+51:37 reflector.
+Basically, the different sensors
+51:41 basically can do different things.
+And and if there is a object that
+51:45 crosses the sensor,
+then the sensor switches.
+51:50 All right?
+A switch may be on or off depends on the
+51:54 type of sensor. Switch meaning that
+internally in the sensor,
+51:59 it activate a contact.
+52:04 So
+if I wired up the sensor here,
+52:11 I have to send positive and I have to
+send a negative to it
+52:15 and my return is cable is my signal
+signal.
+52:20 So this guy here is my brown wire.
+52:24 I may ask a question, where is the power
+power for this signal for the sensor
+52:29 coming from?
+52:38 In the PLC system,
+as I mentioned, you have to have a power
+52:42 supply that powers up every one of these
+guys here.
+52:48 You need power for it to run and this in
+this case these are 24 volts
+52:52 power supply.
+All right, they will take uh
+52:56 230 110 input,
+convert that to 24 volt DC
+53:01 and that powers up these guys here.
+53:06 Your
+power supply,
+53:09 all right?
+It's coming from an external source
+53:15 in this case.
+So I need to power up the sensor from
+53:19 external power supply.
+53:24 And the power supply that I can use, I
+can use the same power supply that is
+53:27 connected to my
+CPU.
+53:31 This is my CPU here,
+and I have a power supply connected
+53:35 there. There are specific power supplies
+that you can use
+53:38 sell sold by Siemens that supply power
+to your CPU and the digital output. You
+53:42 can use the same power supply
+if it has the ampere capacity,
+53:47 all right? You don't overload them,
+and supply the power to the sensor.
+53:53 They need the sensor need power for the
+internal electronics to operate.
+54:00 Now,
+I'm going to take this out here again.
+54:04 Those understand that.
+So I'm just going to write here
+54:10 a unit
+called a power
+54:14 supply.
+54:17 All right?
+And the output,
+54:19 I'm just put the output, just make it
+simple,
+54:23 24 volt
+DC out.
+54:27 I have a positive
+and I have a negative.
+54:33 So
+my sensor here
+54:37 is connected to my positive.
+Negative connected to the
+54:43 negative. To make it simple,
+I'll just support the negative on this
+54:46 side here
+because sometimes I find these boards
+54:49 got too much too many lines on it.
+54:57 Now, at this point,
+this is 24 volts
+55:01 DC rated. They can have different
+rating of sensor. I'm using 24 volts so
+55:06 now for simple, make it simple. That's
+very common though, by the way, 24 V is
+55:10 very common.
+55:14 Powering up this sensor alone by itself
+doesn't help nothing.
+55:18 As I mentioned, I need the signal.
+And this guy here, which is my black
+55:23 wire here,
+55:26 is my signal wire.
+55:31 And I need that signal
+to be connected
+55:36 to my digital
+input
+55:39 card.
+55:42 And the digital input that we're talking
+about is not not ones and zeros in
+55:45 binary.
+No, that type of digital signal. In this
+55:49 case, my digital is 24 V DC.
+All right?
+55:55 So
+I need to connect this wire here
+55:58 somewhere on these one
+to eight terminal
+56:03 on my digital input card.
+And also let you know the card can have
+56:07 more than eight terminals. We're
+starting with the very basic just to
+56:11 establish the theory.
+All right?
+56:15 So the question is
+where on the eight terminals
+56:20 do I connect
+this sensor to?
+56:25 And term that we're going to use, we we
+have to address, we have to use the
+56:29 address.
+All right? The correct addressing
+56:33 for the sensors to know whether it's
+sensor one it's reading data from
+56:38 or sensor two
+it is reading data from or sensor number
+56:42 350 on huge applications and industrial
+applications.
+56:50 So now I need to establish a few things
+more.
+56:54 How do I
+address
+56:57 the
+56:60 label first, not address, label
+my card?
+57:06 So labeling meaning
+let me let me be clear this.
+57:11 The labeling meaning that my
+and I'm I'm going to introduce a term
+57:14 here again. I'm going to take this out.
+I hope you guys are just making a quick
+57:18 note of that.
+My
+57:21 bit
+B I T
+57:24 my bit position.
+57:29 All right?
+57:34 On this card.
+57:38 My bit position
+in I'm dealing with
+57:43 Siemens, remember that.
+And I use a Siemens digital input card.
+57:48 And I need to know before I can apply an
+address
+57:52 I need to put my labels here
+or my bit position on my card.
+57:59 This card has eight bits.
+58:04 Meaning that you can receive eight bits
+of information.
+58:11 My first
+terminal, all right, on the card
+58:17 and I do have a card here. I have to
+show you one tomorrow on Friday.
+58:22 On this terminal, the first terminal
+is referred to as bit position
+58:29 at zero.
+58:32 Second one, your bit
+is number one.
+58:36 Your third is bit number two, bit number
+three, bit number four, bit number five,
+58:41 bit number six, and bit number seven.
+I have eight bits
+58:47 on this card.
+This card can handle eight inputs.
+58:54 And these are my bit position.
+58:58 Zero to seven.
+59:04 How do I address
+is the key
+59:08 this sensor number one. They call it
+sensor number one.
+59:12 And my signal wire because what is
+important for me
+59:15 is that when this sensor is activated
+somewhere in my process,
+59:21 I need the signal coming from it. And
+before I said my black wire is my signal
+59:26 wire.
+This is the guy I'm depending to send me
+59:31 either a signal that is high
+or a signal that is low,
+59:35 meaning that I have 24 V
+or I do not have 24 V because internally
+59:40 in here
+is basically a switch.
+59:45 All right? In the design, I'm not going
+to get into the design.
+59:48 All right?
+59:53 And in this sensor, in this design,
+when the sensor is activated,
+59:59 what happens is that this switch closes
+here.
+60:02 That's for the demonstration purposes.
+This switch closes here.
+60:07 All right?
+Before there was 0 V on this here,
+60:11 but when the sensor is activated,
+I have now this switch closes. So you
+60:16 take the positive here,
+24 V and it's setting. So I have up here
+60:20 here 24 V.
+60:24 That's the same means signal. I want to
+mean switching or activated.
+60:29 It means that when I cross the barrier
+here and I block the light,
+60:34 I all internally in the sensor
+there's a switching operation. I'm not
+60:39 going to delve into the detail of that.
+And the 24 V move from here
+60:45 through my signal wire. So my signal now
+is a 24 V DC signal
+60:49 when it's activated.
+When it's not activated, it is 0 V.
+60:56 And I need to address where I'm putting
+that 24 V to on this card. I have seven
+61:02 positions.
+Sorry, eight.
+61:05 eight bit positions.
+I need know where will I connect it.
+61:11 Uh let's assume
+that I connect this here
+61:16 to number six here.
+61:20 I screw down the terminal
+and the black wire is connected to
+61:27 that terminal there.
+Terminal
+61:32 six bit position that's bit number
+seven. I'm starting from zero.
+61:38 Bit number seven.
+61:42 Now
+I need to clean some some clean up some
+61:46 space here.
+Take this out.
+61:52 Your CPU
+central processing unit. This is the guy
+61:57 if you go on your screen.
+All right, I'm just going to run a quick
+62:01 check on the architecture here so you
+understand this section that I know I'm
+62:04 doing here.
+Your central processing unit.
+62:08 All right, you're seeing your screen
+there with a circle that I just put
+62:11 there. Yes or no? Computer screen.
+>> Yes sir.
+62:15 >> Now your central processing unit has
+what we call the
+62:20 program
+and data memory area.
+62:24 That's this guy here. He has
+the program and data memory area.
+62:31 That's his job.
+Not the analog input card,
+62:35 not the digital input card,
+not the analog output, neither the
+62:40 analog input.
+Those guys do not have memory area.
+62:45 Your CPU is solely responsible for
+controlling this area here, program and
+62:50 data memory.
+That's this guy. He has a memory.
+62:53 All right, that's the architecture
+there.
+62:55 And there's a reason I'm mentioning
+that. All right?
+62:58 So
+when you're connecting
+63:02 a CPU
+63:06 CPU
+that's this guy here.
+63:12 And let's assume for assumption
+I'm connecting because at the back here
+63:17 there are some jumpers.
+All right, You get to know that. I'm not
+63:19 going to confuse anybody here right now,
+but electrically connected to.
+63:24 When I connect my CPU
+63:29 to unless is an analog input card,
+the CPU who has the program
+63:36 and data memory,
+he will allocate
+63:41 automatically
+the memory area that this digital input
+63:47 card will use.
+CPU does that.
+63:52 All right? So remember,
+this is a guy, this is an actual central
+63:56 processing unit
+315-DP
+63:60 All right? CPU 315-2 DP.
+DP has a meaning. We talk about that
+64:05 later.
+64:08 All right?
+64:10 It has some additional memory here with
+an SD card
+64:15 connected here, but we're not going to
+get into that until probably later on
+64:19 too.
+So when they're connected electrically
+64:23 and you powered up the system
+and you connect your
+64:27 programming software
+to your CPU,
+64:33 the CPU will allocate the this specific
+digital input card
+64:40 a memory area. So it says, hey listen,
+you,
+64:44 I want you to use this memory area. I'm
+allocating you this memory area.
+64:50 I have X number of bits in my memory,
+but then you use this area here only
+64:55 because if I have some more coming and I
+have multiple in the rack, I have
+64:59 multiple AIs and AOs and DIs and DOs,
+each need to be assigned memory area. So
+65:05 the cost of the CPU
+when you're buying them,
+65:09 the cost is determined by the amount of
+memory the CPU has because it can be
+65:13 very cheap
+with low memory, meaning that can only
+65:16 handle a few inputs and outputs.
+65:20 So he just to note, is responsible for
+the memory allocation.
+65:27 Good. Let's get back on track now.
+It becomes clearer when we look at the
+65:32 software, but now you have to
+follow
+65:36 theoretically
+what I'm dealing with.
+65:39 And I hope you guys are following. Yes
+or no?
+65:43 >> Yes sir.
+>> Following yes sir.
+65:46 >> CPU.
+So a CPU is connected to this guy here.
+65:51 I'm just going to draw the DI here.
+And the CPU says listen,
+65:58 I want you to use
+memory area
+66:02 zero
+dot dot dot
+66:07 one.
+66:10 This is the memory area
+that I wanted to use.
+66:18 I want you to use zero
+dot dot dot one. How you would know
+66:22 that?
+Your interfacing software, not not the
+66:27 program. Don't mix up my program. A
+program is my written program.
+66:31 You must have a software like Windows 10
+or Windows 11 that is interfacing with
+66:36 your hardware.
+Similarly in Siemens, your programming
+66:41 software,
+right? With a semantic manager,
+66:46 right?
+That is your interface when you connect
+66:51 your program to specific terminals
+to this guy here,
+66:56 you will you will see
+the memory area. You have to know of
+66:60 course where to look.
+And I will show you that in the
+67:03 demonstration and you will have to do
+that in your lab.
+67:07 Of course not everybody because there's
+limited one terminal only.
+67:13 It will give you this value.
+67:16 And I'm written writing this down
+so that
+67:20 we are not seeing that in the program,
+but just to let you know
+67:23 he will assign this memory here, but you
+need to interpret what this what this
+67:27 value these values means.
+All right?
+67:32 This is telling you for the DI, this
+specific card this card has a model
+67:37 number,
+67:41 and you have to input that model number
+into the program project that you're
+67:48 writing
+so that
+67:52 the CPU knows that this model number
+only has eight bits [snorts]
+67:58 because you have
+the manufacturer
+68:03 over the years have developed multiple
+different digital input cards, hundreds
+68:10 sometimes, and I will show you this in
+the software of different models
+68:14 with different number of bits.
+In this case here,
+68:19 I only have eight bits.
+All right? Let's take that one out
+68:22 there.
+And based on the model number that you
+68:26 inputted,
+it will tell you to use
+68:29 0. dot dot dot. I took out the one just
+so because there's only eight bits, and
+68:33 I'll explain that later on.
+How do you interpret this here?
+68:39 This really means that
+your first bit
+68:44 in your address, this first bit here in
+your address is a DI,
+68:49 all right? And we'll use inputs as I
+will be I
+68:55 0.
+0.
+68:59 Second address is I
+0.1
+69:04 and I continue down the line 0.2
+I 0.3
+69:10 I 0.4
+69:15 I 0.6
+I 0.7
+69:21 Now that I have established
+some address
+69:29 into this digital in
+card.
+69:32 Specific digital input card because each
+digital input card
+69:36 will have a different
+memory area that never be the same. The
+69:42 CPU never assigned same because you have
+a problem with signal interpretation.
+69:47 They're all unique.
+69:50 Am I clear up to this point?
+69:54 >> Yes, sir.
+>> Yes, sir.
+69:55 >> Yes, sir.
+69:58 >> Elisha Clark?
+70:02 >> Yes, sir.
+>> Are you following Christina Singh?
+70:06 >> Yes, sir.
+>> Darren Knot?
+70:10 >> Yes, sir. Following.
+>> Jaydon Singh?
+70:15 >> We're following.
+>> Anyone with a question? Nathan?
+70:21 >> No questions, sir.
+>> Ernesto?
+70:26 >> No questions, sir.
+70:30 >> Liana
+Cummings?
+70:34 >> No questions, sir.
+>> Right.
+70:38 Now
+I have established my addressing.
+70:43 I need now to interpret because I have
+physically connected
+70:47 the cable to address I 0.6.
+70:55 So if I physically connect
+my cable
+70:60 to I 0.6,
+71:04 if I'm going to write my program
+this is my ladder logic. Now I'm going
+71:10 to my program.
+I'm not talking about the software that
+71:13 you're interfacing with. Now I have to
+write my program for my project.
+71:19 And I want in my program
+to recognize sensor number one.
+71:25 And I want to know I write in the
+program where
+71:29 the signal is located. The address, I
+need to know the address
+71:35 so that my CPU when it is scanning the
+program
+71:39 left to right,
+top to bottom,
+71:43 you know where when you see a change in
+the status of the signal,
+71:48 you know that it is coming from sensor
+number one.
+71:53 So
+71:56 if I write a ladder logic
+and I say I started my rung,
+72:01 all right?
+I draw a line here.
+72:05 It's my first network.
+72:09 Clear marker here.
+72:12 And I open up a normally open contact.
+See here, my sensor is normally open.
+72:21 That would only close
+when this sensor is activated, when
+72:26 there's an object that passes in front
+and block the the light because the
+72:30 photoelectric is a light beam that is
+going out.
+72:35 When it's blocked,
+my normally open contact will close.
+72:41 So I'm representing my sensor
+with a normally open contact
+72:47 in my ladder logic program. Ladder
+72:52 logic.
+72:55 And I'm moving this out I'm writing a
+very very simple thing for demonstration
+72:59 here, right? Just bear with me.
+One
+73:07 just two
+2.2
+73:12 I just need two addresses here basically
+in my first in my network, my first rung
+73:17 in my network.
+73:21 And let's say this is sensor number one.
+There's a labeling how it is done, how
+73:25 to label it. Of course, we will go
+through that labeling
+73:28 in the software. There's a specific
+label. So this is number one
+73:33 sensor.
+73:36 So here I have to put an address on it.
+So on my address here was I
+73:44 0.6.
+73:48 So I have to put here I
+0.6.
+73:54 That's my input.
+73:58 Because I physically
+74:02 screw down this wire to this terminal.
+And by understanding that it is a eight
+74:07 bit card
+and by understanding that I start my bit
+74:12 counting from zero
+74:15 down the line and by understanding that
+my CPU has a signed and and a memory
+74:22 area for addressing starting with zero
+dot dot dot.
+74:28 So I have to use
+this specific address in my program.
+74:35 I 0.6.
+74:42 And this is basically an output here.
+I'm not going to deal with that yet.
+74:47 That's an output.
+So if I add another rung here
+74:55 and I generate another an output in the
+second network
+75:01 and I have labeled this here
+I
+75:04 0.1 for example.
+75:10 And I wanted I 0.1
+75:15 to be my sensor number one.
+All right? I really wanted that to be my
+75:20 sensor number one. So now
+in my program that's why it's good to
+75:25 write down the inputs and the outputs
+and assign addresses and on them. That's
+75:29 why it's important. You don't do that
+while you're programming.
+75:35 If I wanted
+I
+75:38 0.1
+to be sensor
+75:41 number one sensor,
+what do I do?
+75:47 Anyone?
+75:54 >> Sir, you'll have to change the sensor
+wire connection from 0.6 to 0.1
+76:03 which we did the black wire.
+>> Anyone else?
+76:12 Sion Smith, you agree with Felix?
+76:21 Montel Tobin,
+you agree with Felix what he just said?
+76:26 What do you hear do you hear what he
+said?
+76:28 What he said?
+76:31 >> Yes sir, I agree.
+I could change it from 0.6
+76:36 to
+0.1.
+76:39 >> Right.
+So now Jit Sharma,
+76:43 you agree with Felix?
+>> Yes sir, I agree with him.
+76:47 >> Travon?
+76:51 >> Yes sir, I agree with him.
+76:54 >> Yog
+Punraj?
+76:58 >> Yes sir,
+I agree.
+77:01 >> Merchant?
+77:07 Blair?
+>> Yes sir.
+77:09 >> Yes sir, I agree with him.
+>> Thomas?
+77:13 >> Sir, I agree with him.
+>> Chong Nethon?
+77:17 >> Yes sir, I agree as well.
+>> Rizar?
+77:22 >> Sir, I agree.
+>> Torian?
+77:30 >> Oh, I'm a crackhead.
+>> Yes sir, I agree.
+77:33 >> All right, so I think I I've a good
+cross section here of the
+77:36 the class here.
+So
+77:39 they give me some hope there,
+that you're following what I'm saying
+77:42 here so far. All right?
+So if I have to change my program,
+77:48 all right?
+And I want my sensor number one
+77:52 and I I want you to use this address,
+my theoretical address. This is your
+77:58 program. This is my software.
+78:02 All right? This is a guide I'm
+programming.
+78:05 That's where your software
+must match
+78:09 what your hardware
+has.
+78:12 So if I have to write and I say in this
+rung, I want
+78:17 my address for sensor number one to be a
+bit position
+78:21 one
+address zero. So it could be I 0.1.
+78:28 I physically need to move the cable
+78:34 to this position here
+and screw it down here.
+78:38 That's how
+the CPU will know that it is if we
+78:43 interpret this data because when it is
+scanning the program,
+78:47 the CPU scans from left,
+goes across here to the right, scans
+78:51 across looking for changes. This is a
+very simple
+78:56 line here program that can have multiple
+inputs and outputs. Up not outputs,
+79:01 sorry, inputs
+condition.
+79:04 All right?
+So he's scanning, he's looking for the
+79:07 changes in the input
+and then he will update the output based
+79:13 on the condition of my ladder.
+79:18 What is it that it says here?
+In this case, it's very simple.
+79:25 If my sensor is activated, I have 24
+volts coming in here. This contact
+79:30 closes. All this is telling my
+CPU when it scanned from left to right,
+79:35 hey,
+I've noticed an input signal at bit
+79:39 Oh, sorry. I'm using the top one here.
+Uh
+79:43 I need to use this one here because just
+made a change.
+79:47 So let me finish scanning first. I'm
+jumping ahead.
+79:51 Scans from left to right
+and scans from top
+79:55 to bottom.
+79:57 In this program, we only have two
+network.
+80:01 And just to let you know
+programs and very complex programs, you
+80:05 can have millions of codes.
+Think about it with subroutines running
+80:12 somewhere in the back there and then
+it's bringing back an input here.
+80:17 We we're starting. We're beginners.
+We're only doing two.
+80:21 So meaning that when it goes from left
+to right
+80:23 it looks for the change in the status of
+my inputs and update my output.
+80:30 Similarly, when you go left to right, it
+comes down
+80:33 right?
+Comes like this here.
+80:37 Down again top to bottom and then it
+goes across and he's looking to the for
+80:42 any changes in the status of my inputs.
+And then it updates the outputs.
+80:47 These are relay coils here, internal
+programmable relay coils.
+80:52 All right?
+And then he updates this here.
+80:59 So
+if I need to interrupt it
+81:03 again number one sensor input
+81:09 I need to wired it to the address
+that is in my program.
+81:16 And in the case where I mentioned that I
+had two sensors connected
+81:21 in my very first development
+of PLC when we talk about here, there
+81:25 are two sensors. How do you know
+whether the input is coming from one
+81:30 or the input is coming from number two?
+It now is going to I hope not that it
+81:34 going to be very clear if I add another
+sensor
+81:39 in my circuit.
+All right?
+81:42 If add another sensor here,
+uh I'm going above the board.
+81:48 Camera is set up bad today.
+All right, I'm I'm adding another sensor
+81:52 here.
+I'm just going to use the positive here,
+81:56 the the signal wire.
+81:59 And I wired it physically
+into this slot here, that sensor
+82:07 number two.
+82:10 So in this
+rung here,
+82:17 I want to add
+sensor number two
+82:22 into my program.
+So I
+82:25 address it I
+0.4
+82:37 Correct?
+>> 0.3 sir.
+82:40 >> Oh, you jump ahead. I I I'm I'm asking
+Shimar Shimar Adams.
+82:47 Am I am I
+>> it's not correct.
+82:50 >> Am I doing the correct things Adams?
+>> No sir, the address is currently wrong.
+82:57 >> My address is currently wrong.
+Why is my address currently wrong? I I
+83:01 just I just gave it 0.4.
+And I call it sensor number two.
+83:08 Tell me why.
+Why am I wrong?
+83:12 >> Your sensor two the signal cable is into
+I 03 I 0.3. So your address should be I
+83:20 0.3 to match up with that.
+>> Montel Tobin, is Adams correct?
+83:32 Terry?
+83:34 Terry?
+>> Sir, I think
+83:37 I think it should be 0.3.
+>> Christina Singh?
+83:43 Is Is correct that what Shimar said that
+if I address 0.4
+83:50 put 0.4 here and I call this sensor
+number two that I'm incorrect.
+83:55 I'm doing nonsense.
+I need to move the signal wire. This is
+83:59 my black wire here.
+84:03 Signal.
+I need to physically move this wire
+84:08 here. No, sorry. I'm not moving the
+wire.
+84:11 I need to put my address as I if I
+physically connect it here, I need to
+84:16 put my address as I 0.3 here instead of
+I 0.4.
+84:21 Is that correct Christina Singh? I need
+to do that.
+84:30 Yes or no?
+>> I'm sorry I'm not sure.
+84:32 >> Not sure.
+Devon Das.
+84:36 And these are good answers because I
+need to know that that if you guys are
+84:39 following
+because you need to be crystal clear
+84:41 when we finish here.
+Devon Das.
+84:45 >> Yes sir. I agree with Mr. Shimar.
+84:50 >> Uh
+Sayona Singh.
+84:58 Are you following? What do I need to do
+here?
+85:07 I'm not hearing you.
+Leon Prasad.
+85:14 Robertson.
+85:18 >> Sir Shimar is correct. You're already
+connected to 0.3 so you'll need to
+85:22 change input to 0.3.
+>> So instead of using 0.4 I need to put
+85:26 0.3 here?
+>> That's correct.
+85:32 >> Torian.
+85:37 Is that correct?
+>> I agree I agree with Shimar
+85:42 from changing IO four to IO three.
+>> All right.
+85:47 So there's still a few
+persons in the class that
+85:51 need to get to this point. All right? So
+that's fine. That's fine. Don't be
+85:55 afraid to say that you're not you know,
+I'm not sure.
+85:59 All right?
+86:01 Don't worry about it. This is new stuff.
+If you're new if you're new all this
+86:05 here you're not have been in ELE 21 28
+class. All right? So don't worry about
+86:08 it.
+If you don't know, say that you don't
+86:12 know so that we can review everything.
+All right?
+86:15 And go back from the beginning.
+But so
+86:20 I cannot use 0.4 here because physically
+my cable is 0.3 so I'm going to put it
+86:24 at 0.3 here
+in my addressing and that would be
+86:28 sensor number two.
+So let me just review something here.
+86:36 persons.
+Let's say I have a input card here
+86:41 digital input.
+In this card I have
+86:47 terminals. That's where you're screwing
+down your wires on. All right?
+86:53 Uh
+I have
+86:56 eight of them.
+87:01 Eight terminals.
+87:07 This here is a screw and you physically
+you can connect wires. These wires here
+87:11 these signal wires. Let me get back my
+screen. The signal wires
+87:18 All right? And my black wire which is my
+signal wire for my sensor connected to
+87:22 my sensor here.
+All right? It's connected.
+87:26 The black guy this fellow here this wire
+here is what's going to bring back my
+87:30 signal. So I know I have to connect
+whenever I connect up my sensor
+87:35 this wire is my signal wire.
+87:40 So and sensors
+just to make it clear
+87:48 and let's say we're using a three-wire
+sensor,
+87:50 three wire.
+There are different, there are four
+87:53 wires, some sensor has five, commonly
+three and four.
+87:58 The sensor has
+three wires coming out of this here.
+88:04 [snorts] All right?
+88:07 I have a brown.
+88:13 I have a blue.
+88:18 And I have a black.
+It's industry standard here. We're not
+88:23 making this up.
+All right?
+88:26 My brown because the sensor is a 24 volt
+DC.
+88:32 All right?
+My brown wire
+88:36 is my live wire.
+Right, Felix?
+88:39 Ernesto?
+>> No, sir. Positive.
+88:43 >> What's that?
+>> The brown is a positive because you're
+88:46 dealing with DC current DC current, sir.
+>> Ah.
+88:49 You're you're alert today.
+All right? My brown is my positive.
+88:56 My blue is my neutral. Yes? Ernesto?
+89:04 >> No, sir.
+Negative.
+89:06 >> Negative.
+89:10 That's my negative here.
+All right?
+89:13 This guy here is my signal
+wire. This is this wire out of the
+89:18 sensor but it manufacturer
+has designed it such that internally on
+89:24 the sensor
+inside of here here, basically,
+89:28 you know, I'm not going to get to the
+complex architecture of it, but all that
+89:32 happens here
+is that when the sensor is activated,
+89:36 right now is a gap.
+All right?
+89:41 When the sensor is activated, meaning
+that because there's a photo in this
+89:45 case, this is a photoelectric sensor,
+when it's activated,
+89:51 it closes this contact.
+89:56 And it sends 24 volt through here and my
+signal
+89:60 will become
+24 volts.
+90:03 All right? Because it's moving from the
+positive here.
+90:07 All right? This power is coming from a
+power supply.
+90:13 It's sending 24 volt to power up the
+electronics inside of here.
+90:18 And when it activated, it sends the
+closed contact and then the signal,
+90:22 which is 24 volts,
+go through this wire here, which is my
+90:26 black wire. He is my signal wire. When
+the sensor is active, that wire will
+90:30 hold a voltage of if you measure with
+your multimeter
+90:33 on the DC scale.
+All right?
+90:37 On the DC scale,
+you will measure
+90:41 and you'll find you have 24 volts.
+All right? On that scale.
+90:45 Up to this point, are we clear?
+90:51 >> Yes, sir.
+>> Yes, sir.
+90:52 >> Yes, sir.
+>> Yes, sir.
+90:55 >> All right.
+Good.
+90:58 Now, my CPU,
+I'm going to draw again
+91:02 this guy here.
+And this is an actual industrial CPU, as
+91:06 simple as it is. €3,000,
+probably €2,500 I'm holding here.
+91:13 All right?
+This guy here is my CPU.
+91:17 He's responsible for
+assigning because he controls as you see
+91:22 on the screen, he has a program
+and data memory. He holds the program.
+91:27 This is my CPU.
+91:31 This fellow holds the program, stores in
+here.
+91:34 That's a written program
+that you what you are writing for your
+91:37 project.
+And he holds the data memory.
+91:42 That's a memory also on here. This is
+the guy responsible for all that.
+91:46 He's a processor. He has a processor,
+built-in processor
+91:51 that processes the data.
+All right?
+91:55 Holds program? He has data memory.
+And he's responsible for
+92:02 when you
+connect these two guys together, and
+92:05 this has a model number here,
+specific model number. This has a model
+92:10 number.
+92:12 I'm above the board, but don't worry
+about it. It's model number. I'm just
+92:15 written.
+All right?
+92:18 The CPU will assign to this digital
+input card
+92:24 a specific area of memory so that
+remember you need the CPU need to
+92:30 receive data.
+92:33 Memory
+basically is used to store data, bits
+92:37 and bytes. [snorts]
+All right?
+92:43 Of data, bits you know, bits, eight bits
+is a byte.
+92:48 All right? So we're going to get them
+into pieces now.
+92:51 He need to
+store those data.
+92:57 So you assign
+to this card a memory area. So here
+93:02 listen, you use memory area zero
+dot dot dot or let's say one.
+93:08 I'm going to change it up now a little
+bit.
+93:11 For this demonstration, for this DI card
+in the program use one dot dot dot.
+93:16 This is the area
+I want you to use. The three dots mean
+93:20 that it's one and the counting.
+All right?
+93:24 I want you to use that area
+for this card based on the model number.
+93:32 All right?
+I write it at the bottom here. Model
+93:36 number.
+He has to put that in. Each one has a
+93:38 model number.
+93:45 This card
+has eight
+93:50 bit position here.
+Eight of them.
+93:54 Starting with this first terminal here.
+This is a screw terminal that you can
+93:59 actually screw cable into. That's what
+this is representing here.
+94:02 A terminal that you can physically
+connect
+94:06 all right, cables to it.
+All right, these cables here,
+94:09 your black wire,
+for example, your signal wire, you can
+94:13 physically connect here in the input
+card.
+94:17 So you put it here and you screw it
+down.
+94:23 In the software, you must interpret what
+1. . . means.
+94:29 Your first position here in general in
+all cards in this Siemens system,
+94:36 your first one is bit zero.
+94:40 This is general here, all right?
+94:44 This is one,
+two.
+94:47 I need a different marker color.
+94:50 Zero, one,
+two, three,
+94:54 four, five, six, seven.
+So in total I have on this card eight
+95:02 bits.
+95:05 Yeah.
+Now
+95:09 my CPU has assigned this memory area. So
+the address for each terminal will be
+95:16 different.
+Never going to be the same.
+95:20 Otherwise you're going to know which
+sensor you're speaking to when you wire
+95:23 them in.
+95:26 So for my first address for this
+terminal here will be in this case here
+95:33 1.0,
+1.1, 1.2,
+95:38 1.3,
+1.4,
+95:41 1.5, 1.6, 1.7. This now becomes my
+address here.
+95:49 I've now assigned based on the CPU's
+allocated one,
+95:53 this memory area one,
+and now I address each bit position
+95:58 as 1.0,
+1.1, and I get to 1.7.
+96:03 Each terminal, if I put an arrow here,
+each terminal is linked to a specific
+96:08 address.
+96:14 Christina Singh, are you following up to
+this point?
+96:18 >> Yes, sir.
+>> Good.
+96:20 So now that I have known theoretically
+on my paper and in my when I open up my
+96:24 software, this is what it was assigned
+to me. I don't know that these are all
+96:29 my available addresses. I can now start
+to write my program.
+96:33 All right?
+96:36 So let me don't erase the sensor. I'm
+going to use the sensor same drawing
+96:39 here sensor
+number one.
+96:45 And this sensor I have ascertained that
+by industrial standard, this wire guy
+96:50 here,
+96:54 this black wire here is my single wire.
+And if I
+96:59 connect physically I'm working
+[sighs and gasps]
+97:03 let me see a proper term here.
+97:07 Um
+97:11 I'm not working in a
+structured way.
+97:15 All right?
+I'm working
+97:19 haphazardly. I just come here and I
+start to connect this wire, you know,
+97:22 here and and I go into my computer and I
+start to program this oh gee, I got to
+97:28 go back in the field. Where did I
+connect this wire to?
+97:31 You know, that's not the correct way to
+do it. All right?
+97:34 You got to work in a structured way. You
+have to have a input number input your
+97:38 program number outputs. You have all the
+labels in the symbol table. You assign
+97:42 labels to all your inputs,
+all your outputs, and only then would
+97:48 you go and start the program. All right?
+If you can choose to do it the other
+97:53 way, it's up to you.
+I'm just giving a good example how to
+97:56 start correctly. Am I clear?
+I do it properly, not correctly,
+98:01 properly.
+>> Yes.
+98:02 >> Save you a lot of walking back and
+forth. Yeah?
+98:05 Am I clear with that?
+>> Yes, sir.
+98:09 >> Good.
+Let's assume
+98:14 all right,
+that this wire here, the signal wire,
+98:22 is physically I take the wire,
+I put it into the terminal here, I take
+98:28 a screwdriver
+and I
+98:31 physically connect it here. All right?
+This is my CPU here,
+98:35 input card. I come in here, put it into
+that position there,
+98:40 and I screw down this wire here
+properly.
+98:43 My black wire
+physically screw down here.
+98:48 All right?
+If I go to my desk on my computer now
+98:51 and I started the program,
+all right?
+98:56 I need to take this out.
+98:59 I started the program
+in my software
+99:05 and I created
+a normally input contact
+99:08 and I created putting a relay
+coil and I closed my network
+99:14 to one input, one output. That's circle.
+I remember in our electrical drawing
+99:20 interpretation, a circle or rectangle
+represents what?
+99:28 >> A relay coil.
+>> Coil, yeah.
+99:30 >> A coil, a coil. Yes, it represents a
+coil. It could be a contactor coil, it
+99:33 could be a relay coil, but it represents
+a coil. In the software also is
+99:37 represent an output coil. All right?
+An output.
+99:42 Now,
+when I'm programming,
+99:46 I want I have two rung here.
+99:52 I have two rung.
+99:57 And I have two sensors. I'm going to
+draw another sensor here, sensor
+100:04 number two.
+And I've connected sensor number two.
+100:09 I want to move this here just to avoid
+the clutter here.
+100:13 I just move that to that point here.
+And I move this guy here and I
+100:17 physically connected that there. All
+right?
+100:20 This is my just to say I'm I'm not going
+to put in all these wires here. Signal
+100:24 wire. You guys are following, right?
+This is my signal wire here.
+100:27 >> Yes, sir.
+>> All right.
+100:48 Number one, this one here must import
+interpret the signal coming from my CPU
+100:54 from sensor number two.
+All right?
+100:58 So when I'm addressing the
+normally open contact
+101:05 in my
+rung here,
+101:08 I need to put the correct addressing
+address
+101:14 to the correct sensor
+that I want to. I want rung one,
+101:19 sensor two, rung two, sensor one.
+101:24 All right?
+So
+101:28 I'm connecting here and I'm labeling
+here.
+101:34 I is my input zero point no not zero but
+my address was assigned as a one.
+101:41 I one point four here.
+Jaden
+101:47 Singh
+101:50 clear up to this point?
+101:55 >> Yes, sir.
+>> Javier Henry
+102:01 said yes, sir.
+Kamadial Gill
+102:06 am I clear to this point?
+102:11 >> Yes sir.
+>> Montel Tobin.
+102:17 >> Clear sir.
+>> Clear.
+102:20 So you guys, the three of you guys are
+sure not crystal clear, clear as mud at
+102:25 this point.
+All right?
+102:28 So
+my signal wire is going into address 1.4
+102:34 for sensor number one.
+And this is sensor number two.
+102:39 All right?
+I cannot use sensor number two is
+102:42 connected to I address I 1.7.
+It cannot be 1.4 it has to be 1.7.
+102:53 Am I clear?
+102:56 Tobin.
+Henry.
+103:03 >> Sir can you please repeat?
+103:09 >> I want my first rung.
+I want to address in my first rung the
+103:14 signal coming in from sensor number two.
+In my second rung I want to address the
+103:21 signal coming in from sensor number one.
+So my address of this input here this
+103:27 normally open contact here
+will have to be the signal coming from
+103:31 sensor number two here.
+103:35 And that sensor wire is physically
+connected
+103:42 to one bit position one on position
+seven,
+103:46 address one so it will be 1.7.
+So I have to use 1.7 here.
+103:54 Are you clear with that?
+>> Yes sir.
+103:57 >> Tobin.
+103:60 Montel.
+>> Clear, clear sir.
+104:03 >> Henry.
+Sure?
+104:06 >> Yes sir, yeah.
+>> So hey
+104:10 Henry
+what address should I put on this rung
+104:15 for sensor number one? Should I what
+should I use here? I
+104:19 should I use I
+1.3
+104:24 >> No sir.
+Wouldn't wouldn't it be 1.4?
+104:30 >> Tobin
+can I use 1.3 here
+104:33 for sensor number one?
+104:37 >> No you should use 1.4 sir.
+>> I can use what what what can I use?
+104:44 >> 1.4
+>> 1.4
+104:50 Yes or no?
+I'm not hearing you clear.
+104:54 Kind of a little
+blur there.
+104:56 >> Yeah 1 1.4
+>> 1.4
+105:01 All right.
+Christina you're following up to this
+105:03 point?
+>> Yes sir.
+105:06 >> Good.
+So
+105:09 the point I'm trying to make is that
+that's the reason why I label them. Very
+105:13 very important for the CPU to
+distinguish which signal in your
+105:16 program. This is your program.
+You are writing it. You want to
+105:20 interpret sensor number one to do
+something.
+105:23 You want to interpret the signal coming
+from sensor two to do something. This is
+105:27 your program.
+All right?
+105:29 But so first for it to know
+where is sensor number one and where is
+105:34 sensor number two in terms of the inputs
+he has to match the address that you
+105:40 physically
+wired it into.
+105:45 All right?
+So I've wired it my sensor number one
+105:49 the signal cable is physically wired up
+into.
+105:53 All right?
+105:56 Bit position four that's address one one
+maybe address one 1.4 is my address
+106:02 here.
+Bit position seven this would be address
+106:05 going to be 1.7 I 1.7 for sensor number
+two.
+106:10 So if I want the CPU to interpret the
+signal coming from sensor number two,
+106:13 then I have to address here in my
+program this
+106:16 contact as
+I 1.7. Input address 1.7.
+106:24 And here
+it has to be addressed as I 1.4 for
+106:29 sensor number one.
+Am I clear up to this point?
+106:34 >> Yes, sir.
+>> Crystal clear? Anyone with a doubt say
+106:38 it now
+before we move on.
+106:43 Madana Alstein,
+are you clear?
+106:47 >> Yes, sir. I'm clear.
+>> So Janna Patil?
+106:53 >> Yes, sir. Clear.
+>> question?
+106:56 >> No, sir.
+>> No?
+106:58 All right. Good. So just hold you guys
+all for a few for a minute. All right. I
+107:01 want to show you something quickly.
+107:10 And so you understand this basic here,
+the concept here,
+107:14 that's a huge step forward.
+Is the rest of it is just to do your
+107:20 programming.
+107:25 [snorts]
+107:35 I know we are two minutes past the time,
+but I believe Rizar, you guys owe me one
+107:39 hour. Is that correct?
+107:46 Rizar?
+107:49 Right.
+All right. So you guys can leave, you
+107:53 know, who whoever need to leave the
+class, I mean, you you guys can leave,
+107:56 but we just going to I want to
+demonstrate a few things here quickly.
+108:01 All right.
+You guys are seeing my screen?
+108:06 >> Yeah, sir. Seeing.
+>> All right. Right, right, right. So this
+108:09 is this is semantic manager.
+This is a programming software that you
+108:14 guys some of you guys will be using in
+the lab.
+108:17 All right? I'm just make a big jump
+here, and I go straight into the program
+108:20 just to demonstrate a few things here.
+All right?
+108:24 So that you
+guys can leave with a better concept
+108:27 here
+of the software interacting with my
+108:30 hardware and understand how it is set up
+inside of my program.
+108:35 All right?
+So
+108:37 this here is, for example,
+I address here
+108:43 I 4.0 here.
+The CPU has address, give me an address
+108:48 of four to work with
+in this normally open contact. So I'm
+108:52 just going to make a quick switch here
+and
+108:57 show you guys something. All right?
+109:18 All right. So I'm some big jumps I'm
+making. So
+109:22 on Friday you're probably going to
+appreciate this a little bit more.
+109:25 So this is my hardware in my This is the
+software I'm working with here. I need
+109:29 to configure each hardware. I remember I
+talked about model numbers and these
+109:33 things. All right? Model numbers is
+This is a page that I do all the
+109:39 hardware configuration.
+And one thing I want to point out here,
+109:43 and what's important is the addressing
+that was assigned
+109:47 to my memory area. So on this DI, this
+card here,
+109:51 this is the model number here.
+You're following my red line here? Yes
+109:56 or no?
+>> Yes, sir.
+109:59 >> Yes, sir.
+>> Yes, sir.
+109:60 >> Yes, sir.
+>> Yes.
+110:01 >> It has been assigned. You see here? 0.3
+and you see here marked I address.
+110:09 That's my input address.
+And it 0.3
+110:14 that means something
+for this
+110:18 card here,
+6 ES 7 3 2 1 I B L O 0 0 O A A O model
+110:25 number.
+The CPU, this guy here,
+110:29 which is an exact CPU that I have here,
+model number
+110:35 a 315 -2 DP.
+This CPU in the software, when I added
+110:41 this card here,
+a 32-bit card, it assigned me
+110:46 this memory area here.
+If I go back to my program,
+110:52 all right?
+110:56 I have to check now where in the program
+that I use those sensor here, and those
+111:02 those inputs here.
+All right?
+111:14 0.
+0.
+111:17 So now I go back to my program and I
+look here.
+111:21 In this program here, I use it in this
+position here.
+111:26 I got I 2.3 here.
+111:33 And that's the only place that it is
+used.
+111:37 All right? And there's a reason why
+I mentioned that that's the only place
+111:42 because
+111:47 I'm going to make a big What that is
+telling me that
+111:51 I have eight bits
+0
+111:55 .0
+to
+111:57 0.7 eight bits. And I have .0
+I have 1
+112:04 .0
+to
+112:06 1.7 that's eight bits.
+112:10 Eight bits.
+I have a 2.0
+112:14 to
+2.7 eight bits.
+112:18 I I a 3.0 to
+3.
+112:22 7
+8 bits.
+112:27 A total of 32 bits
+of data.
+112:32 Meaning that I could use either eight of
+this here, eight of that, or any eight
+112:37 of that, or eight of that in my
+programming.
+112:41 But I physically has to wire them into
+those position. And in this case here,
+112:46 in my program,
+it's a very simple basic program. I use
+112:50 I 2.3. So I'm basically using in this
+here, I use a
+112:55 2.0, you got 2.1, 2.2. I I use a I 2.3
+for one of my sensor addresses.
+113:04 All right?
+So just to let you know, if you go back
+113:08 to the hardware screen,
+113:13 all right?
+Your
+113:17 addressing is done by your CPU.
+And you may want to ask a question,
+113:22 maybe in your mind, here, listen, my
+program has
+113:26 I
+0.4. You'll notice I 0.4 here?
+113:31 >> Yes, sir.
+>> Yes?
+113:34 You notice I 0 4 I 4.2 here?
+It is used
+113:39 >> Yes, sir.
+>> on the outputs here.
+113:43 You notice that, yes? But then when I go
+to my memory, my hardware card here,
+113:48 I'm I'm I'm stopping a tree.
+But in my programming,
+113:53 I have a four and a four. Yes or no?
+113:60 Yeah, yes, yes. The answer is yes. It's
+not a trick question. You have a 4.0 and
+114:04 a 4.2. Yes?
+>> Yes, sir. Yes, sir.
+114:08 >> Yes, sir.
+>> Right, right. I like I like a some
+114:10 feedback so you guys are following me.
+Now,
+114:15 I've just jump ahead now and I've using
+this
+114:21 program a remote
+terminal.
+114:25 I know quite a bit we're dealing with
+here. It's a remote terminal. So where
+114:27 is the remote terminal
+located in my hardware system?
+114:33 This is my remote terminal here.
+It is connected via Profibus, which is
+114:37 one of my
+communication
+114:42 system that I'm using in this program
+and which you're going to be using in
+114:46 your lab.
+So if I open up
+114:50 my remote terminal
+here,
+114:54 don't worry, I'm going to show you how
+to configure all this in the hardware
+114:57 configuration. Don't worry, just to get
+your graphic in your visual a graphic of
+115:03 how it is really connected. We don't
+have two hours of theory and some form
+115:07 of practical here. If I double click on
+this guy here, which is my remote
+115:11 terminal, it's a IO input output
+remotely.
+115:16 Let me mention something here.
+In an operation, typical plant,
+115:22 all right? A plant could be very big.
+I'm just going to visually put it out
+115:25 here.
+So this is 300
+115:28 meters length,
+all right?
+115:31 Your
+control room is here
+115:35 and it has your your PLC rack CPUs is
+your PLC rack here.
+115:40 But remember, you have
+machines here, machines here, maybe
+115:44 another machine here, another fellow
+here,
+115:48 all right?
+200 and 300 250 meters away. This is,
+115:52 you know,
+it is very difficult
+115:56 to run all these signal cables from
+these here, you know, numerous eight
+116:01 something cables here.
+Think about it. Look at look at this
+116:04 here.
+All these cables coming back, all right?
+116:09 To this rack, 300 meters multiplied by
+by
+116:13 32 cables coming back to this CPU in my
+plant.
+116:19 It's not good.
+So what happens is that engineers over
+116:23 the years with a design,
+All right? What we call
+116:29 remote input outputs.
+This is an example of one of them.
+116:34 A remote input output and what this does
+is that you you really put this close to
+116:40 the end of where the these for the end
+of the plant where these machines are.
+116:44 You can connect a few cards to this guy
+here.
+116:47 This is basically a channel for
+communication between
+116:51 my CPU which is here,
+my remote terminal which is 300 m away.
+116:57 And I'm connecting these two,
+right? With
+117:02 one cable.
+So between my IO,
+117:07 my remote IO,
+117:12 all right?
+And my CPU,
+117:14 I'm using one cable and I'm using a
+communication protocol called Profibus.
+117:20 There are different types. I can use
+Ethernet.
+117:22 They are now what you call EtherCAT. I'm
+using this one here, Profibus.
+117:28 And just single cable.
+I run I connect this IO and this IO has
+117:33 some DD DIs connected to it.
+117:37 All right? And this is connected very
+close to this machine. So all you do is
+117:41 to connect the signal here.
+The signals here, shorter wire runs.
+117:46 And everything else is communicated, all
+those signals is communicated here using
+117:51 digital communication,
+all right? Onto my main CPU.
+117:57 Are you following up to this point?
+118:01 You understand this concept?
+Right.
+118:04 >> Yes sir.
+>> So this guy here on my program,
+118:09 this fellow here,
+all right?
+118:12 Is this guy here.
+118:16 And I now need to open up and see what
+address was assigned to this guy here.
+118:22 All right?
+So if you notice I just open my IO. When
+118:26 I double click and you may not notice
+it, but it just open up.
+118:31 And my I O has input address
+118:36 4. . . . . . . . 7.
+118:40 And this is where the four comes from.
+So if I go back to my program,
+118:46 this four here
+is basically a remote. You see the 4.0
+118:51 here? Yes or no?
+And the 4.2?
+118:53 >> Yes sir.
+>> Yes sir.
+118:55 >> All right. So this address is coming
+from
+118:59 my remote station.
+So my program could actually activate,
+119:05 in this case, a moto
+remotely.
+119:11 And I'm just use up this address here
+because it it's from my hardware.
+119:15 I've added it into my hardware here and
+that's the reason why those addresses
+119:19 are present.
+119:24 All right?
+So if I I go back to my regular card
+119:28 here, the address was 0.3. If I go by
+remote station, the address was 4.7.
+119:33 That's automatically assigned by my CPU.
+Am I clear, Nathan?
+119:44 Any question? Hum, Ahmed, Rizar?
+119:49 >> Yes sir, following so far.
+>> Seon Smith, Smith?
+119:55 Following?
+119:58 All right. Good, good, good.
+No questions from the class? Are you
+120:03 crystal clear up to this point?
+120:10 >> Yes sir.
+>> All right. So
+120:13 what past seven?
+I think we will
+120:17 That's a quite a bit of information.
+We'll pause here for today
+120:21 and we continue on Friday
+and we will do some
+120:25 simulations, actual simulations of some
+basic program
+120:31 on Friday using the software. We can
+actually simulate it.
+120:35 The software has
+an option to work with a simulator.
+120:40 Similarly, you test your program before
+you actually go in the field and and do
+120:44 your physical
+wire up. You can actually do that on
+120:49 the software.
+120:51 Yeah?
+All right. So if there's no question
+120:54 >> What's the name What's the name of the
+software that you're using currently?
+120:57 >> Yeah, I was just about to ask.
+121:01 >> What's the question is? What's the
+software?
+121:05 >> The name, the name of the software.
+>> It's not free, Hamid.
+121:11 >> Hold on. Hold on. There's a There's some
+chapter here. What's the What's the
+121:14 question? What's the name of the
+software that we're using?
+121:18 >> Yes, sir. Correct. That you you're using
+currently to simulate your PLC.
+121:23 >> Yeah. Well, this this same program that
+Siemens has is it called Semantic
+121:29 Manager, if you notice on top here.
+>> Yes, sir.
+121:32 >> All right. It called Semantic Manager.
+Yeah?
+121:38 >> Yes, sir.
+>> That's the software.
+121:40 And that software has its own simulator
+built into it.
+121:44 Yeah. There is a simulator built into
+this software here
+121:48 which we're going to be dealing with
+on Friday. So whatever you purchase that
+121:52 software, you have the simulator
+in that software.
+121:57 You don't have to Well, certain models,
+the older models never had it. The new
+122:01 models don't have it in your software.
+But then again,
+122:06 Semantic Manager is now in Siemens is
+not the latest program
+122:12 programming software they have. They
+have what we call TIA Portal.
+122:16 It's a whole different ball game there.
+But this is still being used, still
+122:20 current, still
+active in many, many industries.
+122:25 Well, just like Windows move from
+Windows 7, 8, 9, 10, 11, similarly,
+122:30 Siemens has upgraded and they that they
+away from Simatic Manager.
+122:35 And they have gone to
+we call
+122:38 uh TIA Portal.
+122:42 But you don't worry too much about it.
+That's that's way beyond what
+122:45 is required for your course. But just
+that's all information.
+122:49 >> And sir, a question?
+>> Uh-huh.
+122:53 This is your simulator here.
+>> Okay. For For Friday's class, um
+122:58 is there is there a free version of this
+simulator that we can download and and
+123:02 practice with or would we just be
+looking at your screen
+123:05 for Friday?
+>> E For Friday, you'll just be looking my
+123:08 on on my screen.
+Um
+123:11 >> Okay.
+>> Yeah.
+123:14 E The program by itself is expensive.
+It's probably running about a couple
+123:17 thousand Euros. Uh there is a
+version
+123:22 uh 17-day
+uh
+123:25 trial version. I believe I have that
+somewhere that I can give to you guys.
+123:30 Um
+and you can use that
+123:34 whenever you want to. All right?
+>> Sir, one more question, sir. Uh part in
+123:39 in the test on Tuesday, right? Um
+you said you would have give us like a
+123:43 brief um inside of it or maybe like you
+Is it
+123:47 How How would it be structured?
+From which topic or is it everything
+123:52 that we done so far?
+>> Yeah. Yeah. Yeah. Yeah. Yeah. Your final
+123:55 exam, you have five out of seven
+questions. In your test, you have five
+123:58 questions without no options.
+Um
+124:01 five questions.
+Question definitely going to be on power
+124:06 generation.
+Question on insulation resistance.
+124:11 Question on the cable.
+Question on PV.
+124:16 All right?
+124:19 And
+depends on how much we cover on Friday.
+124:23 Possibility of a basic question on PLC,
+the beginning.
+124:28 Yeah. Nothing that you have not done.
+So
+124:34 insulation resistance tests
+124:38 wire motor wiring.
+124:43 All right.
+But a few that was
+124:46 remained in the class last week
+that wanted to learn
+124:51 they would probably be able to answer
+one of that question.
+124:55 And again, generation
+power generation PV
+124:60 energy calculation too, by the way.
+Energy calculations. All right? So it's
+125:04 not going to be difficult. Nothing that
+you not you're not on the power factor
+125:07 also.
+Nothing that you have done. So it's not
+125:10 any trick question. Question to test
+your ability.
+125:14 All right?
+125:17 >> Right, sir. So the test will be for a
+duration of 2 hours, I think, or
+125:22 >> Uh yeah, so it's going to be about your
+final exam is 3 hours. 5 to 7 you'll be
+125:26 about 2 hour 2 hours, 2 and 1/2 hours.
+Yes.
+125:31 2 and 1/2 hours. Fair?
+125:34 >> All right, then sir.
+>> questions.
+125:37 Any other question on that?
+>> No, sir. Thank you.
+125:40 >> it'd be 1
+1 o'clock
+125:44 technology building
+in person.
+125:48 You do not attend that class or the
+test, you end up with zero. There'll be
+125:51 no options to write it afterward.
+Am I clear?
+125:58 >> Yes, sir.
+>> Yes, sir.
+125:59 >> Yes, sir.
+>> Do you do you include multiple choice,
+126:03 sir, or just everything would be
+strictly essay type and drawings?
+126:07 >> I actually can give you multiple choice
+as a quiz on Friday.
+126:12 So you know, you could you could get
+I could give you 15 questions
+126:16 on on Zoom
+and you submit your answers quick. You
+126:18 have 10 minutes, 15 20 questions.
+But no, it's not going to be multiple
+126:22 choice.
+126:26 You were due a quiz actually. So it
+could be on
+126:30 No, Friday is not possible. Maybe next
+week.
+126:37 >> Sir, the 1 o'clock block on Tuesday we
+usually have 21, 23 will you be
+126:43 communicating with Mr. Bascom to have
+him reschedule for us or
+126:48 we need to talk to him?
+126:51 >> Uh Travon for somebody I get a lot of
+feedback
+126:54 when you were talking just so can you
+can you repeat that? I'm I'm not I'm not
+126:57 I'm not hearing you clear.
+>> You hear me now sir?
+127:00 >> Yeah, I'm hearing you go slow.
+>> Yes sir, I was saying that we usually
+127:05 have
+21, 23
+127:08 with Mr. Bascom
+on Tuesdays at 1:00.
+127:14 Will you be communicating with him that
+we'll be using the period for a test or
+127:18 do we need to reach out to him?
+127:22 >> I believe there was a poll that was sent
+out by
+127:25 Siona. Siona can you can you confirm
+because most of you guys choose 1 1:00
+127:30 as
+as the test time knowing that you guys
+127:33 would have a class there. I I I mean
+[clears throat] if there's a class in
+127:38 Mr. Bascom you either choose between
+that class and the test because that's
+127:41 the time you choose.
+Is that correct Siona?
+127:45 >> Siona message him that's okay.
+>> Okay for Travon you're fine.
+127:50 So
+Alistair going to give you a break on
+127:54 that one. Yeah yeah.
+127:58 >> Okay sir thank you.
+>> That's it?
+127:60 >> You usually
+Sorry yeah.
+128:06 Usually post recordings or like if if we
+miss the class or if we have power
+128:11 outage so we can request him to do a
+like
+128:16 a video
+of the class because he usually posts
+128:20 some of it if we don't get to like
+teach on the day the day on Tuesday. So
+128:25 we could request that from him.
+128:35 >> You know I I I haven't I I didn't I
+didn't understand a word that you just
+128:38 said
+Mr. repeat that.
+128:42 >> Alistair Sir Alistair
+>> he usually records this class and posts
+128:48 it in the classroom.
+So
+128:51 we don't really
+128:54 have a problem with actually joining
+because he usually posts it inside the
+128:58 classroom if we are not able to join.
+Or if there is some
+129:04 >> Right, but
+>> problems.
+129:07 So
+it's okay.
+129:08 >> Right. So so just just a just a note
+here, you have a choice on Tuesday at
+129:13 the time. I'm not fixing that time. This
+is the time that you guys choose.
+129:17 So I mean, if the class is decided at
+1:00 is no longer possible, you want to
+129:22 join Alistair's class, you're free to,
+but just give me a time on Tuesday.
+129:26 >> Yes, sir. I will update you if there is
+any change.
+129:31 >> Right, but that has to be done early.
+Yeah?
+129:35 Good?
+I'm only working off of the
+129:39 the feedback that I got from Sayona,
+which is a
+129:44 a poll that she put in your
+in the group.
+129:48 >> Yes, sir. Most of them chose
+in the afternoon.
+129:53 >> Right, right, right. So
+Right, that's fine. So I'm still open
+129:58 for
+for any change in time that's up to you
+130:01 guys. I don't want you to miss any class
+because of a test, but this is based on
+130:04 what you choose.
+All right, if you have any change, let
+130:07 me know early.
+>> Yes, sir.
+130:12 >> That addresses your concern, Riza?
+130:17 >> All right, sir. I was trying to say, but
+my internet is kind of bad.
+130:26 >> Any other question from the class?
+Can we wrap up for this evening?
+130:35 All right, see you guys on Friday.
+130:38 >> Um, sir, could you post the PowerPoint
+for for
+130:42 topic?
+>> For the
+130:44 >> course outline for this class?
+>> For the PowerPoint for this topic.
+130:49 >> Oh, of course, of course, of course. All
+PowerPoints will be on so far what we
+130:53 have done and what even now we haven't
+started yet is in Moodle and I will well
+130:58 this PowerPoint by the way
+is is a lot more information. I need to
+131:02 make some changes to this here.
+Just bear with me. Let me go through
+131:05 this quickly is there there has to be
+some change. There's some information I
+131:09 need to weed out of here
+that is
+131:12 not required.
+131:16 Not everything is required.
+131:20 Up to we have to do
+here.
+131:25 All right. We're going to work with some
+logic gates up to that point there.
+131:30 All right with or gates and that's about
+it. I just need to clean this up
+131:35 a little bit
+and then
+131:38 post this on
+131:41 on Moodle.
+You may not find that there today. It
+131:43 may possibly be before Friday.
+Yeah?
+131:46 Okay.
+131:49 >> Okay, sir.
+>> Good.
+131:52 >> Thank you.
+>> Thank you. See you guys on Friday.

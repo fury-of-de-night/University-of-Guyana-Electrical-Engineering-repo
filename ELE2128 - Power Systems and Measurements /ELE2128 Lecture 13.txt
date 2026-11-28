@@ -1,0 +1,10552 @@
+00:01 will be coming out here unless and we
+00:04 
+
+00:04 had made a few assumptions.
+00:06 
+
+00:06 All right. When we are developing the
+00:09 
+
+00:09 the the session last uh on Tuesday and
+00:12 
+
+00:12 I'm hoping that Trevon will be on class
+00:15 
+
+00:15 today. I haven't seen him yet, but he
+00:17 
+
+00:17 asked a very important question that we
+00:19 
+
+00:19 going to I'm going to give a deeper
+00:21 
+
+00:21 explanation for those are interested
+00:23 
+
+00:23 when we wrap up class today. a deeper
+00:26 
+
+00:26 explanation of a very important question
+00:29 
+
+00:29 that he asked. Um but just say we have
+00:32 
+
+00:32 nine wires and let's assume there in our
+00:35 
+
+00:35 in our in our
+00:38 
+
+00:38 session today very important they're all
+00:40 
+
+00:40 labeled meaning that when it came from
+00:42 
+
+00:42 the manufacturer from the rewind guy the
+00:45 
+
+00:45 company to rewind the wires
+00:47 
+
+00:47 all 12 are labeled from 1 to 12. All
+00:50 
+
+00:50 right. So if they're labeled then it is
+00:54 
+
+00:54 very straightforward in when you're
+00:56 
+
+00:56 working out the windings as I said when
+00:58 
+
+00:58 you're doing this basic
+01:01 
+
+01:01 graph that I um layout that I establish
+01:05 
+
+01:05 then you're going to be 1 2 3 4 3 4 5 6
+01:11 
+
+01:11 7 8 9 10 11 12. Then forming the delta
+01:15 
+
+01:15 network after you undo everything to do
+01:18 
+
+01:18 your insulation resistance check will be
+01:19 
+
+01:19 very straightforward and simple. All
+01:22 
+
+01:22 right
+01:23 
+
+01:23 we we establishing the class based on
+01:25 
+
+01:25 that. But then later on today as again I
+01:28 
+
+01:28 can explain a few things that if the
+01:31 
+
+01:31 wires are not numbered how you can go
+01:33 
+
+01:33 about doing these delta connection
+01:37 
+
+01:37 without any issues. But let's continue.
+01:40 
+
+01:40 So at this point we are doing insulation
+01:42 
+
+01:42 resistance. check quickly to check you
+01:44 
+
+01:44 go between each one of the wires on the
+01:46 
+
+01:46 frame of the motor with your megga meter
+01:49 
+
+01:49 set to the 500 volt scale. You press
+01:52 
+
+01:52 your test button here. And when you
+01:54 
+
+01:54 press your test button, you're expecting
+01:56 
+
+01:56 that the results that is coming back
+01:58 
+
+01:58 will be less than 2 megga ohms. Okay,
+02:01 
+
+02:01 Felix.
+02:03 
+
+02:03 Yes, sir.
+02:04 
+
+02:04 >> No, sir. More than
+02:06 
+
+02:06 >> Okay. All right. You're learning. Good.
+02:09 
+
+02:09 So, greater than 2 megga. You're looking
+02:11 
+
+02:11 for that. And you need to do both ends
+02:13 
+
+02:13 of the winding to the frame of the
+02:15 
+
+02:15 motor. All right? So if this is one
+02:16 
+
+02:16 winding and this is one of the wire for
+02:18 
+
+02:18 that winding and this is the second one,
+02:21 
+
+02:21 you need to do both of them to the frame
+02:23 
+
+02:23 of the motor and establish that. All
+02:25 
+
+02:25 right? As long all the mega ohm reading
+02:27 
+
+02:27 is greater than 2 megga ohms you're fine
+02:29 
+
+02:29 to go. Now that is doing windings on
+02:32 
+
+02:32 motor. You need to undo all the
+02:33 
+
+02:33 windings. All right? Especially when you
+02:35 
+
+02:35 get complicated motors with 12 wires,
+02:38 
+
+02:38 nine wires. All right? You need to undo
+02:42 
+
+02:42 those windings and it can get a very bit
+02:44 
+
+02:44 complicated because again some split
+02:47 
+
+02:47 phase wiring which again for those that
+02:50 
+
+02:50 are interested in some extra work I can
+02:52 
+
+02:52 go through this evening uh some extra
+02:55 
+
+02:55 windings to test them. Now
+02:57 
+
+02:58 [clears throat] having said all that
+02:59 
+
+02:59 you're also not doing only moto reason
+03:01 
+
+03:01 why we went through all the windings
+03:03 
+
+03:03 star and delta to understand that all
+03:07 
+
+03:07 right when you undo the windings on the
+03:09 
+
+03:09 motorto is how you connect them after
+03:11 
+
+03:11 with the delta straightforward all right
+03:14 
+
+03:14 if you understand this force principle
+03:15 
+
+03:15 here and the the cables are numbered
+03:19 
+
+03:19 then this is straightforward to redo the
+03:21 
+
+03:21 connections in star is even simpler in
+03:25 
+
+03:25 star connection when you undo all the
+03:27 
+
+03:27 windings, the wires. All right, all you
+03:29 
+
+03:29 have to do is to connect these ends here
+03:31 
+
+03:31 and this is where the line power is
+03:32 
+
+03:32 going to come to. L1, L2, L3. All right,
+03:36 
+
+03:36 you need to undo that and test
+03:38 
+
+03:38 individual cable. You need to undo these
+03:40 
+
+03:40 connections and the connecting points as
+03:42 
+
+03:42 I keep emphasizing. And then you test
+03:46 
+
+03:46 the cable, sorry, individual coils. All
+03:48 
+
+03:48 right, good. That's the winding. And
+03:51 
+
+03:51 this what I'm showing here is how to put
+03:53 
+
+03:53 it back together to reconnect the motor.
+03:56 
+
+03:56 Now to move on,
+03:58 
+
+03:58 you you don't only have failures on
+04:02 
+
+04:02 windings. Even though windings are very
+04:06 
+
+04:06 common in motor failures and tripping
+04:08 
+
+04:08 breakers, you also have problems with
+04:10 
+
+04:10 these guys here. Contacttors, all right,
+04:13 
+
+04:13 contactors
+04:15 
+
+04:15 and also circuit breakers and also
+04:18 
+
+04:18 cables. All right.
+04:21 
+
+04:21 So, if I'm going to test, let's assume
+04:24 
+
+04:24 now that you did your breaker was
+04:27 
+
+04:27 tripping. This breaker here that
+04:29 
+
+04:29 connects to your motor when you start
+04:31 
+
+04:31 the breaker tripping. So, typically
+04:32 
+
+04:32 small motors, I'm just going to
+04:34 
+
+04:34 represent a small motor. You have your
+04:36 
+
+04:36 line power from the from the bus bar.
+04:38 
+
+04:38 It's coming down. All right. L1, L2, L3.
+04:43 
+
+04:43 It's coming to to a circuit breaker,
+04:45 
+
+04:45 which is this is small motor 3 4 kW
+04:48 
+
+04:48 motor here. All right. coming to
+04:49 
+
+04:49 something like this here. Coming down
+04:51 
+
+04:51 goes to contactor. That's this guy here.
+04:55 
+
+04:55 All right.
+04:60 
+
+04:60 All right. After the contactctor, of
+05:01 
+
+05:01 course, you have a overload. Not going
+05:03 
+
+05:03 to put that in here. This is your motor
+05:04 
+
+05:04 here.
+05:06 
+
+05:06 All right.
+05:07 
+
+05:07 You can have failures at different point
+05:09 
+
+05:09 in the circuit. If this breaker is
+05:11 
+
+05:11 tripping, you can have failures in
+05:13 
+
+05:13 different points. But again you can have
+05:16 
+
+05:16 commonly failures can come in the motor.
+05:21 
+
+05:21 Second I find that you can have failures
+05:23 
+
+05:23 in the contacttors. All right. You could
+05:26 
+
+05:26 also have failures in the circuit
+05:29 
+
+05:29 breaker. These guys here this is just an
+05:30 
+
+05:30 example of one. There's some bigger ones
+05:32 
+
+05:32 on these here. These are for small
+05:33 
+
+05:33 motors.
+05:36 
+
+05:36 So we have established that. Let's
+05:37 
+
+05:37 assume that we test our motor and all
+05:40 
+
+05:40 the windings are good in terms of your
+05:42 
+
+05:42 you have greater than 2 megga ohms on
+05:44 
+
+05:44 your your your your
+05:47 
+
+05:47 coil to frame both sides and you have
+05:52 
+
+05:52 approximately
+05:53 
+
+05:53 small motor at 3 ohms
+06:00 
+
+06:00 three yeah it's around 3 ohms
+06:04 
+
+06:04 consistently across all three coils that
+06:06 
+
+06:06 checked out. So all three coils are
+06:10 
+
+06:10 consistent. All right. With resistance
+06:13 
+
+06:13 check.
+06:16 
+
+06:16 All right. And this is with a mega
+06:20 
+
+06:20 ohm meter.
+06:24 
+
+06:24 So your motors checked out. So this is
+06:26 
+
+06:26 good. You reconnect your wires to this
+06:29 
+
+06:29 guy here. Well, sorry. You don't
+06:31 
+
+06:31 reconnect the wires yet because you need
+06:33 
+
+06:33 to test between here
+06:36 
+
+06:36 and the This is your contacttor here.
+06:39 
+
+06:39 This is your circuit breaker.
+06:44 
+
+06:44 You can also have problems with this guy
+06:46 
+
+06:46 here. You can also have problems with
+06:48 
+
+06:48 cable. All right? Especially when
+06:50 
+
+06:50 working wet areas. In wet areas, cable
+06:54 
+
+06:54 do break down over time. All right? And
+06:56 
+
+06:56 these cables can have problems. I've had
+06:58 
+
+06:58 an experience where this happened
+07:00 
+
+07:00 already when the motor was did checked
+07:03 
+
+07:03 out fine and this guy was still tripping
+07:07 
+
+07:07 and the problems was between the
+07:09 
+
+07:09 contactor and the motor. So to test the
+07:11 
+
+07:11 cable you also need to perform an
+07:15 
+
+07:15 insulation resistance test using a mega
+07:18 
+
+07:18 ohmter not a multimemeter. All right to
+07:21 
+
+07:21 verify that these are not the problem.
+07:24 
+
+07:24 So you go from step one let's call it
+07:26 
+
+07:26 step one. You're on to step two. Here
+07:29 
+
+07:29 you test the cable. To test the cable,
+07:31 
+
+07:31 you cannot keep the cable in circuit.
+07:32 
+
+07:32 You have to disconnect it from the from
+07:35 
+
+07:35 the contactor.
+07:37 
+
+07:37 This is a three core cable. All right.
+07:40 
+
+07:40 Let's say or let's a four core cable.
+07:42 
+
+07:42 Around the cable, of course, is your
+07:43 
+
+07:43 your main insulation. That's a copper
+07:45 
+
+07:45 wire inside here.
+07:48 
+
+07:48 And around the copper wire is another
+07:50 
+
+07:50 PVC layer.
+07:52 
+
+07:52 Basically, I'm just going to get you
+07:54 
+
+07:54 guys would visualize what I'm seeing
+07:55 
+
+07:55 here. All cables except the single core
+08:00 
+
+08:00 solid cables. All right.
+08:03 
+
+08:03 You run a check between of course this
+08:08 
+
+08:08 is a cable. Uh let me just use the same
+08:10 
+
+08:10 color here for a second.
+08:13 
+
+08:13 One, two, three. Let's say this is a 420
+08:17 
+
+08:17 neutral. All right. You connect. You're
+08:20 
+
+08:20 using a megga ohm meter when one end of
+08:23 
+
+08:23 the the end is loose is not connected to
+08:26 
+
+08:26 the motor. If you have it connected to
+08:28 
+
+08:28 the motor
+08:29 
+
+08:29 read through the windings
+08:32 
+
+08:32 and you're going to deliver an incorrect
+08:34 
+
+08:34 reading that you're going to interpret
+08:36 
+
+08:36 incorrectly
+08:38 
+
+08:38 wrong reading and interpret incorrectly.
+08:41 
+
+08:41 So the cable has to be disconnected.
+08:44 
+
+08:44 You run the test between one lead here
+08:46 
+
+08:46 and another lead on on this guy here.
+08:50 
+
+08:50 Similarly, 500 volt scale. Press your
+08:53 
+
+08:53 test button and you look on your scale
+08:54 
+
+08:54 here.
+08:56 
+
+08:56 If the reading is green, greater than 2
+08:58 
+
+08:58 megga ohms, this checked out, you run a
+09:01 
+
+09:01 check between that one here, this one
+09:03 
+
+09:03 here. Do the same. This guy here. All
+09:06 
+
+09:06 right. Each one of them. All right. And
+09:08 
+
+09:08 then you can go between these two.
+09:10 
+
+09:10 Remove it from that between that two.
+09:12 
+
+09:12 Then you go here. That's checked out.
+09:15 
+
+09:15 That's fine. Basically, you're doing it
+09:19 
+
+09:19 in sequence. So, basic what you're doing
+09:20 
+
+09:20 is say, listen, number the cables. One,
+09:22 
+
+09:22 two, three, four. You're going to test
+09:25 
+
+09:25 between number one and two and three and
+09:29 
+
+09:29 four. That checked out fine. Greater
+09:31 
+
+09:31 than 2 megga ohms. This one is this
+09:34 
+
+09:34 number one is good. All right.
+09:39 
+
+09:39 You go to number two. Check. All right.
+09:42 
+
+09:42 You go between two. The numbers one
+09:44 
+
+09:44 cable. Yeah. Number two, between three
+09:47 
+
+09:47 and cable four. All right, that checked
+09:49 
+
+09:49 out fine. Greater than 2 megga ohms, you
+09:52 
+
+09:52 go between three and cable four. All
+09:55 
+
+09:55 right, and that's used to eliminate that
+09:58 
+
+09:58 all these cables here are good. Assuming
+10:01 
+
+10:01 everything here is good. All right, we
+10:03 
+
+10:03 need to move to the contactctor which is
+10:05 
+
+10:05 this fell here. And this are these
+10:07 
+
+10:07 contacttors also do fail. What happens
+10:10 
+
+10:10 if you disassemble this contactor here?
+10:13 
+
+10:13 All right. And I don't have this one
+10:15 
+
+10:15 disassembled here right now, but this is
+10:17 
+
+10:17 an example when he had a resistance
+10:19 
+
+10:19 breakdown. All right. And this specific
+10:22 
+
+10:22 conttor here, we said burnt out. And one
+10:26 
+
+10:26 of the reason why this burnt out is that
+10:27 
+
+10:27 you have a problem where you need to
+10:30 
+
+10:30 disconnect, of course, your wire here
+10:32 
+
+10:32 and isolate the contacttor by itself.
+10:35 
+
+10:35 All right? And you have to test between
+10:37 
+
+10:37 each phase. All right? It's a
+10:40 
+
+10:40 three-phase contactor. You need to check
+10:42 
+
+10:42 that there's no short between here. All
+10:46 
+
+10:46 right. So what happens over a period of
+10:49 
+
+10:49 time when this contacttor is operating?
+10:51 
+
+10:51 All right. It's coming in out in out and
+10:54 
+
+10:54 these things can happen thousands of
+10:57 
+
+10:57 times in the lifetime of a contacttor
+11:00 
+
+11:00 and that plant and that operation that
+11:02 
+
+11:02 machine, right? And every time you make
+11:06 
+
+11:06 a contact and when you release that
+11:08 
+
+11:08 contact of course you break that circuit
+11:10 
+
+11:10 they're arcing the current there's
+11:12 
+
+11:12 flashing inside of here between there
+11:15 
+
+11:15 are copper strips that make contact
+11:17 
+
+11:17 across here what happens is going to
+11:21 
+
+11:21 take this out
+11:24 
+
+11:24 inside of the contactor of course.
+11:28 
+
+11:28 All right.
+11:32 
+
+11:32 What happens is that the the sparking
+11:35 
+
+11:35 when you release a high especially with
+11:36 
+
+11:36 high current small motors is not a major
+11:38 
+
+11:38 issue but it's still a possibility when
+11:41 
+
+11:41 you're releasing the contacttor where
+11:42 
+
+11:42 the coil voltage has discon um uh turn
+11:47 
+
+11:47 off and the contactctor release the
+11:50 
+
+11:50 arcing would cause
+11:53 
+
+11:53 they call splatters
+11:55 
+
+11:55 between here.
+11:58 
+
+11:58 All right. And this happens over a
+11:60 
+
+11:60 period of time. Sometimes it does on
+12:01 
+
+12:01 contacttors, sometimes it don't. Again,
+12:05 
+
+12:05 there's a possibility that this can
+12:08 
+
+12:08 happen. I've seen it happen. So, what
+12:11 
+
+12:11 happened here now is that these
+12:12 
+
+12:12 splatters here is creating a short
+12:14 
+
+12:14 circuit, a track way that this is line
+12:17 
+
+12:17 one, line two, line three, a pathway
+12:21 
+
+12:21 where current can flow between those
+12:23 
+
+12:23 tracks.
+12:26 
+
+12:26 And when that happens, it's created a
+12:28 
+
+12:28 short.
+12:29 
+
+12:29 So for you to test the contactor, of
+12:32 
+
+12:32 course, you could do the same thing. All
+12:35 
+
+12:35 right, you connect one end of the mega
+12:38 
+
+12:38 ohmter
+12:40 
+
+12:40 to one end is not as simple as then you
+12:42 
+
+12:42 clip it onto a meter. You have to
+12:44 
+
+12:44 connect it to the metal part. Let's see
+12:46 
+
+12:46 here. These metal parts here. All right?
+12:50 
+
+12:50 And of course to the other side here.
+12:52 
+
+12:52 And you run the check between those
+12:54 
+
+12:54 phases. That's these metal pieces that's
+12:58 
+
+12:58 going across there.
+12:60 
+
+12:60 All right. And you do the same check.
+13:02 
+
+13:02 Use the 500 volt scale and you're
+13:04 
+
+13:04 looking for greater than 2 megga ohm. If
+13:06 
+
+13:06 this insulation is breaking down here.
+13:09 
+
+13:09 All right. It will provide a pathway for
+13:12 
+
+13:12 current to flow between the two phases.
+13:14 
+
+13:14 And then this value is not going to
+13:15 
+
+13:15 return 2 megga ohms. All right. You can
+13:17 
+
+13:17 get some dashes. All right. on your
+13:19 
+
+13:19 screen or you can sometimes you can see
+13:21 
+
+13:21 some zeros, you can see ones, you know,
+13:24 
+
+13:24 but typically you'll find if there's a
+13:26 
+
+13:26 dead short zeros or some dashes on your
+13:28 
+
+13:28 screen here. As long the insulation is
+13:31 
+
+13:31 good, remember this here, you will find
+13:33 
+
+13:33 there's going to be a reading and you're
+13:35 
+
+13:35 looking for a reading that is greater
+13:37 
+
+13:37 than 2 megga ohms. All right?
+13:40 
+
+13:40 So, this arcing of flashing here can
+13:42 
+
+13:42 also create a problem. And of course,
+13:46 
+
+13:46 when you're testing the contactctor with
+13:47 
+
+13:47 it with the wires disconnected, you will
+13:50 
+
+13:50 not get a proper test unless you press
+13:53 
+
+13:53 this down here. All right? This is what
+13:56 
+
+13:56 the coil does to make the contact
+13:58 
+
+13:58 between the power side and the motor
+14:01 
+
+14:01 side. Power motor for three phases. All
+14:04 
+
+14:04 right? So you have to press it down to
+14:06 
+
+14:06 know that when you connect your your
+14:08 
+
+14:08 your your megga ohm meter from one end
+14:11 
+
+14:11 to the next you want to make sure that
+14:14 
+
+14:14 the contacts are also made from the top
+14:16 
+
+14:16 to the bottom. All right? Meaning that
+14:19 
+
+14:19 you actually are making these contacts
+14:21 
+
+14:21 here because the problem can be on the
+14:24 
+
+14:24 bottom side here on the motor side. All
+14:27 
+
+14:27 right? And not on the line side of the
+14:28 
+
+14:28 contactor. So when you press it down you
+14:31 
+
+14:31 can then do your test. You follow. You
+14:34 
+
+14:34 guys are following. Clear understanding
+14:37 
+
+14:37 what I'm saying?
+14:38 
+
+14:38 >> Yes sir.
+14:38 
+
+14:38 >> Yes sir.
+14:39 
+
+14:39 >> Everyone anyone who is not following?
+14:44 
+
+14:44 Sure. Anoir?
+14:47 
+
+14:47 >> Uh sir. You said when you press it down
+14:49 
+
+14:49 then it's be connected.
+14:52 
+
+14:52 >> Of course. Of course. A contactctor can
+14:54 
+
+14:54 only work because there's a coil.
+14:55 
+
+14:55 >> A contactctor like this case is a 24volt
+14:58 
+
+14:58 a DC coil. A contacttor is
+15:01 
+
+15:01 electromagnetic device. Basically you
+15:03 
+
+15:03 apply current to the coil and when you
+15:06 
+
+15:06 apply current to the coil as we are
+15:08 
+
+15:08 dealing with electrical drawings then
+15:10 
+
+15:10 only then this goes down but now you
+15:12 
+
+15:12 have disconnected all the wires on it.
+15:14 
+
+15:14 So you you basically you're not going to
+15:16 
+
+15:16 be energized you have to now press this
+15:19 
+
+15:19 down when you're doing the resistance
+15:20 
+
+15:20 check to ensure that the top and the
+15:22 
+
+15:22 bottom contacts on the are being made
+15:25 
+
+15:25 basically from top to bottom when it
+15:27 
+
+15:27 presses down. All right. Only then you
+15:29 
+
+15:29 can able to test both the top and the
+15:31 
+
+15:31 bottom section. Clear?
+15:34 
+
+15:34 >> Clear. Clear. Now
+15:35 
+
+15:35 >> with a megaome meter. Fine.
+15:39 
+
+15:39 Of course have this checked out and
+15:40 
+
+15:40 everything is fine on the conttor. You
+15:42 
+
+15:42 move on to this. The next section is the
+15:44 
+
+15:44 cable. All right. The cable between
+15:48 
+
+15:48 the contactor. This cable here. Of
+15:50 
+
+15:50 course, you have to disconnect. You have
+15:52 
+
+15:52 to cannot keep the cable in circuit. You
+15:55 
+
+15:55 run the same thing here. You run the the
+15:57 
+
+15:57 cable where you did before. Same method.
+15:60 
+
+16:00 All right. Between one, cable one, the
+16:03 
+
+16:03 two, three, and four. Make a connection
+16:06 
+
+16:06 with with the lead from here. All right.
+16:09 
+
+16:09 Uh let me get a multimeter so I can able
+16:11 
+
+16:11 to show this here properly. Give me one
+16:12 
+
+16:12 second.
+16:60 
+
+16:60 Right. So I'm back. So what basically
+17:05 
+
+17:05 sometimes visuals just help you.
+17:07 
+
+17:07 Assuming this is your mega ohm meter
+17:10 
+
+17:10 here, of course a multimeter. You take
+17:13 
+
+17:13 the lead. This is the lead here that's
+17:16 
+
+17:16 going to be coming out of the back here.
+17:18 
+
+17:18 All right.
+17:20 
+
+17:20 And from that lead basically,
+17:24 
+
+17:24 you know, you connect one side of the
+17:26 
+
+17:26 wire and the next side of the wire and
+17:29 
+
+17:29 you press your test function. All right?
+17:32 
+
+17:32 Because you need some help because you
+17:33 
+
+17:33 can't press the test test function at
+17:35 
+
+17:35 the same time on the contactctor. You
+17:36 
+
+17:36 need help with the contacttor for
+17:37 
+
+17:37 somebody to press on the contactctor.
+17:39 
+
+17:39 When the cable is very simple, run to
+17:42 
+
+17:42 check between this guy and this guy
+17:43 
+
+17:43 here. Then you move away. Check this one
+17:45 
+
+17:45 here. Then you check this one here. Then
+17:46 
+
+17:46 this one here and this and this. This
+17:49 
+
+17:49 one here and that. All right, that's the
+17:51 
+
+17:51 sequence of your test basically.
+17:54 
+
+17:54 Let's assume that the the contactctor
+17:56 
+
+17:56 checked out this cable checked out. That
+17:58 
+
+17:58 leaves the circuit breaker in in play. I
+18:01 
+
+18:01 assume it's one of these here. All
+18:03 
+
+18:03 right, you need to do the same thing.
+18:06 
+
+18:06 All right, you test between
+18:09 
+
+18:09 I said the phases of the the the here
+18:13 
+
+18:13 with the mega meter. You press the test
+18:15 
+
+18:15 function on the 500 volt scale. Of
+18:17 
+
+18:17 course, you turn your contacttor on um
+18:19 
+
+18:19 the the circuit breaker on. All right.
+18:22 
+
+18:22 So, you can test both the top and the
+18:23 
+
+18:23 bottom. But before you do that, you have
+18:24 
+
+18:24 to make sure that you disconnect it from
+18:26 
+
+18:26 your power source. So, all you're deal
+18:29 
+
+18:29 dealing with is well, of course, this
+18:32 
+
+18:32 cable here also.
+18:34 
+
+18:34 And you're doing the same check. You're
+18:36 
+
+18:36 repeating that between those two and
+18:38 
+
+18:38 these two guys here. All right. And when
+18:40 
+
+18:40 you finish that also between the twos at
+18:42 
+
+18:42 end. So, this is one, two, three. So you
+18:45 
+
+18:45 have a combination of one, two and three
+18:49 
+
+18:49 stretch uh pathway for current flow.
+18:52 
+
+18:52 One, two and three pathway. It's a three
+18:54 
+
+18:54 phase. So you test between one, two and
+18:59 
+
+18:59 three. Then you go to number two. Move
+19:02 
+
+19:02 your lead to number two.
+19:05 
+
+19:05 Between one and three, you move to
+19:07 
+
+19:07 number three. And all the remaining is
+19:09 
+
+19:09 two. All right. So
+19:13 
+
+19:13 two and one. So basically as long all
+19:17 
+
+19:17 these checked out is greater than 2
+19:18 
+
+19:18 megga ohms this guy here is good. You
+19:20 
+
+19:20 have to do it with this with the circuit
+19:22 
+
+19:22 breaker on of course. All right
+19:25 
+
+19:25 that could remain with the cable. Now
+19:28 
+
+19:28 the only thing that remain in the
+19:30 
+
+19:30 circuit is this piece of cable from the
+19:31 
+
+19:31 power source. All right to the circuit
+19:34 
+
+19:34 breaker is this piece of cable here. And
+19:36 
+
+19:36 you also need to check that and you have
+19:38 
+
+19:38 to disconnect it from the power source.
+19:39 
+
+19:39 and they left the cable by itself and
+19:42 
+
+19:42 you run do the same cable check here and
+19:45 
+
+19:45 assume that the problem is that that the
+19:46 
+
+19:46 cable and one and it between these two
+19:48 
+
+19:48 cables less than two megga ohms or you
+19:51 
+
+19:51 short it out and you have a zero or or
+19:54 
+
+19:54 dashes on your meter
+19:57 
+
+19:57 of course it means that the cable is bad
+19:59 
+
+19:59 you replace the cable start back your
+20:01 
+
+20:01 system turn on your breaker start your
+20:03 
+
+20:03 motor and you continue running so in
+20:07 
+
+20:07 insulation resistance Check. You have to
+20:10 
+
+20:10 be comprehensive in doing going through
+20:11 
+
+20:11 the tring. All right.
+20:15 
+
+20:15 Commonly the issues are with the motors
+20:18 
+
+20:18 and the windings on the motors but
+20:20 
+
+20:20 they're not ruling out of percentages of
+20:22 
+
+20:22 problems with your contacttors,
+20:25 
+
+20:25 problems with your circuit breakers and
+20:28 
+
+20:28 problems with your cables that are
+20:29 
+
+20:29 making that connection. But you need to
+20:31 
+
+20:31 eliminate them one one by one. All
+20:34 
+
+20:34 right. do a comp comprehensive test and
+20:39 
+
+20:39 interpret the result. A good insulation
+20:42 
+
+20:42 result is greater than 2 megga ohm.
+20:45 
+
+20:45 Resistance value for coils based on the
+20:48 
+
+20:48 size of the motor. Small motors 1.5
+20:51 
+
+20:51 ohms, 3 ohms. Bigger motors 75 80 kow
+20:55 
+
+20:55 can go up to 250 ohms. Those are
+20:58 
+
+20:58 resistance check for the coils.
+20:60 
+
+21:00 Insulation resistance is different. You
+21:03 
+
+21:03 want basically a high insulation
+21:05 
+
+21:05 resistance so those cables won't short
+21:07 
+
+21:07 out a bridge and it create a fire.
+21:10 
+
+21:10 >> Am I clear?
+21:14 
+
+21:14 >> Yes sir.
+21:15 
+
+21:15 >> Clear sir question.
+21:17 
+
+21:17 >> So the resistance check on the motors.
+21:20 
+
+21:20 So you're doing that with a multimeter,
+21:22 
+
+21:22 not the uh
+21:24 
+
+21:24 >> you can use your no well if you're going
+21:26 
+
+21:26 to do in do insulation your resistance
+21:29 
+
+21:29 check on the motor you may have to use
+21:32 
+
+21:32 you have to use a mega ohm meter but you
+21:35 
+
+21:35 don't need to switch over to a
+21:36 
+
+21:36 multimeter on your mega ohm meter onto
+21:40 
+
+21:40 the right hand side here on this brand
+21:43 
+
+21:43 you also have a resistance scale that
+21:45 
+
+21:45 you can use to do that resistance check
+21:47 
+
+21:47 for the coil. All right.
+21:50 
+
+21:50 >> Understood. Um, one other one other
+21:52 
+
+21:52 question, sir. So, um, I notice we only
+21:56 
+
+21:56 checking on the cables when you're doing
+21:58 
+
+21:58 the cables on the contact and the
+22:01 
+
+22:01 circuit breaker. We only doing it on one
+22:03 
+
+22:03 side. We don't need to um, then go and
+22:05 
+
+22:05 do the other side. Like how with the
+22:06 
+
+22:06 coils when you were doing the resistance
+22:08 
+
+22:08 check, you needed to check all 12 leads
+22:12 
+
+22:12 or six leads, whatever is coming out to
+22:14 
+
+22:14 the
+22:17 
+
+22:17 >> Yeah. Uh yeah, you you could you you
+22:19 
+
+22:19 there it's a good practice to do both
+22:21 
+
+22:21 sides, but if there's a problem with the
+22:23 
+
+22:23 cable, you'll find it on one side of it.
+22:25 
+
+22:25 >> All right. Okay.
+22:26 
+
+22:26 >> Because what happens is a straight
+22:28 
+
+22:28 cable, unlike the windings on the motor.
+22:30 
+
+22:30 All right? Unlike the windings on the
+22:32 
+
+22:32 motor, let me just clarify that there.
+22:36 
+
+22:36 Remember inside of your skater, you have
+22:38 
+
+22:38 loops of wires here. All right? Through
+22:42 
+
+22:42 the
+22:44 
+
+22:44 through the phases. All right?
+22:47 
+
+22:47 Maybe one of this wire is bridging with
+22:49 
+
+22:49 the one from another from another coil
+22:52 
+
+22:52 or something. But if you look at the
+22:54 
+
+22:54 cable itself, there's only three of
+22:56 
+
+22:56 them. I mean, if it touches on this
+22:59 
+
+22:59 point, you can read it from this guy
+23:00 
+
+23:00 here or you can read it from here. All
+23:02 
+
+23:02 right? On that cable, you can read it on
+23:04 
+
+23:04 both ends. But it should be sure you can
+23:06 
+
+23:06 do both ends. That's fine. But it's
+23:08 
+
+23:08 imperative that on motor windings, you
+23:11 
+
+23:11 do both ends of the coil.
+23:13 
+
+23:13 All right?
+23:18 
+
+23:18 Clear.
+23:19 
+
+23:19 >> Thank you.
+23:22 
+
+23:22 >> Any other question?
+23:24 
+
+23:24 No.
+23:27 
+
+23:27 >> No more questions. Clear. So we can move
+23:29 
+
+23:29 on from insulation resistance test.
+23:33 
+
+23:33 Again,
+23:37 
+
+23:37 again for those that could be interested
+23:40 
+
+23:40 in this session after class
+23:45 
+
+23:45 when we're going to be doing redoing
+23:48 
+
+23:48 again this
+23:51 
+
+23:51 parallel delta connection. All right, I
+23:54 
+
+23:54 want to not only parallel depth, I want
+23:56 
+
+23:56 to go in depth with some other windings.
+23:59 
+
+23:59 This is an additional
+24:01 
+
+24:01 session here for those that are
+24:02 
+
+24:02 interested. There was a question I think
+24:05 
+
+24:05 Trevon would have asked and I need to
+24:07 
+
+24:07 clarify that for him and the benefit of
+24:09 
+
+24:09 the others if they're interested
+24:12 
+
+24:12 if he's mistakenly changed any of the
+24:15 
+
+24:15 numbers on the wires. All right. So
+24:16 
+
+24:16 that's that's after class today. Good.
+24:19 
+
+24:19 Now
+24:21 
+
+24:21 for insulation resistance check. That's
+24:23 
+
+24:23 about it. There's no more nothing else
+24:25 
+
+24:25 that I want to do on that. I want to
+24:26 
+
+24:26 share some pictures with you guys. I've
+24:28 
+
+24:28 done that with a few persons in class
+24:30 
+
+24:30 who remain on who had remained on class
+24:32 
+
+24:32 on Tuesday. But I I need need to share
+24:34 
+
+24:34 this because
+24:38 
+
+24:38 insulation resistance tests
+24:42 
+
+24:42 is only one check or one test that
+24:51 
+
+24:51 that you do. But there are different in
+24:54 
+
+24:54 measurement. Remember we on the topic of
+24:56 
+
+24:56 measurement. There are different
+24:58 
+
+24:58 instrument that does different checks
+25:00 
+
+25:00 and I need to review that with you. Just
+25:02 
+
+25:02 let me get these in quickly.
+25:07 
+
+25:07 All right.
+26:12 
+
+26:12 All right, you guys are seeing a picture
+26:14 
+
+26:14 on screen.
+26:17 
+
+26:17 >> Yes, sir.
+26:19 
+
+26:19 >> Yes, sir.
+26:20 
+
+26:20 >> Right. So, in measurements, all right,
+26:22 
+
+26:22 we're dealing with measurements. We
+26:23 
+
+26:23 talked about at the beginning
+26:25 
+
+26:25 multimeter. There are voltmeters that
+26:28 
+
+26:28 use to measure volts. The ammeters that
+26:31 
+
+26:31 used to measure current, watt meters to
+26:33 
+
+26:33 measure power. Those are usually on
+26:35 
+
+26:35 instrument the watt meter. Sometimes you
+26:37 
+
+26:37 will find that in a lab to measure
+26:39 
+
+26:39 power. The common ones going to be your
+26:40 
+
+26:40 multimeter that you will use on the
+26:42 
+
+26:42 field. Very common. Your mega ohm meter.
+26:45 
+
+26:45 And on screen there is an earth
+26:48 
+
+26:48 resistance tester. I wanted to keep that
+26:50 
+
+26:50 until we did earthing. That's a topic.
+26:52 
+
+26:52 All right. To measure earth resistance
+26:55 
+
+26:55 test. All right. I'm not going to get
+26:56 
+
+26:56 too much in detail on that. That's for
+26:58 
+
+26:58 another topic that we need to finish.
+26:60 
+
+26:60 But this will let you know that that's
+27:01 
+
+27:01 another instrument for measurement. All
+27:04 
+
+27:04 right. An earth resistance measurement.
+27:08 
+
+27:08 Now there are sequence of tests you can
+27:10 
+
+27:10 use to go through on earth resistance.
+27:12 
+
+27:12 Two standard tests. All right. Very
+27:16 
+
+27:16 important. It is also a requirement.
+27:18 
+
+27:18 Sometimes the government electrical body
+27:20 
+
+27:20 some companies there's a requirement
+27:22 
+
+27:22 that they do earth resistance tests
+27:26 
+
+27:26 every year.
+27:27 
+
+27:27 and on companies to to verify that your
+27:31 
+
+27:31 your plant or resistance earth
+27:33 
+
+27:33 resistance are within certain
+27:36 
+
+27:36 specifications. some countries and um I
+27:39 
+
+27:39 know one in Caribbean you're going to
+27:40 
+
+27:40 find you got 26 must be you know less
+27:42 
+
+27:42 than 26.5 ohms all right you're looking
+27:47 
+
+27:47 for these values here
+27:50 
+
+27:50 um
+27:52 
+
+27:52 and you must be able to test that
+27:55 
+
+27:55 resistance for the plant meaning from
+27:56 
+
+27:56 the transformer from this from the bus
+27:59 
+
+27:59 bar you must be able to test and ensure
+28:02 
+
+28:02 that you have less than 26.5 ohms if not
+28:05 
+
+28:05 you need to do corrective work. We dealt
+28:07 
+
+28:07 a lot more with that when we get to
+28:09 
+
+28:09 Earth. All right, but the question is,
+28:12 
+
+28:12 uh, Ernesto Felix, I'm I'm picking on
+28:14 
+
+28:14 you now. Why would you want less than
+28:17 
+
+28:17 26.5 as a earth resistance and not
+28:19 
+
+28:19 greater than 25 26.5?
+28:22 
+
+28:22 What one of the reason why? Quickly,
+28:25 
+
+28:25 why you think they want to get it less
+28:28 
+
+28:28 and not more,
+28:32 
+
+28:32 Felix?
+28:38 
+
+28:38 I'm not too sure, sir. So, the higher
+28:40 
+
+28:40 the resistance, the less current that
+28:42 
+
+28:42 will pass through it.
+28:44 
+
+28:44 And and and what happens if less current
+28:47 
+
+28:47 pass through?
+28:53 
+
+28:53 >> Do you want less current to pass through
+28:55 
+
+28:55 or no? For earth resistance check,
+28:59 
+
+28:59 would you want less current to pass or
+29:02 
+
+29:02 more?
+29:03 
+
+29:03 >> More. Huh?
+29:05 
+
+29:05 >> You want to go into Earth or more?
+29:08 
+
+29:08 >> Sorry. Sorry. Sorry. Sorry.
+29:10 
+
+29:10 >> Hold on. Get yourself together.
+29:13 
+
+29:13 >> Get yourself together. Is a simple
+29:15 
+
+29:15 question. You want that you were
+29:17 
+
+29:17 checking earth resistance. All right.
+29:19 
+
+29:19 Your earth resistance.
+29:23 
+
+29:23 All right. Between the grounding point
+29:25 
+
+29:25 where the P goes down to the earth. All
+29:28 
+
+29:28 right. This is the pole to the earth.
+29:32 
+
+29:32 All right. You're testing this
+29:34 
+
+29:34 resistance here
+29:36 
+
+29:36 between here and here. Would you want
+29:39 
+
+29:39 greater than 26.5? What was the reason
+29:41 
+
+29:41 or just just a reasoning here? Or would
+29:44 
+
+29:44 it be fearable to have less than 26.5?
+29:51 
+
+29:51 What do you think is the answer there?
+29:57 
+
+29:57 >> Not too sure, sir. Anyone
+30:02 
+
+30:02 want to help, Felix?
+30:05 
+
+30:05 >> I think I think it's because Oh, okay.
+30:07 
+
+30:07 Go ahead.
+30:08 
+
+30:08 >> No, no, you can go. You can go.
+30:10 
+
+30:10 >> I think it's because um if if there's a
+30:13 
+
+30:13 fault, you want as much uh current as
+30:15 
+
+30:15 possible to flow through and and a lower
+30:18 
+
+30:18 resistance with a benefit.
+30:21 
+
+30:21 >> Excellent. All right. That's exactly
+30:22 
+
+30:22 what you want. All right.
+30:25 
+
+30:25 The reason why they stipulate this here
+30:28 
+
+30:28 are some well I'm giving an example of
+30:30 
+
+30:30 one place that country the Caribbean
+30:32 
+
+30:32 that stipulate that your earth
+30:34 
+
+30:34 resistance as electrical body stipulate
+30:37 
+
+30:37 that you need to maintain 26.5 and less
+30:40 
+
+30:40 the ground exactly as Jit said all right
+30:44 
+
+30:44 you use that earth resistance test and
+30:46 
+
+30:46 we do that in detail but I want to
+30:48 
+
+30:48 establish the instrument here you want
+30:50 
+
+30:50 low resistance as possible so it can
+30:53 
+
+30:53 sink all
+30:54 
+
+30:54 these negative charges
+30:57 
+
+30:57 with the electrons to ground as fast as
+30:60 
+
+30:60 you can so that you can trip that
+31:02 
+
+31:02 breaker. You want basically to trip that
+31:04 
+
+31:04 main breaker if the instrument that's
+31:06 
+
+31:06 connected to the bus bar. So this is a
+31:08 
+
+31:08 machine here uh circuit breaker here.
+31:11 
+
+31:11 This is a machine all right and this
+31:13 
+
+31:13 machine is grounded all right to the the
+31:16 
+
+31:16 ground system for the plant and there's
+31:19 
+
+31:19 a short between one of the phase of the
+31:21 
+
+31:21 machine.
+31:23 
+
+31:23 If there's a high resistance along this
+31:25 
+
+31:25 pathway,
+31:27 
+
+31:27 all right, this there's going to be a
+31:29 
+
+31:29 serious electrical shock when somebody
+31:31 
+
+31:31 come here and touch this machine. If
+31:32 
+
+31:32 this is continuously exposed to that
+31:34 
+
+31:34 short circuit between the phase and the
+31:37 
+
+31:37 machine, but because of the short
+31:39 
+
+31:39 circuit, if you have a low resistance,
+31:42 
+
+31:42 earth resistance, the electrons is going
+31:44 
+
+31:44 to be sinking to ground. And the idea is
+31:47 
+
+31:47 that when the electrons are sinking to
+31:49 
+
+31:49 ground, your circuit breaker, they will
+31:51 
+
+31:51 surge in current through that circuit
+31:53 
+
+31:53 breaker. And the idea is that this guy
+31:56 
+
+31:56 here will trip. That's the purpose of
+31:57 
+
+31:57 him because of that surge in current.
+31:59 
+
+31:59 Okay? Sinking this electron to ground.
+32:03 
+
+32:03 All right? And a surge in current pass
+32:05 
+
+32:05 through overheat the circuit breaker. If
+32:06 
+
+32:06 there's not other protection system on
+32:08 
+
+32:08 this on the on the on the machine, then
+32:12 
+
+32:12 this guy here is going to trip. All
+32:13 
+
+32:13 right.
+32:15 
+
+32:15 Understood. Clear.
+32:20 
+
+32:20 Felix.
+32:21 
+
+32:21 >> Yes, sir. Clear.
+32:24 
+
+32:24 Any question from the class?
+32:28 
+
+32:28 >> No, sir.
+32:30 
+
+32:30 >> No, sir.
+32:30 
+
+32:30 >> All right. So, this is another meter
+32:32 
+
+32:32 here. I want to bring this up a little.
+32:34 
+
+32:34 See if I can get the brand on this here
+32:36 
+
+32:36 for you guys.
+32:39 
+
+32:39 Anyway,
+32:41 
+
+32:41 and we're dealing with measurements
+32:42 
+
+32:42 here. All right. Now, if you notice here
+32:45 
+
+32:45 on this picture on your screen and
+32:47 
+
+32:47 confirm for me, guys that you are seeing
+32:49 
+
+32:49 a picture on screen.
+32:51 
+
+32:51 >> Yes, sir.
+32:52 
+
+32:52 >> All right. So, this meter here. All
+32:55 
+
+32:55 right.
+32:57 
+
+32:57 You can use this to do a power a power
+33:01 
+
+33:01 analysis. All right.
+33:08 
+
+33:08 I'll just write the word down. Basically
+33:10 
+
+33:10 what a power analysis is is a breakdown
+33:12 
+
+33:12 where we were doing an electrical audit
+33:15 
+
+33:15 or energy audit. The analysis is
+33:18 
+
+33:18 basically [snorts] going to give you
+33:19 
+
+33:19 things like your your current. All
+33:22 
+
+33:22 right, your voltage, your frequency
+33:24 
+
+33:24 going to measure it over a period of
+33:25 
+
+33:25 time. All right, and your power factor
+33:28 
+
+33:28 key guy here. All right, is also your
+33:31 
+
+33:31 power factor and your energy
+33:33 
+
+33:33 consumption.
+33:34 
+
+33:34 All right, your power analysis. And that
+33:36 
+
+33:36 meter there, that's example is a power
+33:38 
+
+33:38 analysis
+33:41 
+
+33:41 is use a a power analyzer.
+33:46 
+
+33:46 All right, that's that's the instrument
+33:48 
+
+33:48 you're looking at. That's the general
+33:50 
+
+33:50 brand. A power analyzer. There are
+33:51 
+
+33:51 different manufacturers
+33:54 
+
+33:54 that manufacture
+33:56 
+
+33:56 power analyzers. You could you measure
+33:58 
+
+33:58 your current, your voltage, your
+34:00 
+
+34:00 frequency, your power factor, and energy
+34:02 
+
+34:02 consumption.
+34:04 
+
+34:04 And you can power this up. Clip it on to
+34:07 
+
+34:07 your bus bar. In this case here, this is
+34:10 
+
+34:10 connected to the main supply from the
+34:13 
+
+34:13 transformer to the bus bar. All right.
+34:15 
+
+34:15 Red face, yellow phase, your blue phase
+34:18 
+
+34:18 here. All right. Is there are current
+34:20 
+
+34:20 transformers. These guys here are
+34:22 
+
+34:22 current transformers. That is come. You
+34:24 
+
+34:24 buy the instrument. You buy it with
+34:26 
+
+34:26 these guy here. You have to get in the
+34:28 
+
+34:28 correct rotation. Program this with the
+34:30 
+
+34:30 three-phase neutral setup. You leave it
+34:33 
+
+34:33 on for a period of time. You can leave
+34:35 
+
+34:35 it for a day. It depends on how long you
+34:37 
+
+34:37 want to. 1 minute, 5 minutes, 5 days, 10
+34:40 
+
+34:40 days, 15 days. And that power analyzer
+34:44 
+
+34:44 will measure the current, the voltage,
+34:45 
+
+34:45 the frequency, power factor, energy over
+34:48 
+
+34:48 that period of 24 hours per day, 5 days,
+34:51 
+
+34:51 7 days a week, how many days that you
+34:52 
+
+34:52 want to keep it running. And then it
+34:55 
+
+34:55 gives you a report. All right. And I
+34:57 
+
+34:57 don't have the opportunity to show you
+34:59 
+
+34:59 and report probably the next session.
+35:01 
+
+35:01 All right. oftreport.
+35:07 
+
+35:07 Just excuse me one minute There.
+38:56 
+
+38:56 All right. Apologies for that again. All
+38:58 
+
+38:58 right. So there are different instrument
+39:01 
+
+39:01 the point I'm trying to establish here
+39:03 
+
+39:03 the different instrument that allows you
+39:05 
+
+39:05 to do different different checks. All
+39:08 
+
+39:08 right. For power analyzer you can
+39:10 
+
+39:10 measure current. You can measure
+39:12 
+
+39:12 voltage. If it's a 24-hour period, you
+39:14 
+
+39:14 can see where the fluctuations are,
+39:15 
+
+39:15 which machines are on and pulling how
+39:19 
+
+39:19 much current during what period of time
+39:20 
+
+39:20 there are certain graphs. All right. And
+39:24 
+
+39:24 similarly, you see your power factor key
+39:26 
+
+39:26 guy. When you're doing a power factor
+39:28 
+
+39:28 check, the meters allow you to read your
+39:30 
+
+39:30 power factor throughout that period. All
+39:32 
+
+39:32 right. Continuous reading 24 hours.
+39:36 
+
+39:36 Again, I can't help but emphasize how
+39:38 
+
+39:38 long you want to do that analysis for.
+39:40 
+
+39:40 You just need to clip it onto the bus
+39:42 
+
+39:42 bar or into the or onto the machine that
+39:45 
+
+39:45 you want to. It's not only on the bus
+39:47 
+
+39:47 bar. You may want to check on a machine
+39:49 
+
+39:49 a specific or specific moto.
+39:52 
+
+39:52 All right. On a specific moto, you want
+39:56 
+
+39:56 to check on the moto where the current
+39:58 
+
+39:58 consumption, what the voltage, what the
+39:60 
+
+39:60 frequency, what the power factor, what's
+40:01 
+
+40:01 the energy consumption. You know,
+40:03 
+
+40:03 there's various uses for it. But let you
+40:05 
+
+40:05 know that power analyzers does that for
+40:08 
+
+40:08 you. All right. as part of an
+40:09 
+
+40:09 instrument. Um, and they they're they're
+40:13 
+
+40:13 available. They're not that expensive.
+40:15 
+
+40:15 It's not advisable you buy one for
+40:17 
+
+40:17 yourself unless you're a consultant. You
+40:19 
+
+40:19 know, most likely most companies will
+40:21 
+
+40:21 have one that are interested in ensuring
+40:23 
+
+40:23 that they have good energy efficiency in
+40:25 
+
+40:25 the plant and they have a targeted
+40:27 
+
+40:27 response to high energy users.
+40:31 
+
+40:31 And higher energy users doesn't mean
+40:33 
+
+40:33 that you know the higher energy users.
+40:34 
+
+40:34 But what do you do about it? Do you want
+40:36 
+
+40:36 to correct the power factor, control the
+40:38 
+
+40:38 energy? If there fluctuation in
+40:41 
+
+40:41 frequency and voltage is creating
+40:42 
+
+40:42 problems in plant, you can know which
+40:43 
+
+40:43 machine is the culprit in that. You also
+40:47 
+
+40:47 result the harmonics. All right. On on a
+40:50 
+
+40:50 graph that will aid you with um the
+40:54 
+
+40:54 harmonics that will aid you with
+40:56 
+
+40:56 analyzing.
+40:57 
+
+40:57 All right. Also together with voltage
+40:60 
+
+40:60 and current and frequency, power factor
+41:02 
+
+41:02 and energy.
+41:04 
+
+41:04 All right.
+41:05 
+
+41:05 Your waveform
+41:07 
+
+41:07 is not always necessary be like a your
+41:10 
+
+41:10 usual
+41:12 
+
+41:12 niceidal waveform and that's just a
+41:14 
+
+41:14 single phase. All right, you do have
+41:17 
+
+41:17 spikes on these guys here and this is
+41:20 
+
+41:20 where we call harmonics. We're not going
+41:22 
+
+41:22 to get into detail but what this energy
+41:24 
+
+41:24 meter does is that it tells you which
+41:27 
+
+41:27 one of them which one of the instrument
+41:28 
+
+41:28 or machine sorry not instrument
+41:31 
+
+41:31 motor or machine is creating that those
+41:37 
+
+41:37 harmonics that are above what is
+41:39 
+
+41:39 required right
+41:43 
+
+41:43 for a sensitive instrument because
+41:46 
+
+41:46 on plants you have
+41:49 
+
+41:49 motors and machines but you also have
+41:51 
+
+41:51 PLC's you know your HMIs human machine
+41:55 
+
+41:55 interfaces sensitive electronic
+41:58 
+
+41:58 equipment that is used basically in
+41:60 
+
+41:60 operation of the plant and these can
+42:02 
+
+42:02 also affect the operation and can cause
+42:04 
+
+42:04 them to burn right
+42:07 
+
+42:07 so there are power power analyzers
+42:09 
+
+42:09 resistance meters multimeters as I
+42:11 
+
+42:11 mentioned mega ohm meters watt meters
+42:14 
+
+42:14 was the most common one that an engineer
+42:16 
+
+42:16 would use would use in an operation all
+42:19 
+
+42:19 right any Question?
+42:25 
+
+42:25 >> No sir.
+42:28 
+
+42:28 >> No questions sir.
+42:31 
+
+42:31 >> Right.
+42:33 
+
+42:33 I just want to confirm you guys were
+42:34 
+
+42:34 seeing on screen this meter connected to
+42:36 
+
+42:36 the bus bar or I close that before you
+42:40 
+
+42:40 guys are seeing it right now. No sir
+42:43 
+
+42:43 right now but before it was showing.
+42:46 
+
+42:46 >> Okay fine. So you know what I was
+42:47 
+
+42:47 looking at. All right.
+43:20 
+
+43:20 All right, I'm just going to we're going
+43:22 
+
+43:22 to move on to our next
+43:25 
+
+43:25 session which is uh power cables. All
+43:28 
+
+43:28 right, the next the next topic. But let
+43:30 
+
+43:30 me see if I can pick up some some power
+43:33 
+
+43:33 analyzer readings so you can guys can
+43:34 
+
+43:34 see real time how these readings how
+43:37 
+
+43:37 these analyzers would process these data
+43:40 
+
+43:40 points.
+43:42 
+
+43:42 Let me see if I actually have those on
+43:44 
+
+43:44 here. Just wait me a few minutes.
+45:03 
+
+45:03 Right. Another instrument that you guys
+45:05 
+
+45:05 would use that is very very important
+45:09 
+
+45:09 uh
+45:10 
+
+45:10 in measurements. I want to pick up a few
+45:12 
+
+45:12 pictures here. There's another one
+45:14 
+
+45:14 called a thermal very there's one that I
+45:17 
+
+45:17 would class in the range of three most
+45:21 
+
+45:21 important is your mega your multimeter
+45:23 
+
+45:23 and the other one is your a thermal
+45:28 
+
+45:28 imager.
+45:31 
+
+45:31 All right. What's a thermal imager?
+45:32 
+
+45:32 That's the instrument that
+45:35 
+
+45:35 you use to test hotspots.
+45:39 
+
+45:39 All right.
+45:41 
+
+45:41 You can use it in vious for various
+45:44 
+
+45:44 purposes but I found it to be extremely
+45:47 
+
+45:47 useful. All right, that's uh hold for me
+45:51 
+
+45:51 a minute again, please.
+46:54 
+
+46:54 All right. Sorry again. Right. So on
+46:56 
+
+46:56 screen you guys are seeing a picture a
+46:58 
+
+46:58 picture on your screen. It's a hotspots
+47:00 
+
+47:00 what we call a hotspot and they're going
+47:02 
+
+47:02 to identify what I refer to as hotspots.
+47:05 
+
+47:05 You see I'm circling something in red
+47:06 
+
+47:06 here
+47:07 
+
+47:07 >> on your screen. Confirmed.
+47:09 
+
+47:09 >> Yes sir.
+47:10 
+
+47:10 >> Right. Now
+47:13 
+
+47:13 again as I mentioned key I I found that
+47:17 
+
+47:17 a thermal imager basically helped solve
+47:21 
+
+47:21 several problems that I had over the
+47:23 
+
+47:23 years that with a visual cannot help
+47:27 
+
+47:27 you. A multimeter will not be able to
+47:29 
+
+47:29 help you. Neither a mega ohm meter will
+47:31 
+
+47:31 help you. All right. So what happens is
+47:34 
+
+47:34 the thermal imager for example you go on
+47:36 
+
+47:36 a bus bar and a recent one was on a bus
+47:38 
+
+47:38 bar. All right. And I will show some
+47:41 
+
+47:41 other pictures as we now getting into
+47:44 
+
+47:44 cables. All right, we are now
+47:45 
+
+47:45 progressing into cables. I haven't got
+47:47 
+
+47:47 the analyzer pictures them for you as
+47:49 
+
+47:49 yet. The tor the the power analysis
+47:52 
+
+47:52 picture, but we'll get that shortly. The
+47:54 
+
+47:54 thermal imager when you when you point
+47:56 
+
+47:56 that on to even a circuit board, a
+47:59 
+
+47:59 electronic circuit board. All right. You
+48:02 
+
+48:02 know like on that picture there
+48:04 
+
+48:04 electronic circuit board say one of the
+48:06 
+
+48:06 diode or one of the resistor you know on
+48:09 
+
+48:09 that board is overheating. All right. It
+48:12 
+
+48:12 will pick up that hot spot like on that
+48:14 
+
+48:14 picture there right now that I'm
+48:15 
+
+48:15 circling.
+48:17 
+
+48:17 You know that
+48:22 
+
+48:22 spot that I'm circling here right now
+48:25 
+
+48:25 that's pointing out to a hot spot. All
+48:27 
+
+48:27 right. Um it is showing certain areas
+48:31 
+
+48:31 where it's pointing here is 31.5
+48:34 
+
+48:34 degrees. But when you see this bright
+48:37 
+
+48:37 spots here all right means that this
+48:40 
+
+48:40 this is an air compressor. This air
+48:43 
+
+48:43 compressor and that's the power that is
+48:45 
+
+48:45 going to one of the contacttors and
+48:47 
+
+48:47 that's this star star contacttor.
+48:50 
+
+48:50 Basically your three contactctors a star
+48:52 
+
+48:52 delta system. This is your main your
+48:54 
+
+48:54 star and your delta contacttor. No sorry
+48:56 
+
+48:56 this is your delta. This is your main
+48:58 
+
+48:58 and your star contacttors here. And you
+49:00 
+
+49:00 can see that this guy here is pulling a
+49:02 
+
+49:02 lot of current and the logs are
+49:04 
+
+49:04 overheating. All right. So those are the
+49:09 
+
+49:09 thermal imager aids you
+49:12 
+
+49:12 going to solve the problem for you
+49:15 
+
+49:15 and help to diagnose
+49:18 
+
+49:18 in your operation
+49:20 
+
+49:20 some problems. All right? Like on a
+49:22 
+
+49:22 circuit board you can find where a a
+49:24 
+
+49:24 component is overheating. You can pick
+49:27 
+
+49:27 that up. Um, on a bus bar, you know,
+49:32 
+
+49:32 there was a breaker once I remember was
+49:33 
+
+49:33 tripping. There was a breaker, circuit
+49:36 
+
+49:36 breaker. I'm just going to draw it. I
+49:37 
+
+49:37 like the visual. Circuit breaker.
+49:40 
+
+49:40 Three-phase connected to the bus bar.
+49:42 
+
+49:42 All right. Now, this breaker was
+49:44 
+
+49:44 tripping continuously. It was rated at
+49:47 
+
+49:47 250 amps.
+49:49 
+
+49:49 When we do a clip clamp on the current
+49:52 
+
+49:52 here, this current was 100 amps. All
+49:54 
+
+49:54 right. There was no reason at 100 amps
+49:58 
+
+49:58 this is your load side here
+50:00 
+
+50:00 that this breaker should be tripping not
+50:03 
+
+50:03 at 100 amps power consumption current
+50:05 
+
+50:05 consumption with a rating of 250 amps on
+50:08 
+
+50:08 the circuit breaker. So the thermal
+50:10 
+
+50:10 imager we use that and we point that we
+50:13 
+
+50:13 open up the bus bar of course you have
+50:14 
+
+50:14 to work safe electrical gloves arc flash
+50:16 
+
+50:16 suit you know everything is is you you
+50:19 
+
+50:19 don't rush into these problems
+50:21 
+
+50:21 especially when we deal with high
+50:22 
+
+50:22 current high voltage you work safe you
+50:25 
+
+50:25 isolate a section
+50:27 
+
+50:27 proper personal protective equipment and
+50:30 
+
+50:30 when you run the terminal imager all
+50:32 
+
+50:32 right on that circuit breaker
+50:36 
+
+50:36 you what what we found was that One of
+50:39 
+
+50:39 the phase on this circuit breaker was
+50:43 
+
+50:43 red yellow. One of the phase here this
+50:46 
+
+50:46 was overheating.
+50:49 
+
+50:49 All right.
+50:50 
+
+50:50 Overheating was very high temperature. I
+50:52 
+
+50:52 think it was 170° C.
+50:56 
+
+50:56 And because of the heat here,
+50:59 
+
+50:59 the connection
+51:01 
+
+51:01 on the circuit breaker visually, if you
+51:03 
+
+51:03 look at the circuit breaker, if you
+51:04 
+
+51:04 would have done a test with a with a
+51:05 
+
+51:05 clamp-on meter, it's not going to tell
+51:08 
+
+51:08 you why the circuit breaker is tripping.
+51:09 
+
+51:09 You were going back all the way back to
+51:11 
+
+51:11 the load and test, which were actually
+51:13 
+
+51:13 was done.
+51:15 
+
+51:15 But with this guy here,
+51:17 
+
+51:17 I'm just pointing that and take a
+51:19 
+
+51:19 picture. You see an hot spot here.
+51:22 
+
+51:22 Realize that we have a problem because
+51:23 
+
+51:23 this hot spot is feeding that heat at
+51:26 
+
+51:26 170 175°
+51:28 
+
+51:28 up into the circuit breaker and it's
+51:30 
+
+51:30 triggering that break that circuit
+51:32 
+
+51:32 breaker trip mechanism.
+51:34 
+
+51:34 All right. And what happened is was
+51:36 
+
+51:36 basically the connection has over the
+51:37 
+
+51:37 years that worn out start to get slack.
+51:40 
+
+51:40 It's creating a hot spot here. All
+51:42 
+
+51:42 right. Thermal images very very
+51:46 
+
+51:46 important. All right.
+51:48 
+
+51:48 Um that's an example of one picture. I
+51:51 
+
+51:51 have a few more that is very that
+51:53 
+
+51:53 probably can help you to
+51:56 
+
+51:56 visualize
+52:01 
+
+52:01 some problems. Just bear with me to pick
+52:03 
+
+52:03 up the relevant ones.
+52:07 
+
+52:07 If I share this one here again this is
+52:09 
+
+52:09 an example. This is not a problem here
+52:10 
+
+52:10 but you can you can see the the various
+52:13 
+
+52:13 uses.
+52:15 
+
+52:15 All right. This was a motor. It's a
+52:18 
+
+52:18 really big motor. It's 150 kilowatt
+52:20 
+
+52:20 motor. All right. You're testing trying
+52:23 
+
+52:23 to diagnose a problem and you're testing
+52:27 
+
+52:27 and it can tell you where you know if
+52:29 
+
+52:29 you have any issues here. But this was
+52:32 
+
+52:32 reading you know 48.6°
+52:35 
+
+52:35 doesn't mean that the motor is faulty.
+52:37 
+
+52:37 All right. Or is a problem because 48
+52:40 
+
+52:40 6° C could be normal operating
+52:43 
+
+52:43 temperature. So don't just because you
+52:45 
+
+52:45 have a reading or you take an image
+52:49 
+
+52:49 it means that the problem is with that
+52:52 
+
+52:52 whatever test you're doing on that
+52:54 
+
+52:54 instrument motor circuit boards
+52:57 
+
+52:57 compressors whatever it is it means the
+52:59 
+
+52:59 problem is the interpretation of these
+53:01 
+
+53:01 data is what is critical. All right this
+53:04 
+
+53:04 is a normal operating range temperature
+53:06 
+
+53:06 range for that motor but that was fine.
+53:10 
+
+53:10 Um,
+53:14 
+
+53:14 see if I can get another one for
+54:14 
+
+54:14 Yeah, I was looking for that one on the
+54:16 
+
+54:16 on the on the on the bus bar.
+54:21 
+
+54:21 That's fine. When we get down deeper
+54:22 
+
+54:22 into cable on Tuesday, there's a few
+54:25 
+
+54:25 more pictures that I'll be able to
+54:26 
+
+54:26 gather up for you guys to to understand
+54:29 
+
+54:29 that thermal imager is very key and an
+54:32 
+
+54:32 important instrument. All right. Any
+54:36 
+
+54:36 questions up to this point?
+54:41 
+
+54:41 >> No, sir.
+54:46 
+
+54:46 >> All right. So, let's move into our next
+54:48 
+
+54:48 topic here.
+54:50 
+
+54:50 Cables.
+54:54 
+
+54:54 Power cables.
+55:31 
+
+55:31 right? I'm not going to be reading
+55:34 
+
+55:34 reading through
+55:36 
+
+55:36 these notes here, but there's some
+55:38 
+
+55:38 important points I I need to highlight
+55:40 
+
+55:40 as we get along on this course. You guys
+55:41 
+
+55:41 are seeing on screen your cables topic
+55:44 
+
+55:44 cables and a picture with some cables.
+55:47 
+
+55:47 Yes. All right.
+55:50 
+
+55:50 So [snorts] we'll move on smartly here.
+55:54 
+
+55:54 Wrap up instrument and start to work on
+55:58 
+
+55:58 cables here.
+56:02 
+
+56:02 All right. So another important as a as
+56:04 
+
+56:04 an electrical engineer sometime in your
+56:06 
+
+56:06 career you will be some point in time
+56:10 
+
+56:10 graduated electrical engineer. You have
+56:12 
+
+56:12 a project that you need to work on or
+56:15 
+
+56:15 not even a project.
+56:17 
+
+56:17 If you need to replace a cable and we
+56:19 
+
+56:19 done some of it when we're dealing with
+56:21 
+
+56:21 the PV fold voltage system all right
+56:28 
+
+56:28 the key decisions sometimes that you
+56:30 
+
+56:30 have to make all right and decisions
+56:32 
+
+56:32 again not again I'll repeat not only on
+56:34 
+
+56:34 projects when you're doing installation
+56:37 
+
+56:37 new installation
+56:40 
+
+56:40 all right you may have to replace
+56:43 
+
+56:43 a faulty cable for example you just did
+56:45 
+
+56:45 mega testing and let's assume that the
+56:46 
+
+56:46 cable was bad and you need to replace
+56:49 
+
+56:49 this. This cable is a 30 mm square
+56:54 
+
+56:54 three core four core sorry four core
+56:58 
+
+56:58 cable armored
+57:01 
+
+57:01 I'm going to be adding some terms here
+57:03 
+
+57:03 now armored cable
+57:06 
+
+57:06 four core meaning that the cable itself
+57:10 
+
+57:10 internally
+57:11 
+
+57:11 there are four
+57:14 
+
+57:14 insulated
+57:16 
+
+57:16 strands of copper wire.
+57:19 
+
+57:19 All right, four of them. That's what I
+57:21 
+
+57:21 mean by four core.
+57:23 
+
+57:23 And the crosssectional area
+57:27 
+
+57:27 is this guy here. Mean that the
+57:28 
+
+57:28 cross-sectional area of each of the
+57:30 
+
+57:30 core, all right, is 30 mm square. the
+57:35 
+
+57:35 English measurement system
+57:38 
+
+57:38 that's four core armored meaning that
+57:41 
+
+57:41 the outer core of this cable the
+57:44 
+
+57:44 protection on the cable all right this
+57:48 
+
+57:48 protection here
+57:51 
+
+57:51 armored means that they have a
+57:52 
+
+57:52 reinforced
+57:54 
+
+57:54 wire in between the PVC sheeting
+57:60 
+
+57:60 all right and a reinforced wire so
+58:04 
+
+58:04 armored
+58:07 
+
+58:07 cable. You can have a cable if you found
+58:09 
+
+58:09 a cable and I'll use another one. This
+58:13 
+
+58:13 This is not the one that faulty. I'm
+58:15 
+
+58:15 going to make another note here. Cable
+58:17 
+
+58:17 here.
+58:22 
+
+58:22 Four core
+58:24 
+
+58:24 PVC
+58:26 
+
+58:26 flex cable
+58:31 
+
+58:31 10 mm square
+58:36 
+
+58:36 and it's actually PVC. So what else I
+58:38 
+
+58:38 need to put there?
+58:40 
+
+58:40 Four core.
+58:43 
+
+58:43 Yeah. And let's assume now we go back.
+58:45 
+
+58:45 This is a faulty cable here. All right.
+58:48 
+
+58:48 you found your mega test and there's a
+58:49 
+
+58:49 short between, you know, two of the
+58:51 
+
+58:51 wires, you return, you know, dashes on
+58:54 
+
+58:54 your megga meter and you need to replace
+58:59 
+
+58:59 that cable. It's 30 mm square.
+59:04 
+
+59:04 2:00 in the morning, US engineering
+59:06 
+
+59:06 plant and you need to find a piece of
+59:09 
+
+59:09 cable. You go into your store, all
+59:12 
+
+59:12 right, and you found the PVC flex four
+59:16 
+
+59:16 core 10 mm square cable. You need 10 ft
+59:21 
+
+59:21 of this here. You got 15 ft of this guy
+59:25 
+
+59:25 here. Felix, what would you do?
+59:32 
+
+59:32 >> Um, not use it, sir. Because since there
+59:35 
+
+59:35 since the cable is already armored, it's
+59:37 
+
+59:37 armored for a reason. There's a reason
+59:39 
+
+59:39 that you use that specific cable.
+59:44 
+
+59:44 You're not going to use it. That's what
+59:46 
+
+59:46 you're saying.
+59:48 
+
+59:48 >> Yes, sir. I'm not going to use it.
+59:50 
+
+59:50 >> All right. So, for you to make a
+59:53 
+
+59:53 decision like that, right? That's a
+59:55 
+
+59:55 point I'm going to make is you need to
+59:56 
+
+59:56 take a few things into consideration.
+59:58 
+
+59:58 All right. Which we have not established
+60:00 
+
+60:00 here. All right. What the current that
+60:03 
+
+60:03 this guy is supposed to be carrying a 30
+60:06 
+
+60:06 mm square cable will probably carry
+60:08 
+
+60:08 about 80 amps. Probably 120 amps. Maybe
+60:12 
+
+60:12 if you run a quick check on the cable
+60:13 
+
+60:13 chart that that you have. I think I have
+60:16 
+
+60:16 a cable chart on this here.
+60:20 
+
+60:20 Oh, I actually got some nice pictures
+60:22 
+
+60:22 here for you guys. Uh cable chart. Cable
+60:26 
+
+60:26 chart.
+60:34 
+
+60:34 Um, let's assume there's about 120 amps.
+60:37 
+
+60:37 It's probably somewhere around there.
+60:39 
+
+60:39 But when we just connected to a machine,
+60:41 
+
+60:41 this is a circuit breaker here. And
+60:44 
+
+60:44 let's assume this is your motor here. M.
+60:46 
+
+60:46 I'm just using some
+60:49 
+
+60:49 theoretical conditions here.
+60:52 
+
+60:52 And this motor is a
+60:55 
+
+60:55 5 kilowatt motor.
+60:57 
+
+60:57 5 kilowatt at
+61:04 
+
+61:04 10 amps.
+61:08 
+
+61:08 So now, Felix, I've established now a
+61:10 
+
+61:10 few more data points here
+61:13 
+
+61:13 and I coming back to you at 1:00 in the
+61:17 
+
+61:17 morning. What would you do, Felix?
+61:28 
+
+61:28 All right, he's checked out. So I can
+61:30 
+
+61:30 ask some help from Sheimar Adams.
+61:33 
+
+61:33 Do you need more information or can you
+61:36 
+
+61:36 make a decision at this point in time?
+61:38 
+
+61:38 Adams?
+61:39 
+
+61:39 >> Yes sir. So accur
+61:43 
+
+61:43 um the PBC flex you cannot use flex
+61:46 
+
+61:46 cable in permanent installation. So the
+61:49 
+
+61:49 amp yes fair enough um is around 120
+61:52 
+
+61:52 amps and 10 mm is roughly 57 amps give
+61:57 
+
+61:57 or take. The machine is 10 amps only. So
+62:01 
+
+62:01 I I don't understand why the cable is so
+62:04 
+
+62:04 large.
+62:07 
+
+62:07 >> No I'm not asking you to question my
+62:09 
+
+62:09 data. I'm not asking you that. I'm
+62:11 
+
+62:11 asking you what decision would you make?
+62:14 
+
+62:14 These are theoretical values. I think I
+62:15 
+
+62:15 just mentioned that. But the point I'm
+62:17 
+
+62:17 trying to get at,
+62:19 
+
+62:19 at some point in time in your career,
+62:22 
+
+62:22 you have to make decisions on cable. And
+62:25 
+
+62:25 the point I'm trying to make is that you
+62:27 
+
+62:27 need to go through some conditions,
+62:29 
+
+62:29 checklist you need to check off on. All
+62:32 
+
+62:32 right? And then you have to make
+62:34 
+
+62:34 decisions on them. And all decisions
+62:37 
+
+62:37 sometimes are not straightforward
+62:39 
+
+62:39 decisions to say by the textbook. All
+62:42 
+
+62:42 right? at times do not make decisions on
+62:44 
+
+62:44 the fly as they call it. And that's the
+62:47 
+
+62:47 reason why I'm saying you're at 1:00 in
+62:48 
+
+62:48 the morning or at 1:00 a.m. and you call
+62:51 
+
+62:51 out the plant stop
+62:53 
+
+62:53 your 30 mm cable
+62:56 
+
+62:56 has shorted and you need to replace it.
+63:00 
+
+63:00 And I'm checking here your think how
+63:02 
+
+63:02 you're thinking through the problem and
+63:03 
+
+63:03 some of the problems you can face
+63:04 
+
+63:04 because these are very common issues.
+63:06 
+
+63:06 All right, not very common but they are
+63:08 
+
+63:08 issues that do happen in operation. So
+63:11 
+
+63:11 I'm not asking you to question this
+63:13 
+
+63:13 here. These are theoretical values I'm
+63:14 
+
+63:14 putting here. But it's a some of the
+63:17 
+
+63:17 things that you need to consider.
+63:20 
+
+63:20 All right. In your plant. So
+63:24 
+
+63:24 yes, you use an armored cable. Here is a
+63:28 
+
+63:28 four core cable. 30 mm square. More than
+63:32 
+
+63:32 enough capacity. All right. To handle a
+63:35 
+
+63:35 10 amp load with is a motor.
+63:39 
+
+63:39 But all you had available at 1 in the
+63:42 
+
+63:42 morning
+63:43 
+
+63:43 in your store is a PVC flex 10 mm
+63:47 
+
+63:47 square. All right. And this could
+63:48 
+
+63:48 probably have your 50 amps. This going
+63:50 
+
+63:50 to probably run you to 50 amps. All
+63:52 
+
+63:52 right. 10 mm square four core. So core
+63:56 
+
+63:56 to core this checked out. All right. You
+63:60 
+
+63:60 need to do now you need to test check
+64:02 
+
+64:02 and the important thing is your current
+64:03 
+
+64:03 rating or your load for your load your
+64:07 
+
+64:07 10 amps. All right,
+64:10 
+
+64:10 your that's your load current. Your
+64:14 
+
+64:14 cable is capable of doing 50 amps. Then
+64:16 
+
+64:16 your current I can check off my current.
+64:19 
+
+64:19 All right. But the point I'm going to
+64:21 
+
+64:21 make is there's you have two options.
+64:24 
+
+64:24 You keep your plant stopped from 1:00 in
+64:26 
+
+64:26 the morning till 9:00 a.m. the next on
+64:30 
+
+64:30 the morning, 1:00 a.m. to 9:00 a.m. 8
+64:32 
+
+64:32 hours of downtime until your electrical
+64:35 
+
+64:35 store opens somewhere in the city. Then
+64:38 
+
+64:38 you're going to go find 30 mm square
+64:40 
+
+64:40 cable, 15 ft of it, 10 ft, sorry, of
+64:44 
+
+64:44 that.
+64:46 
+
+64:46 Do your installation,
+64:48 
+
+64:48 everybody's happy, and you walk away.
+64:51 
+
+64:51 Yeah, that's that's it. That's a
+64:55 
+
+64:55 technically that's a
+64:58 
+
+64:58 the right thing to do. Yes. Yes or no
+65:05 
+
+65:05 class?
+65:09 
+
+65:09 Everybody's afraid to answer that
+65:10 
+
+65:10 question. There's no there's no trick in
+65:12 
+
+65:12 this question. All right. But you
+65:14 
+
+65:14 >> It's not the right thing to do.
+65:17 
+
+65:17 >> Huh?
+65:18 
+
+65:18 >> Sir, it's not the right thing to do.
+65:20 
+
+65:20 >> All right. Tell me what you would do. Uh
+65:22 
+
+65:22 Thomas
+65:24 
+
+65:24 >> s keep the plan shut down
+65:27 
+
+65:27 because um you need armored cable that
+65:31 
+
+65:31 was the original and saying seeing that
+65:35 
+
+65:35 it like some tough environment they
+65:38 
+
+65:38 wouldn't know what what could happen
+65:39 
+
+65:39 during the time but yeah
+65:42 
+
+65:42 how long would the plan be down for 8
+65:44 
+
+65:44 hours? No, I'm just I'm just in maybe
+65:47 
+
+65:47 maybe this the electrical store may be
+65:49 
+
+65:49 open at 10:00. Uh, you know, but
+65:51 
+
+65:51 definitely it's not going to be you're
+65:52 
+
+65:52 not going to get it out get that cable
+65:54 
+
+65:54 at 1:00 in the morning. All right, these
+65:56 
+
+65:56 are these are I'm just giving you a a
+65:60 
+
+65:60 scenario here, right? But in real life,
+66:02 
+
+66:02 these things do happen and you have to
+66:04 
+
+66:04 make decisions. We're dealing with word
+66:05 
+
+66:05 cable here, right? And there you need to
+66:09 
+
+66:09 think through a few things
+66:11 
+
+66:11 from 1:00 to to 9:00 in the morning,
+66:16 
+
+66:16 eight hours of downtime at the plant.
+66:18 
+
+66:18 That's hundreds of thousands of million
+66:21 
+
+66:21 dollars you lost there, right? Million
+66:24 
+
+66:24 dollar, $1 million. As a engineer, you
+66:28 
+
+66:28 can go by the textbook,
+66:30 
+
+66:30 all right, and tell the boss in the
+66:32 
+
+66:32 morning at 9:00, you know what happened?
+66:35 
+
+66:35 I didn't find any 30 mm square armored
+66:38 
+
+66:38 cable. All right. To connect this motor
+66:41 
+
+66:41 to the circuit breaker. So I have to go
+66:44 
+
+66:44 to an electrical store, you know, and
+66:48 
+
+66:48 find this cable and I will be back in
+66:49 
+
+66:49 another half hour and then I will
+66:51 
+
+66:51 correct this problem here and our plant
+66:54 
+
+66:54 will be up and running by 10:00 in the
+66:56 
+
+66:56 morning. You know, talking about 9 hours
+66:59 
+
+66:59 of downtime,
+67:01 
+
+67:01 add another $1.5 million there. Yeah. So
+67:05 
+
+67:05 if you're if the manager is a technical
+67:08 
+
+67:08 person all right
+67:11 
+
+67:11 he will ask you if there is any
+67:12 
+
+67:12 substitute that you can use all right in
+67:15 
+
+67:15 the interim
+67:18 
+
+67:18 and you need to answer
+67:20 
+
+67:20 all right is there any subst anything
+67:22 
+
+67:22 else you could have done anything you
+67:23 
+
+67:23 could have done yeah well there was a 15
+67:25 
+
+67:25 ft of PVC flex cable 10 mm square four
+67:29 
+
+67:29 core when the lecture tell me that you
+67:31 
+
+67:31 cannot use that but by the book I need
+67:33 
+
+67:33 to replace like would like you know what
+67:35 
+
+67:35 I'm saying but now as an engineer you
+67:38 
+
+67:38 need to now start to think a little bit
+67:39 
+
+67:39 different I'm not telling you to break
+67:40 
+
+67:40 rules you need to think now
+67:44 
+
+67:44 some of the things that some of the
+67:46 
+
+67:46 decisions that you're going to be faced
+67:47 
+
+67:47 with and things that you need to do if
+67:49 
+
+67:49 my current has checked out
+67:53 
+
+67:53 I know that at some point in time in the
+67:55 
+
+67:55 morning
+67:56 
+
+67:56 you know I will get I would able to get
+67:59 
+
+67:59 the correct cable all right
+68:03 
+
+68:03 I I have a room here on this guy here of
+68:06 
+
+68:06 about 40 amps more that this cable could
+68:09 
+
+68:09 handle. All right, it's four core.
+68:13 
+
+68:13 That's fine. 10 mm square. I could sling
+68:15 
+
+68:15 this cable up here. All right,
+68:17 
+
+68:17 disconnect this here. Temporary
+68:19 
+
+68:19 connection here. Sometimes they tell you
+68:21 
+
+68:21 temporary fix is not always the right
+68:23 
+
+68:23 thing to do. I'm not saying in this case
+68:25 
+
+68:25 here, not the right thing to do. I'm
+68:28 
+
+68:28 trying to get you to think a few things
+68:29 
+
+68:29 here. All right. Current rating is
+68:32 
+
+68:32 important.
+68:33 
+
+68:33 As long that a forklift is not driving
+68:36 
+
+68:36 over this here and it can sling up from
+68:37 
+
+68:37 the circuit breaker to the motor above
+68:39 
+
+68:39 the ground, there' be no reason why I
+68:43 
+
+68:43 can use this. I should not use this
+68:45 
+
+68:45 here. Get it complete to run back here
+68:48 
+
+68:48 from 1:30 a.m. You back up in operation.
+68:53 
+
+68:53 You know plant is running fine. I have
+68:56 
+
+68:56 no problems. I've checked out on my
+68:58 
+
+68:58 current key point here. four core 10 mm
+69:01 
+
+69:01 square. I'm up and running. Get in the
+69:04 
+
+69:04 morning. Get the correct cable. The soon
+69:07 
+
+69:07 the first down time you get, you replace
+69:09 
+
+69:09 it with with your correct 30 mm square
+69:11 
+
+69:11 cable. That's a wise decision, ain't it,
+69:15 
+
+69:15 Nathan Chung?
+69:19 
+
+69:19 >> Um, is there I have a question.
+69:22 
+
+69:22 >> Wait, wait, wait, wait. You're not
+69:23 
+
+69:23 Nathan. Wait a second. Nathan, is that a
+69:26 
+
+69:26 wise decision
+69:28 
+
+69:28 >> besides? Yes.
+69:31 
+
+69:31 >> All right. What's your point, Eiffel?
+69:34 
+
+69:34 >> Um, if you're using the PVC flex as a um
+69:38 
+
+69:38 a temporary replacement, would you run
+69:40 
+
+69:40 three in parallel so it would match the
+69:42 
+
+69:42 cross-sectional area of the original
+69:44 
+
+69:44 cable?
+69:46 
+
+69:46 >> Uh, run that again. E, you may have a
+69:48 
+
+69:48 point. Let me hear you. If you're using
+69:50 
+
+69:50 the PVC flex as a temporary replacement,
+69:52 
+
+69:52 would you run um three of them in
+69:54 
+
+69:54 parallel as so that it would match the
+69:57 
+
+69:57 cross-sectional area of the cable that
+69:59 
+
+69:59 you're trying to um mimic?
+70:01 
+
+70:01 >> Right. There's a reason why I put 15 ft
+70:03 
+
+70:03 here, right?
+70:06 
+
+70:06 Forcing you to make a decision in a
+70:07 
+
+70:07 certain direction. Yeah. You notice that
+70:10 
+
+70:10 I feel there 10 ft here.
+70:13 
+
+70:13 >> You cannot do that. Yeah.
+70:16 
+
+70:16 >> I see. That would have been another wise
+70:18 
+
+70:18 thing to do. All right. To put three of
+70:21 
+
+70:21 these together. There are times when we
+70:22 
+
+70:22 had to do that.
+70:24 
+
+70:24 >> Yeah.
+70:27 
+
+70:27 And up some cables. But in this case,
+70:29 
+
+70:29 you you have you're forced to make a
+70:31 
+
+70:31 decision with 15 ft only.
+70:33 
+
+70:33 >> All right. But the long and short is not
+70:34 
+
+70:34 to not to push you put you guys under
+70:36 
+
+70:36 pressure, but for you to understand a
+70:38 
+
+70:38 few things here. There there are certain
+70:41 
+
+70:41 decision that has to be made. So I'm
+70:42 
+
+70:42 going to change this here now. I'm going
+70:45 
+
+70:45 to put four uh 2.5.
+70:48 
+
+70:48 All right. And my current was
+70:53 
+
+70:53 1.5.
+70:59 
+
+70:59 All right. And you're faced with the
+71:01 
+
+71:01 same decision that you need to make
+71:04 
+
+71:04 Trevon
+71:07 
+
+71:07 at 1:00 in the morning. You make you
+71:08 
+
+71:08 need you need to make a decision here.
+71:11 
+
+71:11 >> Thank you, sir, sir.
+71:13 
+
+71:13 Why not?
+71:15 
+
+71:15 >> 21 amps. That's above the capacity of
+71:18 
+
+71:18 the 1.5
+71:20 
+
+71:20 or just borderline. And
+71:24 
+
+71:24 oh, you change it to 30 ft. [laughter]
+71:28 
+
+71:28 >> So I still 1.54 core. I still wouldn't
+71:32 
+
+71:32 chance this, sir. Um to me the cable too
+71:34 
+
+71:34 too light, especially for pushing a 10
+71:36 
+
+71:36 kilow motor.
+71:39 
+
+71:39 Hi Phil.
+71:41 
+
+71:41 >> Hi Phil. What would you do?
+71:46 
+
+71:46 >> Um if you use it sir I think the cable
+71:48 
+
+71:48 is too small. So it will cause um
+71:50 
+
+71:50 overheating because the cable on the
+71:53 
+
+71:53 left is the cross sectional here is 30 m
+71:56 
+
+71:56 but on the new one is only 1.5. So it
+71:59 
+
+71:59 will cause extreme overheating.
+72:02 
+
+72:02 >> All right. So remember I've I've I've
+72:04 
+
+72:04 put some current rating here. I put some
+72:07 
+
+72:07 current rating here. You know your 1.5
+72:14 
+
+72:14 your 1.5 for pable to say average 14
+72:18 
+
+72:18 amps depends on the manufacturer. 14
+72:21 
+
+72:21 amps but I got 30 ft. Remember your
+72:24 
+
+72:24 point just now you was telling me that
+72:26 
+
+72:26 you need to double up some cables. Yes.
+72:28 
+
+72:28 Why can you not do it now?
+72:31 
+
+72:31 Can you
+72:34 
+
+72:34 >> see so you would triple it? Um,
+72:37 
+
+72:37 >> right. If I triple it, I can carry three
+72:40 
+
+72:40 by 14 force 12 [snorts]
+72:44 
+
+72:44 for 42 amps. Yeah, I only need 21 arms.
+72:48 
+
+72:48 Yes.
+72:49 
+
+72:49 >> Uhhuh. I see. Okay.
+72:50 
+
+72:50 >> Can it work? Can it work? Temporary.
+72:56 
+
+72:56 >> I I think so. Yes, sir.
+72:57 
+
+72:57 >> Right. So, Trevon, there decisions that
+72:60 
+
+72:60 you can make. All right. Right. In this
+73:01 
+
+73:01 case here, there no reason what's
+73:02 
+
+73:02 stopping you from doubling up this
+73:04 
+
+73:04 cable. All right. To get you past this
+73:06 
+
+73:06 period of time where you know as long as
+73:09 
+
+73:09 it's slung overhead and is is PVC flex
+73:13 
+
+73:13 and there's no forklift traffic, no
+73:15 
+
+73:15 hight traffic area that need to go over
+73:17 
+
+73:17 the cable. But the point I'm trying to
+73:19 
+
+73:19 make is that these are decisions
+73:20 
+
+73:20 something you got to make. You got to
+73:21 
+
+73:21 look at the condition first. What's the
+73:23 
+
+73:23 current rating of the load?
+73:25 
+
+73:25 How many cores of cable you're working
+73:28 
+
+73:28 with? All right. three core, four core,
+73:31 
+
+73:31 five core cable, you know,
+73:35 
+
+73:35 how many cores of cable you're working
+73:36 
+
+73:36 with. So, different scenarios call for
+73:40 
+
+73:40 different things. And if say, for
+73:41 
+
+73:41 example, I had a the same cable fail.
+73:43 
+
+73:43 I'm just clearing up the board to get it
+73:45 
+
+73:45 a little bit here. 30 mm square armored.
+73:50 
+
+73:50 All right. Armored cable means a
+73:52 
+
+73:52 reinforced sheeting on it. for for for
+73:56 
+
+73:56 the guys who don't know that armor the
+73:57 
+
+73:57 suspension the outer sheeting is a is a
+73:60 
+
+74:00 basically a wire in between here to
+74:03 
+
+74:03 protect that cable and and I have the
+74:06 
+
+74:06 same situation where I have a PVC flex
+74:09 
+
+74:09 available but in this case here this
+74:11 
+
+74:11 cable can only rest on the ground
+74:16 
+
+74:16 all right and on the ground let's say a
+74:18 
+
+74:18 forklift
+74:20 
+
+74:20 has to cross this cable here
+74:24 
+
+74:24 during your shift at 1:00 in the
+74:25 
+
+74:25 morning. You only have you only have
+74:28 
+
+74:28 available. I'm going back through the
+74:29 
+
+74:29 scenario. All right. PVC flex four core.
+74:34 
+
+74:34 Four core.
+74:37 
+
+74:37 All right. This is
+74:40 
+
+74:40 10 mm square.
+74:44 
+
+74:44 All right.
+74:46 
+
+74:46 All you require here is
+74:48 
+
+74:48 20 amps.
+74:51 
+
+74:51 And you need to make the same decision.
+74:53 
+
+74:53 This is all that's available to you.
+74:58 
+
+74:58 What decision would you make,
+75:01 
+
+75:01 Adams?
+75:04 
+
+75:04 Well, in this case, you definitely can't
+75:06 
+
+75:06 use it because the sheeting is um
+75:08 
+
+75:08 protecting the the cables within. So, if
+75:11 
+
+75:11 you use the regular PVC flex um it going
+75:14 
+
+75:14 to be damaged at the end of the day
+75:16 
+
+75:16 still.
+75:17 
+
+75:17 >> Right. Right. Right. So, now we have
+75:19 
+
+75:19 brought something else into
+75:21 
+
+75:21 consideration. And we just we talk about
+75:22 
+
+75:22 current just now. We checked off on
+75:24 
+
+75:24 current. We talked about cores. The
+75:26 
+
+75:26 number of cores
+75:29 
+
+75:29 of cores. We checked off on that just
+75:31 
+
+75:31 one. Now we're talking about the area of
+75:33 
+
+75:33 use and the type of use and the reason
+75:36 
+
+75:36 why you want to use it. This is on the
+75:38 
+
+75:38 ground forklift is traveling over. But
+75:41 
+
+75:41 with the armored on it, he could have
+75:43 
+
+75:43 used it's not normally you will find
+75:45 
+
+75:45 that, but you can assume assume a
+75:46 
+
+75:46 condition here with the armored cable.
+75:49 
+
+75:49 could probably withstand this forklift
+75:50 
+
+75:50 or some lifting device you know that's
+75:53 
+
+75:53 crossing over this cable withstand that
+75:57 
+
+75:57 and you're not going to damage the
+75:58 
+
+75:58 internal core but with a PVC flex that
+76:03 
+
+76:03 is not going to work you can't use that
+76:06 
+
+76:06 as a substitute because now we're
+76:08 
+
+76:08 talking about the condition all right of
+76:10 
+
+76:10 use
+76:13 
+
+76:13 all right in this case here the
+76:15 
+
+76:15 condition cannot you cannot use that all
+76:18 
+
+76:18 All right.
+76:20 
+
+76:20 Next scenario is we have we need to
+76:22 
+
+76:22 develop here.
+76:27 
+
+76:27 I have a heated cable.
+76:31 
+
+76:31 Listen to this here. All right. These
+76:33 
+
+76:33 are not trick question guy, but these
+76:35 
+
+76:35 are conditions that you will be faced
+76:37 
+
+76:37 with that you need to make decisions on
+76:38 
+
+76:38 and the choice of cables. Very very
+76:42 
+
+76:42 important as as important as critical
+76:45 
+
+76:45 sometimes in your operation. All right.
+76:48 
+
+76:48 I have here in uh
+76:52 
+
+76:52 what you call this here? Um
+77:04 
+
+77:04 signal. That's the word I was looking
+77:06 
+
+77:06 for.
+77:08 
+
+77:08 Sheated.
+77:11 
+
+77:11 All right.
+77:14 
+
+77:14 Let's put it as 1.5 ml square.
+77:18 
+
+77:18 That's a signal cable is a sheetated
+77:20 
+
+77:20 cable. Meaning that the internal of this
+77:22 
+
+77:22 cable here
+77:26 
+
+77:26 has a layer, a metallic layer, it could
+77:28 
+
+77:28 be aluminum foil that's wrapped around
+77:31 
+
+77:31 it. And on your picture here, you see in
+77:35 
+
+77:35 your picture here on on screen, do you
+77:37 
+
+77:37 see this? I'm I'm scribbling with my my
+77:40 
+
+77:40 mouse here. You're seeing the sheeting
+77:42 
+
+77:42 that I'm talking about.
+77:44 
+
+77:44 >> Yes, sir. All right. This it could be
+77:47 
+
+77:47 aluminum strands of wire or aluminum
+77:49 
+
+77:49 foil around here. And internally
+77:53 
+
+77:53 I have my cable here, my copper cable.
+77:57 
+
+77:57 Of course I insulated.
+78:02 
+
+78:02 Now this cable here was connecting my
+78:06 
+
+78:06 to my PLC programmable logic controller
+78:09 
+
+78:09 and I was connecting a sensor here on
+78:12 
+
+78:12 the other end. And again at 1:00 in the
+78:15 
+
+78:15 morning, I have a failure on my cable. I
+78:18 
+
+78:18 went into the store and all that's
+78:21 
+
+78:21 available is a 30 mm square armored
+78:26 
+
+78:26 cable
+78:32 
+
+78:32 four core
+78:35 
+
+78:35 and we need to make a decision.
+78:39 
+
+78:39 Yeah. Blair,
+78:43 
+
+78:43 what do I do?
+78:49 
+
+78:49 >> Sir, I'd probably still use a cable.
+78:53 
+
+78:53 >> Still use what? This cable here.
+78:57 
+
+78:57 >> Yes, sir.
+79:00 
+
+79:00 Robertson. Clyde.
+79:07 
+
+79:07 Clyde. Robertson. Seion Smith,
+79:18 
+
+79:18 you use a cable.
+79:23 
+
+79:23 Elisha. Elisha Clark. Hold on. Trevor,
+79:26 
+
+79:26 I'm not I'm not at you yet. Just bear
+79:29 
+
+79:29 your excitement. Elisha.
+79:34 
+
+79:34 >> Yes, sir.
+79:35 
+
+79:35 >> What would you do? Um this cable faulty
+79:39 
+
+79:39 you in the morning only cable available
+79:41 
+
+79:41 for you is that cable there.
+79:47 
+
+79:47 >> Uh music cable sir
+79:52 
+
+79:52 cable.
+79:54 
+
+79:54 >> Yeah I heard it. Sharma
+79:57 
+
+79:57 sir I would still use it. Nathan,
+80:05 
+
+80:05 Trevon, go ahead. Let me hear you,
+80:09 
+
+80:09 sir. Um, well, no, we we ain't going to
+80:11 
+
+80:11 get any issues with with with uh well,
+80:14 
+
+80:14 we shouldn't get any issues with what
+80:15 
+
+80:15 the cable could carry, but um I don't
+80:18 
+
+80:18 think the cable be able to connect cuz
+80:20 
+
+80:20 we we using a
+80:22 
+
+80:22 it's it's a PLC. I'm thinking the um the
+80:26 
+
+80:26 connection slots going to be rated for a
+80:29 
+
+80:29 certain size. So mega is use trying to
+80:33 
+
+80:33 connect to 30 mm and 1.5 mm square.
+80:36 
+
+80:36 >> All right. So the answer in short is a
+80:37 
+
+80:37 yes or no.
+80:38 
+
+80:38 >> No, sorry. I don't I don't think it it
+80:41 
+
+80:41 will be able to
+80:43 
+
+80:43 >> All right. So this is another scenario
+80:46 
+
+80:46 here. All right. That we've just
+80:48 
+
+80:48 developed in cables that you need to
+80:50 
+
+80:50 consider, right?
+80:53 
+
+80:53 a signal cable I remember it's 1.5 mm
+80:56 
+
+80:56 square it's a very small signal cables
+80:58 
+
+80:58 if you look on your picture there these
+81:01 
+
+81:01 cables usually all right we carry signal
+81:04 
+
+81:04 like 24 volts DC 4 to 20 milliamp
+81:09 
+
+81:09 all right that's your current or DC
+81:11 
+
+81:11 there are signals from sensors all right
+81:14 
+
+81:14 to your PLC
+81:16 
+
+81:16 and I I will excuse you guys because I I
+81:19 
+
+81:19 am absolutely sure that the for the guys
+81:21 
+
+81:21 who answered have never seen armor with
+81:23 
+
+81:23 cable before. All right, so let me pull
+81:25 
+
+81:25 my picture back. I posted this in your
+81:30 
+
+81:30 uh Moodle page couple days ago, so I'm
+81:33 
+
+81:33 assuming that you may have had an
+81:35 
+
+81:35 opportunity to
+81:40 
+
+81:40 sure I had a picture of those cables
+81:42 
+
+81:42 somewhere. Hold a second.
+81:49 
+
+81:49 Oh, here they
+81:56 
+
+81:56 right.
+81:58 
+
+81:58 So,
+82:04 
+
+82:04 so these are basically what we're
+82:05 
+
+82:05 dealing with here. Armored cable.
+82:07 
+
+82:07 There's a aluminum
+82:10 
+
+82:10 something galvanized ring. See here on
+82:13 
+
+82:13 the picture you guys are seeing on
+82:14 
+
+82:14 screen here. See this here? That's
+82:16 
+
+82:16 providing the armor. And this is about a
+82:20 
+
+82:20 30 mm square cable. Internally is four
+82:22 
+
+82:22 cores of them. All right. And look at
+82:24 
+
+82:24 the size of this cable.
+82:27 
+
+82:27 So we're dealing with now what we call
+82:29 
+
+82:29 signal.
+82:31 
+
+82:31 All right. And
+82:33 
+
+82:33 in rightly said for Macintosh was that
+82:36 
+
+82:36 in sensors. All right. In sensors you're
+82:39 
+
+82:39 dealing with sensors the port size where
+82:43 
+
+82:43 the cable the signal cable go into. All
+82:45 
+
+82:45 right. They're very very small cable.
+82:48 
+
+82:48 All right. You know, if I considered
+82:52 
+
+82:52 this this here, this is my multimeter.
+82:55 
+
+82:55 All right. The pin here,
+82:58 
+
+82:58 that's about what that cable size would
+83:00 
+
+83:00 look like. All right. This signal cable,
+83:02 
+
+83:02 one of the core that need to connect to
+83:05 
+
+83:05 the sensor. All right. I have to deal
+83:07 
+
+83:07 with armored cable. I'm talking about a
+83:08 
+
+83:08 30 mm square armored cable. I'm talking
+83:10 
+
+83:10 probably something closer to a core size
+83:14 
+
+83:14 about this guy here. All right. So
+83:18 
+
+83:18 you know absolutely not you cannot use
+83:21 
+
+83:21 that it's not going to work for you. All
+83:23 
+
+83:23 right the problem here now is the the
+83:26 
+
+83:26 use the use is this armored cable is 30
+83:30 
+
+83:30 mm square but it's not signal cable and
+83:34 
+
+83:34 a signal cable has specific
+83:36 
+
+83:36 characteristics
+83:38 
+
+83:38 and the characteristics are their low
+83:41 
+
+83:41 resistance.
+83:44 
+
+83:44 All right. They have we call this
+83:47 
+
+83:47 sheeting the insulated sheeting on it.
+83:50 
+
+83:50 And we talk about that what that really
+83:51 
+
+83:51 means. And if I go back to that page
+83:54 
+
+83:54 that I have
+83:56 
+
+83:56 first
+84:01 
+
+84:01 on screen here. All right. Go back here.
+84:06 
+
+84:06 This you see the sheeting here that I'm
+84:08 
+
+84:08 pointing my mouse to on your computer
+84:09 
+
+84:09 screen.
+84:12 
+
+84:12 >> Yeah. Yes, sir. Right. Right. Now,
+84:15 
+
+84:15 there's a reason for that. There's a
+84:17 
+
+84:17 reason for that. And when you're dealing
+84:18 
+
+84:18 with and again industry,
+84:22 
+
+84:22 industry have very complicated machines.
+84:24 
+
+84:24 I keep repeating a few industry
+84:26 
+
+84:26 manufacturing, oil and gas, sugar, you
+84:30 
+
+84:30 know, the these industries here
+84:33 
+
+84:33 there are a 99.9 probability that you
+84:37 
+
+84:37 will have PLC's, you have sensors there
+84:40 
+
+84:40 that are connected. All right.
+84:44 
+
+84:44 And if you have sensors connected and
+84:46 
+
+84:46 you're dealing with these cables, signal
+84:49 
+
+84:49 cables that uses very low voltage and
+84:53 
+
+84:53 very small current because they are
+84:55 
+
+84:55 signal cable. They're taking back
+84:58 
+
+84:58 signals from a sensor to a PLC
+85:02 
+
+85:02 and those signals are in an example of
+85:05 
+
+85:05 two of them. Sometimes you have one to
+85:07 
+
+85:07 10 volts. All right. And also you have
+85:11 
+
+85:11 signal Ethernet or let me let me leave
+85:13 
+
+85:13 that out. Let's stick with this for now.
+85:16 
+
+85:16 Very small port with this guy here.
+85:18 
+
+85:18 You're talking about high resistance
+85:22 
+
+85:22 are there. No sheeting on the cable for
+85:26 
+
+85:26 what they call
+85:28 
+
+85:28 electromagnetic interference.
+85:31 
+
+85:31 The low resistance and the
+85:35 
+
+85:35 sheeting. I will just use the word
+85:36 
+
+85:36 sheeting because that's what I'm
+85:37 
+
+85:37 pointing to your screen when I here
+85:41 
+
+85:41 the reason for that in insulated layer
+85:44 
+
+85:44 the layer that's inside of here the
+85:46 
+
+85:46 aluminum foil all right or that wrapped
+85:52 
+
+85:52 aluminum wire around the main cable all
+85:55 
+
+85:55 right I will show you a piece of that
+85:57 
+
+85:57 cable in another session but let's say
+85:59 
+
+85:59 this is a cable here around this here is
+86:03 
+
+86:03 um aluminum of foil or aluminum wrapped
+86:07 
+
+86:07 wire and one end of that is connected to
+86:11 
+
+86:11 either the sensor
+86:13 
+
+86:13 or the PLC but not both ends.
+86:17 
+
+86:17 The reason for that is that
+86:20 
+
+86:20 any stray electromagnetic signal,
+86:24 
+
+86:24 electrical signal interference on power
+86:26 
+
+86:26 cables,
+86:27 
+
+86:27 this sheeting that is around here
+86:31 
+
+86:31 will pick up that current and sync it to
+86:33 
+
+86:33 ground either on the sensor side or sync
+86:36 
+
+86:36 it to ground on the PLC side.
+86:40 
+
+86:40 And the reason want to sync that signal
+86:42 
+
+86:42 interference to ground because your
+86:45 
+
+86:45 signals are very low current and low
+86:49 
+
+86:49 voltage. And if there's a power wire
+86:52 
+
+86:52 that is running close to this guy here,
+86:54 
+
+86:54 which is usually avoid running power,
+86:57 
+
+86:57 there's a difference between power,
+86:60 
+
+86:60 which is this what this cable is suited
+87:02 
+
+87:02 for. 415 volts, threephase. That's your
+87:06 
+
+87:06 power cable.
+87:08 
+
+87:08 power cable your signal cable when the
+87:11 
+
+87:11 power cable is running in close
+87:12 
+
+87:12 proximity for this especially you say 50
+87:15 
+
+87:15 amps I'm just using an example here 50
+87:17 
+
+87:17 amps around this cable is an electric
+87:20 
+
+87:20 field all right creator you may not see
+87:23 
+
+87:23 it you may not feel it all right but
+87:26 
+
+87:26 this electrical field can have
+87:29 
+
+87:29 interference with your signal coming
+87:31 
+
+87:31 from the sensor to the PLC this is not
+87:33 
+
+87:33 connected to the PLC but it's going
+87:35 
+
+87:35 somewhere else but it's in the same
+87:37 
+
+87:37 pathway way. All right. It's not
+87:39 
+
+87:39 connected to the sensor. Let me just
+87:40 
+
+87:40 separate that. But it's in the same
+87:42 
+
+87:42 pathway.
+87:43 
+
+87:43 It's going somewhere else. Maybe to a
+87:45 
+
+87:45 motor here connected to a motor m.
+87:49 
+
+87:49 This interference here will affect the
+87:52 
+
+87:52 reading that the PLC is receiving from
+87:56 
+
+87:56 the sensor.
+87:60 
+
+87:60 And the reason because the current is so
+88:02 
+
+88:02 small. I'm in the milliamp range. All
+88:04 
+
+88:04 right.
+88:07 
+
+88:07 I say here in the milliamp range I can
+88:09 
+
+88:09 use a point 0.001203 001 0203
+88:13 
+
+88:13 ampers
+88:15 
+
+88:15 very small current
+88:18 
+
+88:18 all right four sorry I'm starting with
+88:20 
+
+88:20 four 0004 amps which is 4 milliamp
+88:24 
+
+88:24 and any of these interference here
+88:27 
+
+88:27 between this electrical signal around
+88:28 
+
+88:28 the cable can affect that signal coming
+88:31 
+
+88:31 from the sensor
+88:34 
+
+88:34 to the PLC
+88:35 
+
+88:35 and you can move that signal say without
+88:38 
+
+88:38 the sensor reading
+88:41 
+
+88:41 as it should be. This electrical
+88:43 
+
+88:43 interference would have added
+88:47 
+
+88:47 I put it to 6 0.02
+88:51 
+
+88:51 amps.
+88:53 
+
+88:53 All right.
+88:55 
+
+88:55 Or 0.02 sorry
+88:58 
+
+88:58 increase because I was initially 0.04
+89:01 
+
+89:01 amps or 4 milliamp.
+89:05 
+
+89:05 So 2 milliamp is because of this
+89:08 
+
+89:08 interference.
+89:10 
+
+89:10 of this power cable
+89:13 
+
+89:13 in in because of the close proximity
+89:16 
+
+89:16 that is running to this cable. If there
+89:18 
+
+89:18 is no insulated barrier around that
+89:21 
+
+89:21 cable,
+89:23 
+
+89:23 you'll have this problem here. And that
+89:26 
+
+89:26 can be a significant
+89:29 
+
+89:29 impact on what the PLC is processing
+89:34 
+
+89:34 and the output that is generated.
+89:38 
+
+89:38 All right. You may not understand it. I
+89:40 
+
+89:40 don't want to develop that now that
+89:42 
+
+89:42 impact in in relationship to an output
+89:45 
+
+89:45 signal. But to let you know and I use
+89:48 
+
+89:48 the word and hope the word emphasize the
+89:51 
+
+89:51 the the impact a significant impact
+89:56 
+
+89:56 0.002
+89:58 
+
+89:58 amps or 2 milliamp
+90:02 
+
+90:02 can have a significant impact on the PLC
+90:05 
+
+90:05 when it process that signal on the
+90:06 
+
+90:06 output. And this is an error signal here
+90:08 
+
+90:08 cuz this signal is because of this
+90:10 
+
+90:10 electrical field interference cuz a
+90:13 
+
+90:13 power cable is running close there. All
+90:15 
+
+90:15 right. So it is not suited and the
+90:20 
+
+90:20 shield that is on this cable if it's
+90:22 
+
+90:22 shielded properly I use it correct sorry
+90:25 
+
+90:25 if you use it correct the word is
+90:27 
+
+90:27 correct cable signal cable will have
+90:32 
+
+90:32 that sheeting there that was supposed to
+90:35 
+
+90:35 trap this electrical field here this
+90:38 
+
+90:38 stray current that is coming was
+90:40 
+
+90:40 supposed to trap that and sink it to
+90:43 
+
+90:43 ground either the sensor side or the PLC
+90:48 
+
+90:48 side. You do not connect the sheeting to
+90:50 
+
+90:50 both sides, one side only. You don't
+90:53 
+
+90:53 want to connect both sides because you
+90:55 
+
+90:55 have a circulating current in the inside
+90:58 
+
+90:58 of the cable through the sheeting. You
+90:60 
+
+90:60 sink one side to ground. So this 02
+91:05 
+
+91:05 instead of interfering with this 0.4004
+91:09 
+
+91:09 amps, all right, and make it 0.006
+91:13 
+
+91:13 is now sinking to ground. Here you're
+91:15 
+
+91:15 sinking 0.002
+91:17 
+
+91:17 and the reason because you use the
+91:20 
+
+91:20 correct cable. It's a sheetated cable.
+91:23 
+
+91:23 It drop this electric field the current
+91:25 
+
+91:25 in that and send it to ground. So my
+91:28 
+
+91:28 signal remains to the PLC. All right. At
+91:32 
+
+91:32 4 milliamp
+91:34 
+
+91:34 from the sensor to the PLC is 4 milliamp
+91:38 
+
+91:38 and 2 milliamp is heading to ground. Am
+91:42 
+
+91:42 I clear with that?
+91:45 
+
+91:45 Yes sir.
+91:48 
+
+91:48 >> All right.
+91:49 
+
+91:49 >> So the point I'm going to make is not to
+91:54 
+
+91:54 >> put you in a situation in a difficult
+91:56 
+
+91:56 situation but for you to consider these
+91:59 
+
+91:59 conditions here but you 1:00 in the
+92:02 
+
+92:02 morning in this case it will not work
+92:04 
+
+92:04 and it will never work because this
+92:06 
+
+92:06 would never fit into the sensor.
+92:08 
+
+92:08 Unfortunately, at this point in time,
+92:10 
+
+92:10 there's nothing you could do if that all
+92:12 
+
+92:12 that you have available.
+92:14 
+
+92:14 All right? So, you cannot substitute
+92:17 
+
+92:17 that for that because you now reached a
+92:19 
+
+92:19 different condition there. Now, I'm
+92:20 
+
+92:20 dealing with signal cable. I'm not
+92:22 
+
+92:22 dealing with current rating. I'm not
+92:24 
+
+92:24 dealing with the number of cores. I'm
+92:27 
+
+92:27 not dealing whether it's with PVC or
+92:29 
+
+92:29 armored, but I'm dealing with a
+92:32 
+
+92:32 condition where I'm at a signal cable
+92:34 
+
+92:34 with small current and voltages that I
+92:37 
+
+92:37 need to deal with. the handle sorry in
+92:39 
+
+92:39 the circuit.
+92:43 
+
+92:43 So your thinking has to change because
+92:45 
+
+92:45 it's not different. It's not possible.
+92:49 
+
+92:49 >> Am I clear to this?
+92:54 
+
+92:54 >> Yes sir.
+92:55 
+
+92:55 >> Yes sir.
+92:60 
+
+92:60 >> Now
+93:01 
+
+93:01 I have a generator here and I hope you
+93:04 
+
+93:04 guys don't fail me on this one here.
+93:06 
+
+93:06 This is a generator.
+93:09 
+
+93:09 because we dealt with this in power
+93:10 
+
+93:10 generation.
+93:12 
+
+93:12 My generator is rated for
+93:15 
+
+93:15 500 amps.
+93:18 
+
+93:18 All right. 250 kilowatt
+93:21 
+
+93:21 threephase 50 Hz.
+93:25 
+
+93:25 And you are the project engineer and you
+93:28 
+
+93:28 have to install this generator
+93:32 
+
+93:32 in your plant.
+93:34 
+
+93:34 You go into your store, you find signal
+93:38 
+
+93:38 cable.
+93:40 
+
+93:40 One roll of that more than enough. You
+93:43 
+
+93:43 need 20 ft of this. The cable I put
+93:47 
+
+93:47 here. 20 ft only. It's required. You got
+93:50 
+
+93:50 100 ft of that.
+93:53 
+
+93:53 I have PVC
+93:56 
+
+93:56 flex.
+94:05 
+
+94:05 Four core here. Add another one for the
+94:07 
+
+94:07 neutral. I'll put four core here. Four
+94:11 
+
+94:11 core here.
+94:13 
+
+94:13 All right.
+94:15 
+
+94:15 And this is 100 amps.
+94:21 
+
+94:21 I have another cable here.
+94:24 
+
+94:24 single core
+94:30 
+
+94:30 150 amps
+94:33 
+
+94:33 and that's all that's available but I
+94:35 
+
+94:35 have enough 100 ft of this here 100 ft
+94:38 
+
+94:38 of that cable here
+94:40 
+
+94:40 and I have to make another decision here
+94:44 
+
+94:44 on cable I need to install a generator
+94:50 
+
+94:50 rated at 500 amps
+94:54 
+
+94:54 So, Felix or Neesto.
+94:58 
+
+94:58 >> Yes, sir.
+94:59 
+
+94:59 >> 500 amps.
+95:01 
+
+95:01 The total current in all three phases
+95:06 
+
+95:06 is 500 amps. Correct? If that's my
+95:09 
+
+95:09 rating on my generator,
+95:21 
+
+95:21 Merchant
+95:25 
+
+95:25 Adwell merchant.
+95:28 
+
+95:28 >> Yes, sir.
+95:29 
+
+95:29 >> L1, L2, L3 total 500 amps. Am I correct?
+95:41 
+
+95:41 Alstein Madonna.
+95:46 
+
+95:46 >> Um, no sir. I think it's 500 each.
+95:51 
+
+95:51 >> Elisha Clark.
+96:01 
+
+96:01 You guys need to answer
+96:04 
+
+96:04 the question. I mean
+96:06 
+
+96:06 >> that's correct. L1 plus L2 plus L3 500
+96:10 
+
+96:10 amps
+96:16 
+
+96:16 merch. Uh Robertson.
+96:22 
+
+96:22 >> Yes sir. Um 500 amps per phase is not
+96:25 
+
+96:25 not in total undivided
+96:28 
+
+96:28 >> Anoir.
+96:33 
+
+96:33 Uh sir, I think that would be 500 damps
+96:35 
+
+96:35 each.
+96:36 
+
+96:36 >> Each each L1, L2, L3 separate.
+96:44 
+
+96:44 >> Commodial gill. What's your answer?
+96:48 
+
+96:48 >> 500 amps each, sir.
+96:50 
+
+96:50 >> Each. All right.
+96:53 
+
+96:53 I have some hope. All right.
+96:57 
+
+96:57 So, and you need to make a decision. All
+97:00 
+
+97:00 right. And when you look across here, I
+97:03 
+
+97:03 have signal cables, I have single core
+97:06 
+
+97:06 cable, I have PVC flex cable, you know,
+97:10 
+
+97:10 and you need to make a decision and say
+97:12 
+
+97:12 which one of the three I'm going to use.
+97:14 
+
+97:14 I'm going to use signal cable. Yes or
+97:18 
+
+97:18 no?
+97:19 
+
+97:19 >> Absolutely.
+97:19 
+
+97:19 >> To do this connection from the generator
+97:22 
+
+97:22 to the bus bar. This is my bus bar here.
+97:26 
+
+97:26 >> Am I going to use signal cable?
+97:29 
+
+97:29 >> No sir.
+97:30 
+
+97:30 Am I going to use PVC flex cable?
+97:36 
+
+97:36 >> So um before before I determine which of
+97:39 
+
+97:39 the two uh what configuration I would
+97:41 
+
+97:41 use, I would try to determine also uh is
+97:45 
+
+97:45 this a
+97:47 
+
+97:47 these is what I have. These cables are
+97:49 
+
+97:49 what I have available. Are we looking
+97:50 
+
+97:50 for a temporary solution or permanent
+97:52 
+
+97:52 solution?
+97:53 
+
+97:53 >> I'm looking for permanent solution. I'm
+97:55 
+
+97:55 looking for permanent solution here. No
+97:57 
+
+97:57 temporary fix.
+97:59 
+
+97:59 I have to make decisions and I have to
+98:01 
+
+98:01 make decisions based on current. All
+98:04 
+
+98:04 right, cores
+98:06 
+
+98:06 voltage
+98:09 
+
+98:09 and your environment. I'm using now your
+98:11 
+
+98:11 environment as
+98:13 
+
+98:13 V R O N.
+98:17 
+
+98:17 All right, your installation.
+98:19 
+
+98:19 I think I'm above the screen there on
+98:21 
+
+98:21 that one. Yeah
+98:25 
+
+98:25 environment
+98:32 
+
+98:32 you need to consider that
+98:37 
+
+98:37 sir. Um,
+98:39 
+
+98:39 I'm thinking in this case while the
+98:43 
+
+98:43 single core
+98:45 
+
+98:45 offers me a higher individual rating
+98:48 
+
+98:48 since it's a permanent insulation
+98:51 
+
+98:51 and [clears throat]
+98:53 
+
+98:53 I
+98:56 
+
+98:56 I only have 100 ft of single core. So
+98:59 
+
+98:59 for each
+98:60 
+
+98:60 >> take out the feet for forget you have
+99:02 
+
+99:02 enough. I give you I give you a,000 feet
+99:04 
+
+99:04 here.
+99:05 
+
+99:05 >> Okay then. So definitely we use a single
+99:08 
+
+99:08 core cuz um we can do multiple runs per
+99:11 
+
+99:11 line
+99:14 
+
+99:14 and uh achieve bring bring ourel up. So
+99:17 
+
+99:17 I'll probably use about three or four
+99:20 
+
+99:20 runs per phase.
+99:23 
+
+99:23 All right. So while you were answering
+99:25 
+
+99:25 that question, one of your student guys
+99:27 
+
+99:27 friend went to the store and bought some
+99:29 
+
+99:29 armored cable four core.
+99:32 
+
+99:32 All right. Four core 100 mm square. It's
+99:37 
+
+99:37 going to handle 150 mm square
+99:42 
+
+99:42 handle greater than 500 say 500 amps.
+99:50 
+
+99:50 Lensor right away we have our solution
+99:52 
+
+99:52 in hand which is the ideal solution. But
+99:55 
+
+99:55 if it was a case where we couldn't
+99:57 
+
+99:57 source another
+99:59 
+
+99:59 um option and we were forced to use what
+100:01 
+
+100:01 we had, definitely I think this
+100:04 
+
+100:04 Singapore using multiple runs
+100:07 
+
+100:07 uh might have been
+100:09 
+
+100:09 the better long-term solution.
+100:13 
+
+100:13 >> All right. But now you have available
+100:15 
+
+100:15 your armored cable four core 150 mm
+100:18 
+
+100:18 square and it's that can handle greater
+100:21 
+
+100:21 than 500 amps at 200. Let's use 150 mm
+100:25 
+
+100:25 square.
+100:26 
+
+100:26 So, are you going to stick with the
+100:28 
+
+100:28 single core cable or you going to go
+100:29 
+
+100:29 with the armored cable?
+100:31 
+
+100:31 >> Sorry, definitely the armored cable
+100:33 
+
+100:33 since it uh
+100:36 
+
+100:36 it it I think um for a short run like 20
+100:39 
+
+100:39 ft, it shouldn't be too difficult to
+100:40 
+
+100:40 handle it.
+100:43 
+
+100:43 >> All right. So, so it it comes into
+100:45 
+
+100:45 consideration. So, you have to think now
+100:47 
+
+100:47 that the question here is not to expose
+100:49 
+
+100:49 anybody. is your thinking because these
+100:52 
+
+100:52 are real these are real situation you're
+100:54 
+
+100:54 going to be faced with and you don't
+100:56 
+
+100:56 make decisions because there's a cable
+100:59 
+
+100:59 you know I'm just going to pick up a
+101:02 
+
+101:02 cable you have to consider consider
+101:04 
+
+101:04 current course voltage environmental
+101:07 
+
+101:07 condition voltage drop I added voltage
+101:10 
+
+101:10 drop there also because this is only 20
+101:12 
+
+101:12 ft from the generator to the bus bar but
+101:15 
+
+101:15 there are places where you have to run
+101:17 
+
+101:17 cable that is greater than 100 mters.
+101:21 
+
+101:21 That's 300 ft.
+101:24 
+
+101:24 All right. And you need to also take
+101:26 
+
+101:26 that into consideration because on the
+101:27 
+
+101:27 cable chart, all right, if I switch back
+101:30 
+
+101:30 to this thing that I was the other
+101:34 
+
+101:34 piece of note that I have here, I have a
+101:36 
+
+101:36 cable chart on this one here. I think
+101:40 
+
+101:40 Oh, no. The cable chart is not there.
+101:43 
+
+101:43 Let me pull up that cable chart quickly.
+101:45 
+
+101:45 I have it separate.
+101:54 
+
+101:54 All right.
+101:56 
+
+101:56 On cable charts, they do have what they
+101:59 
+
+101:59 call voltage. Some cable charts will
+102:00 
+
+102:00 give you voltage drops. All right. So,
+102:04 
+
+102:04 for every I'm just adding I haven't
+102:07 
+
+102:07 finished answering the question I asked
+102:09 
+
+102:09 you earlier. I just added another
+102:10 
+
+102:10 variable to your selection and things
+102:13 
+
+102:13 that you need to think about. All right.
+102:15 
+
+102:15 And this is voltage drop. And they can
+102:17 
+
+102:17 say for every meter one meter of cable
+102:20 
+
+102:20 you have a 0.02 volts
+102:24 
+
+102:24 that you will lose or a voltage drop
+102:27 
+
+102:27 mean for every meter your voltage is
+102:28 
+
+102:28 reduced by 02 or let's say one volt just
+102:33 
+
+102:33 to make it more realistic for you guys
+102:35 
+
+102:35 one volt for every meter but then I'm
+102:38 
+
+102:38 dealing with 100 meters.
+102:41 
+
+102:41 All right, I'm no longer at 20 feet. I'm
+102:43 
+
+102:43 at 100 mters.
+102:47 
+
+102:47 So if I'm at 100 meters, I started from
+102:50 
+
+102:50 a generator at 415 volts. When I end the
+102:53 
+
+102:53 bus bar,
+102:55 
+
+102:55 all right, what is my figure on my bus
+102:58 
+
+102:58 bar in terms of voltage?
+103:05 
+
+103:05 Every meter I'm losing one one volt. For
+103:08 
+
+103:08 every meter, my voltage drop is one volt
+103:12 
+
+103:12 for every meter. So at 100 meter, I
+103:15 
+
+103:15 started at 415 volts. What is it? I'm
+103:17 
+
+103:17 going to end up here with
+103:19 
+
+103:19 >> 315.
+103:21 
+
+103:21 >> All right. So at this point, I am at 315
+103:25 
+
+103:25 volts.
+103:26 
+
+103:26 So this armored cable that I added here
+103:31 
+
+103:31 had this characteristic.
+103:33 
+
+103:33 All right. And I know my condition is
+103:36 
+
+103:36 I'm 100 mters away.
+103:38 
+
+103:38 So right away I have another variable
+103:41 
+
+103:41 that I need to consider which is voltage
+103:43 
+
+103:43 drop. And in this case this cable is not
+103:47 
+
+103:47 suited because on your bus bar feeding
+103:51 
+
+103:51 the plant and the load in the plant all
+103:54 
+
+103:54 the machines are rated at 415 volts.
+103:58 
+
+103:58 Sorry you guys are seeing the orange
+103:60 
+
+103:60 marker on screen
+104:02 
+
+104:02 >> lightly sir.
+104:04 
+
+104:04 All right. So, yeah, I realize so
+104:07 
+
+104:07 your machines in the plant, this is my
+104:09 
+
+104:09 plant here, is all of them are rated at
+104:13 
+
+104:13 450 volt, but I can only supply them
+104:17 
+
+104:17 from the generator because I've choose
+104:18 
+
+104:18 the armored cable with this voltage drop
+104:21 
+
+104:21 rating assuming the current was correct,
+104:24 
+
+104:24 cores are correct, voltage is right,
+104:28 
+
+104:28 environmental conditions correct, but I
+104:30 
+
+104:30 have this factor to deal with. If I have
+104:33 
+
+104:33 a lower voltage that I'm supplying the
+104:36 
+
+104:36 machines that require these guys require
+104:38 
+
+104:38 four or 15 volts, what happened to my
+104:40 
+
+104:40 current that I'm supplying
+104:43 
+
+104:43 to these machines?
+104:48 
+
+104:48 Power is equal to what?
+104:54 
+
+104:54 I'm deal with three phase power. What
+104:55 
+
+104:55 your current is equal to?
+105:03 
+
+105:03 All right.
+105:05 
+
+105:05 What happens to this voltage here that
+105:08 
+
+105:08 becomes 315? He's now the denominator.
+105:11 
+
+105:11 What happens to the current? Increase or
+105:13 
+
+105:13 decrease?
+105:15 
+
+105:15 >> Decrease, sir.
+105:16 
+
+105:16 >> Decrease.
+105:18 
+
+105:18 You said lemurcrease.
+105:20 
+
+105:20 >> Yes, sir.
+105:22 
+
+105:22 >> Decrease. The current decrease. Are you
+105:24 
+
+105:24 sure?
+105:27 
+
+105:27 If I'm dividing by 315 instead of 415,
+105:31 
+
+105:31 the current rating to this plant or this
+105:34 
+
+105:34 machine here, the current is increasing
+105:36 
+
+105:36 or decreasing in this case.
+105:39 
+
+105:39 Lemar, you want to have another to go at
+105:42 
+
+105:42 it. Increase or decrease?
+105:48 
+
+105:48 It's not a trick question. The straight
+105:50 
+
+105:50 marks, huh? Anyone can help Lear
+105:54 
+
+105:54 increase, sir.
+105:56 
+
+105:56 >> Right.
+105:57 
+
+105:57 your current I know there's a lot of
+105:60 
+
+105:60 lines on these things here because I
+106:01 
+
+106:01 like to scribble on these boards too
+106:04 
+
+106:04 much but um if the denominator is 315
+106:07 
+
+106:07 you're dividing by 315 instead of 4 and
+106:10 
+
+106:10 15 this guy here will increase all right
+106:14 
+
+106:14 and your rating remember your machine
+106:17 
+
+106:17 has the the motors and its frequency
+106:20 
+
+106:20 drives sense well not sensors together
+106:23 
+
+106:23 it's going to come for a separate power
+106:24 
+
+106:24 supply frequency drives, DC drives, you
+106:29 
+
+106:29 know, all these guys are have a specific
+106:32 
+
+106:32 current rating. This guy is key. So,
+106:35 
+
+106:35 right away I have a problem by supplying
+106:37 
+
+106:37 415 volts to my bus bar when my machines
+106:40 
+
+106:40 are rated for 415 volts. All because I
+106:44 
+
+106:44 choose the wrong cable. The voltage drop
+106:47 
+
+106:47 here at one every meter equal to one
+106:51 
+
+106:51 volt was too much.
+106:54 
+
+106:54 So that condition also need to be
+106:56 
+
+106:56 factored in in choosing cables because
+106:60 
+
+107:00 of your these issues here. Yeah. Am I
+107:04 
+
+107:04 clear?
+107:07 
+
+107:07 Gansam Draj Ganssham. Am I clear with
+107:11 
+
+107:11 this sir?
+107:11 
+
+107:11 >> Clear sir.
+107:13 
+
+107:13 >> You're crystal clear or clear as mud?
+107:16 
+
+107:16 Which one?
+107:17 
+
+107:17 >> Crystal clear.
+107:19 
+
+107:19 >> Crystal clear. Facade.
+107:24 
+
+107:24 >> Yes, sir.
+107:27 
+
+107:27 >> Clear as mud
+107:31 
+
+107:31 >> are crystal clear before we move on.
+107:36 
+
+107:36 >> Crystal clear, sir.
+107:38 
+
+107:38 >> Good. So, the point I'm trying to make
+107:40 
+
+107:40 here again,
+107:41 
+
+107:41 all right, I've developed all these
+107:44 
+
+107:44 realistic conditions that you going to
+107:46 
+
+107:46 be faced with in making decisions with
+107:49 
+
+107:49 cable. It is not
+107:52 
+
+107:52 a slipshot work that you're going to do
+107:55 
+
+107:55 as an engineer out on the field. You
+107:57 
+
+107:57 have to go to your cable chart, look at
+107:60 
+
+107:60 the rating on the generator. 500 amps.
+108:03 
+
+108:03 It means that each phase has to deal
+108:05 
+
+108:05 with four 500 amps. I'm not going to
+108:07 
+
+108:07 rate it directly at 500 amps. I'm going
+108:10 
+
+108:10 to upsize my cable a little bit to have
+108:12 
+
+108:12 handle at least 1.2 times the rating. So
+108:16 
+
+108:16 if it's 1.5 amps, I could probably go
+108:19 
+
+108:19 500 multiply by 1.2. That's fair enough,
+108:23 
+
+108:23 right? Whatever that value, I can rate
+108:25 
+
+108:25 my cable each phase
+108:28 
+
+108:28 each phase
+108:32 
+
+108:32 at 500 * 1.2. And that current that
+108:35 
+
+108:35 cable that you choose have to handle
+108:37 
+
+108:37 that I'm going to look at my cable
+108:39 
+
+108:39 chart. The voltage drop that these
+108:41 
+
+108:41 cables I'm going to be choosing the
+108:43 
+
+108:43 environmental condition. All right.
+108:46 
+
+108:46 Meaning that it I'm going to be running
+108:48 
+
+108:48 the cable on the ground. Trucks and
+108:50 
+
+108:50 these things going to be passing over
+108:51 
+
+108:51 the cable. So I cannot use flex cable.
+108:56 
+
+108:56 All right.
+108:58 
+
+108:58 I have to use armored.
+109:01 
+
+109:01 You have to have that reinforcement that
+109:03 
+
+109:03 can handle the compression when stuff
+109:06 
+
+109:06 trucks and so run over it so that the
+109:08 
+
+109:08 cores don't the the insulation over the
+109:12 
+
+109:12 cores don't get damaged and the phase is
+109:15 
+
+109:15 shorted out and it has a fire and you
+109:18 
+
+109:18 have a plant down situation. All right.
+109:20 
+
+109:20 It must be armored
+109:25 
+
+109:25 voltage drops. I said armored cable
+109:27 
+
+109:27 whether it is a single core one core
+109:31 
+
+109:31 armored cable or a four core
+109:35 
+
+109:35 armored cable
+109:37 
+
+109:37 with the same rating current rating. All
+109:41 
+
+109:41 right is a decision that you can make.
+109:43 
+
+109:43 You cannot you not necessarily that
+109:45 
+
+109:45 you're wrong here and you're right here
+109:48 
+
+109:48 right and right here wrong here. You can
+109:51 
+
+109:51 use single core all right cable but it
+109:55 
+
+109:55 must also be armored with correct
+109:57 
+
+109:57 voltage drop right instead of using you
+110:00 
+
+110:00 know one cable on the ground. Again
+110:02 
+
+110:02 these are things that you have to
+110:04 
+
+110:04 consider.
+110:05 
+
+110:05 Is it cheaper or easier to run one
+110:11 
+
+110:11 four core
+110:12 
+
+110:12 armored cable or 4x one core
+110:18 
+
+110:18 armored cable
+110:20 
+
+110:20 connecting the generator to the bus bar
+110:24 
+
+110:24 as long as current rating is fine I is
+110:26 
+
+110:26 checked out you know I is checked out
+110:28 
+
+110:28 for both of them the voltage drop is
+110:31 
+
+110:31 checked out you know these things here
+110:35 
+
+110:35 you have a choice between these two. All
+110:37 
+
+110:37 right.
+110:39 
+
+110:39 It is it is common also that
+110:44 
+
+110:44 you could use multiple single core cable
+110:48 
+
+110:48 armored cable to make up the current
+110:51 
+
+110:51 rating. I've I've seen that
+110:54 
+
+110:54 done that
+110:55 
+
+110:55 also using armored cable one armored
+110:59 
+
+110:59 cable to supply generator to the bus bar
+111:02 
+
+111:02 with the current rating correct current
+111:04 
+
+111:04 rating.
+111:05 
+
+111:05 All right. So in your choices you have
+111:09 
+
+111:09 to consider these things here. Voltage
+111:11 
+
+111:11 drop current environmental condition.
+111:15 
+
+111:15 All right. The length of the runs. If
+111:18 
+
+111:18 you're going to go underground or you're
+111:20 
+
+111:20 going to clip on a cable tray, these
+111:22 
+
+111:22 things need to determine be determined
+111:25 
+
+111:25 when you're making your decision. The
+111:27 
+
+111:27 decision making will have to take those
+111:29 
+
+111:29 things into consideration. Not just
+111:30 
+
+111:30 going and pick up a cable and make a
+111:33 
+
+111:33 connection
+111:36 
+
+111:36 instrument. The type of instrument that
+111:38 
+
+111:38 you're connecting also that decision has
+111:40 
+
+111:40 to be made. All right. Any question on
+111:44 
+
+111:44 cables up to this point?
+111:51 
+
+111:51 No sir.
+111:54 
+
+111:54 Anyone in the class with any question?
+112:02 
+
+112:02 All right. Just a point here when I use
+112:04 
+
+112:04 a I mention a four core armored. I want
+112:08 
+
+112:08 to establish if you're not clear with
+112:10 
+
+112:10 this armored cable.
+112:12 
+
+112:12 All right. And I say 100 mm. I'm not
+112:16 
+
+112:16 using AWG by the way. AWG is the
+112:18 
+
+112:18 American wire gauge. You can rate cable
+112:20 
+
+112:20 also with that cable chart. Give you
+112:22 
+
+112:22 current rating with that. Let's say I'm
+112:24 
+
+112:24 using 100 mm square. All right. And I'm
+112:27 
+
+112:27 rated for
+112:30 
+
+112:30 300 amps.
+112:32 
+
+112:32 This cable is rated for 300 amps.
+112:35 
+
+112:35 What this is telling us here that the
+112:38 
+
+112:38 100 mm square that each core
+112:44 
+
+112:44 is 100 mm square and each core can carry
+112:49 
+
+112:49 300 amps is a four core cable is one
+112:53 
+
+112:53 single cable but there are four cores in
+112:55 
+
+112:55 it similarly like I mentioned in the
+112:57 
+
+112:57 generator.
+112:59 
+
+112:59 All right and it's rated for 500 amps.
+113:01 
+
+113:01 It means that each phase is 500 amps.
+113:04 
+
+113:04 When I talk about a four core armored
+113:06 
+
+113:06 cable and the on the cable has a label
+113:09 
+
+113:09 100 mm square 300 amps it means that
+113:14 
+
+113:14 each core has a cross-sectional area
+113:19 
+
+113:19 of 100 mm squared and each core can
+113:24 
+
+113:24 carry 300 amps. Am I clear?
+113:30 
+
+113:30 >> Yes sir.
+113:31 
+
+113:31 >> Yes sir.
+113:31 
+
+113:31 >> Yes sir.
+113:33 
+
+113:33 Good.
+113:36 
+
+113:36 All right. Now, I want to pause on
+113:39 
+
+113:39 cables here. It's almost 7 o'clock and I
+113:43 
+
+113:43 want to jump on on to some little bit
+113:46 
+
+113:46 more additional work. It may be a little
+113:49 
+
+113:49 bit complicated for a few people here,
+113:52 
+
+113:52 but I need to
+113:54 
+
+113:54 explain something
+113:57 
+
+113:57 to the class and more more to Trevan who
+113:59 
+
+113:59 had asked a a question on Tuesday. All
+114:03 
+
+114:03 right. So, our regular session for today
+114:06 
+
+114:06 is finished. If you guys want to stay on
+114:08 
+
+114:08 for the next few minutes, I will leave
+114:10 
+
+114:10 that up to you guys. I want to delve a
+114:12 
+
+114:12 little bit deeper into this is I'm not
+114:16 
+
+114:16 going to be testing you on this here in
+114:17 
+
+114:17 your final exam or your final test in
+114:19 
+
+114:19 this section here now that we're going
+114:20 
+
+114:20 to be dealing with but it's more for
+114:21 
+
+114:21 practical knowledge
+114:24 
+
+114:24 and interpreting these what you call it
+114:26 
+
+114:26 the wiring more complex motor wiring I'm
+114:30 
+
+114:30 going to spend a little bit a few more
+114:32 
+
+114:32 minutes on the parallel
+114:34 
+
+114:34 delta
+114:36 
+
+114:36 motor wiring
+114:39 
+
+114:39 and to explain a little bit more
+114:43 
+
+114:43 on
+114:45 
+
+114:45 when we are designing the delta
+114:47 
+
+114:47 configuration. What happens if the
+114:50 
+
+114:50 wiring numbers get mixed up? All right,
+114:55 
+
+114:55 clear. So, we just this is additional
+114:58 
+
+114:58 knowledge here. You guys are free to go
+114:60 
+
+114:60 if you want to. So
+115:03 
+
+115:03 there are couple assumptions that we
+115:06 
+
+115:06 were making when we developing parallel
+115:09 
+
+115:09 delta in class and when you're
+115:13 
+
+115:13 developing parallel delta and we're
+115:15 
+
+115:15 dealing with 12 wires of see for example
+115:17 
+
+115:17 12 wires
+115:19 
+
+115:19 in 12 wires motoral configuration
+115:25 
+
+115:25 I'm going to lay this out here and one
+115:26 
+
+115:26 of the
+115:29 
+
+115:29 assumption that we are making is that
+115:31 
+
+115:31 The wire numbers on the motor,
+115:34 
+
+115:34 the motor, the the the wires that came
+115:38 
+
+115:38 out of that motor, they're all labeled
+115:42 
+
+115:42 correctly,
+115:44 
+
+115:44 meaning I have number one, number two,
+115:46 
+
+115:46 number three, 4, 5, 6, 7, 8, 9, 10, 11,
+115:50 
+
+115:50 12. All right. All the numbers were
+115:52 
+
+115:52 there.
+115:54 
+
+115:54 And when you're connecting this moto,
+115:58 
+
+115:58 when you're connecting this moto, I go
+116:01 
+
+116:01 through my first principle.
+116:06 
+
+116:06 I label it like this here.
+116:11 
+
+116:11 And in labeling this here, I need to now
+116:14 
+
+116:14 make my delta
+116:17 
+
+116:17 consider configuration, my connection
+116:19 
+
+116:19 points.
+116:21 
+
+116:21 1
+116:23 
+
+116:23 2
+116:26 
+
+116:26 3. So my coil
+116:29 
+
+116:29 numbers are one and four, two and five,
+116:35 
+
+116:35 three and six.
+116:38 
+
+116:38 And my connection for the delta
+116:42 
+
+116:42 going be two and four,
+116:48 
+
+116:48 three and five.
+116:51 
+
+116:51 All right,
+116:56 
+
+116:56 I go to the second one and I do the
+116:59 
+
+116:59 same.
+117:04 
+
+117:04 My connection points
+117:10 
+
+117:10 7 and 12,
+117:13 
+
+117:13 8 and
+117:16 
+
+117:16 11,
+117:18 
+
+117:18 8 and 10.
+117:22 
+
+117:22 7 12 8 and 10 9 and 11. You guys are
+117:25 
+
+117:25 following up to here up to this point.
+117:29 
+
+117:29 Coil
+117:32 
+
+117:32 7 and 10,
+117:34 
+
+117:34 8 and 11,
+117:37 
+
+117:37 9 and 12.
+117:40 
+
+117:40 Am I clear up to this point? You guys
+117:41 
+
+117:41 are following. We have done this before.
+117:44 
+
+117:44 >> Yes sir.
+117:45 
+
+117:45 >> Yes sir.
+117:46 
+
+117:46 >> Good.
+117:48 
+
+117:48 Now there was an interesting question
+117:49 
+
+117:49 that was asked
+117:51 
+
+117:51 was if I make these parallel connections
+117:54 
+
+117:54 here in my delta
+117:59 
+
+117:59 and hopefully
+118:00 
+
+118:00 you guys will understand this clearly by
+118:02 
+
+118:02 the time I finish here. That's one of my
+118:05 
+
+118:05 delta
+118:07 
+
+118:07 co connection. Second one is this here.
+118:15 
+
+118:15 All right. I just have some space here
+118:17 
+
+118:17 that I need to work with. This is my
+118:19 
+
+118:19 line power here.
+118:23 
+
+118:23 L1, L2, L3.
+118:32 
+
+118:32 If my wires are numbered
+118:36 
+
+118:36 coming out of my motor
+118:40 
+
+118:40 connection points are straightforward,
+118:45 
+
+118:45 meaning that
+118:47 
+
+118:47 my delta points here, I'm going to start
+118:49 
+
+118:49 with the connection point with the first
+118:51 
+
+118:51 delta, first one, second one. All right,
+118:54 
+
+118:54 so let me just use different colors
+118:55 
+
+118:55 here. Hopefully that that we can follow
+118:59 
+
+118:59 that carefully.
+119:10 
+
+119:10 All right.
+119:13 
+
+119:13 My first connection point and six,
+119:17 
+
+119:17 right? One and six here. This would have
+119:19 
+
+119:19 been
+119:21 
+
+119:21 at this point here. One and six.
+119:25 
+
+119:25 I have another connection point at two
+119:26 
+
+119:26 and four. I can use
+119:36 
+
+119:36 coil is one and four. Right. And my next
+119:40 
+
+119:40 connection point is three and five. I'm
+119:42 
+
+119:42 just going to take this out because I
+119:44 
+
+119:44 need a space.
+119:46 
+
+119:46 Coil is
+119:49 
+
+119:49 three and six. Three and six is a coil.
+119:51 
+
+119:51 And two and five is a coil. Right. So, I
+119:53 
+
+119:53 had the correct connection points for my
+119:55 
+
+119:55 first delta, which is this delta guy
+119:57 
+
+119:57 here. You guys are following.
+120:01 
+
+120:01 >> Yeah.
+120:03 
+
+120:03 >> Sorry.
+120:05 
+
+120:05 >> Right. I'm going to go slow here.
+120:08 
+
+120:08 My second connection point, which is
+120:10 
+
+120:10 this.
+120:12 
+
+120:12 So, I finished with these guy here
+120:15 
+
+120:15 and I finished with those connection
+120:17 
+
+120:17 points, the that coil and that
+120:20 
+
+120:20 connection point 10 one 10 one 10 one 10
+120:21 
+
+120:21 
+
+120:21 one 10 one 10 one 10 one 10 one 10 one
+120:21 10 one6. I I'm left with number two
+120:23 
+
+120:23 here. This guy here is this connection
+120:26 
+
+120:26 point here and these coils here to make
+120:29 
+
+120:29 it parallel because I'm connecting here
+120:30 
+
+120:30 to make it parallel
+120:35 
+
+120:35 the correct connection because they all
+120:38 
+
+120:38 wired.
+120:40 
+
+120:40 All right, I have to follow the same
+120:42 
+
+120:42 configuration. This was one of the
+120:44 
+
+120:44 question was asked. Do we follow the
+120:46 
+
+120:46 same configuration where I have my seven
+120:49 
+
+120:49 and 12 here?
+120:55 
+
+120:55 My eight and my 10
+120:59 
+
+120:59 which is here
+121:03 
+
+121:03 and
+121:05 
+
+121:05 9 and 11 here.
+121:11 
+
+121:11 That's my connection point because I
+121:13 
+
+121:13 have a coil. 9 and 12. 9 and 12 is a
+121:16 
+
+121:16 coil. 8 and 11. 8 and 11. Where is it?
+121:21 
+
+121:21 Eight.
+121:23 
+
+121:23 Here is a coil.
+121:28 
+
+121:28 7 and 10. 10 and seven. That's a coil
+121:32 
+
+121:32 here. So, my connection points are
+121:34 
+
+121:34 correct based on this configuration. Yes
+121:37 
+
+121:37 or no?
+121:40 
+
+121:40 Yes sir.
+121:42 
+
+121:42 >> Right. For the internal delta
+121:45 
+
+121:45 the question is what happens because
+121:49 
+
+121:49 these are numbered here so I follow the
+121:51 
+
+121:51 correct configuration.
+121:54 
+
+121:54 What happens if instead
+121:59 
+
+121:59 I make a different connection point. All
+122:02 
+
+122:02 right.
+122:04 
+
+122:04 All right. Let me leave that for the one
+122:06 
+
+122:06 that's unnumbered. You got to confuse.
+122:08 
+
+122:08 So at this point in time this motor is
+122:12 
+
+122:12 correctly connected and I can apply
+122:14 
+
+122:14 power here. I can apply power here,
+122:18 
+
+122:18 power here, L1, L2, L3 and my motor will
+122:23 
+
+122:23 spin properly. No question.
+122:27 
+
+122:27 Everything is fine with this here. All
+122:29 
+
+122:29 right.
+122:30 
+
+122:30 I have the scenario that we were we are
+122:32 
+
+122:32 developing now. And the motor now that
+122:35 
+
+122:35 comes back from the from the rewinding
+122:38 
+
+122:38 system. All right.
+122:42 
+
+122:42 Motor came back.
+122:45 
+
+122:45 No. Or over the years you have done the
+122:47 
+
+122:47 insulation check but then the numbering
+122:51 
+
+122:51 on these wires here. It no longer have
+122:54 
+
+122:54 any number
+122:56 
+
+122:56 faded out. No numbers.
+123:03 
+
+123:03 You as the engineer now has to figure
+123:06 
+
+123:06 out how you're going to make this
+123:09 
+
+123:09 parallel delta connection
+123:12 
+
+123:12 and do it correctly.
+123:16 
+
+123:16 Bearing in mind that your coils and this
+123:19 
+
+123:19 what I was trying to explain last week
+123:22 
+
+123:22 when in the stator each phase are
+123:25 
+
+123:25 separated by
+123:27 
+
+123:27 120° here
+123:30 
+
+123:30 on the state on the on each phase
+123:34 
+
+123:34 has to be separated
+123:38 
+
+123:38 and I have to take that into
+123:40 
+
+123:40 consideration. And I don't know on the
+123:43 
+
+123:43 these coils here that I'm now going to
+123:45 
+
+123:45 figure out
+123:47 
+
+123:47 where on the stator they they landed.
+123:51 
+
+123:51 All right,
+123:52 
+
+123:52 that's my stator there. I can have I
+123:55 
+
+123:55 have usually [snorts] I will have two
+123:57 
+
+123:57 coils say here I have to two coils here,
+123:60 
+
+123:60 two coils here, two coils on that, two
+124:03 
+
+124:03 coils on that because 12 wires is equal
+124:06 
+
+124:06 to six coils. Correct?
+124:10 
+
+124:10 Correct sir.
+124:11 
+
+124:11 >> Yes or no? Right. Yes sir.
+124:13 
+
+124:13 >> But the question is the question is what
+124:17 
+
+124:17 happens if I created my delta was more
+124:21 
+
+124:21 more like the question that was was
+124:22 
+
+124:22 being asked last week early the week.
+124:25 
+
+124:25 What happens if I created my delta and I
+124:28 
+
+124:28 ended up with two coils on one of the
+124:31 
+
+124:31 120 segment
+124:35 
+
+124:35 degrees here on the stator. You got a
+124:37 
+
+124:37 wound on the stator. If you look I I I
+124:40 
+
+124:40 have that session I think closed.
+124:43 
+
+124:43 Yeah.
+124:45 
+
+124:45 And I uses this three coils here and I
+124:48 
+
+124:48 created a delta with two from one
+124:51 
+
+124:51 segment and one from one segment.
+124:54 
+
+124:54 Ideally before we did it correct
+124:56 
+
+124:56 orientation when the wires were numbered
+125:00 
+
+125:00 you would choose for each segment
+125:05 
+
+125:05 one of the coils each because when the
+125:07 
+
+125:07 manufacturer wired it up they came out
+125:10 
+
+125:10 with the correct wires you put your
+125:12 
+
+125:12 configuration here all your delta were
+125:15 
+
+125:15 configured properly before but now I do
+125:18 
+
+125:18 not have any wire I don't know where the
+125:20 
+
+125:20 coils are on the stator correct because
+125:22 
+
+125:22 there's no numbers on them. But I know I
+125:24 
+
+125:24 have six coils.
+125:26 
+
+125:26 Well, you don't know. Out of the six
+125:28 
+
+125:28 coils I'm going to find now, I'm going
+125:30 
+
+125:30 to put theoretical numbers on my piece
+125:34 
+
+125:34 of paper.
+125:37 
+
+125:37 And I'm numbering 1 2 3 4 just like I
+125:40 
+
+125:40 did before, but physically on the motor
+125:44 
+
+125:44 there's no 1 2 3 4 5. So you don't know
+125:48 
+
+125:48 where the cores are in relationship to
+125:50 
+
+125:50 the segment on the stator where they are
+125:53 
+
+125:53 located. Can you visualize that?
+125:56 
+
+125:56 >> Yes sir.
+125:59 
+
+125:59 >> Rest of the class. Robertson.
+126:03 
+
+126:03 >> Yes sir. I'm with you.
+126:04 
+
+126:04 >> Good. Passad
+126:10 
+
+126:10 Blair.
+126:12 
+
+126:12 You guys are following Smith. I can't
+126:15 
+
+126:15 lose you at this point. You got to let
+126:16 
+
+126:16 me know. It's going to get a little bit
+126:18 
+
+126:18 complicated here. Se is very important
+126:21 
+
+126:21 practically
+126:22 
+
+126:22 Smith.
+126:26 
+
+126:26 I feel
+126:28 
+
+126:28 Adams.
+126:30 
+
+126:30 >> Yes, sir. Yes, sir.
+126:31 
+
+126:31 >> Right.
+126:31 
+
+126:31 >> Yes, sir.
+126:32 
+
+126:32 >> Now, now let's go here. out. Remember,
+126:35 
+
+126:35 you don't know these numbers where the
+126:36 
+
+126:36 coils are, but you know that when you do
+126:39 
+
+126:39 your measurement with your with your
+126:41 
+
+126:41 multimeter, you find resistance across
+126:44 
+
+126:44 these two wires here.
+126:47 
+
+126:47 All right? And I and I establish you
+126:49 
+
+126:49 will have to know now where the coils
+126:52 
+
+126:52 are. So when you find these coils here
+126:55 
+
+126:55 by checking between this wire here and
+126:58 
+
+126:58 in the rest of them, I have resistance
+126:60 
+
+126:60 on this one here. It means that between
+127:01 
+
+127:01 this wire here and this guy here is a
+127:04 
+
+127:04 coil internally, right? The link because
+127:06 
+
+127:06 you have resistance. Yes or no? You have
+127:10 
+
+127:10 to do that. You can't avoid doing that.
+127:11 
+
+127:11 You have to do that. Yes or no?
+127:14 
+
+127:14 >> Correct sir. Correct sir.
+127:16 
+
+127:16 >> Right. So you do the same here with each
+127:18 
+
+127:18 one of them and you establish where the
+127:22 
+
+127:22 coils are. All right.
+127:25 
+
+127:25 But remember there were no wire numbers
+127:27 
+
+127:27 associated with them because up to this
+127:29 
+
+127:29 point these are the wires hanging out of
+127:30 
+
+127:30 the terminal boxes. So you don't know
+127:33 
+
+127:33 where on these segments the the six
+127:35 
+
+127:35 coils are but you know they're in the
+127:37 
+
+127:37 stator. Yes or no?
+127:41 
+
+127:41 >> Yes sir. Yes sir.
+127:43 
+
+127:43 >> All right. You you got to ensure I I'm
+127:46 
+
+127:46 going into steps because you have to be
+127:48 
+
+127:48 crystal clear as we develop this here.
+127:50 
+
+127:50 That's the only way you're going to
+127:51 
+
+127:51 understand
+127:53 
+
+127:53 the concept that to answer that
+127:57 
+
+127:57 question. Now I now go ahead on my piece
+128:01 
+
+128:01 of paper and theoretically
+128:04 
+
+128:04 I label my my my coils them like this
+128:07 
+
+128:07 here. Yeah.
+128:10 
+
+128:10 So theoretically now I go and label my
+128:15 
+
+128:15 coils them
+128:18 
+
+128:18 one and four of course is one and four
+128:20 
+
+128:20 you got one has to be one and four so I
+128:22 
+
+128:22 mean one of these sorry one of the coil
+128:26 
+
+128:26 here you you you started with one and
+128:29 
+
+128:29 four you don't have to be I would
+128:31 
+
+128:31 establish that but bear with me here
+128:33 
+
+128:33 that's one coil here yes based on my
+128:35 
+
+128:35 theoretical labeling all right I don't
+128:38 
+
+128:38 know where the coils are in relation
+128:40 
+
+128:40 relationship to the segment on the
+128:41 
+
+128:41 stator. But I going to label them
+128:43 
+
+128:43 theoretically and I have to do a test to
+128:47 
+
+128:47 find out if they are in the correct
+128:48 
+
+128:48 segment or if I have my correct delta
+128:51 
+
+128:51 connection. That's my point here.
+128:54 
+
+128:54 Following
+128:56 
+
+128:56 >> I have to establish that
+128:58 
+
+128:58 >> right? So I have a coil theoretically
+129:01 
+
+129:01 labeled two and five. I put down the
+129:03 
+
+129:03 coil two and five. I have a coil three
+129:05 
+
+129:05 and six
+129:07 
+
+129:07 on this order delta because I'm a 12
+129:09 
+
+129:09 wire and I have to I must wire that in
+129:12 
+
+129:12 parallel delta
+129:15 
+
+129:15 on my second delta I have a coil 7 and
+129:17 
+
+129:17 10
+129:19 
+
+129:19 8 and 11
+129:22 
+
+129:22 9 and 12
+129:25 
+
+129:25 those are my coils theoretically
+129:27 
+
+129:27 >> excuse me sir 7 and 10
+129:31 
+
+129:31 >> 7 and 10 yes 7 and 10
+129:34 
+
+129:34 Yeah. 8 and 11, 9 and 12. All right.
+129:40 
+
+129:40 I now go ahead and I trust myself
+129:45 
+
+129:45 to be a magician
+129:47 
+
+129:47 and I label here one and four. I'm just
+129:50 
+
+129:50 using magician because you will never
+129:51 
+
+129:51 know internally here where the coils
+129:53 
+
+129:53 drop because there's no label on them.
+129:56 
+
+129:56 and the motor is old or it come back
+129:57 
+
+129:57 from the manufacting guy who did a
+130:01 
+
+130:01 slipshot job and never label your wire
+130:03 
+
+130:03 for you and you are left in the fix that
+130:06 
+
+130:06 you have to wired it up in a parallel
+130:09 
+
+130:09 delta and you have to do it correctly
+130:11 
+
+130:11 and what happens if you mix up and warn
+130:13 
+
+130:13 that the segment is wrong in your delta.
+130:17 
+
+130:17 So I go ahead and I use my paper tape or
+130:20 
+
+130:20 whatever labeling method and I label my
+130:23 
+
+130:23 wires, my coils, sorry, one and four,
+130:27 
+
+130:27 two, assuming this is one of them. Bear
+130:28 
+
+130:28 with me because the drawing here is
+130:30 
+
+130:30 really screwed up, but uh let me try to
+130:32 
+
+130:32 establish this a little bit better for
+130:34 
+
+130:34 the visual. Let me take this out first.
+130:37 
+
+130:37 So I have to get to this here. All
+130:39 
+
+130:39 right, this is my motor here. Bear with
+130:42 
+
+130:42 me, guys. So I don't want to get it
+130:44 
+
+130:44 jumbled up so you can miss and follow
+130:45 
+
+130:45 incorrectly. I have 12 wires.
+130:49 
+
+130:49 One, two, three, four, five, six. And I
+130:55 
+
+130:55 got to put six on this side here. All
+130:56 
+
+130:56 right. One, two, three, four, five, six.
+131:01 
+
+131:01 This is your motor. This is the windings
+131:03 
+
+131:03 wire. And I have a coil. I already
+131:07 
+
+131:07 measured with my multimeter that I
+131:09 
+
+131:09 established. So, I'm going to draw it
+131:10 
+
+131:10 here.
+131:12 
+
+131:12 I have a coil here. I have a coil here.
+131:16 
+
+131:16 of a coil here,
+131:18 
+
+131:18 here,
+131:20 
+
+131:20 here
+131:22 
+
+131:22 across those wires. All right.
+131:24 
+
+131:24 Theoretically,
+131:26 
+
+131:26 I have established
+131:28 
+
+131:28 these numbering on my piece of paper
+131:31 
+
+131:31 based on my knowledge. Yeah. But
+131:34 
+
+131:34 practically
+131:36 
+
+131:36 on the stator, let me draw this back
+131:39 
+
+131:39 here.
+131:44 
+
+131:44 I know on my stator I have I supposed to
+131:47 
+
+131:47 have two coils here. I supposed to have
+131:49 
+
+131:49 two coils here.
+131:52 
+
+131:52 I supposed to have two coils here. And I
+131:54 
+
+131:54 supposed to have two coils there. But
+131:56 
+
+131:56 because they are not numbered, I do not
+131:59 
+
+131:59 know
+132:00 
+
+132:00 based on my theoretical numbering which
+132:03 
+
+132:03 I'm numbering now.
+132:09 
+
+132:09 One and four is a coil. All right. I
+132:12 
+
+132:12 just label the wires blindly. I don't
+132:14 
+
+132:14 know where to drop in this segment.
+132:16 
+
+132:16 Two and five
+132:19 
+
+132:19 is a coil. Three and six
+132:23 
+
+132:23 is a coil because I have resistance
+132:25 
+
+132:25 reading across these wires.
+132:28 
+
+132:28 I know that's a coil.
+132:31 
+
+132:31 7 and 10,
+132:36 
+
+132:36 8 and 11,
+132:40 
+
+132:40 9 and 12.
+132:43 
+
+132:43 So I have I have six coils. I label them
+132:46 
+
+132:46 blindly. All right.
+132:49 
+
+132:49 I don't know if two was in this segment,
+132:53 
+
+132:53 two was in this segment, two in this
+132:55 
+
+132:55 segment. I do not know that because you
+132:57 
+
+132:57 cannot. It is impossible for you to know
+132:60 
+
+132:60 by because the guy who wired them never
+133:02 
+
+133:02 labeled them correctly and you cannot
+133:04 
+
+133:04 undo the state of windings to find out.
+133:07 
+
+133:07 You understand the complications here?
+133:09 
+
+133:09 Yes.
+133:12 
+
+133:12 >> Up to this point
+133:13 
+
+133:13 >> you do not know.
+133:14 
+
+133:14 >> You do not know where these coils are.
+133:18 
+
+133:18 One and four, three and six, and 205.
+133:20 
+
+133:20 This can be this guy could have been a
+133:23 
+
+133:23 one and four. This could have been a
+133:25 
+
+133:25 three and six based on my labeling here.
+133:29 
+
+133:29 And this here could have been a two and
+133:31 
+
+133:31 five.
+133:32 
+
+133:32 All right, I'm just going to establish
+133:34 
+
+133:34 this here to understand the
+133:35 
+
+133:35 complications here. This could have been
+133:37 
+
+133:37 an 8 and 10. Uh 8 and 11, sorry. 8 and
+133:41 
+
+133:41 11
+133:42 
+
+133:42 and 9 and 12. It could have been that.
+133:46 
+
+133:46 All right. Or this could have been 9 and
+133:49 
+
+133:49 12.
+133:51 
+
+133:51 This could have been one and four. We
+133:53 
+
+133:53 don't know. Yeah, but
+133:56 
+
+133:56 you're now trying to determine
+133:59 
+
+133:59 and recover from this disaster to get it
+134:02 
+
+134:02 right.
+134:04 
+
+134:04 All right. In my delta wired up and
+134:06 
+
+134:06 wired up my delta now. So, having
+134:09 
+
+134:09 labeled my wire blindly, right? But I
+134:12 
+
+134:12 know at least I know I label a coil.
+134:14 
+
+134:14 That's the key. I've labeled a coil.
+134:17 
+
+134:17 I've labelled a coil, a coil, and I
+134:19 
+
+134:19 label each. But I don't know the
+134:21 
+
+134:21 segments they drop in
+134:23 
+
+134:23 following
+134:26 
+
+134:26 up to this point.
+134:28 
+
+134:28 >> Yes, sir. Yes, sir.
+134:30 
+
+134:30 >> Right. So, I'm going to clean this out.
+134:32 
+
+134:32 I don't This is taking up a lot of room
+134:34 
+
+134:34 here.
+134:36 
+
+134:36 I'm going to take this out now that I've
+134:37 
+
+134:37 established this here. I'm going on
+134:40 
+
+134:40 back. I'm going back to my delta.
+134:43 
+
+134:43 And I start to wire up my delta parallel
+134:47 
+
+134:47 delta in my theoretical
+134:52 
+
+134:52 way on which I labeled. All right. I've
+134:55 
+
+134:55 labeled them like this theoretically,
+134:57 
+
+134:57 but I don't know. I'm now going to do my
+134:58 
+
+134:58 delta. These coils need to be in delta
+135:00 
+
+135:00 at the end. The motor has to be wired up
+135:03 
+
+135:03 in 12 wire parallel delta.
+135:08 
+
+135:08 I go like that
+135:14 
+
+135:14 and I need to first wire my first delta.
+135:18 
+
+135:18 Let's call this number one that my first
+135:20 
+
+135:20 delta here. I wired up my first delta. I
+135:24 
+
+135:24 make I label now I said I randomly
+135:27 
+
+135:27 labeling the wires. All right, I've I've
+135:31 
+
+135:31 sorry the coils but here the wires the
+135:34 
+
+135:34 coils are randomly labeled. I don't know
+135:35 
+
+135:35 where to drop in the segment on the STA
+135:38 
+
+135:38 120° 120° 120° around the STA. So my
+135:44 
+
+135:44 first connection point was
+135:47 
+
+135:47 1 and six. This was a one and six on my
+135:50 
+
+135:50 first delta.
+135:53 
+
+135:53 Second connection point was two and
+135:54 
+
+135:54 four. Let's put a two and four.
+136:03 
+
+136:03 four here because my coil is a one and
+136:05 
+
+136:05 four coil. So, it has to be there. And
+136:07 
+
+136:07 this here will be my
+136:11 
+
+136:11 two and five
+136:13 
+
+136:13 connection point here.
+136:17 
+
+136:17 Uh no, sorry, three and five. Three and
+136:19 
+
+136:19 five
+136:21 
+
+136:21 because
+136:23 
+
+136:23 three and six. No, I got three and six
+136:25 
+
+136:25 is a coil. So, yeah, three and six is a
+136:27 
+
+136:27 coil. That is correct. And five and two
+136:31 
+
+136:31 is a coil. So, that is correct. So that
+136:32 
+
+136:32 connection point is correct.
+136:34 
+
+136:34 Theoretically
+136:35 
+
+136:35 I've connected up these wires. So when I
+136:38 
+
+136:38 label these wires here. All right. It
+136:42 
+
+136:42 happens that I'm going to put this now
+136:44 
+
+136:44 into context. Now when I wired up these
+136:47 
+
+136:47 connect these wires together. I had
+136:49 
+
+136:49 labeled these here one and four. This
+136:52 
+
+136:52 was one and four. This was
+136:56 
+
+136:56 three and five. Happened that this
+136:57 
+
+136:57 happened to be three and five. And this
+136:60 
+
+136:60 was two and four here.
+137:03 
+
+137:03 two and four.
+137:05 
+
+137:05 All right.
+137:06 
+
+137:06 So in reality what I have just done here
+137:10 
+
+137:10 because I never know this here. This is
+137:12 
+
+137:12 how it was in my stator.
+137:15 
+
+137:15 But it happens to end up like this here.
+137:17 
+
+137:17 Theoretically this is how it ended up
+137:19 
+
+137:19 when I wired up these connection points
+137:23 
+
+137:23 here. I now start to connect these
+137:24 
+
+137:24 wires. So these wires here one and six.
+137:30 
+
+137:30 Wait, wait, wait, wait. I Two and four
+137:32 
+
+137:32 is a coil. No, two and five is a two and
+137:36 
+
+137:36 five is a coil. Sorry.
+137:38 
+
+137:38 Three and six and six. Uh, right. Three
+137:42 
+
+137:42 and six is a coil here. And one and
+137:45 
+
+137:45 four. Right. So, I have to connect wire
+137:48 
+
+137:48 number one and wire number six. So,
+137:52 
+
+137:52 the connection point here is one and
+137:55 
+
+137:55 six. This is a connection point to form
+137:58 
+
+137:58 the delta. You're not seeing it in the
+137:60 
+
+138:00 stator, right? Well, theoretically, you
+138:02 
+
+138:02 can visualize it based on your force
+138:04 
+
+138:04 principle. I have to connect again wire
+138:08 
+
+138:08 number three and wire number five. So,
+138:10 
+
+138:10 this wire here has to be connected.
+138:15 
+
+138:15 I just going to take this out because
+138:21 
+
+138:21 three and five. These two wires has to
+138:24 
+
+138:24 be connected.
+138:26 
+
+138:26 I have to connect two and four.
+138:30 
+
+138:30 So this wire here and this wire here has
+138:33 
+
+138:33 to be connected.
+138:41 
+
+138:41 All right. So theoretically
+138:44 
+
+138:44 I've connected a delta. Yes or no?
+138:48 
+
+138:48 >> Yes.
+138:50 
+
+138:50 >> Right. Theoretically I've connected a
+138:53 
+
+138:53 delta. wiring of this motor. I've done
+138:57 
+
+138:57 it is a delta. There's no trick question
+138:59 
+
+138:59 here based on my principle but blindly
+139:03 
+
+139:03 I've done it because I don't know where
+139:04 
+
+139:04 the coils have landed inside. But when I
+139:07 
+
+139:07 connect it, if you visualize it, this is
+139:09 
+
+139:09 really in reality what happens. But you
+139:10 
+
+139:10 will never know that. But this is really
+139:13 
+
+139:13 what happens when you made that
+139:15 
+
+139:15 assumption on your labeling.
+139:19 
+
+139:19 The question that was asked that Trevon
+139:21 
+
+139:21 asked is what happens if two of those
+139:23 
+
+139:23 deltas was in that segment
+139:26 
+
+139:26 or if you made a shift on the delta.
+139:28 
+
+139:28 What happens? I assume that's what the
+139:30 
+
+139:30 question was. So what effect does it
+139:32 
+
+139:32 have on the motor for the motor to run?
+139:37 
+
+139:37 The only way you're going to know this
+139:38 
+
+139:38 is now this is the point here. Remember
+139:42 
+
+139:42 at this these connections here is where
+139:44 
+
+139:44 your power cables. I only connected one
+139:46 
+
+139:46 delta so far. That's six wires and only
+139:49 
+
+139:49 cater for six wires.
+139:52 
+
+139:52 So at these points is where your phase
+139:54 
+
+139:54 is connected. That's line one, line two
+139:57 
+
+139:57 and line three. It means that at one and
+139:59 
+
+139:59 six at this point here I have line one
+140:03 
+
+140:03 my power wire.
+140:05 
+
+140:05 Three and five which is three
+140:09 
+
+140:09 three and five. This wire here at this
+140:12 
+
+140:12 point somewhere here I connected line
+140:14 
+
+140:14 two. And at two and four, two and four
+140:19 
+
+140:19 at somewhere at this point here. Let me
+140:21 
+
+140:21 bring it here so I can I have my line
+140:23 
+
+140:23 tree. You guys are following. That's my
+140:25 
+
+140:25 power power wires. I connected there on
+140:28 
+
+140:28 my motor.
+140:31 
+
+140:31 I've just I've taken I haven't connected
+140:33 
+
+140:33 this delta yet. I've left that out.
+140:37 
+
+140:37 What happens at this point here is
+140:42 
+
+140:42 to check if your rotation the only way
+140:45 
+
+140:45 you will know
+140:47 
+
+140:47 all right that you're in the correct
+140:49 
+
+140:49 segment or you're in your correct
+140:51 
+
+140:51 rotation is to test that motor because
+140:53 
+
+140:53 you done it theoretically you don't know
+140:56 
+
+140:56 where the coils are and to do that at
+140:59 
+
+140:59 this point you apply 415 volts
+141:04 
+
+141:04 you only you have six wires not
+141:06 
+
+141:06 connected That's fine. This coil is not
+141:08 
+
+141:08 connected. This is not connected. This
+141:10 
+
+141:10 is not connected. That's this
+141:12 
+
+141:12 theoretical delta that you created and
+141:14 
+
+141:14 numbered.
+141:16 
+
+141:16 All right. So with a numbered one, let's
+141:18 
+
+141:18 say this one was a seven and a 10. Seven
+141:22 
+
+141:22 and a call 10. 8 and 11. This was a
+141:24 
+
+141:24 eight. I'm randomly picking it up here,
+141:26 
+
+141:26 right? Because you don't know. 9 and 12.
+141:29 
+
+141:29 This was a 9 and 12. All right.
+141:32 
+
+141:32 Now what happens is that you you connect
+141:34 
+
+141:34 this power here and you turn you put
+141:38 
+
+141:38 power on and see the rotation of the
+141:40 
+
+141:40 motor. Let's assume that the motor run
+141:43 
+
+141:43 clockwise because it will it will run
+141:47 
+
+141:47 regardless of what it will run. All
+141:50 
+
+141:50 right. The idea here now if it's run
+141:52 
+
+141:52 clockwise or anticlockwise that's the
+141:56 
+
+141:56 key. You want your motor to run
+141:58 
+
+141:58 clockwise. You check the shaft on the
+142:00 
+
+142:00 motor is turning clockwise. All right.
+142:03 
+
+142:03 Even though you have two coils in this
+142:04 
+
+142:04 segment, the idea and this is a
+142:07 
+
+142:07 theoretical system here in motor. You
+142:10 
+
+142:10 want to create a rotating magnetic
+142:13 
+
+142:13 field. That's your key. So as long your
+142:16 
+
+142:16 magnetic field is going with this coil
+142:18 
+
+142:18 in that direction,
+142:20 
+
+142:20 no problem. That is fine. You will never
+142:23 
+
+142:23 know that that these two is in the same
+142:25 
+
+142:25 segment. Your key is that when you
+142:27 
+
+142:27 connect the force delta and the motor
+142:30 
+
+142:30 spinning in one direction
+142:33 
+
+142:33 all right you know that all right I I'm
+142:36 
+
+142:36 I'm okay I wanted it to go in that
+142:38 
+
+142:38 direction so far so good but you would
+142:40 
+
+142:40 never know theoretically
+142:42 
+
+142:42 never know practically that you actually
+142:44 
+
+142:44 connected two coils that was in the same
+142:47 
+
+142:47 segment you would never know that never
+142:49 
+
+142:49 would know that unless you unwire the
+142:51 
+
+142:51 whole stator.
+142:53 
+
+142:53 Now what you have to do next and this is
+142:55 
+
+142:55 the key point here. You need to check
+142:57 
+
+142:57 your second delta. What remained was
+142:60 
+
+142:60 these three coils here in the second
+143:01 
+
+143:01 delta.
+143:03 
+
+143:03 You make these connection points. You
+143:05 
+
+143:05 undo these here. All right. You finish
+143:07 
+
+143:07 testing that wire that coil. You undo
+143:10 
+
+143:10 this because you already label the wire.
+143:11 
+
+143:11 So you don't have to worry. All right.
+143:14 
+
+143:14 The label is still on. Theoretical
+143:16 
+
+143:16 labels are still on on the coil. The
+143:18 
+
+143:18 coils are actual coils but your
+143:20 
+
+143:20 theoretical numbering is still there.
+143:23 
+
+143:23 All right. You make this delta here. So
+143:25 
+
+143:25 you make the seven and 12. You make this
+143:28 
+
+143:28 connection points.
+143:30 
+
+143:30 7 and 12 connected.
+143:34 
+
+143:34 8 and 10 is connected.
+143:41 
+
+143:41 9 and 11 is connected
+143:44 
+
+143:44 here. and you apply your line power. All
+143:48 
+
+143:48 right? Because you have disconnected
+143:50 
+
+143:50 this delta here. So these here is your
+143:53 
+
+143:53 new
+143:55 
+
+143:55 connection point. So I have
+144:00 
+
+144:00 let's say this is a 710
+144:07 
+
+144:07 connection point 7 7 and and sorry not
+144:10 
+
+144:10 10 12
+144:13 
+
+144:13 another connection point was 8 and 10
+144:16 
+
+144:16 let's put eight and 10 on this side here
+144:20 
+
+144:20 and I have 9 and 11 9 and 11 so let's
+144:23 
+
+144:23 see my my coils are correct I have I
+144:25 
+
+144:25 have a coil at 7 and 10. 7 and 10 is a
+144:28 
+
+144:28 coil. So, this is fine. I can do that. I
+144:31 
+
+144:31 have a coil at 8 and 11. 8 and 11.
+144:34 
+
+144:34 That's fine. So, I that's a coil there.
+144:36 
+
+144:36 I can make a connection. And 9 and 12 is
+144:38 
+
+144:38 a coil. 9 and 12 is a coil. So, I'm fine
+144:41 
+
+144:41 here. All right. My idea here is now is
+144:44 
+
+144:44 I need to connect power.
+144:49 
+
+144:49 I connected power to the motor.
+144:51 
+
+144:51 Practically 450 volts applied to the
+144:53 
+
+144:53 motor.
+144:55 
+
+144:55 If I apply power to this motor, it will
+144:58 
+
+144:58 run. All right, it will run. It will
+145:01 
+
+145:01 create magnetic field and magnetic
+145:04 
+
+145:04 field. But is the direction of the
+145:06 
+
+145:06 magnetic field is what is key. Let's
+145:08 
+
+145:08 assume now that this shaft and this
+145:10 
+
+145:10 motor is now turning anticlockwise.
+145:14 
+
+145:14 All right, I only collected the three
+145:15 
+
+145:15 coils and I'm going anticlockwise. I
+145:18 
+
+145:18 wanted this is my correct orientation of
+145:20 
+
+145:20 my shaft on my motor
+145:23 
+
+145:23 but it's now running anticlockwise.
+145:25 
+
+145:25 So the problem would have been that if I
+145:27 
+
+145:27 would have gone and make the full delta
+145:30 
+
+145:30 configuration connection based on my
+145:32 
+
+145:32 theoretical
+145:34 
+
+145:34 numbering what would have happened to
+145:35 
+
+145:35 the motor if I've connected all the
+145:37 
+
+145:37 wires together theoretically and
+145:39 
+
+145:39 connected my parallel delta.
+145:45 
+
+145:45 All right. If I would have done that
+145:47 
+
+145:47 first thing based on my theory of
+145:49 
+
+145:49 numbering. All right. Assuming that the
+145:52 
+
+145:52 coils were correctly one set of delta in
+145:56 
+
+145:56 one coil in one sector, one coil in one
+145:58 
+
+145:58 sector, one coil in one sector. What
+146:00 
+
+146:00 would happen? I've done it individually
+146:04 
+
+146:04 and I run the motor. One run clockwise,
+146:06 
+
+146:06 one run anticlockwise.
+146:09 
+
+146:09 If I would have connected these wires
+146:10 
+
+146:10 together, what do you think would have
+146:12 
+
+146:12 happened to that motor?
+146:16 
+
+146:16 It's a guess. I don't I I don't think
+146:18 
+
+146:18 you have that extended practical
+146:20 
+
+146:20 knowledge yet, but just a guess. What's
+146:22 
+
+146:22 that?
+146:23 
+
+146:23 >> It won't cancel out now since one drive
+146:26 
+
+146:26 clockwise and one driving.
+146:27 
+
+146:27 >> Right. Right. The word is cancelled out.
+146:29 
+
+146:29 But that that is fine. I could use the
+146:32 
+
+146:32 word cancel out. But the motor will be
+146:34 
+
+146:34 stall
+146:38 
+
+146:38 because one is going in one d. One set
+146:41 
+
+146:41 of coil is going in one direction and
+146:42 
+
+146:42 the other one is going the opposite
+146:43 
+
+146:43 direction. The motor will hum. You hear
+146:46 
+
+146:46 a hum and the and the shaft would not
+146:48 
+
+146:48 turn.
+146:51 
+
+146:51 All right.
+146:53 
+
+146:53 And that is the problem we are trying to
+146:56 
+
+146:56 establish. I assume is the question was
+146:58 
+
+146:58 how do you know if there's no numbering
+147:00 
+
+147:00 originally from the wiring? You will
+147:02 
+
+147:02 never know. But by doing what I'm done
+147:05 
+
+147:05 now, run them separately, I know I have
+147:08 
+
+147:08 a problem. I made a mistake in my
+147:12 
+
+147:12 numbering of my coils. Now I realize
+147:15 
+
+147:15 that because going back before this
+147:18 
+
+147:18 toile, I've no longer connected them
+147:20 
+
+147:20 together. So I went I I just back a
+147:22 
+
+147:22 little bit here. I just jump ahead. In
+147:25 
+
+147:25 this case here, it was running
+147:27 
+
+147:27 anticlockwise.
+147:29 
+
+147:29 So right away I know I have a problem
+147:32 
+
+147:32 with my coils. The three coils here I
+147:35 
+
+147:35 have a problem here. I made a connection
+147:37 
+
+147:37 error
+147:39 
+
+147:39 is running in the opposite direction to
+147:42 
+
+147:42 correct that
+147:44 
+
+147:44 and make sure that remember the idea
+147:47 
+
+147:47 here is
+147:49 
+
+147:49 your your key in this condition because
+147:50 
+
+147:50 you need to recover from a disaster
+147:52 
+
+147:52 where the wires are not numbered. So in
+147:54 
+
+147:54 the stator the key for the motor to run
+147:58 
+
+147:58 you want the magnetic field to be
+148:01 
+
+148:01 aligned in one direction only because
+148:04 
+
+148:04 remember a motor principle of operation.
+148:06 
+
+148:06 This is a rotor here. You want to create
+148:09 
+
+148:09 a rotating magnetic field. All right.
+148:12 
+
+148:12 And the three phases
+148:14 
+
+148:14 120 degrees apart
+148:17 
+
+148:17 must be aligned in the correct direction
+148:20 
+
+148:20 so that this rotor here can turn. This
+148:23 
+
+148:23 is my rotor. This is my state of my
+148:25 
+
+148:25 motor. I'm dealing all the windings is
+148:27 
+
+148:27 on the stator of the motor. The key
+148:30 
+
+148:30 principle is I want these to run in one
+148:33 
+
+148:33 direction
+148:35 
+
+148:35 to align the magnetic field to align in
+148:37 
+
+148:37 one direction in these three segments
+148:39 
+
+148:39 here with these coils. They must not
+148:43 
+
+148:43 oppose each other like what happened
+148:44 
+
+148:44 just now. One is running anticlockwise,
+148:47 
+
+148:47 one is running clockwise
+148:49 
+
+148:49 where where I theoretically wired it up
+148:53 
+
+148:53 assuming that I have my coils in the
+148:55 
+
+148:55 correct segment. So because the
+148:58 
+
+148:58 principle this is my principle here
+149:00 
+
+149:00 regardless if I made a mistake and I
+149:04 
+
+149:04 choose two coils on this sector and one
+149:07 
+
+149:07 coil in this sector like what happened
+149:08 
+
+149:08 in the first one. All right and it was
+149:11 
+
+149:11 spinning clockwise. If I made that
+149:13 
+
+149:13 mistake in the second delta and it was
+149:16 
+
+149:16 going anticlockwise, I can recover from
+149:18 
+
+149:18 it. I know I have a problem there. I
+149:20 
+
+149:20 need to get this second segment,
+149:24 
+
+149:24 this segment here to align to run
+149:28 
+
+149:28 clockwise. To do that, you have to
+149:31 
+
+149:31 reverse
+149:32 
+
+149:32 the wiring
+149:34 
+
+149:34 on my phases. So if I go back now to
+149:39 
+
+149:39 first principle here, I gone back and
+149:41 
+
+149:41 drawn this delta here. The first delta
+149:43 
+
+149:43 was fine. My second delta is which I
+149:45 
+
+149:45 need to correct.
+149:47 
+
+149:47 All right, because he was running the
+149:49 
+
+149:49 opposite direction. And if I've
+149:50 
+
+149:50 connected everything together, they
+149:51 
+
+149:51 would have cancel out or motor would
+149:53 
+
+149:53 have stall. I need to recover from that.
+149:56 
+
+149:56 All right,
+149:57 
+
+149:57 so I need to rewire
+150:00 
+
+150:00 change of phases. All right, so this was
+150:02 
+
+150:02 my connection point. So one was 91 8 and
+150:05 
+
+150:05 10. The other one was what? 8 and 10 is
+150:08 
+
+150:08 a connection point.
+150:13 
+
+150:13 9 and 11.
+150:16 
+
+150:16 This was a This was a nine here, right?
+150:18 
+
+150:18 9 and No, no, sorry. This was a seven.
+150:21 
+
+150:21 911 is a connection point.
+150:24 
+
+150:24 And the other connection point was seven
+150:28 
+
+150:28 and 12.
+150:30 
+
+150:30 All right. So, this was seven and 12.
+150:31 
+
+150:31 That's correct.
+150:33 
+
+150:33 >> Yes, sir.
+150:34 
+
+150:34 >> All right.
+150:36 
+
+150:36 So, and I had here connected before
+150:40 
+
+150:40 L1, L2, and L3. When I made that power
+150:46 
+
+150:46 connection to these ends, when I connect
+150:47 
+
+150:47 up these wires, it went this direction.
+150:50 
+
+150:50 Yes or no? I mentioned that just now.
+150:53 
+
+150:53 Yes.
+150:54 
+
+150:54 >> Yes, sir.
+150:55 
+
+150:55 >> Yes, sir.
+150:55 
+
+150:55 >> Right. So, to correct that and get the
+150:58 
+
+150:58 magnetic field to align, I need to do a
+151:02 
+
+151:02 change in my phase. I have to make a
+151:04 
+
+151:04 switch in the wire. I need to put L2
+151:07 
+
+151:07 here and L1 here. I can either change
+151:10 
+
+151:10 this two phase, switch them around. Or I
+151:14 
+
+151:14 can change this two phase. All right.
+151:16 
+
+151:16 L1, L2. I can change three and two, make
+151:19 
+
+151:19 this three, make this two. Or I could
+151:23 
+
+151:23 have changed L1, L2, L3. I could have
+151:27 
+
+151:27 changed L1 and L3. Either of the three
+151:30 
+
+151:30 faces, I could switch them around. So, I
+151:32 
+
+151:32 got to put this here. And let's say I
+151:34 
+
+151:34 use this as L1. I use this as L3.
+151:38 
+
+151:38 When I switch the phases, it's easier to
+151:40 
+
+151:40 just switch the phases on the power
+151:42 
+
+151:42 side, by the way, because these wires
+151:44 
+
+151:44 have three wires bunch up together.
+151:46 
+
+151:46 Three wires bunch up together. Three
+151:47 
+
+151:47 wires is bunch up together, taped up.
+151:49 
+
+151:49 You just go to the circuit breaker side
+151:51 
+
+151:51 and you switch the phase. Only two
+151:53 
+
+151:53 phases you're switching. You don't do
+151:55 
+
+151:55 three um two wires are changing. All
+151:58 
+
+151:58 right? You don't do it for everything.
+152:01 
+
+152:01 I'm going to explain to you when you
+152:03 
+
+152:03 change this phase. All right? And you
+152:07 
+
+152:07 connect back power, you find that your
+152:10 
+
+152:10 rotation now is going clockwise.
+152:14 
+
+152:14 You're only connecting these three
+152:15 
+
+152:15 coils. All right? That delta is now
+152:19 
+
+152:19 turning the shaft clockwise.
+152:21 
+
+152:21 Ah, so that's good. That's what I
+152:23 
+
+152:23 wanted. I'm getting closer.
+152:26 
+
+152:26 So now because I switched the phases.
+152:29 
+
+152:29 All right.
+152:30 
+
+152:30 And this was this initially was L1
+152:35 
+
+152:35 and this was L this was L2 here. All
+152:38 
+
+152:38 right. And this was L3. All right. It
+152:41 
+
+152:41 means that my numbering
+152:45 
+
+152:45 I will have to theoretically my
+152:46 
+
+152:46 numbering was theoretical numbering. I
+152:48 
+
+152:48 need to change the coil numbers also.
+152:53 
+
+152:53 All right. So it means that this 7 and
+152:55 
+
+152:55 12 that was on L1. So let me go back.
+152:59 
+
+152:59 All right. This was L1 initially was
+153:01 
+
+153:01 running anticlockwise. L2 and L3, this
+153:03 
+
+153:03 was anticlockwise. You do not want that.
+153:06 
+
+153:06 But when I change two of the phases, I
+153:09 
+
+153:09 have my magnetic field aligned
+153:12 
+
+153:12 correctly.
+153:14 
+
+153:14 These three coils here
+153:18 
+
+153:18 correctly orient my magnetic field to
+153:21 
+
+153:21 run the motor clockwise.
+153:23 
+
+153:23 But now that's when I did this here. I
+153:26 
+
+153:26 choose to change this to L3 and that to
+153:29 
+
+153:29 L1. It means that what I need to do so
+153:32 
+
+153:32 for future reference on my motor motor
+153:36 
+
+153:36 coils them I need to change the wire
+153:38 
+
+153:38 number also. So where 7 and 12 was, I
+153:42 
+
+153:42 need to put 9 and 11.
+153:45 
+
+153:45 7 and 12. And I change
+153:50 
+
+153:50 9
+153:52 
+
+153:52 11 7
+153:57 
+
+153:57 and 12. 9 and 11. Where's 7 and 12? 9
+154:00 
+
+154:00 and 11. Wait, wait, wait.
+154:03 
+
+154:03 I make a quick jump here. Remind me what
+154:06 
+
+154:06 I had here. Quickly
+154:09 
+
+154:09 go back.
+154:11 
+
+154:11 >> Sorry, I heard seven and 12 at the top.
+154:13 
+
+154:13 >> Seven and 12 was here. What was there
+154:15 
+
+154:15 again? Rand quickly.
+154:20 
+
+154:20 Come on. You guys would have had to make
+154:21 
+
+154:21 some notes.
+154:22 
+
+154:22 >> 11.
+154:23 
+
+154:23 >> Let me go back to my first principle.
+154:24 
+
+154:24 Man, you guys are letting me down with
+154:27 
+
+154:27 all this explanation. I get me here. 7 8
+154:31 
+
+154:31 9 10 11 12. All right. So my connection
+154:36 
+
+154:36 point was 8 and 10, 9, 11, 7 and 12, 8
+154:40 
+
+154:40 and 10, 9 and 11, 7 and 12. All right.
+154:45 
+
+154:45 So I have 8 and 10. The other coil was
+154:49 
+
+154:49 no 8 and 7. 8 9 10 11 12. Connection
+154:54 
+
+154:54 point is 7 and 12. 12
+154:59 
+
+154:59 is connected to this was seven
+155:04 
+
+155:04 and 8 and 10 is a connection point 8 and
+155:07 
+
+155:07 10 that's correct and then 9 11 is one 9
+155:10 
+
+155:10 and yeah right that was it so now this
+155:13 
+
+155:13 originally that how it was this was 7
+155:16 
+
+155:16 and 12 8 and 10 all right and my coils
+155:19 
+
+155:19 were 9 and 12
+155:23 
+
+155:23 >> 9 and 11 sir
+155:25 
+
+155:25 >> 9 and this is 9 and 11 here. All right.
+155:30 
+
+155:30 9 and 11.
+155:33 
+
+155:33 So 9 and 12 is and 7 and 11. No,
+155:36 
+
+155:36 something is not right here. This
+155:37 
+
+155:37 numbering is wrong. I just make one slip
+155:39 
+
+155:39 here and I we going haywire. So one coil
+155:43 
+
+155:43 on this here is
+155:48 
+
+155:48 seven. This has to be a seven here
+155:49 
+
+155:49 because 7 and 10 is a coil. 8 and 11.
+155:53 
+
+155:53 This has to be 11 here. 11 is a coil. 8
+155:56 
+
+155:56 11 and 9 and 12 and 9
+156:00 
+
+156:00 and 12 is a coil and my connection point
+156:03 
+
+156:03 is this is a nine a 12 here and this is
+156:07 
+
+156:07 a nine here right that's it
+156:10 
+
+156:10 >> yes
+156:11 
+
+156:11 >> yes sir that's what you had
+156:14 
+
+156:14 >> right
+156:16 
+
+156:16 I I I've people are dropping out so I'm
+156:18 
+
+156:18 losing some people here the 12 that
+156:21 
+
+156:21 remain in class you guys are following
+156:22 
+
+156:22 up to this point
+156:24 
+
+156:24 >> yes I'm following Anyone?
+156:27 
+
+156:27 Anyone? I'm losing people here quickly.
+156:30 
+
+156:30 All right. So, now that I find the
+156:32 
+
+156:32 correct rotation when I switch the
+156:34 
+
+156:34 phases, I also need to re label my coils
+156:38 
+
+156:38 because you initially remember I was
+156:40 
+
+156:40 labeling my coils and theoretically I
+156:42 
+
+156:42 just pick the coils and put numbers on
+156:43 
+
+156:43 them. Right? So now I need to change
+156:46 
+
+156:46 where seven and 12 is. I need to
+156:49 
+
+156:49 interchange that because I only change
+156:50 
+
+156:50 this two phase. So I have to change
+156:52 
+
+156:52 those connection points here. Right? I
+156:54 
+
+156:54 have to change these connection points
+156:56 
+
+156:56 here.
+156:57 
+
+156:57 So I have to interchange those those
+156:59 
+
+156:59 wires here. So L1 and L3 these two here.
+157:03 
+
+157:03 So where
+157:08 
+
+157:08 where these points are. So this coil
+157:09 
+
+157:09 here is
+157:11 
+
+157:11 7 and 10. I can't is not that one. So
+157:14 
+
+157:14 this will be
+157:16 
+
+157:16 11 and 9 will come here. 11 and 9 will
+157:19 
+
+157:19 be here. And 7 and 12 will be here. All
+157:22 
+
+157:22 right. So I need to go back and change
+157:25 
+
+157:25 seven.
+157:27 
+
+157:27 All right. And make this nine for
+157:30 
+
+157:30 labeling purposes.
+157:32 
+
+157:32 All right. So 7 and 9 is is catered for.
+157:36 
+
+157:36 I need to interchange 11 and 12.
+157:42 
+
+157:42 7 and 9. Where is 9 here? 9 and 7 is
+157:46 
+
+157:46 interchange. And 11 and 12. So 11 and
+157:49 
+
+157:49 12. So this going to be 12 here. This is
+157:51 
+
+157:51 going to be 11 here. All right.
+157:55 
+
+157:55 No, I go back to the tree. Same
+157:58 
+
+157:58 craziness I'm doing here. Nine. The
+157:59 
+
+157:59 connection point was 11 and 9. Or do I
+158:02 
+
+158:02 have the wrong connection point? 9 and
+158:04 
+
+158:04 11 is correct. Connection point. How did
+158:07 
+
+158:07 I have a connection point? 9 and 12
+158:08 
+
+158:08 here.
+158:10 
+
+158:10 This was not correct.
+158:12 
+
+158:12 >> Where nine is? It should be 9 and 12.
+158:15 
+
+158:15 All right. And then the
+158:16 
+
+158:16 >> right the connection point would have
+158:18 
+
+158:18 been I had it incorrect. kind of think
+158:20 
+
+158:20 you guys want to check that this was a
+158:22 
+
+158:22 coil is 8 and 11 is a coil 8 and 11 is a
+158:26 
+
+158:26 coil initially
+158:28 
+
+158:28 7 and 10 was a coil 7 and 10 was a coil
+158:33 
+
+158:33 gee man 9 and 12
+158:36 
+
+158:36 9 and 12 was a coil all right the
+158:40 
+
+158:40 original connection point was 7 and 12
+158:45 
+
+158:45 so 12 and 7 so this is going to 12 and 7
+158:48 
+
+158:48 that is correct connection point was
+158:53 
+
+158:53 9 and 11.
+158:56 
+
+158:56 911. This is a connection point here.
+158:59 
+
+158:59 And 7 and 12 is a connection point. 8
+159:01 
+
+159:01 and 10. 8 and 10. Right. So, so that's
+159:03 
+
+159:03 originally. I need to undo the wiring,
+159:06 
+
+159:06 the labing for future reference. Now,
+159:09 
+
+159:09 you have undo everything at your
+159:11 
+
+159:11 labeling for future reference to get it
+159:13 
+
+159:13 correct. So, seven will have to change
+159:16 
+
+159:16 with nine the label. All right. So this
+159:19 
+
+159:19 is 9. This becomes seven. All right.
+159:24 
+
+159:24 12 and 11.
+159:26 
+
+159:26 We need to change that. This becomes 12.
+159:31 
+
+159:31 This becomes 11. I finish one connection
+159:34 
+
+159:34 point here and that one here. So now
+159:38 
+
+159:38 what you've done is if you're oriented
+159:41 
+
+159:41 by by
+159:42 
+
+159:42 theory and practical
+159:45 
+
+159:45 the rotating magnetic field. All right.
+159:48 
+
+159:48 But the key point is you have two coils.
+159:50 
+
+159:50 I want to clarify this here. Two coils
+159:53 
+
+159:53 in the delta in one segment. In this
+159:55 
+
+159:55 case, it doesn't matter.
+159:59 
+
+159:59 All your key point was to create a
+160:01 
+
+160:01 rotating magnetic field here. All right.
+160:05 
+
+160:05 And because you got the rotating
+160:06 
+
+160:06 magnetic field with the correct
+160:07 
+
+160:07 orientation, now it's running clockwise.
+160:09 
+
+160:09 That is fine. If the guys would have
+160:12 
+
+160:12 wired out the motor and give you um
+160:14 
+
+160:14 initially with the numbering, you would
+160:16 
+
+160:16 have had this problem. But as long you
+160:17 
+
+160:17 get it both segments running clockwise,
+160:20 
+
+160:20 then what you could do now is to undo
+160:23 
+
+160:23 and make back your your your delta
+160:26 
+
+160:26 connection,
+160:28 
+
+160:28 your parallel delta now and make those
+160:31 
+
+160:31 connections there based on your new
+160:32 
+
+160:32 wiring. All right. So you have to undo
+160:36 
+
+160:36 all that.
+160:39 
+
+160:39 I'm just undo that. And you remember now
+160:42 
+
+160:42 you have to make a connection here, a
+160:43 
+
+160:43 connection here, a connection here. So
+160:44 
+
+160:44 you had the original delta like this
+160:46 
+
+160:46 here, which was fine. Assuming original
+160:49 
+
+160:49 delta was 1 2 3 4 5 6. This was the
+160:53 
+
+160:53 correct point here. And this was these
+160:55 
+
+160:55 guys here. So your connection point is
+160:57 
+
+160:57 one and six. That's that's going to
+160:59 
+
+160:59 remain. All right. Two and four. Two and
+161:02 
+
+161:02 four will be here. And three and five.
+161:04 
+
+161:04 Three and five. All right. You cannot
+161:06 
+
+161:06 mix them up at this point. You have to
+161:09 
+
+161:09 keep them what whatever was pointing to
+161:11 
+
+161:11 line one initially. What was pointing to
+161:13 
+
+161:13 line two and what was pointing line
+161:14 
+
+161:14 three need to remain on line whatever
+161:18 
+
+161:18 was line one line two and line three
+161:20 
+
+161:20 need to be in that same bunch.
+161:23 
+
+161:23 All right.
+161:25 
+
+161:25 And then you will get the motor to run
+161:27 
+
+161:27 clockwise. Both delta connection
+161:30 
+
+161:30 clockwise.
+161:32 
+
+161:32 It's a lot. I hope I hope I hope I hope
+161:35 
+
+161:35 I hope you guys understand up to that
+161:37 
+
+161:37 point.
+161:38 
+
+161:38 All right. Any question? I I I think
+161:41 
+
+161:41 I've exhausted what I want to how to
+161:44 
+
+161:44 explain that.
+161:46 
+
+161:46 >> Any question up to this point? You guys
+161:48 
+
+161:48 any anybody understand what I'm trying
+161:50 
+
+161:50 to establish here?
+161:51 
+
+161:51 >> It's not a simple explanation, but
+161:53 
+
+161:53 >> Yeah.
+161:54 
+
+161:54 >> Yes, sir.
+161:56 
+
+161:56 >> Yes, sir. So you you basically have to
+161:58 
+
+161:58 uh maintain the line connections and and
+162:01 
+
+162:01 where the connecting points for the
+162:03 
+
+162:03 >> right and the connecting points you need
+162:05 
+
+162:05 to maintain which was line one which was
+162:07 
+
+162:07 line two and line three have to be
+162:09 
+
+162:09 exact. All right. So when you go back to
+162:14 
+
+162:14 your delta to reform your full delta
+162:17 
+
+162:17 parallel delta
+162:20 
+
+162:20 all right
+162:23 
+
+162:23 I didn't keep track of the numbers them
+162:25 
+
+162:25 here there because I made some random
+162:27 
+
+162:27 changes on the coil at this point here
+162:29 
+
+162:29 L1 the key here L2 and the key here L3
+162:35 
+
+162:35 these wires here will have to match your
+162:37 
+
+162:37 previous this delta the internal delta
+162:40 
+
+162:40 those L1's
+162:42 
+
+162:42 had to be at this point here. Wherever
+162:43 
+
+162:43 those numbers were, that's the key.
+162:45 
+
+162:45 Whatever the L2 wires for that delta was
+162:48 
+
+162:48 will have to be here. Whatever the wire
+162:51 
+
+162:51 for those delta points, connection point
+162:53 
+
+162:53 had to be here for L3. That's the key.
+162:56 
+
+162:56 All right. So, the wiring here, we not
+162:59 
+
+162:59 follow the conventional way. If it was
+163:02 
+
+163:02 initially wired up like the correct
+163:04 
+
+163:04 numbers would of the wires would come
+163:05 
+
+163:05 out on the the stator and you would had
+163:09 
+
+163:09 it 1 2 3 4 5 6 in that orientation would
+163:12 
+
+163:12 not be the same. Okay, you're working
+163:13 
+
+163:13 blind.
+163:15 
+
+163:15 The other point is that even if the
+163:18 
+
+163:18 wires were I don't I don't think I want
+163:21 
+
+163:21 to do that now. You can actually make a
+163:24 
+
+163:24 full rotation on this here on the delta
+163:27 
+
+163:27 on the internal a full rotation on both
+163:31 
+
+163:31 this point this point and this point and
+163:33 
+
+163:33 it can still get it to run correctly
+163:35 
+
+163:35 clockwise.
+163:37 
+
+163:37 In theory that's how it's supposed to
+163:39 
+
+163:39 be. You cannot just change one and one
+163:41 
+
+163:41 these two points here. You have to
+163:42 
+
+163:42 change one two three and rotate them
+163:45 
+
+163:45 like this here. So the wire here will be
+163:47 
+
+163:47 different from here. You know you're
+163:49 
+
+163:49 just moving them. Whatever's here comes
+163:51 
+
+163:51 here and here comes here. In that way,
+163:54 
+
+163:54 you can still get the motor to turn
+163:56 
+
+163:56 clockwise.
+163:58 
+
+163:58 Guys, 7:45. I I think I've exhausted the
+164:01 
+
+164:01 answer for that. That hope they make
+164:03 
+
+164:03 some sense to a few few persons or
+164:05 
+
+164:05 everyone.
+164:06 
+
+164:06 >> Any question?
+164:08 
+
+164:08 >> Stand.
+164:11 
+
+164:11 >> Yes sir. Um so it has to be all three um
+164:15 
+
+164:15 all three of the connection points have
+164:16 
+
+164:16 to turn whether it is to get it
+164:19 
+
+164:19 clockwise.
+164:21 
+
+164:21 No no no that's a different theory I was
+164:23 
+
+164:23 just mentioning. No no I've I've
+164:25 
+
+164:25 explained
+164:27 
+
+164:27 if you're working without any wire
+164:28 
+
+164:28 numbers how you can get the rotations
+164:30 
+
+164:30 them to how to get the motor to rotate
+164:32 
+
+164:32 correctly and pick the correct um ro the
+164:36 
+
+164:36 magnetic fields rotation. This is a
+164:38 
+
+164:38 whole different what I explained just
+164:40 
+
+164:40 now is a I didn't really want to add
+164:42 
+
+164:42 that but that's a different explain.
+164:43 
+
+164:43 Forget about what I just told you there.
+164:44 
+
+164:44 >> Yeah. Yeah. I totally understand the
+164:46 
+
+164:46 last one.
+164:47 
+
+164:47 >> That's if you had all the wires here
+164:50 
+
+164:50 connected and you want you can actually
+164:53 
+
+164:53 switch the deltas them completely around
+164:55 
+
+164:55 and still get it to work in terms of the
+164:57 
+
+164:57 numbering. All right. But don't worry
+164:60 
+
+165:00 about that. Just
+165:01 
+
+165:01 >> focus on what we did before. put down
+165:03 
+
+165:03 there sorry the last um theory that you
+165:06 
+
+165:06 mentioned to us um switching the deltas
+165:08 
+
+165:08 along literally it's just on the on the
+165:10 
+
+165:10 line side we're doing the changes so we
+165:13 
+
+165:13 would have done our connection leave it
+165:15 
+
+165:15 as is and we put for example L1 where L3
+165:17 
+
+165:17 is um L2 where L1 is and and so on just
+165:22 
+
+165:22 just switching it around all together
+165:24 
+
+165:24 >> all three
+165:25 
+
+165:25 >> no why why why would you want to switch
+165:27 
+
+165:27 it I only mentioned switching a delta
+165:30 
+
+165:30 rung that that's a prob possib ability
+165:33 
+
+165:33 that you could do that. But in the case
+165:35 
+
+165:35 where the wires were not numbered and
+165:39 
+
+165:39 that's why I I I need to go back here.
+165:42 
+
+165:42 You you have your stator and the coils
+165:45 
+
+165:45 them 120° apart. You have two coils
+165:47 
+
+165:47 here, two coils here, two here in the
+165:49 
+
+165:49 first excelation. I was trying to
+165:51 
+
+165:51 explain a question where you can have
+165:54 
+
+165:54 two coils in one sector connected to a
+165:57 
+
+165:57 delta and you can have these two coils
+165:59 
+
+165:59 here and connect them into a delta but
+166:02 
+
+166:02 it has to have both running in the same
+166:05 
+
+166:05 rotation and if you can get both running
+166:08 
+
+166:08 clockwise that is fine. Ideally you
+166:11 
+
+166:11 would have had to have a delta with one
+166:13 
+
+166:13 here in that sector one here in that
+166:14 
+
+166:14 sector and one here in that sector.
+166:16 
+
+166:16 Ideally, if the numbers are wired and
+166:18 
+
+166:18 you follow the force principally show
+166:20 
+
+166:20 you and the correct do the connection
+166:22 
+
+166:22 points correctly, that would have been
+166:23 
+
+166:23 fine. You don't have to change rotation
+166:25 
+
+166:25 or have to do nothing. But if you're
+166:27 
+
+166:27 working in theory and you're labeling
+166:29 
+
+166:29 the wires, these wires had no labels
+166:32 
+
+166:32 and you made those coil connections, you
+166:35 
+
+166:35 have to test them individually. But it's
+166:37 
+
+166:37 not a problem if two of them come out
+166:39 
+
+166:39 from one sector here. You would never
+166:41 
+
+166:41 know that first of all. But as long the
+166:43 
+
+166:43 magnetic field is oriented such that it
+166:45 
+
+166:45 goes clockwise and the motor is turning
+166:48 
+
+166:48 clockwise, that is what you're
+166:49 
+
+166:49 interested in. And you have to test them
+166:51 
+
+166:51 individually
+166:53 
+
+166:53 and then make those connections
+166:55 
+
+166:55 together.
+166:58 
+
+166:58 >> All right.
+167:01 
+
+167:01 We
+167:03 
+
+167:03 I'm I'm hope I'm I'm a little bit
+167:06 
+
+167:06 clearer on this here. All right.
+167:07 
+
+167:07 >> Yes, sir. Yes, you are. You are.
+167:10 
+
+167:10 >> We understand. was clear.
+167:13 
+
+167:13 >> All right, cool. All right, we have need
+167:15 
+
+167:15 to wrap up here today. We continue with
+167:17 
+
+167:17 cables next week. All right,
+167:20 
+
+167:20 we continue with cables next week and we
+167:23 
+
+167:23 need to move along. I I need to get you
+167:25 
+
+167:25 guys a test
+167:27 
+
+167:27 your your tests, midterm, end of term
+167:29 
+
+167:29 test, whatever you call that, that need
+167:31 
+
+167:31 to happen and it'll be happening soon.
+167:34 
+
+167:34 Let us make some arrangement for that.
+167:37 
+
+167:37 That's it for this evening, guys. See
+167:38 
+
+167:38 you on next week, Tuesday. We continue
+167:40 
+
+167:40 with cables. All right. I hope you guys
+167:43 
+
+167:43 are learning something.
+167:44 
+
+167:44 >> Okay, sir.
+167:48 
+
+167:48 >> Go, sir. Thanks. One day.
+167:49 
+
+167:49 >> All right. Yeah.

@@ -1,0 +1,8596 @@
+00:01 All right, good afternoon class. Uh we
+00:04 
+
+00:04 start today's session. Um I want to do a
+00:07 
+
+00:07 quick uh recap of what we've done on
+00:11 
+
+00:11 Thursday of last week and establish a
+00:14 
+
+00:14 very important point and then that need
+00:17 
+
+00:17 to be understood before we move on. I
+00:21 
+
+00:21 don't think I established that point
+00:22 
+
+00:22 clearly at the end of the session that
+00:25 
+
+00:25 has to do with droop setting. So we are
+00:28 
+
+00:28 talking about generators working in
+00:30 
+
+00:30 parallel and before we get to automatic
+00:33 
+
+00:33 transfer switch that's why I wanted to
+00:35 
+
+00:35 finish this section in generators
+00:37 
+
+00:37 working in parallel when the generator
+00:40 
+
+00:40 working in parallel I'll just go back
+00:41 
+
+00:41 and illustrate something on the board if
+00:44 
+
+00:44 I have my bus bar and I have generator
+00:46 
+
+00:46 one
+00:48 
+
+00:48 generator one generator two I can have
+00:51 
+
+00:51 multiple generators connected and
+00:53 
+
+00:53 sending power to the bus bar all All
+00:55 
+
+00:55 right.
+00:57 
+
+00:57 And these generator have different
+00:58 
+
+00:58 sizes. So this is 1 megawatt. This is 2
+01:01 
+
+01:01 megaww here.
+01:04 
+
+01:04 All right.
+01:07 
+
+01:07 And we have a low bar. The question is
+01:11 
+
+01:11 when you have a block load or load
+01:13 
+
+01:13 demand
+01:15 
+
+01:15 coming on from the bus bar need a block
+01:18 
+
+01:18 block load that is activated and power
+01:21 
+
+01:21 is required from the generators. Which
+01:24 
+
+01:24 one of the two generator will supply for
+01:26 
+
+01:26 example 150 kow
+01:29 
+
+01:29 moto m that is just started up and is
+01:32 
+
+01:32 connected here. All right. This is your
+01:36 
+
+01:36 basically sending power to the main bar.
+01:38 
+
+01:38 This bar has the capacity to deal with
+01:40 
+
+01:40 both generators in terms of current
+01:41 
+
+01:41 rating. Um so the question is when you
+01:45 
+
+01:45 hit 150 kow here what happens to these
+01:48 
+
+01:48 two generators? Which one of the two
+01:50 
+
+01:50 will carry the load? We establishing a
+01:52 
+
+01:52 few points but one critical point was
+01:54 
+
+01:54 that need to be taken into consideration
+01:56 
+
+01:56 which we did not establish is that you
+01:59 
+
+01:59 have different droop setting common
+02:00 
+
+02:00 droop settings 3 to 5% this is very
+02:03 
+
+02:03 common in the industry
+02:05 
+
+02:05 and basically what that means is a 3 or
+02:07 
+
+02:07 5% deviation from the nominal frequency
+02:11 
+
+02:11 and what is nominal frequency is the
+02:13 
+
+02:13 rated frequency of the generator. If
+02:15 
+
+02:15 this is 50 Hz, this is what we
+02:16 
+
+02:16 established we're going to be working
+02:18 
+
+02:18 with in our class sessions. There
+02:21 
+
+02:21 generators that will be delivering 50
+02:22 
+
+02:22 Hz.
+02:24 
+
+02:24 All right. So basically 3 to 5% B is
+02:27 
+
+02:27 just a percentage deviation from your
+02:30 
+
+02:30 nominal frequency. Say it's a 3%
+02:34 
+
+02:34 of 50 Hz,
+02:38 
+
+02:38 whatever that works out to be. - 52
+02:44 
+
+02:44 1 point just one.5
+02:48 
+
+02:48 htz 1.5
+02:50 
+
+02:50 so that will be a 3% droop setting will
+02:53 
+
+02:53 mean that their deviation that that
+02:56 
+
+02:56 generator will be looking for in terms
+02:57 
+
+02:57 of frequency changes it'll be 50 plus
+03:02 
+
+03:02 1.5 htz
+03:04 
+
+03:04 that's 51.5
+03:06 
+
+03:06 htz all right so that's what a droop
+03:10 
+
+03:10 setting means in terms of three or 5% 4%
+03:14 
+
+03:14 3.5% what is common and what need to be
+03:17 
+
+03:17 established before we move on here key
+03:20 
+
+03:20 point we're talking about the a 5% droop
+03:22 
+
+03:22 generator he has a wider range of
+03:25 
+
+03:25 frequency that changes in frequency that
+03:29 
+
+03:29 he can accommodate all right but what
+03:32 
+
+03:32 need to be established when the
+03:33 
+
+03:33 generators are in parallel you need droo
+03:35 
+
+03:35 control it is also very typical that you
+03:39 
+
+03:39 establish the same droop settings for
+03:42 
+
+03:42 each generator. Very important that we I
+03:45 
+
+03:45 that we need to establish that. It means
+03:47 
+
+03:47 that if you set a 3% droop here, this
+03:49 
+
+03:49 must also get a 3% droop if they're
+03:51 
+
+03:51 running in parallel. [clears throat]
+03:53 
+
+03:53 All right? You don't want to mismatch
+03:56 
+
+03:56 the droop setting on the generators
+03:59 
+
+03:59 because the variation in the frequency
+04:01 
+
+04:01 changes each generator will behave
+04:04 
+
+04:04 differently. All right? So if you keep
+04:08 
+
+04:08 an equal droop setting on the generator
+04:10 
+
+04:10 governor set the governors on the
+04:12 
+
+04:12 generator
+04:14 
+
+04:14 they will control their load based on
+04:17 
+
+04:17 their internal control. All right the
+04:19 
+
+04:19 governor will will use that droop
+04:21 
+
+04:21 setting and they will share the load
+04:22 
+
+04:22 that is coming on board based on the
+04:24 
+
+04:24 capacity of the generator. So it's very
+04:26 
+
+04:26 important that we don't and I I need to
+04:28 
+
+04:28 establish point that we don't mismatch
+04:30 
+
+04:30 the generator droop setting and this can
+04:32 
+
+04:32 create an imbalance in the [snorts]
+04:34 
+
+04:34 amount of load that each one of the
+04:36 
+
+04:36 generator can take.
+04:38 
+
+04:38 All right. So a generator with a lower
+04:41 
+
+04:41 droop setting if this was not clear let
+04:44 
+
+04:44 me be clear on that. If you mismatch
+04:46 
+
+04:46 them and this is have to be clear here.
+04:48 
+
+04:48 If you mismatch the the droop setting on
+04:52 
+
+04:52 the generators when they're on the bar.
+04:54 
+
+04:54 All right. The one with the smaller
+04:57 
+
+04:57 deviation uh the frequency deviation
+05:00 
+
+05:00 will take more of the load and based on
+05:03 
+
+05:03 the size of that generator. So is a
+05:05 
+
+05:05 combination of a few things that need to
+05:07 
+
+05:07 be dealt with here. All right. So it's
+05:09 
+
+05:09 droop setting is is is something not not
+05:14 
+
+05:14 you have to have some experience before
+05:16 
+
+05:16 you do that. That's what I was going to
+05:17 
+
+05:17 try to explain here now. All right.
+05:22 
+
+05:22 When you mismatch the droop setting in
+05:24 
+
+05:24 parallel, the amount of load that they
+05:27 
+
+05:27 share can change because of the response
+05:30 
+
+05:30 time. All right, that the generator will
+05:33 
+
+05:33 will the response time the response that
+05:36 
+
+05:36 each generator will will or let me
+05:39 
+
+05:39 rephrase that. How each generator
+05:41 
+
+05:41 respond
+05:42 
+
+05:42 is based on how wide is that group
+05:46 
+
+05:46 setting. All right. So 3% if they're
+05:50 
+
+05:50 mismatched in terms of one is three, one
+05:52 
+
+05:52 is five on on running in parallel, this
+05:55 
+
+05:55 guy will carry the most of that load. He
+05:57 
+
+05:57 is going to react faster. But his size
+05:60 
+
+05:60 is basically 1 megawatt. So that's why
+06:02 
+
+06:02 it's been established that when you're
+06:04 
+
+06:04 running generators on different sizes of
+06:07 
+
+06:07 generator on this on on in parallel that
+06:10 
+
+06:10 we equalize this here and I use them as
+06:13 
+
+06:13 3% 3% each. All right? or 4% 5% you
+06:18 
+
+06:18 usually don't go beyond that. You don't
+06:19 
+
+06:19 extend that frequency too wide range too
+06:21 
+
+06:21 wide. So I want to clarify that and make
+06:23 
+
+06:23 sure that we're clear with that before
+06:24 
+
+06:24 we move on. All right. So you usually
+06:27 
+
+06:27 keep them at at equal percentages on on
+06:31 
+
+06:31 in parallel. All right. Before they get
+06:33 
+
+06:33 to the bus bar, you know, make sure that
+06:35 
+
+06:35 the governor setting they have them
+06:37 
+
+06:37 equal droop setting and they respond
+06:39 
+
+06:39 appropriately based on this each
+06:40 
+
+06:40 individual sizes. All right.
+06:45 
+
+06:45 With generators in parallel, it becomes
+06:48 
+
+06:48 another another thing that need to be
+06:49 
+
+06:49 taken into consideration. All right. If
+06:52 
+
+06:52 I keep two generators in parallel here
+06:55 
+
+06:55 and I have I'm going to add here. It's
+06:58 
+
+06:58 coming in this direction. Utility.
+07:02 
+
+07:02 All right. And this is your bus bar
+07:04 
+
+07:04 here. Your bus bar can take power from
+07:08 
+
+07:08 your utility. You can take power from
+07:10 
+
+07:10 generator one. You can take power from
+07:12 
+
+07:12 generator 2 or generator 3, generator 4,
+07:16 
+
+07:16 generator five, six, depends on the
+07:20 
+
+07:20 company, the manufacturing plant
+07:23 
+
+07:23 that you're working with or the plant,
+07:26 
+
+07:26 how many standby generators that plant
+07:29 
+
+07:29 basically have in their operation, the
+07:32 
+
+07:32 size of the operation. So when you bring
+07:35 
+
+07:35 utility into play, all right, we now
+07:38 
+
+07:38 have three systems and in this case here
+07:41 
+
+07:41 only three, we have three systems that
+07:42 
+
+07:42 need to be synchronized and work in
+07:47 
+
+07:47 parallel. All right.
+07:49 
+
+07:49 So
+07:53 
+
+07:53 three let me let me repeat that. I I I
+07:56 
+
+07:56 need I need to repeat that. When you
+07:58 
+
+07:58 have three systems working and supplying
+08:01 
+
+08:01 power to the bar and I I I must clarify
+08:03 
+
+08:03 that before we move on.
+08:06 
+
+08:06 It doesn't mean that they will be
+08:07 
+
+08:07 supplying power to the bus bar all at
+08:10 
+
+08:10 the same time. You don't necessarily
+08:12 
+
+08:12 mean that. I need to clarify that as we
+08:14 
+
+08:14 go. But we need to synchronize these
+08:17 
+
+08:17 generator one, generator two. All right.
+08:20 
+
+08:20 And we also need to synchronize with
+08:22 
+
+08:22 utility. It depends on all right the
+08:26 
+
+08:26 type of synchronizing or how well based
+08:30 
+
+08:30 on modern system or some of the older
+08:31 
+
+08:31 system the method of the use to
+08:34 
+
+08:34 synchronize
+08:36 
+
+08:36 and switches power
+08:38 
+
+08:38 onto the bar or take power off the bar.
+08:42 
+
+08:42 All right. So we establish a little bit
+08:44 
+
+08:44 more. It sounds a little bit complicated
+08:46 
+
+08:46 there but I will establish that a little
+08:47 
+
+08:47 bit more. We come to the point where I
+08:49 
+
+08:49 want to introduce APS
+08:53 
+
+08:53 in this in this case what we call
+08:55 
+
+08:55 automatic transfer switch. All right.
+08:57 
+
+08:57 Automatic transfer switch is that switch
+09:01 
+
+09:01 that is responsible for all right
+09:06 
+
+09:06 is responsible for
+09:10 
+
+09:10 moving
+09:12 
+
+09:12 your generator off the bar and bring
+09:16 
+
+09:16 utility onto the bar or moving utility
+09:19 
+
+09:19 off the bar and bring generator on and
+09:23 
+
+09:23 it switches that. That's depending now
+09:25 
+
+09:25 if for example you could be using your
+09:28 
+
+09:28 base load coming from or your company's
+09:30 
+
+09:30 running off of utility power
+09:34 
+
+09:34 meaning that your generator is on
+09:35 
+
+09:35 standby. All right your breakers are
+09:38 
+
+09:38 open and your breakup you're taking
+09:41 
+
+09:41 power from utility. All right and you're
+09:44 
+
+09:44 running your manufacturing plant. So in
+09:46 
+
+09:46 this case when you're running your your
+09:47 
+
+09:47 your manufacturing plant you're taking
+09:49 
+
+09:49 power from the utility. you know utility
+09:52 
+
+09:52 controls frequency and voltage that's
+09:54 
+
+09:54 fine we don't have a issue here but then
+09:56 
+
+09:56 you have a condition where
+09:59 
+
+09:59 it's common very very common now that
+10:02 
+
+10:02 you lost the utility power
+10:04 
+
+10:04 you need your standby power to come on
+10:07 
+
+10:07 board and again your standby power could
+10:10 
+
+10:10 be multiple generators or one all right
+10:14 
+
+10:14 and you need the power to come on board
+10:16 
+
+10:16 and because they are standby we call
+10:18 
+
+10:18 these here standby generators because
+10:20 
+
+10:20 it's not for base load you know this not
+10:22 
+
+10:22 the one that we usually start with we
+10:24 
+
+10:24 call it I can call it a base load this
+10:26 
+
+10:26 is our base load system here utility
+10:30 
+
+10:30 because there standby if utility power
+10:33 
+
+10:33 comes back on on utility you don't want
+10:36 
+
+10:36 that power to come straight on when
+10:38 
+
+10:38 there is these breakers are closed right
+10:42 
+
+10:42 you don't want this power to come
+10:44 
+
+10:44 directly onto the bar all right because
+10:46 
+
+10:46 there may be a mismatch in frequency
+10:49 
+
+10:49 this can be 49.8 Hz this voltage going
+10:52 
+
+10:52 to be 410
+10:54 
+
+10:54 volts here while as before power was
+10:57 
+
+10:57 restored you are running at this is your
+10:60 
+
+10:60 rated voltage here 50 Hz is the system
+11:02 
+
+11:02 that you're dealing with and let's
+11:04 
+
+11:04 assume now that you lost power generator
+11:07 
+
+11:07 comes on board all right and we're
+11:10 
+
+11:10 running and we're supplying power at 415
+11:12 
+
+11:12 volts 50 Hz onto the bar
+11:17 
+
+11:17 power is restored from the utility but
+11:19 
+
+11:19 when power is stored. Utility power is
+11:21 
+
+11:21 is 410 volts and it's 49.8
+11:25 
+
+11:25 hertz. You do not want a situation that
+11:28 
+
+11:28 that power just come directly on to the
+11:30 
+
+11:30 grid onto from the grid to the to the
+11:33 
+
+11:33 bus bar. That's not a good situation.
+11:35 
+
+11:35 That's a that could be catastrophic
+11:37 
+
+11:37 situation. All right. So the automatic
+11:40 
+
+11:40 transfer switch has has a function of
+11:43 
+
+11:43 controlling. All right. controlling when
+11:45 
+
+11:45 you take uh your standby power off the
+11:48 
+
+11:48 off the bus bar
+11:51 
+
+11:51 and when you're restoring utility power
+11:53 
+
+11:53 to the bar or when you're taking utility
+11:56 
+
+11:56 power out to the bar. All right, you can
+11:58 
+
+11:58 do it also the reverse. Remove utility
+11:60 
+
+11:60 power and let the generator run. Depends
+12:02 
+
+12:02 on how you want to set up your
+12:03 
+
+12:03 operation. Most operation use this as as
+12:05 
+
+12:05 your base load. All right, you use this
+12:08 
+
+12:08 as your base and when you lose power
+12:09 
+
+12:09 here then these two generators come
+12:12 
+
+12:12 online. But when power is restored, you
+12:15 
+
+12:15 just don't want that breaker to close
+12:18 
+
+12:18 one time and utility power and generator
+12:21 
+
+12:21 power everything clash and there's a
+12:23 
+
+12:23 mismatch in frequency and voltage. You
+12:26 
+
+12:26 don't want that. That's the purpose of a
+12:29 
+
+12:29 automatic transfer switch. All right,
+12:31 
+
+12:31 let's see here there's a mismatch. This
+12:33 
+
+12:33 is just a illustration here 49.
+12:37 
+
+12:37 You don't want that to happen. So if you
+12:40 
+
+12:40 go back from the beginning, if you're
+12:42 
+
+12:42 going to put a generator on to your bar,
+12:45 
+
+12:45 two generators for example, you must
+12:47 
+
+12:47 synchronize them. You have a syncoscope.
+12:50 
+
+12:50 A synchroscope would set check the speed
+12:52 
+
+12:52 of that generator. Your voltage
+12:55 
+
+12:55 regulator will regulate the voltage to
+12:57 
+
+12:57 match that each generator. Basically, if
+12:60 
+
+12:60 you start one for example, let me go
+13:02 
+
+13:02 back through this here. You start up one
+13:04 
+
+13:04 generating basically the the bar
+13:07 
+
+13:07 basically is a dead bus. There's no
+13:08 
+
+13:08 power to the bus. All right. Generator
+13:11 
+
+13:11 one starts up. It closes the breaker and
+13:14 
+
+13:14 you send power to the to the bus bar.
+13:16 
+
+13:16 Power is restored to the plant. You're
+13:18 
+
+13:18 at 4 and say 15 volts 50 Hz. If you're
+13:22 
+
+13:22 going to bring on the second generator.
+13:25 
+
+13:25 All right. This generator must be
+13:27 
+
+13:27 synchronized. The voltage and the
+13:28 
+
+13:28 frequency of this generator must be
+13:29 
+
+13:29 synchronized on your bus bar voltage
+13:32 
+
+13:32 before this breaket could close. All
+13:34 
+
+13:34 right. So, let's assume that is done.
+13:36 
+
+13:36 You use a synchroscope. You regulate the
+13:38 
+
+13:38 speed, adjust the speed of the
+13:39 
+
+13:39 generator, bring the frequency in line.
+13:42 
+
+13:42 All right. You bring the automatic
+13:43 
+
+13:43 voltage regulator will bring your
+13:45 
+
+13:45 voltage in line and then you close the
+13:47 
+
+13:47 breaker. And this sometimes is all this
+13:48 
+
+13:48 is automatic. You can get that done
+13:51 
+
+13:51 automatic or you can manually some older
+13:52 
+
+13:52 system you manually close that breaker.
+13:55 
+
+13:55 All right. When within the tolerance
+13:57 
+
+13:57 range and then you bring the second
+13:59 
+
+13:59 generator online. There are also systems
+14:01 
+
+14:01 where these two generators can be
+14:05 
+
+14:05 synchronized first. All right, these two
+14:09 
+
+14:09 generator can be synchronized first with
+14:11 
+
+14:11 voltage and frequency and only after
+14:14 
+
+14:14 they are synchronized then power gets
+14:16 
+
+14:16 onto the onto the bar, right? You close
+14:19 
+
+14:19 the breaker and they go onto the bar or
+14:21 
+
+14:21 in this you can go through they can have
+14:23 
+
+14:23 a connection point go through one
+14:26 
+
+14:26 breaker and then it go onto the bar. All
+14:29 
+
+14:29 right, that's all for me. One second.
+14:55 
+
+14:55 Sorry, I think there was a mistake
+14:57 
+
+14:57 there.
+14:60 
+
+15:00 All right. So, right,
+15:02 
+
+15:02 you can have them all going through one
+15:04 
+
+15:04 one one breaker. You can have them on
+15:08 
+
+15:08 separate breakers. All right. But they
+15:10 
+
+15:10 have to have a synchronizing system in
+15:11 
+
+15:11 place before the breakers could close.
+15:13 
+
+15:13 There has to be a close control. And
+15:15 
+
+15:15 this is where this ATS comes into play.
+15:18 
+
+15:18 All right. The automatic transfer
+15:19 
+
+15:19 switch. So, I'm going to redraw this
+15:21 
+
+15:21 here in a in a typical example of how
+15:24 
+
+15:24 you how that can get done. Like I have
+15:26 
+
+15:26 generator one, generator two connected.
+15:30 
+
+15:30 All right.
+15:31 
+
+15:31 >> Excuse me.
+15:33 
+
+15:33 >> Um, we're not seeing a whiteboard.
+15:40 
+
+15:40 >> Oh, sorry about that.
+15:41 
+
+15:41 >> Yeah, that's good now. Yeah.
+15:43 
+
+15:43 >> Right. All right. So, you can have
+15:45 
+
+15:45 generator one, generator 2 synchronized,
+15:47 
+
+15:47 go through your ATS,
+15:50 
+
+15:50 and then it goes to your bar. And then
+15:52 
+
+15:52 your ATS is also connected to your third
+15:55 
+
+15:55 your utility power.
+15:60 
+
+15:60 All right, it's connected to your
+16:01 
+
+16:01 utility power
+16:04 
+
+16:04 and this is your bus bar here.
+16:08 
+
+16:08 So what happens here is your ATS
+16:11 
+
+16:11 controls. All right, between where
+16:14 
+
+16:14 you're go you're going here and here we
+16:15 
+
+16:15 have a this this here the automatic
+16:19 
+
+16:19 transfer switch basically there are
+16:22 
+
+16:22 different design of them and let's
+16:24 
+
+16:24 establish that a little bit here now
+16:26 
+
+16:26 meaning that the newer versions of
+16:29 
+
+16:29 automatic transfer switches and for
+16:31 
+
+16:31 those who do not know you know different
+16:33 
+
+16:33 the older versions of automatic transfer
+16:36 
+
+16:36 switches all right meaning that to
+16:38 
+
+16:38 transfer power automatic transfer switch
+16:41 
+
+16:41 means you automatically trans
+16:42 
+
+16:42 automatically transfer the power from
+16:45 
+
+16:45 either your standby all right to the bar
+16:48 
+
+16:48 or utility to the bar you can
+16:51 
+
+16:51 automatically do that all right
+16:55 
+
+16:55 previously or in all older systems
+16:59 
+
+16:59 automatic transfer switch in a situation
+17:01 
+
+17:01 like this the the panel itself that
+17:04 
+
+17:04 connected to this bar here all right
+17:08 
+
+17:08 will have
+17:10 
+
+17:10 two breakers all All right. They have
+17:12 
+
+17:12 one with the generator breaker and they
+17:14 
+
+17:14 have the utility breaker. Utility here.
+17:18 
+
+17:18 And they have two breakers and have
+17:20 
+
+17:20 mechanical interlocks and of course
+17:23 
+
+17:23 electrical interlocks between these two
+17:25 
+
+17:25 breakers here that prevent both of them
+17:28 
+
+17:28 from closing basically with a mismatch
+17:31 
+
+17:31 in frequency and voltage. All right.
+17:34 
+
+17:34 Uh so you have utility could come in
+17:36 
+
+17:36 here and you have generators who come in
+17:38 
+
+17:38 here and it switches between the two
+17:41 
+
+17:41 using those two one two breakers on the
+17:43 
+
+17:43 panel and send power to the bus bar
+17:46 
+
+17:46 assuming that all synchronizing is done
+17:47 
+
+17:47 properly.
+17:49 
+
+17:49 That's that's all the system would have
+17:52 
+
+17:52 or or you still have some new system but
+17:54 
+
+17:54 depends on the manufacturer too.
+17:57 
+
+17:57 the now changes and this just for your
+17:59 
+
+17:59 information you can have presently I'm
+18:02 
+
+18:02 not going to get into too much detail on
+18:03 
+
+18:03 it but you can you have presently right
+18:06 
+
+18:06 instead of two breakers so this ATS here
+18:09 
+
+18:09 now right that we're dealing with here
+18:11 
+
+18:11 has one circuit breaker I can establish
+18:15 
+
+18:15 the word circuit breaker here
+18:19 
+
+18:19 all right one and that one circuit
+18:21 
+
+18:21 breaker controls these two generators
+18:24 
+
+18:24 here and utility All right. And
+18:27 
+
+18:27 synchronize based on what is required on
+18:30 
+
+18:30 how you set up your system to send power
+18:33 
+
+18:33 to the to the bus bar. You have one
+18:35 
+
+18:35 circuit breaker. We explain that in a
+18:36 
+
+18:36 minute. Um so what happens here when you
+18:39 
+
+18:39 have two generators I must establish
+18:41 
+
+18:41 that. So in the generator control they
+18:43 
+
+18:43 have their own circuit breaker. All
+18:45 
+
+18:45 right. Inside the inside the the
+18:48 
+
+18:48 generator panel for example if it's
+18:50 
+
+18:50 containerized panel there are different
+18:52 
+
+18:52 designs of generator for generator. You
+18:54 
+
+18:54 want low noise levels, you don't have a
+18:56 
+
+18:56 powerhouse, you know, a separate
+18:58 
+
+18:58 powerhouse that you you you put the
+18:60 
+
+18:60 generator, it can be in a container
+19:01 
+
+19:01 system and inside the container have a
+19:03 
+
+19:03 their own circuit breakers. All right?
+19:06 
+
+19:06 So, let's detail this a little bit here.
+19:09 
+
+19:09 So, when you start up and for example,
+19:11 
+
+19:11 if you have two small generators and you
+19:13 
+
+19:13 need a plant that have to run at say 1
+19:15 
+
+19:15 megawatt,
+19:18 
+
+19:18 I'm just going to establish some figures
+19:19 
+
+19:19 to get some clarify a few points here.
+19:23 
+
+19:23 your plant require that your power on
+19:26 
+
+19:26 your plant is close to one megawatt and
+19:29 
+
+19:29 let's say for example you have a 700
+19:31 
+
+19:31 kilowatt here and you have a 500 kowatt
+19:34 
+
+19:34 here all right generator
+19:37 
+
+19:37 and there and when you're sizing
+19:39 
+
+19:39 generators for example you do not
+19:41 
+
+19:41 necessarily want to it depends on you
+19:44 
+
+19:44 know the company do you not necessarily
+19:46 
+
+19:46 want to use you know maybe six and and
+19:51 
+
+19:51 and 600 you may not want to use that.
+19:54 
+
+19:54 All right, that's that's 1.2 megawatt.
+19:57 
+
+19:57 All right, there may be some
+19:58 
+
+19:58 consideration given that if the plant is
+20:00 
+
+20:00 running 5 days per week, I'm just
+20:02 
+
+20:02 diverting a little bit here, is only
+20:04 
+
+20:04 running 5 days per week, these things
+20:06 
+
+20:06 must be taken into consideration when
+20:07 
+
+20:07 you're planning your load and the
+20:09 
+
+20:09 generator sizing. And on two days on a
+20:12 
+
+20:12 weekend, for example, on two days on a
+20:15 
+
+20:15 weekend, you don't run your operation.
+20:17 
+
+20:17 So what happens if for example you lost
+20:19 
+
+20:19 utility power and your your your utility
+20:22 
+
+20:22 power is out for extended period of time
+20:24 
+
+20:24 and you're on a weekend system you know
+20:27 
+
+20:27 on a weekend you don't want a 600
+20:29 
+
+20:29 kilowatt all right run a weekend load of
+20:33 
+
+20:33 90 kilowatt all right whereas your five
+20:37 
+
+20:37 during the five days your load is is
+20:39 
+
+20:39 close to one megawatt
+20:42 
+
+20:42 so on a weekend for the two days every
+20:45 
+
+20:45 day you're only consuming lights and
+20:47 
+
+20:47 security lighting for 90 kowatt. So
+20:49 
+
+20:49 energy consumption in terms of of energy
+20:51 
+
+20:51 consumption is sometimes it's good to
+20:53 
+
+20:53 rate these generators. All right, you
+20:55 
+
+20:55 can go seven and five here. You know you
+20:58 
+
+20:58 can go 8 and four 800 kW and 400
+21:02 
+
+21:02 kilowatt. That still gives you 1.2
+21:04 
+
+21:04 megawatt. It is more than enough to run
+21:07 
+
+21:07 your plant operation. But when you you
+21:09 
+
+21:09 just mismatch the sizes here, basically
+21:12 
+
+21:12 what happens on a weekend is that you
+21:14 
+
+21:14 can run the small generator if there's a
+21:16 
+
+21:16 utility failure and it's going to be
+21:18 
+
+21:18 more efficient delivering 90 kilowatt.
+21:21 
+
+21:21 All right, against running 7 and 700
+21:24 
+
+21:24 kilowatt. All right, so just to be clear
+21:27 
+
+21:27 on that. So let's let's stay with what
+21:29 
+
+21:29 we had before. We had 7 and I think 700
+21:35 
+
+21:35 kW
+21:37 
+
+21:37 and 500 KOW. All right. Just to
+21:39 
+
+21:39 establish a reason why you have a
+21:41 
+
+21:41 mismatch. You must cater for these
+21:43 
+
+21:43 conditions here energy wise and the some
+21:47 
+
+21:47 generating set they tell you to not to
+21:51 
+
+21:51 run the generator less than 20%
+21:55 
+
+21:55 not to run the generator less than 20%
+21:58 
+
+21:58 of the rated capacity.
+22:00 
+
+22:00 All right. So they tell you that do not
+22:03 
+
+22:03 do because you can f up the injectors on
+22:05 
+
+22:05 these things. you you so this sizing of
+22:08 
+
+22:08 these generators here when you're
+22:10 
+
+22:10 working them in parallel if you're going
+22:11 
+
+22:11 to do multiple generators it's better to
+22:14 
+
+22:14 think think that through first so you
+22:16 
+
+22:16 know and and decide how you're going to
+22:18 
+
+22:18 work on that because again some company
+22:21 
+
+22:21 may say hey listen I don't want two
+22:22 
+
+22:22 generator I want one point a 1.2 2
+22:24 
+
+22:24 megawatt one generator only. But when
+22:27 
+
+22:27 you get to the weekend load,
+22:30 
+
+22:30 you know, you have a serious problem
+22:31 
+
+22:31 there. All right.
+22:34 
+
+22:34 Only 90 kilowatt is required instead
+22:37 
+
+22:37 instead of, you know, 1 megawatt, you've
+22:39 
+
+22:39 gone to 90 kilowatt, but your generator
+22:41 
+
+22:41 is rated at 1.2 megaww.
+22:44 
+
+22:44 So these are things that need to be
+22:45 
+
+22:45 considered when you're running when
+22:47 
+
+22:47 you're purchasing generators. You're
+22:48 
+
+22:48 going to go for standby capacity. All
+22:50 
+
+22:50 right? All right. So, get past that.
+22:53 
+
+22:53 I hope you guys understand what I'm
+22:54 
+
+22:54 trying to establish there. And coming
+22:56 
+
+22:56 back to the individual generators. So,
+22:59 
+
+22:59 it's not just power coming out of the
+23:00 
+
+23:00 generator going straight to the
+23:02 
+
+23:02 automatic transfer switch. Each
+23:03 
+
+23:03 generator has their own control system,
+23:06 
+
+23:06 has it own circuit breaker. All right?
+23:08 
+
+23:08 Each one of them will have that. And
+23:12 
+
+23:12 these when you're running, for example,
+23:13 
+
+23:13 these two, you want to run a 700 and a
+23:17 
+
+23:17 500 to come on the same time.
+23:20 
+
+23:20 and go to the bar because you just lost
+23:22 
+
+23:22 utility power. You need one megawatt for
+23:24 
+
+23:24 your for your operation. This will
+23:26 
+
+23:26 deliver 1.2. So what happens here is
+23:29 
+
+23:29 that these generators here will
+23:30 
+
+23:30 synchronize first. They will start up
+23:34 
+
+23:34 automatically because you have an
+23:35 
+
+23:35 automatic transfer switch. Your switch
+23:37 
+
+23:37 is set to the auto mode. A U T auto.
+23:42 
+
+23:42 All right. You have a automatic mode.
+23:45 
+
+23:45 You have a manual mode.
+23:48 
+
+23:48 And you have a off mode
+23:51 
+
+23:51 depends on which mode
+23:54 
+
+23:54 you set your
+23:56 
+
+23:56 let's put this as ATS here ATS automatic
+23:59 
+
+23:59 transfer switch position to be if you're
+24:02 
+
+24:02 in automatic mode what that means that
+24:05 
+
+24:05 as soon as you lost utility power it
+24:08 
+
+24:08 starts the two generators they will
+24:10 
+
+24:10 synchronize and the generator has it own
+24:13 
+
+24:13 control synchronizing control system in
+24:15 
+
+24:15 place all right they were synchronized
+24:17 
+
+24:17 they were close their breaker. All
+24:19 
+
+24:19 right, these breakers here, close the
+24:22 
+
+24:22 breaker, power will flow because they're
+24:23 
+
+24:23 not going to close these breakers,
+24:25 
+
+24:25 individual breakers, unless they're
+24:27 
+
+24:27 synchronized.
+24:29 
+
+24:29 All right, they will synchronize
+24:30 
+
+24:30 internally. They're now the modules are
+24:32 
+
+24:32 coming very very um uh what you say
+24:35 
+
+24:35 there are more electronic controls with
+24:37 
+
+24:37 them and and typically now the the
+24:40 
+
+24:40 control module right they are Ethernet
+24:44 
+
+24:44 they now move from normal wirings single
+24:47 
+
+24:47 core wiring Ethernet cable
+24:52 
+
+24:52 all right that controls from the you
+24:53 
+
+24:53 know from the generators
+24:56 
+
+24:56 you have Ethernet control
+24:58 
+
+24:58 all right so what happens these these
+25:01 
+
+25:01 generator will synchronize. They will
+25:02 
+
+25:02 close their breaker. Assume everything
+25:04 
+
+25:04 is good and that communication can be
+25:06 
+
+25:06 done via Ethernet cable. All right?
+25:08 
+
+25:08 [snorts] And
+25:11 
+
+25:11 then basically the automatic transfer
+25:14 
+
+25:14 switch and we're talking about case
+25:15 
+
+25:15 where we just lost utility power.
+25:18 
+
+25:18 Then the automatic transfer switch will
+25:20 
+
+25:20 close and power will come on on board
+25:23 
+
+25:23 and we're talking about one circuit
+25:25 
+
+25:25 breaker. And the question is how this
+25:27 
+
+25:27 new system with one circuit breaker
+25:29 
+
+25:29 work. So in one circuit breaker meaning
+25:32 
+
+25:32 that
+25:34 
+
+25:34 one section of the arm on the circuit
+25:36 
+
+25:36 breaker is totally isolated basically
+25:40 
+
+25:40 from the bar. Um I will show a picture a
+25:43 
+
+25:43 little bit later down on a on a one with
+25:44 
+
+25:44 a single. So if I go onto the we're
+25:48 
+
+25:48 going to draw three
+25:50 
+
+25:50 bars here. See if we can get this done
+25:53 
+
+25:53 properly here. Let's assume we have
+25:56 
+
+25:56 this three points here. All right. No,
+25:60 
+
+25:60 that's not a good representation. Let me
+26:02 
+
+26:02 try to redo this here properly. So
+26:10 
+
+26:10 this ATS here and let me break this out.
+26:14 
+
+26:14 See if I can get this out done properly
+26:15 
+
+26:15 here for you to understand what I'm
+26:17 
+
+26:17 saying. When you have one circuit
+26:18 
+
+26:18 breaker, so this is let's say this is my
+26:21 
+
+26:21 circuit breaker here.
+26:25 
+
+26:25 All right.
+26:28 
+
+26:28 physically. All right. I have a
+26:30 
+
+26:30 connection point
+26:33 
+
+26:33 and we're going to draw two connection
+26:34 
+
+26:34 point here.
+26:36 
+
+26:36 Another connection point. One these
+26:39 
+
+26:39 three phases here. I'm drawing off move
+26:41 
+
+26:41 from a single line to three phases.
+26:44 
+
+26:44 These three phases. One could come from
+26:45 
+
+26:45 the generator side. This is one circuit
+26:48 
+
+26:48 breaker here CB from the generator and
+26:52 
+
+26:52 one from the utility.
+26:54 
+
+26:54 The three phases. All right.
+26:57 
+
+26:57 What happens is that
+26:60 
+
+26:60 physically
+27:03 
+
+27:03 when you're ready to close the circuit
+27:04 
+
+27:04 breaker, all right, only one of these
+27:07 
+
+27:07 connection point here. It's not the best
+27:09 
+
+27:09 representation here. All right, can make
+27:13 
+
+27:13 contact onto the bus bar.
+27:17 
+
+27:17 This this point here onto the bar. Only
+27:20 
+
+27:20 one of this here. So basically, it's a
+27:22 
+
+27:22 physical disconnect on one. And when one
+27:26 
+
+27:26 is disconnect, the other one connects.
+27:28 
+
+27:28 So it's it's a swing.
+27:31 
+
+27:31 All right. So at one point, say I'm on
+27:34 
+
+27:34 generator, the generator only can make
+27:37 
+
+27:37 that connection. When the generator is
+27:38 
+
+27:38 connected, this guy here from the
+27:40 
+
+27:40 utility, all right, is is hanging free
+27:44 
+
+27:44 like that. Let me just just to represent
+27:46 
+
+27:46 that in in more graphical term here.
+27:49 
+
+27:49 It's not directly connected
+27:52 
+
+27:52 when the generator is offline. I'm a
+27:54 
+
+27:54 utility. Um, this is going to swing.
+27:56 
+
+27:56 Let's just separate this out. And this
+27:59 
+
+27:59 basically connects here. All right, that
+28:01 
+
+28:01 these two points here. It's not in the
+28:04 
+
+28:04 correct orientation I have here, but I
+28:05 
+
+28:05 don't have a drawing to show you how
+28:07 
+
+28:07 those arms are connected basically on
+28:09 
+
+28:09 the breaker. I will probably show a
+28:11 
+
+28:11 picture of it. So, meaning that they are
+28:14 
+
+28:14 physically isolated.
+28:18 
+
+28:18 The the the the connection point to the
+28:20 
+
+28:20 bar is physically isolated. There's a a
+28:24 
+
+28:24 slamming sound, you know, that one makes
+28:26 
+
+28:26 connection to the bar. All right. And
+28:30 
+
+28:30 when it switches off the one and it go
+28:32 
+
+28:32 to the breaker to the to the generator,
+28:34 
+
+28:34 this physically is one motion. All
+28:37 
+
+28:37 right. These points don't change.
+28:39 
+
+28:39 They're fixed. But it's one motion. And
+28:41 
+
+28:41 when that comes comes down here and
+28:44 
+
+28:44 makes connection, this one here
+28:46 
+
+28:46 basically disconnects from that's how
+28:49 
+
+28:49 they designed the circuit breaker. All
+28:51 
+
+28:51 right. that on the circuit breaker
+28:53 
+
+28:53 itself the cables
+28:55 
+
+28:55 the physical cable for the utility is
+28:58 
+
+28:58 connected to one arm and the physical
+28:60 
+
+28:60 cable coming from the generator is
+29:01 
+
+29:01 connected to the other side other arm
+29:03 
+
+29:03 and they are physically isolated they're
+29:06 
+
+29:06 not connected to short out so when you
+29:08 
+
+29:08 generator comes on board that utility
+29:12 
+
+29:12 switches off completely
+29:15 
+
+29:15 when utility comes on board and it flips
+29:17 
+
+29:17 in the other direction generator is
+29:19 
+
+29:19 disconnected and utility comes on board.
+29:22 
+
+29:22 So they are physically isolated. So
+29:24 
+
+29:24 that's why we have now the new design is
+29:26 
+
+29:26 only one circuit breaker on it. So the
+29:30 
+
+29:30 sequence of operation. So if you think
+29:32 
+
+29:32 about it, this turns this way and this
+29:34 
+
+29:34 turns this way. All right. Only one
+29:36 
+
+29:36 section of these here will connect to
+29:38 
+
+29:38 the bar where I got to probably put
+29:41 
+
+29:41 three points here.
+29:43 
+
+29:43 Make the bar now three just so I can't
+29:45 
+
+29:45 use continue using the single line. All
+29:48 
+
+29:48 right. Right. If I take this out here,
+29:50 
+
+29:50 this is a recept receptacle here on the
+29:53 
+
+29:53 bus bar. All right. So on the ATS switch
+29:56 
+
+29:56 itself, this ATS automatic transfer
+29:60 
+
+29:60 switch.
+30:01 
+
+30:01 All right.
+30:06 
+
+30:06 If I put three here and I separate them,
+30:10 
+
+30:10 probably you're going to know
+30:12 
+
+30:12 they make the circle a bit better so you
+30:14 
+
+30:14 can understand. Let me graphically try
+30:16 
+
+30:16 to let you understand this. If you're
+30:17 
+
+30:17 not [snorts] following on it, I'm going
+30:19 
+
+30:19 make a little square here. And if I have
+30:21 
+
+30:21 three cables coming in here, all right,
+30:25 
+
+30:25 these three here are connected to
+30:30 
+
+30:30 one section of that breaker here. And I
+30:33 
+
+30:33 have three coming from utility.
+30:36 
+
+30:36 All right. Here, here, here.
+30:40 
+
+30:40 All right. Utility.
+30:43 
+
+30:43 Three phases.
+30:47 
+
+30:47 So physically what happen on a single
+30:50 
+
+30:50 circuit breaker automatic transfer
+30:53 
+
+30:53 switch you when you release one side of
+30:57 
+
+30:57 for example one section of the contacts
+30:60 
+
+31:00 you're disconnecting your generators. So
+31:02 
+
+31:02 onto these here. All right. Only one
+31:06 
+
+31:06 section can be connected at a time
+31:09 
+
+31:09 physically connected. When you do that,
+31:11 
+
+31:11 the other one is physically disconnected
+31:14 
+
+31:14 when it switches between the two. All
+31:16 
+
+31:16 right, they designed it like that
+31:18 
+
+31:18 inside. All right, but you have these
+31:20 
+
+31:20 cables totally isolated. They're not
+31:23 
+
+31:23 connected to any common conductor here.
+31:26 
+
+31:26 So, you can only send power through
+31:28 
+
+31:28 utility three-phase from more likely
+31:30 
+
+31:30 going to come through a transformer. Let
+31:31 
+
+31:31 me establish this here. A transformer
+31:34 
+
+31:34 from the transformer three phases out.
+31:37 
+
+31:37 All right, [snorts]
+31:38 
+
+31:38 a step down transformer.
+31:40 
+
+31:40 So in a single circuit breaker only one
+31:44 
+
+31:44 set of contacts will make all right I'm
+31:46 
+
+31:46 only representing three here but it's
+31:48 
+
+31:48 also neutral a neutral point is also
+31:51 
+
+31:51 going to be connected could make contact
+31:53 
+
+31:53 with the bar at the same time all right
+31:56 
+
+31:56 you do it with this this tree here
+31:60 
+
+31:60 I keep messing this up
+32:03 
+
+32:03 yeah
+32:07 
+
+32:07 right or this tree here That's how this
+32:10 
+
+32:10 swing the breaker opens, hit one,
+32:13 
+
+32:13 closes, isolate one and close the other
+32:15 
+
+32:15 one in. So it's one circuit breaker does
+32:18 
+
+32:18 that switching. Now in again in
+32:22 
+
+32:22 automatic transfer switches, you got to
+32:24 
+
+32:24 consider certain conditions. All right?
+32:27 
+
+32:27 And conditions
+32:30 
+
+32:30 again you have like in this case I can
+32:33 
+
+32:33 have one generator. I just want to use
+32:35 
+
+32:35 this the instances where we have two
+32:37 
+
+32:37 generators in parallel to establish a
+32:39 
+
+32:39 few points. Those few points is the
+32:42 
+
+32:42 sizing how you size your generator based
+32:44 
+
+32:44 on the your your management objectives,
+32:48 
+
+32:48 how you plan your load. You can go for
+32:51 
+
+32:51 one generator at 1.2 megawatt or you can
+32:53 
+
+32:53 go for 1.5 generator. You can go two
+32:56 
+
+32:56 generators. Depends on the size.
+32:59 
+
+32:59 The point I'm trying to establish here
+33:01 
+
+33:01 is this all depends on how you're
+33:02 
+
+33:02 planning your weekend loads or your
+33:04 
+
+33:04 operation. There's nothing state that
+33:07 
+
+33:07 you have to have two generator connected
+33:09 
+
+33:09 in parallel go to one single ATS switch
+33:12 
+
+33:12 with one breaker that's going to switch
+33:14 
+
+33:14 between utility and generators. There's
+33:17 
+
+33:17 nothing says that you can have one of
+33:19 
+
+33:19 them. All right, one generator doing
+33:22 
+
+33:22 that. All right, you can have three. You
+33:24 
+
+33:24 can have four generators that can do
+33:27 
+
+33:27 that and you don't necessarily have to
+33:28 
+
+33:28 synchronize generator one, two, and
+33:31 
+
+33:31 three at the same time and put them on
+33:33 
+
+33:33 load when you lost utility power. It all
+33:36 
+
+33:36 depends on your operation and how you
+33:38 
+
+33:38 set up your operation to for your
+33:40 
+
+33:40 manufacturing plant or any industry.
+33:43 
+
+33:43 All right, they're all unique. People
+33:45 
+
+33:45 has different different objectives. We
+33:48 
+
+33:48 just have to take into consideration
+33:50 
+
+33:50 efficiency of the generator
+33:53 
+
+33:53 and how efficient the operation is going
+33:55 
+
+33:55 to run. If you run a 1 megawatt
+33:57 
+
+33:57 generator to run a weekend load that
+34:01 
+
+34:01 only requires 70 kilowatt.
+34:04 
+
+34:04 All right, that's a that's a serious
+34:06 
+
+34:06 problem. So I just want to establish
+34:07 
+
+34:07 that. I'm only giving you an example
+34:08 
+
+34:08 here of two generators.
+34:12 
+
+34:12 All right. To establish a few points
+34:14 
+
+34:14 with a few points meaning that you
+34:16 
+
+34:16 cannot just bring two generators and
+34:18 
+
+34:18 breakers close send power to the bus bar
+34:22 
+
+34:22 individually.
+34:24 
+
+34:24 If you lose utility power
+34:27 
+
+34:27 you have to synchronize these two first.
+34:29 
+
+34:29 If you use lose utility power of course
+34:32 
+
+34:32 there's going to be a power failure.
+34:33 
+
+34:33 Your your entire operation that's I'm
+34:35 
+
+34:35 going to get to now. Your entire
+34:36 
+
+34:36 operation that's depending on this bus
+34:38 
+
+34:38 bar. You lose power on the bar.
+34:42 
+
+34:42 The bar goes dead. There's no power.
+34:44 
+
+34:44 Everything shuts on completely.
+34:46 
+
+34:46 Generator automatically the automatic
+34:48 
+
+34:48 switch in the automatic mode will
+34:51 
+
+34:51 automatically start these two generators
+34:55 
+
+34:55 synchronize them. They will be
+34:56 
+
+34:56 synchronized. Breaker is going to be
+34:59 
+
+34:59 closed. Power it. It separates out the
+35:01 
+
+35:01 utility and brings generator on onto the
+35:05 
+
+35:05 bus bar. So this is physically isolated
+35:08 
+
+35:08 from the bar because how the switching
+35:10 
+
+35:10 mechanism of the breaker is. All right.
+35:14 
+
+35:14 Only one can be connected at any time
+35:16 
+
+35:16 onto the bar on my red, yellow, and blue
+35:21 
+
+35:21 phase.
+35:22 
+
+35:22 Now you have just lost power completely
+35:24 
+
+35:24 to the operation.
+35:27 
+
+35:27 Now there's a couple conditions that
+35:30 
+
+35:30 depends on the design of your circuit
+35:32 
+
+35:32 breaker. You can ask for a no break
+35:38 
+
+35:38 return
+35:40 
+
+35:40 or a break in return.
+35:46 
+
+35:46 What this really term really means? All
+35:49 
+
+35:49 right.
+35:50 
+
+35:50 when you have no break in return and a
+35:53 
+
+35:53 break in the return. Meaning that let's
+35:55 
+
+35:55 say for example your utility has
+35:57 
+
+35:57 restored you know power
+36:00 
+
+36:00 the whatever transmission line that was
+36:02 
+
+36:02 knocked down got reconnected whatever
+36:05 
+
+36:05 power is restored but power is restored
+36:09 
+
+36:09 but the brake has not been closed.
+36:12 
+
+36:12 But if you were in automatic mode, all
+36:14 
+
+36:14 right, if you were in the breaker, the
+36:16 
+
+36:16 automatic switch was in automatic mode,
+36:20 
+
+36:20 it will automatically ensure that with
+36:22 
+
+36:22 utility power comes back in that utility
+36:26 
+
+36:26 frequency is matching generator
+36:28 
+
+36:28 frequency before.
+36:30 
+
+36:30 All right, you would check that before
+36:33 
+
+36:33 it swings this out and connects back the
+36:36 
+
+36:36 utility on to here. But a no break
+36:40 
+
+36:40 return meaning that the design of your
+36:43 
+
+36:43 automatic transfer switch will have to
+36:46 
+
+36:46 be different. They're different design.
+36:48 
+
+36:48 Remember though this is a physical
+36:51 
+
+36:51 isolation
+36:53 
+
+36:53 in a breaking return is what we just
+36:56 
+
+36:56 happened there. You just break basically
+36:58 
+
+36:58 your generator power before you return
+37:00 
+
+37:00 power from utility to the bus bar. But
+37:05 
+
+37:05 the breaker automat operate so quickly.
+37:10 
+
+37:10 All right. The breaker automatically
+37:12 
+
+37:12 switches power to the bar so quickly in
+37:15 
+
+37:15 a split second. You will only notice a
+37:19 
+
+37:19 flicker on your light. If you're in an
+37:22 
+
+37:22 office, you just notice a little flicker
+37:25 
+
+37:25 and the generator is isolated. Your
+37:27 
+
+37:27 utility is on. You're in the automatic
+37:29 
+
+37:29 mode. All right. You break the return,
+37:31 
+
+37:31 but you doesn't see because it's so
+37:33 
+
+37:33 quick. As soon as you isolated one the
+37:36 
+
+37:36 other one is connected right your
+37:38 
+
+37:38 machine
+37:41 
+
+37:41 be you will have some sensitive
+37:45 
+
+37:45 system will pick up that break in your
+37:49 
+
+37:49 return power. All right. Return means
+37:51 
+
+37:51 that your utility power has your
+37:54 
+
+37:54 restored utility power, but you break
+37:57 
+
+37:57 the supply to the bar before you return
+38:01 
+
+38:01 utility power. For you not to break the
+38:05 
+
+38:05 supply, all right, to the bar before you
+38:08 
+
+38:08 return utility power. And that's a
+38:11 
+
+38:11 different design of automatic transfer
+38:13 
+
+38:13 switch. All right? And I mentioned a
+38:15 
+
+38:15 little bit earlier where you you have
+38:17 
+
+38:17 two separate breakers that can do that.
+38:19 
+
+38:19 All right. What happens is that they
+38:21 
+
+38:21 will synchronize the generator and the
+38:23 
+
+38:23 bar will of course will have to
+38:25 
+
+38:25 synchronize
+38:27 
+
+38:27 utility sorry and generator will
+38:29 
+
+38:29 synchronize then utility closes and then
+38:33 
+
+38:33 after utility closes power you remove
+38:36 
+
+38:36 utility power meaning that at all time
+38:39 
+
+38:39 there will be power established but in
+38:41 
+
+38:41 this case in this example I'm giving a
+38:43 
+
+38:43 one circuit breaker design physically
+38:46 
+
+38:46 that is not possible there will always
+38:49 
+
+38:49 going to be a breaking in return before
+38:51 
+
+38:51 you establish back return power to the
+38:53 
+
+38:53 bar. Okay, they are physically isolated.
+38:57 
+
+38:57 Regardless how fast it is, there will be
+38:59 
+
+38:59 a physical isolation at at some point
+39:03 
+
+39:03 here before this one goes on or this one
+39:06 
+
+39:06 goes on and one separate out. All right.
+39:12 
+
+39:12 All right. So there's a no break meaning
+39:14 
+
+39:14 that your design of your ATS automatic
+39:17 
+
+39:17 transfer switch is going to be
+39:18 
+
+39:18 different. All right. I'm dealing with
+39:20 
+
+39:20 one for example that will have a breakin
+39:23 
+
+39:23 return.
+39:25 
+
+39:25 One physically isolated and one
+39:27 
+
+39:27 physically connected.
+39:29 
+
+39:29 All right. So in a manual mode and you
+39:32 
+
+39:32 have a off mode in your operation of
+39:34 
+
+39:34 your ATS in automatic as a repeat if
+39:37 
+
+39:37 you're in automatic mode and you you're
+39:39 
+
+39:39 you're
+39:41 
+
+39:41 running utility.
+39:44 
+
+39:44 All right.
+39:45 
+
+39:45 Come on.
+39:46 
+
+39:46 >> When you're running off a utility
+39:49 
+
+39:49 >> and you're in the manual mode,
+39:53 
+
+39:53 >> um,
+39:54 
+
+39:54 what happens if you lost power here from
+39:56 
+
+39:56 from from the utility? Let's say you
+39:59 
+
+39:59 lost power from the utility. I'm just
+40:00 
+
+40:00 going to separate it at that point. And
+40:02 
+
+40:02 you're in manual mode. Your generator is
+40:04 
+
+40:04 now going to automatically start up. All
+40:06 
+
+40:06 right. You you physically have to start
+40:09 
+
+40:09 those generators. All right.
+40:12 
+
+40:12 [clears throat] They come online. where
+40:14 
+
+40:14 they synchronize they come online and
+40:16 
+
+40:16 then you manually close the breaker on
+40:19 
+
+40:19 the ATS. All right, you can then close
+40:22 
+
+40:22 the breaker. When you do that then is
+40:24 
+
+40:24 actually going to similarly going to
+40:25 
+
+40:25 happen. You're going to switch this
+40:27 
+
+40:27 power take one off and put the other one
+40:30 
+
+40:30 online. But it's not going to happen
+40:32 
+
+40:32 manual uh automatically.
+40:34 
+
+40:34 You will have to establish that off
+40:37 
+
+40:37 meaning that nothing happens when you
+40:38 
+
+40:38 lost power from utility generator do not
+40:41 
+
+40:41 start. Nothing happens. you will have to
+40:43 
+
+40:43 now go switch either to manual or to
+40:46 
+
+40:46 auto. It could be that your generator is
+40:48 
+
+40:48 faulty and you don't you don't want
+40:52 
+
+40:52 anybody to turn on these generators. You
+40:53 
+
+40:53 put it in the off mode. You're doing
+40:55 
+
+40:55 maintenance on them. All right. You can
+40:58 
+
+40:58 get that condition right. So there are
+41:02 
+
+41:02 different conditions that need to be
+41:03 
+
+41:03 taken on each operation is can be
+41:05 
+
+41:05 uniquely different also based on the
+41:07 
+
+41:07 design of the ATS different manufacturer
+41:09 
+
+41:09 I just mentioned here. And what is the
+41:12 
+
+41:12 condition that you require for your
+41:14 
+
+41:14 operation and I just mention again when
+41:17 
+
+41:17 there's a breaking return that sensitive
+41:19 
+
+41:19 equipment can go offline what happens I
+41:22 
+
+41:22 mean when talk about sensitive equipment
+41:24 
+
+41:24 you can have motors all right
+41:28 
+
+41:28 connected via what we call variable
+41:30 
+
+41:30 frequency drive we will do some of that
+41:33 
+
+41:33 variable frequency drive that drives
+41:35 
+
+41:35 these motor and soft starters for
+41:37 
+
+41:37 example that drive motors in operation
+41:40 
+
+41:40 when You have that quick break, that
+41:42 
+
+41:42 split second break before it switches
+41:44 
+
+41:44 back to from util from generator to
+41:47 
+
+41:47 utility. All right, and you put utility
+41:49 
+
+41:49 back online. All right, that's slight
+41:52 
+
+41:52 break there when the contacts are
+41:54 
+
+41:54 changing.
+41:55 
+
+41:55 All right, what happens is
+41:59 
+
+41:59 you will find that
+42:01 
+
+42:01 your frequency drive or your soft
+42:04 
+
+42:04 starter will sense what we call a loss
+42:07 
+
+42:07 of phase.
+42:10 
+
+42:10 All right. Or loss of voltage depends on
+42:12 
+
+42:12 how they they word it. It means a loss
+42:15 
+
+42:15 of phase or loss of voltage because they
+42:17 
+
+42:17 are always monitoring you know the
+42:19 
+
+42:19 variable frequency drives and soft
+42:21 
+
+42:21 starters are always monitoring the phase
+42:24 
+
+42:24 voltage and current that goes to the
+42:26 
+
+42:26 motor. Similarly the soft starter. So if
+42:28 
+
+42:28 there's a short break when the when the
+42:32 
+
+42:32 break is when the contact point changes.
+42:35 
+
+42:35 All right. When there short break, when
+42:37 
+
+42:37 the contact point changes,
+42:40 
+
+42:40 this will have a fault. You can have a
+42:43 
+
+42:43 fault on your VFD. You're going to have
+42:45 
+
+42:45 a fault on your on your soft starter.
+42:48 
+
+42:48 Sometimes these things happen. All
+42:50 
+
+42:50 right? I've seen instances where you
+42:53 
+
+42:53 know other motors will run with vehicle
+42:55 
+
+42:55 frequency drives without that fault
+42:58 
+
+42:58 being noticed that short break there in
+43:00 
+
+43:00 return power to the bar. Right? And
+43:03 
+
+43:03 there are cases where sometimes you see
+43:05 
+
+43:05 a loss in phase on some frequency
+43:08 
+
+43:08 drives. It happens. All right. So again,
+43:11 
+
+43:11 it depends on the company where you have
+43:13 
+
+43:13 a breaking return or you need a no
+43:15 
+
+43:15 breaking return. You don't want to
+43:16 
+
+43:16 totally don't want to stop the
+43:18 
+
+43:18 operation. You have to design the ATS
+43:20 
+
+43:20 differently. All right? Where physically
+43:23 
+
+43:23 always one contact will be make with the
+43:25 
+
+43:25 with the bar. All right? Either from the
+43:28 
+
+43:28 utility side or from the generator side
+43:29 
+
+43:29 before you remove one of them. And they
+43:32 
+
+43:32 have to be synchronized. So if you're
+43:33 
+
+43:33 going to go and repeat two generators,
+43:35 
+
+43:35 I'm assuming you go two, you need to
+43:37 
+
+43:37 synchronize them. The generator breakers
+43:39 
+
+43:39 will close. All right? And then power
+43:41 
+
+43:41 goes to the bar if the lowest power from
+43:43 
+
+43:43 utility. When power from utility
+43:45 
+
+43:45 returns, they isolate this guy here. All
+43:48 
+
+43:48 right? And then it brings this guy back
+43:50 
+
+43:50 automatically on when you're in the auto
+43:52 
+
+43:52 mode. Automatically brings power back
+43:54 
+
+43:54 on. Nobody need to go and touch nothing.
+43:56 
+
+43:56 All right? You think you just bring back
+43:58 
+
+43:58 power on and isolate the generator.
+43:59 
+
+43:59 There'll be a you a gly glimp a blip
+44:02 
+
+44:02 something in the light but there'll be a
+44:04 
+
+44:04 break in the return in the system like
+44:05 
+
+44:05 this here. All right I think I I I've
+44:09 
+
+44:09 spent enough time on this so to get some
+44:11 
+
+44:11 feedback from you guys to see if there's
+44:14 
+
+44:14 any question if you're following any
+44:17 
+
+44:17 query because it may be a lot there for
+44:19 
+
+44:19 people who probably never had an
+44:21 
+
+44:21 opportunity to see an automatic transfer
+44:23 
+
+44:23 switch. Any question?
+44:42 
+
+44:42 >> Sir, I got a question concerning the
+44:45 
+
+44:45 brake. Is it um
+44:48 
+
+44:48 the automatic transfer? It only comes
+44:51 
+
+44:51 into play when there's a a break in
+44:53 
+
+44:53 electricity. What if what if there's a
+44:56 
+
+44:56 low voltage?
+44:58 
+
+44:58 >> Right? So, there are different
+44:59 
+
+44:59 conditions. Now,
+45:01 
+
+45:01 >> uh that's an important question because
+45:05 
+
+45:05 your
+45:08 
+
+45:08 the design of the automatic transfer
+45:10 
+
+45:10 switch.
+45:11 
+
+45:11 All right. And the make of the automatic
+45:13 
+
+45:13 you can you can request or manufacture
+45:16 
+
+45:16 have them all sometimes designed that
+45:18 
+
+45:18 way. You can have something we a loss of
+45:21 
+
+45:21 loss of phase,
+45:24 
+
+45:24 a loss [snorts] of phase.
+45:26 
+
+45:26 You can have low voltage.
+45:31 
+
+45:31 You can have frequency variations, you
+45:33 
+
+45:33 know, below a certain frequency, you
+45:36 
+
+45:36 know, I'll put a less than side here or
+45:39 
+
+45:39 even greater than and I put hertz here.
+45:42 
+
+45:42 Now, the the automatic transfer switch
+45:45 
+
+45:45 is not only loss of power. I must
+45:49 
+
+45:49 establish this here. It's not only loss
+45:51 
+
+45:51 of power, you want to also protect your
+45:54 
+
+45:54 system. When you have a condition like
+45:56 
+
+45:56 this here, a low voltage condition,
+45:59 
+
+45:59 you have a loss of a phase because on
+46:02 
+
+46:02 utility poles, all right, if you go
+46:04 
+
+46:04 down, if you check on some of the
+46:06 
+
+46:06 utility poles, all right,
+46:09 
+
+46:09 if I draw, I can represent this for
+46:13 
+
+46:13 if I put a transformer.
+46:16 
+
+46:16 Oh, I can show this here properly. If I
+46:18 
+
+46:18 have a transformer here on a pole,
+46:22 
+
+46:22 let me let me change that. Let me draw
+46:25 
+
+46:25 this properly. I I got to draw the
+46:27 
+
+46:27 utility pole like this here because this
+46:28 
+
+46:28 is more like GPL. Somebody holding up
+46:30 
+
+46:30 this pole here falling down. All right.
+46:33 
+
+46:33 >> Sorry, we're not seeing our white board.
+46:37 
+
+46:37 >> You're not seeing the whiteboard.
+46:39 
+
+46:39 >> It's up, sir.
+46:43 
+
+46:43 >> Oh, it is.
+46:44 
+
+46:44 >> It's board to see it.
+46:46 
+
+46:46 >> Oh. Okay.
+46:49 
+
+46:49 >> All right. You you see you see now any
+46:51 
+
+46:51 glare.
+46:53 
+
+46:53 >> Yeah. Yeah. Go.
+46:55 
+
+46:55 >> Let's say we have a transformer. I have
+46:58 
+
+46:58 a transformer on the board here on the
+47:00 
+
+47:00 pole. All right. And this transformer
+47:03 
+
+47:03 moving from 11 KV. All right. There's
+47:05 
+
+47:05 your medium distribution point
+47:08 
+
+47:08 out down to a you you got three phases
+47:13 
+
+47:13 supplying a transformer. We have some
+47:15 
+
+47:15 wires here. Fuse wires here. All right.
+47:18 
+
+47:18 From these guys here. All right.
+47:22 
+
+47:22 Fuse wires here. And what happen? This
+47:24 
+
+47:24 is all connected now to your
+47:26 
+
+47:26 distribution point
+47:28 
+
+47:28 and your cable come down to your your
+47:32 
+
+47:32 high voltage transformer.
+47:34 
+
+47:34 What happen is that I've seen several
+47:37 
+
+47:37 times already where these these wires
+47:40 
+
+47:40 here, the fuse basically. All right. All
+47:42 
+
+47:42 right. They have some that has just
+47:43 
+
+47:43 wires connected. All right. Some will
+47:46 
+
+47:46 have fuse basically with some clips on
+47:48 
+
+47:48 here. All right. The actual physical
+47:50 
+
+47:50 fuse there that the guys will push up to
+47:53 
+
+47:53 connect. They're different design on it.
+47:55 
+
+47:55 I'm just trying to reference something
+47:57 
+
+47:57 here. And I put a transformer here
+47:60 
+
+47:60 somewhere. One of these transformer
+48:03 
+
+48:03 here. I have a picture somewhere of one
+48:05 
+
+48:05 of them. I may be able to show you what
+48:07 
+
+48:07 I'm talking about. But you could see
+48:08 
+
+48:08 this on the pole. All right.
+48:12 
+
+48:12 that's supplied for a manufacturing
+48:13 
+
+48:13 plant for example
+48:15 
+
+48:15 these fuse here all right can burn for
+48:18 
+
+48:18 whatever reason there can be multiple
+48:20 
+
+48:20 reasons all right and we can loss we can
+48:23 
+
+48:23 lose a phase to the transformer the high
+48:26 
+
+48:26 voltage transformer this transformer
+48:29 
+
+48:29 meaning that it is moving from 11 KV all
+48:32 
+
+48:32 right 11 kilovolts to 415 volts AC
+48:40 
+
+48:40 threephase All right, that's what that
+48:43 
+
+48:43 really means because your your plant you
+48:45 
+
+48:45 do not usually run your plant with
+48:47 
+
+48:47 11,000 kilovolts uh 11,000 volts, sorry,
+48:51 
+
+48:51 11 kilovolts. All right, you your brakes
+48:54 
+
+48:54 basically move from 11 KV to 415
+48:57 
+
+48:57 threephase using a high voltage
+48:59 
+
+48:59 transformer. I show some example of
+49:00 
+
+49:00 those connections a little bit later.
+49:03 
+
+49:03 And you can lose a phase here. And
+49:06 
+
+49:06 that's very important because this can
+49:07 
+
+49:07 be catastrophic for for equipment that
+49:10 
+
+49:10 is running basically on [clears throat]
+49:14 
+
+49:14 very sensitive equipment that you have
+49:16 
+
+49:16 in your operation. PLC's again soft
+49:19 
+
+49:19 starters, frequency drives, computers,
+49:21 
+
+49:21 you name the whole works. All right, you
+49:24 
+
+49:24 lost two phase or you lost a phase. You
+49:26 
+
+49:26 basically want your ATS
+49:29 
+
+49:29 to automatically test check that. And
+49:32 
+
+49:32 when you see there's a loss of phase or
+49:34 
+
+49:34 low voltage or big variation in
+49:36 
+
+49:36 frequency or loss of power these
+49:39 
+
+49:39 conditions here you want the generator
+49:41 
+
+49:41 to the standby you basically standby
+49:43 
+
+49:43 generator to synchronize you basically
+49:45 
+
+49:45 isolate your main power synchronize your
+49:48 
+
+49:48 generators and bring them on load and
+49:50 
+
+49:50 take your utility offload. All right.
+49:52 
+
+49:52 And unless utility has established back
+49:54 
+
+49:54 that phase or the low voltage or loss of
+49:57 
+
+49:57 power has been restored or frequency is
+49:60 
+
+49:60 fine. It depends on the make of the ATS.
+50:02 
+
+50:02 You can have a combination of all four.
+50:04 
+
+50:04 Going to these are very common though.
+50:06 
+
+50:06 These three here are very common. Low
+50:08 
+
+50:08 voltage loss of phase loss of power that
+50:11 
+
+50:11 will kick your ATS in the automatic.
+50:14 
+
+50:14 Well, we say automatic because there are
+50:16 
+
+50:16 different mode of operation. You have
+50:18 
+
+50:18 automatic mode, you have manual mode and
+50:19 
+
+50:19 you can have off mode. All right. In the
+50:22 
+
+50:22 ATS. All right.
+50:25 
+
+50:25 So to answer that question to you, the
+50:27 
+
+50:27 guy that just asked that, no, it's not
+50:30 
+
+50:30 only loss of power, low voltage and loss
+50:33 
+
+50:33 of phase can also work. All right. So
+50:35 
+
+50:35 let me just release this guy here from
+50:37 
+
+50:37 holding up a GPL pole and let's get back
+50:39 
+
+50:39 online.
+50:44 
+
+50:44 Any other question,
+50:46 
+
+50:46 sir? So um you need to program the ATS
+50:49 
+
+50:49 differently for it to respond to the
+50:52 
+
+50:52 different conditions or
+50:53 
+
+50:53 >> No, they usually again as I say based on
+50:56 
+
+50:56 the you know manufacturer you need to
+50:59 
+
+50:59 determine manufacturer
+51:02 
+
+51:02 right
+51:03 
+
+51:03 specs when you're looking at these
+51:05 
+
+51:05 things here and you're buying an
+51:07 
+
+51:07 automatic transfer switch you have to
+51:10 
+
+51:10 look at the specification that the
+51:12 
+
+51:12 manufacturer has for their switches.
+51:16 
+
+51:16 But yes, when you're ready to set up
+51:18 
+
+51:18 your generator and automatic transfer
+51:20 
+
+51:20 switch, they're programming now that are
+51:21 
+
+51:21 required. These switches are now no
+51:23 
+
+51:23 longer like as I mentioned before older
+51:26 
+
+51:26 design that I see. All right, automatic
+51:29 
+
+51:29 transfer switches, but they have you
+51:31 
+
+51:31 know some mechanical interlocks between
+51:33 
+
+51:33 the breakers. I just going to draw the
+51:35 
+
+51:35 back again. Physical mechanical
+51:37 
+
+51:37 interlocks between them. All right, with
+51:40 
+
+51:40 a lot of relays on these things. Now
+51:42 
+
+51:42 again they have digital communication
+51:45 
+
+51:45 between your ATS and your generators
+51:47 
+
+51:47 them all right and sensors now on your
+51:50 
+
+51:50 utility to know when there's a loss of
+51:51 
+
+51:51 power low voltage all right loss of
+51:54 
+
+51:54 phase so manufacturer specification is
+51:57 
+
+51:57 very important specification you have to
+51:60 
+
+52:00 look and see what they are that they
+52:02 
+
+52:02 have loss of power could be one
+52:05 
+
+52:05 the common one again loss of power loss
+52:07 
+
+52:07 of phase low voltage and that's going to
+52:10 
+
+52:10 switch the ATS kick X8s in. So you got
+52:14 
+
+52:14 to look at this specification basically.
+52:16 
+
+52:16 All right. And of course when you when
+52:18 
+
+52:18 it's setting up it has to be programmed.
+52:20 
+
+52:20 All right. There are connections that
+52:23 
+
+52:23 for example Caterpillar will supply and
+52:24 
+
+52:24 Emerson will supply you know their own
+52:28 
+
+52:28 digital interface that you need to get
+52:30 
+
+52:30 because if you're going to bring in a
+52:31 
+
+52:31 Caterpillar set for example I'll show
+52:34 
+
+52:34 you some example like a Caterpillar
+52:36 
+
+52:36 set and it's connected to a different
+52:39 
+
+52:39 manufacturer ATS you need to connect to
+52:42 
+
+52:42 the ATS to program
+52:45 
+
+52:45 that ATS. So the software will have to
+52:47 
+
+52:47 match.
+52:49 
+
+52:49 Let me see if I have a picture here so I
+52:51 
+
+52:51 can share with you. I'm not sure if that
+52:53 
+
+52:53 answer your question.
+52:56 
+
+52:56 Mintosh.
+52:58 
+
+52:58 >> Yes, sir. Yes, sir. It's just that um I
+53:01 
+
+53:01 guess it was an older one I was dealing
+53:03 
+
+53:03 with. I experienced I had an experience
+53:05 
+
+53:05 with one where we basically just lost a
+53:07 
+
+53:07 phase and it refused to kick in. I had
+53:10 
+
+53:10 to basically um change turn off the ATS
+53:14 
+
+53:14 and switch the generator over to manual
+53:16 
+
+53:16 to get power.
+53:20 
+
+53:20 Right? With the mechanical system again,
+53:22 
+
+53:22 you're not as going to h happen with
+53:23 
+
+53:23 these here. But on these mechanical
+53:25 
+
+53:25 interlocks,
+53:27 
+
+53:27 you know, you can have a multitude of
+53:28 
+
+53:28 different problems when they age over
+53:30 
+
+53:30 over a period of time. Relays, the relay
+53:32 
+
+53:32 contacts them don't, you know, they're
+53:35 
+
+53:35 pitted and they don't sense powering
+53:38 
+
+53:38 through those contacts and the
+53:39 
+
+53:39 mechanical cable interlocks. You know,
+53:42 
+
+53:42 there there could be multitude of
+53:44 
+
+53:44 problems. If you don't get those right,
+53:46 
+
+53:46 you can have a catastrophic situation
+53:48 
+
+53:48 too. So you just don't go and switch
+53:50 
+
+53:50 when you have generator on just because
+53:52 
+
+53:52 you're bypassing the ATS and just put
+53:54 
+
+53:54 generator utility power on. You have to
+53:57 
+
+53:57 take those precautions. And that's what
+53:58 
+
+53:58 I trying to establish you guys. It's not
+53:60 
+
+54:00 just bring two power on like that on
+54:02 
+
+54:02 board. The word is synchronize. All
+54:05 
+
+54:05 right? It can be a catastrophic
+54:07 
+
+54:07 situation. I've seen that. Well, I've
+54:09 
+
+54:09 heard of plants that have worked. We
+54:11 
+
+54:11 have these situations.
+54:14 
+
+54:14 an explosion cuz a mismatch in voltage
+54:16 
+
+54:16 and frequency.
+54:19 
+
+54:19 It's not good. All right. I'm I'm
+54:20 
+
+54:20 looking for I had a drawing up not too a
+54:23 
+
+54:23 few minutes ago that I mistakenly shut
+54:25 
+
+54:25 down here.
+54:27 
+
+54:27 >> Well, sir, could you share the um notes
+54:29 
+
+54:29 here? Use it. I don't think you shared
+54:31 
+
+54:31 >> right now. These are new notes that I
+54:33 
+
+54:33 need to put online that you you guys
+54:35 
+
+54:35 have not seen as yet. These are these
+54:38 
+
+54:38 notes that I'm we're going to be dealing
+54:39 
+
+54:39 with today will be online. Just just
+54:42 
+
+54:42 just bear with me by this. Probably by
+54:44 
+
+54:44 tomorrow or so we can able to get these
+54:46 
+
+54:46 online.
+54:48 
+
+54:48 I had a few pictures of
+54:55 
+
+54:55 Well, let me show you at least we're
+54:57 
+
+54:57 dealing with any other question in the
+54:58 
+
+54:58 in in the meantime. I'll just try to
+55:00 
+
+55:00 source a few pictures here. Um any
+55:03 
+
+55:03 question else? Are we following? Are we
+55:05 
+
+55:05 moving too fast? Anybody understand?
+55:07 
+
+55:07 Nobody understand nothing. What's
+55:09 
+
+55:09 happening? Let me get some feedback
+55:10 
+
+55:10 quickly as we get to this point here.
+55:16 
+
+55:16 >> Clear and everything so far, sir.
+55:19 
+
+55:19 >> Right. All right. So, when we talking
+55:22 
+
+55:22 about the high voltage transformer just
+55:23 
+
+55:23 now, right? When we dealing with high
+55:25 
+
+55:25 voltage transformer again on the utility
+55:28 
+
+55:28 pole, as I mentioned, when you're
+55:30 
+
+55:30 supplying, well, we we haven't done
+55:33 
+
+55:33 distribution yet. We're still on power
+55:34 
+
+55:34 generation and we moving on to PV system
+55:36 
+
+55:36 and then we go to distribution. All
+55:38 
+
+55:38 right. You know, on the pole,
+55:43 
+
+55:43 the light pole as I mentioned in in just
+55:46 
+
+55:46 now
+55:54 
+
+55:54 more like more like more like GPL here.
+55:57 
+
+55:57 I'll put a guy here holding that up. All
+55:59 
+
+55:59 right. So if I have a transformer here
+56:02 
+
+56:02 all right on that pole
+56:05 
+
+56:05 just to let you understand a few things
+56:07 
+
+56:07 we haven't we are not into into
+56:10 
+
+56:10 distribution at the moment.
+56:12 
+
+56:12 All right. You can see different
+56:14 
+
+56:14 different sizes, different design of
+56:15 
+
+56:15 transformers. Typically, you will see a
+56:17 
+
+56:17 transformer.
+56:19 
+
+56:19 All right. Where is a you know round
+56:22 
+
+56:22 cylindrical shape. They're now I saw
+56:24 
+
+56:24 some some square ones that they use in
+56:26 
+
+56:26 some of the communities where they're
+56:28 
+
+56:28 you know have each house have their own
+56:32 
+
+56:32 transformer connected to a pole. You
+56:34 
+
+56:34 know different design different
+56:36 
+
+56:36 manufacturer design them differently.
+56:38 
+
+56:38 All right. What this is telling you all
+56:40 
+
+56:40 right is that this transformer here all
+56:43 
+
+56:43 right is basically taking all right in
+56:45 
+
+56:45 some community you will see it on
+56:47 
+
+56:47 certain poles only you would take 11
+56:49 
+
+56:49 because your your distribution voltage
+56:51 
+
+56:51 at that point all right coming off of
+56:54 
+
+56:54 the 69 KV high voltage transmission line
+56:58 
+
+56:58 and you start to distribute to the
+56:59 
+
+56:59 company community you're going to have
+57:01 
+
+57:01 11 KV all right transformer
+57:05 
+
+57:05 and this guy can then supply directly to
+57:07 
+
+57:07 a manufacturing plant but then he could
+57:09 
+
+57:09 supply a series of you know poles that
+57:16 
+
+57:16 have we mentioned here transformer this
+57:18 
+
+57:18 this here can move down for 11 KV to a
+57:20 
+
+57:20 110 volt 110 volt all right and your
+57:24 
+
+57:24 neutral with two hot wire right and a
+57:27 
+
+57:27 neutral and this going to sub you're
+57:29 
+
+57:29 going to have other poles that just
+57:31 
+
+57:31 distribute this here to a section of the
+57:33 
+
+57:33 village of course you a certain
+57:36 
+
+57:36 transformer has a kilowatt rating thing
+57:38 
+
+57:38 he can't maybe not be able to supply the
+57:40 
+
+57:40 entire village. So there may be
+57:42 
+
+57:42 different transformers at different
+57:44 
+
+57:44 points in the village but then you can
+57:45 
+
+57:45 see you know it connects up then down we
+57:48 
+
+57:48 have three hot um three wires coming out
+57:50 
+
+57:50 and then some system as we mentioned in
+57:52 
+
+57:52 the last session somebody asked a
+57:53 
+
+57:53 question there all right where you can
+57:56 
+
+57:56 have one hot wire here and a neutral all
+57:60 
+
+58:00 right that's [clears throat] a 220 volt
+58:02 
+
+58:02 system and that's get distributed
+58:04 
+
+58:04 through the village at certain streets
+58:06 
+
+58:06 maybe four or five streets based on the
+58:08 
+
+58:08 power consumption and you can have
+58:10 
+
+58:10 multiples of these here All right. So
+58:12 
+
+58:12 just to establish that but in the high
+58:14 
+
+58:14 voltage transformer then coming out like
+58:16 
+
+58:16 for example into a three-phase
+58:18 
+
+58:18 manufacturing plant. All right. What
+58:20 
+
+58:20 you're bringing out here is that wire
+58:22 
+
+58:22 that is the high volt that wire that is
+58:24 
+
+58:24 coming down and feeding your on the
+58:26 
+
+58:26 manufacturing plant what we call a high
+58:28 
+
+58:28 voltage HV high voltage transformer.
+58:34 
+
+58:34 Your high voltage transformer basically
+58:36 
+
+58:36 take your threephase coming in. I'm only
+58:38 
+
+58:38 representing a single a single line
+58:40 
+
+58:40 drawing. But basically coming out from
+58:41 
+
+58:41 here is going to be three phases.
+58:45 
+
+58:45 All right. Coming down here. All right.
+58:48 
+
+58:48 It's three phases. 11 K um 11,000 volts.
+58:51 
+
+58:51 All right. And out of the high voltage
+58:53 
+
+58:53 transformer is a transformer. It's a
+58:55 
+
+58:55 step down transformer. All right. Is an
+58:58 
+
+58:58 inductive load load load center. This
+59:01 
+
+59:01 moving from 11 to a 415 volts
+59:05 
+
+59:05 three-phase 50 Hz system means you have
+59:08 
+
+59:08 a red, a yellow and a blue. These three
+59:11 
+
+59:11 wires here I want to just show you an
+59:14 
+
+59:14 example of a transformer there how the
+59:16 
+
+59:16 connections are done. You see here all
+59:18 
+
+59:18 right you got high voltage one, high
+59:20 
+
+59:20 voltage two, high voltage three. All
+59:23 
+
+59:23 right. So this is that connection onto
+59:25 
+
+59:25 the transformer. This physical um
+59:28 
+
+59:28 compartment here, all these here is
+59:30 
+
+59:30 actually a transformer. These
+59:33 
+
+59:33 connections here are what you're seeing
+59:35 
+
+59:35 here on the transformer. All right. And
+59:38 
+
+59:38 you're seeing a picture on screen, I
+59:39 
+
+59:39 would assume. Yes.
+59:43 
+
+59:43 No.
+59:47 
+
+59:47 You guys are see.
+59:50 
+
+59:50 >> Yes, sir.
+59:51 
+
+59:51 >> Right. Right. I need some I need some
+59:53 
+
+59:53 feedback right now. on the other side of
+59:56 
+
+59:56 the transformer which is on this side
+59:58 
+
+59:58 here the low voltage side of the
+59:60 
+
+59:60 transformer. This is the output here of
+60:03 
+
+60:03 that transformer. These pictures are
+60:04 
+
+60:04 here for a different reason though this
+60:06 
+
+60:06 is for the PV or PV section of this
+60:08 
+
+60:08 course photovoltaic section but it's
+60:11 
+
+60:11 good enough now that we are dealing with
+60:12 
+
+60:12 automatic transfer switch and there are
+60:14 
+
+60:14 certain questions that need to be
+60:15 
+
+60:15 clarified or who is not cleared and
+60:17 
+
+60:17 never seen a transformer before. You'll
+60:20 
+
+60:20 see here multiple cables connected here.
+60:23 
+
+60:23 And these are three phases here. You see
+60:25 
+
+60:25 there's a red, a yellow and blue.
+60:28 
+
+60:28 They're taped here. This is this side of
+60:31 
+
+60:31 the transformer sending 415 volts to the
+60:35 
+
+60:35 operation. This is now going to go.
+60:36 
+
+60:36 These cables now are moving to your bus
+60:38 
+
+60:38 bar. All right. They're going to here.
+60:43 
+
+60:43 All right. That's your bus bar there.
+60:45 
+
+60:45 The cables are coming in and they're
+60:46 
+
+60:46 coming into this bar here. All right.
+60:51 
+
+60:51 and supplies it supplies the bar. That's
+60:55 
+
+60:55 the three phases here. Red, yellow,
+60:57 
+
+60:57 blue. So this is from the transformer.
+61:00 
+
+61:00 This is the this is the primary side the
+61:03 
+
+61:03 high voltage primary side
+61:07 
+
+61:07 to the low voltage secondary side of the
+61:09 
+
+61:09 transformer. You're distributing here.
+61:12 
+
+61:12 And one of the reason why we have
+61:13 
+
+61:13 multiple cables here.
+61:16 
+
+61:16 Uh who can I give an a a feasible reason
+61:20 
+
+61:20 why I have multiple cables here? One one
+61:25 
+
+61:25 basic
+61:27 
+
+61:27 reason. I have multiple cables here and
+61:31 
+
+61:31 I don't have one cable coming into my
+61:34 
+
+61:34 transformer um to my bus bar connected
+61:37 
+
+61:37 to my three bars here. One cable to my
+61:39 
+
+61:39 red, one to my blue, one to my yellow.
+61:42 
+
+61:42 Why? What could be a reason?
+61:46 
+
+61:46 >> Sorry. Because we have more than one
+61:47 
+
+61:47 load.
+61:49 
+
+61:49 >> No, because No. Um, Darren, this all
+61:53 
+
+61:53 three red and this all four red that
+61:56 
+
+61:56 you're seeing here, I'm leaving out one
+61:58 
+
+61:58 for a specific reason. All right. All
+62:01 
+
+62:01 four yellow that you're seeing here, all
+62:02 
+
+62:02 four blue that you're seeing there are
+62:04 
+
+62:04 connected directly. All four. All right,
+62:07 
+
+62:07 are coming in and connecting directly.
+62:09 
+
+62:09 Four red we're connected to the
+62:11 
+
+62:11 connection point here. Four yellow to
+62:14 
+
+62:14 the connection point here that's
+62:16 
+
+62:16 supplying these copper bars here and the
+62:18 
+
+62:18 blues are connecting directly. So no,
+62:20 
+
+62:20 that's not what I'm looking for is a
+62:22 
+
+62:22 very basic thing, but it's just so
+62:24 
+
+62:24 understand a few things when you're
+62:25 
+
+62:25 dealing with cables. So is it to like
+62:27 
+
+62:27 handle like very high um electrical
+62:30 
+
+62:30 current
+62:31 
+
+62:31 >> supply more than one
+62:33 
+
+62:33 >> to handle more um than one like handle
+62:36 
+
+62:36 more than more high electrical current?
+62:38 
+
+62:38 >> Yeah. But I can have one cable can do
+62:40 
+
+62:40 the same. Right.
+62:42 
+
+62:42 >> Yeah.
+62:43 
+
+62:43 >> Right. But the question is why?
+62:45 
+
+62:45 >> I mean it's a basic answer. I'm I'm I'm
+62:47 
+
+62:47 trying to get a guy any guy who has some
+62:49 
+
+62:49 physical experience dealing with copper
+62:51 
+
+62:51 cable here. I'm not sure if anyone would
+62:53 
+
+62:53 actually deal with copper cables, but
+62:55 
+
+62:55 dealing with a heavyduty copper cable.
+62:57 
+
+62:57 >> Is it the heat dissipation, sir?
+62:60 
+
+62:60 >> Was that No, no, no, no.
+63:02 
+
+63:02 >> I'm talking about I was just going to
+63:04 
+
+63:04 get get the answer to you before you you
+63:06 
+
+63:06 you mention something here. I'm going to
+63:08 
+
+63:08 show you something in a minute here.
+63:10 
+
+63:10 Hold a second.
+63:11 
+
+63:11 >> Is the physical
+63:14 
+
+63:14 um work that you have to do in dealing
+63:17 
+
+63:17 with copper cables. All right. And I'll
+63:21 
+
+63:21 show you a quick example because again
+63:23 
+
+63:23 that I have a picture here that we're
+63:25 
+
+63:25 going to be using for the full voltage
+63:28 
+
+63:28 system that we'll be moving to. All
+63:30 
+
+63:30 right. See this picture here.
+63:35 
+
+63:35 All right. See this cable here? These
+63:37 
+
+63:37 copper cables. And if I'm using a single
+63:40 
+
+63:40 core of these copper cables, that's like
+63:42 
+
+63:42 a 250 KC mil cable. All right. What
+63:45 
+
+63:45 happens is that it's very very difficult
+63:48 
+
+63:48 all right to bend these cables. All
+63:50 
+
+63:50 right. So to get to from here all right
+63:56 
+
+63:56 into your bus bar with a single copper
+63:58 
+
+63:58 cable is good that you have a single
+64:00 
+
+64:00 copper cable that can all be nice and
+64:03 
+
+64:03 fine as long you rated the
+64:04 
+
+64:04 cross-sectional area to rate the current
+64:07 
+
+64:07 current
+64:09 
+
+64:09 the current demand from your plant and
+64:11 
+
+64:11 your bus bar copper bars are rated
+64:14 
+
+64:14 appropriately. There's a couple rating
+64:16 
+
+64:16 that need to be done. All right. Your
+64:18 
+
+64:18 cable
+64:20 
+
+64:20 cable current rating.
+64:23 
+
+64:23 All right.
+64:26 
+
+64:26 And your bus bar
+64:29 
+
+64:29 current rating is all depends on your
+64:34 
+
+64:34 on your load mean your demand of your
+64:38 
+
+64:38 operation. So this current rating that I
+64:41 
+
+64:41 mention here is very important. as
+64:43 
+
+64:43 engineers, you guys get out there and
+64:45 
+
+64:45 you're designing systems, you're putting
+64:47 
+
+64:47 a new plant, new operation, pumps,
+64:49 
+
+64:49 motors, whatever, machines. All right,
+64:52 
+
+64:52 in any new installation, if you're going
+64:54 
+
+64:54 to put in a bus bar, the copper, the
+64:56 
+
+64:56 cross-sectional area, all right, let me
+64:59 
+
+64:59 see if I can get this say this copper
+64:60 
+
+65:00 bars here.
+65:03 
+
+65:03 All right, where these logs for these
+65:05 
+
+65:05 cables are connected and your breakers
+65:07 
+
+65:07 are connected. This is your bus bar
+65:09 
+
+65:09 here. Just one phase, for example.
+65:12 
+
+65:12 part of your bus bar. So this is your
+65:14 
+
+65:14 red phase.
+65:17 
+
+65:17 The cross-sectional area of this copper.
+65:19 
+
+65:19 All right. On your bus bar, you must
+65:21 
+
+65:21 have that rated for your load excess
+65:25 
+
+65:25 exceeding your load demand. All right.
+65:28 
+
+65:28 If your load, for example, your demand
+65:30 
+
+65:30 your your demand is 2,000 amps for
+65:32 
+
+65:32 normal operation, you you have to size
+65:35 
+
+65:35 these copper bars here. All right. that
+65:38 
+
+65:38 you're seeing these pictures here that
+65:40 
+
+65:40 I'm
+65:43 
+
+65:43 wrong picture here. I I just need to
+65:45 
+
+65:45 switch between some.
+65:51 
+
+65:51 There's one I really wanted to show you
+65:53 
+
+65:53 guys, but I don't have that. I have to
+65:54 
+
+65:54 search for that. Let me get back to
+65:57 
+
+65:57 where the sharing is. Beautiful. There
+65:59 
+
+65:59 we go.
+66:06 
+
+66:06 All right. Right? You see these copper
+66:08 
+
+66:08 bars here.
+66:09 
+
+66:09 All right. So the you have to make sure
+66:12 
+
+66:12 that these bars they're rated they have
+66:14 
+
+66:14 their calculations are done online that
+66:17 
+
+66:17 they're greater than if your load is
+66:19 
+
+66:19 2,000 amps that this we're probably
+66:20 
+
+66:20 going to reach in the range of 4,000
+66:22 
+
+66:22 amps. You don't want to go too high
+66:24 
+
+66:24 because copper is expensive also but you
+66:26 
+
+66:26 must have to plan for spare capacity.
+66:29 
+
+66:29 All right maybe 5,000 amps. You don't
+66:31 
+
+66:31 want to go there with expanded
+66:32 
+
+66:32 operation. So you rate this because this
+66:35 
+
+66:35 is bar when you put it in um if you need
+66:38 
+
+66:38 to expand your your your bus bar, you
+66:40 
+
+66:40 just don't pick up a piece of copper a
+66:43 
+
+66:43 copper flat copper bar and and bolt it
+66:45 
+
+66:45 on to one and expand it and put a
+66:47 
+
+66:47 breaker there. No. All right. Your
+66:50 
+
+66:50 current rating is critical. And not only
+66:53 
+
+66:53 your copper bar for your bus copper for
+66:55 
+
+66:55 your bus bar, your current your cable.
+66:59 
+
+66:59 All right, your cable. Each cable has a
+67:02 
+
+67:02 cross-sectional area and each cable is
+67:05 
+
+67:05 rated has a current rating. You need to
+67:08 
+
+67:08 know what that current rating is. 2,000
+67:10 
+
+67:10 amps. All right. You can use multiple of
+67:13 
+
+67:13 one single core cable or you can use
+67:16 
+
+67:16 multicore cable. A multi-core cable
+67:19 
+
+67:19 means you have multiple in one cable.
+67:22 
+
+67:22 You can have four different cables
+67:23 
+
+67:23 inside. A single core cable meaning that
+67:26 
+
+67:26 it's one cable is only one core of
+67:28 
+
+67:28 copper wire. when we get the cable you
+67:30 
+
+67:30 guys will see that and you can have you
+67:33 
+
+67:33 know multiple of these here connected
+67:36 
+
+67:36 but you must know what that current
+67:38 
+
+67:38 rating is as I mentioned before very
+67:40 
+
+67:40 important that you rate the cable
+67:43 
+
+67:43 appropriately all right in terms of
+67:45 
+
+67:45 current rating and your low demand
+67:48 
+
+67:48 always look up at the chart we get to
+67:49 
+
+67:49 that when we get to to cabling. All
+67:51 
+
+67:51 right so how did we get here? Um,
+67:57 
+
+67:57 right. We're dealing with the the fact
+67:59 
+
+67:59 why there were multiple cable cuz very
+68:00 
+
+68:00 difficult to deal with very heavy copper
+68:03 
+
+68:03 cable to bend them. All right. So, the
+68:06 
+
+68:06 point I was going I was trying to get
+68:08 
+
+68:08 get across to you guys was
+68:12 
+
+68:12 when you're working with copper cables
+68:14 
+
+68:14 sometimes is, you know, you want to
+68:20 
+
+68:20 choose your cable appropriately. You
+68:22 
+
+68:22 don't want, you know, at the same time,
+68:23 
+
+68:23 you do not want plenty and numerous
+68:26 
+
+68:26 basically small cables connected because
+68:28 
+
+68:28 it's easy for you to work with. You got
+68:31 
+
+68:31 to balance that against the difficult
+68:34 
+
+68:34 position that you need to connect and
+68:36 
+
+68:36 bend those copper cables against using
+68:38 
+
+68:38 multiple of a big cable. That's
+68:41 
+
+68:41 something that you know is subjective,
+68:43 
+
+68:43 completely subjective based on the
+68:44 
+
+68:44 installer and the designer of a system.
+68:48 
+
+68:48 Well, that should let you know that when
+68:50 
+
+68:50 you see four cable here, it's probably
+68:53 
+
+68:53 was easier for these guys to pull in and
+68:56 
+
+68:56 bend these four cables and connect it to
+68:57 
+
+68:57 the secondary side of this transformer
+68:60 
+
+68:60 and connect these four to one phase.
+69:02 
+
+69:02 This four to one phase and this four to
+69:04 
+
+69:04 one phase against taking one solid. So
+69:08 
+
+69:08 let's say for example these four cable
+69:10 
+
+69:10 each one was 50 mm square
+69:14 
+
+69:14 m² that's a total of four uh 50 that's
+69:18 
+
+69:18 200
+69:20 
+
+69:20 mm m square in total you can have one
+69:23 
+
+69:23 cable at that size 200 mm square
+69:26 
+
+69:26 cross-sectional area against 4x 50 like
+69:29 
+
+69:29 you're seeing there but it's going to be
+69:31 
+
+69:31 harder to work and bend those cables and
+69:33 
+
+69:33 crimp them put logs on them and maneuver
+69:36 
+
+69:36 them into the bus bar All right. It's
+69:39 
+
+69:39 kind of subjective there when based on
+69:41 
+
+69:41 again you don't want to get at the same
+69:43 
+
+69:43 time I don't establish this here. So
+69:45 
+
+69:45 don't get me wrong and you go back and
+69:46 
+
+69:46 say I say it's easier to work with
+69:48 
+
+69:48 smaller cable and you go and use 20 25
+69:52 
+
+69:52 mm square cable because easier to pull
+69:54 
+
+69:54 and work with and you have 20 cable
+69:56 
+
+69:56 string up here for one phase 20 for
+69:58 
+
+69:58 another one and 20 for another one. I do
+69:60 
+
+69:60 not mean that. All right. I'm just
+70:02 
+
+70:02 trying to explain a few things here to
+70:04 
+
+70:04 you guys. You understand what I'm
+70:05 
+
+70:05 saying? class.
+70:07 
+
+70:07 >> Yes, sir.
+70:08 
+
+70:08 >> Yes, I got you.
+70:10 
+
+70:10 >> Great.
+70:10 
+
+70:10 >> All right,
+70:11 
+
+70:11 >> sir. Sir, a quick question.
+70:13 
+
+70:13 >> Go ahead.
+70:14 
+
+70:14 >> So, are there any major drawbacks to
+70:16 
+
+70:16 using smaller cables to achieve Well, of
+70:19 
+
+70:19 course, not to the extreme that we just
+70:20 
+
+70:20 mentioned, but um are there any
+70:23 
+
+70:23 drawbacks to using smaller cables?
+70:27 
+
+70:27 Yes, you have voltage drops, you have
+70:29 
+
+70:29 heat dissipation, the type of insulation
+70:31 
+
+70:31 when you get a cables, cables is not
+70:33 
+
+70:33 just picking up a piece of cable and put
+70:35 
+
+70:35 them, you know, make a connection and
+70:37 
+
+70:37 that's about it. Uh again we deal deal
+70:40 
+
+70:40 with cable when we get to cable in a
+70:42 
+
+70:42 little more detail but cables
+70:45 
+
+70:45 you have [snorts]
+70:47 
+
+70:47 heat losses you have voltage drops in
+70:50 
+
+70:50 cables based on the resistance of the
+70:51 
+
+70:51 cable you have more heat losses more
+70:53 
+
+70:53 voltage drop based on the sizing they
+70:55 
+
+70:55 determine the voltage drop and the load
+70:57 
+
+70:57 that they're carrying. All right. So,
+71:01 
+
+71:01 depends on the type of installation that
+71:03 
+
+71:03 you're doing. And then it physically the
+71:06 
+
+71:06 mounting of the cable physically to your
+71:08 
+
+71:08 distribution point. Here, this bar here,
+71:11 
+
+71:11 if you notice this bar, if I open this
+71:13 
+
+71:13 up a little bit more, you know, is is is
+71:16 
+
+71:16 something you have to take as you have
+71:18 
+
+71:18 to take these things into consideration.
+71:20 
+
+71:20 And you don't just go and buy small
+71:23 
+
+71:23 cables, multiple cables. That's not the
+71:25 
+
+71:25 point I'm trying to make. You see there
+71:28 
+
+71:28 is limited space on the this coming out
+71:31 
+
+71:31 of the transformer secondary side here
+71:34 
+
+71:34 on this
+71:36 
+
+71:36 bar that is coming out here. This copper
+71:38 
+
+71:38 bar it's actually copper but it's just
+71:39 
+
+71:39 because it's is tinted with some they
+71:42 
+
+71:42 have some silver over it to prevent some
+71:43 
+
+71:43 um you know rusting and these things.
+71:45 
+
+71:45 There's going to be corrosion on these
+71:47 
+
+71:47 bars too. So if you come out here, you
+71:51 
+
+71:51 want to go what you said, you know,
+71:53 
+
+71:53 small cables, you do not have the room
+71:56 
+
+71:56 for the lugs to fit on to the bar and
+72:00 
+
+72:00 you're going to do an installation.
+72:02 
+
+72:02 These are things you need to think ahead
+72:04 
+
+72:04 and you pull in 20 25 mm cable against,
+72:09 
+
+72:09 you know, one or two 50 mm cable. And
+72:14 
+
+72:14 when you pull these in, you realize,
+72:15 
+
+72:15 hey, I have a problem. I don't have
+72:17 
+
+72:17 enough log space because every time you
+72:19 
+
+72:19 you don't basically connect a cable
+72:22 
+
+72:22 directly to the to the face here with a
+72:24 
+
+72:24 with a washer and a and a and and a nut.
+72:28 
+
+72:28 You put a proper lug. This you call a
+72:30 
+
+72:30 lug here. This section here for those of
+72:33 
+
+72:33 who don't know don't have that
+72:35 
+
+72:35 experience. You have to crimp this on.
+72:37 
+
+72:37 All right. That's a log. All right. And
+72:39 
+
+72:39 then you do have to have the space for
+72:42 
+
+72:42 that log to mount onto here.
+72:45 
+
+72:45 And when you pull in 20 of these here,
+72:48 
+
+72:48 you don't have that room. What do you
+72:49 
+
+72:49 do? You go back to the boss and say,
+72:50 
+
+72:50 "Boss, I I made a mistake. I bite 20 of
+72:52 
+
+72:52 this. I now go to go and buy two lengths
+72:54 
+
+72:54 of 50 mm square cable." All right? So,
+72:58 
+
+72:58 at that point in time, if you know some
+73:01 
+
+73:01 boss will say, "You got to go and find a
+73:03 
+
+73:03 new job because a copper cable based on
+73:06 
+
+73:06 the length of the run can cost hundreds
+73:09 
+
+73:09 of thousands of dollars and based on
+73:10 
+
+73:10 again the size of some cable can go into
+73:12 
+
+73:12 the millions of dollars, right? That's
+73:14 
+
+73:14 why they steal cables so quick in in in
+73:16 
+
+73:16 the country, you know,
+73:20 
+
+73:20 there reasons.
+73:22 
+
+73:22 They're very expensive cables.
+73:26 
+
+73:26 All right? So, you need to take these
+73:27 
+
+73:27 things into consideration.
+73:29 
+
+73:29 Your room that you have and how you're
+73:31 
+
+73:31 going to mount finally mount those
+73:33 
+
+73:33 cables onto the destination point. You
+73:36 
+
+73:36 know, the room in the cable tray that
+73:38 
+
+73:38 you have. You see here, you only have
+73:40 
+
+73:40 two two space available for logs to come
+73:43 
+
+73:43 in. All right. Two on one side and two
+73:45 
+
+73:45 on the other side. And that's it. That's
+73:46 
+
+73:46 it. That's the end. If not, you have to
+73:49 
+
+73:49 start removing these cables here
+73:51 
+
+73:51 physically.
+73:52 
+
+73:52 And then log them with one bigger log.
+73:55 
+
+73:55 If you can have that space in between
+73:56 
+
+73:56 with a bigger size of cable, you know,
+73:59 
+
+73:59 if you have to add additional load and
+74:00 
+
+74:00 you run out of room here, you can keep
+74:02 
+
+74:02 very expensive. One mistake can cost the
+74:05 
+
+74:05 company millions of dollars. Must be
+74:07 
+
+74:07 taken into consideration. So, I want to
+74:09 
+
+74:09 establish that point. It's physically
+74:11 
+
+74:11 hard to work with. All right. But in
+74:13 
+
+74:13 this drawing here, I wish you in this
+74:16 
+
+74:16 drawing it is a it was difficult to pull
+74:18 
+
+74:18 these cables in.
+74:21 
+
+74:21 All right,
+74:25 
+
+74:25 let me get let me get this one on here.
+74:27 
+
+74:27 In this drawing here
+74:30 
+
+74:30 was not easy to work with cables in this
+74:33 
+
+74:33 size here. These are 250 KC MS cable.
+74:42 
+
+74:42 But it was based on the installation.
+74:46 
+
+74:46 The installation required to be done
+74:50 
+
+74:50 with that size of cable. Where where a
+74:52 
+
+74:52 picture going
+75:05 
+
+75:05 bear with me. Let me just I have a few
+75:08 
+
+75:08 pictures open up just now.
+75:14 
+
+75:14 Ah, it's this one here.
+75:18 
+
+75:18 All right.
+75:35 
+
+75:35 Mercy. Where did that go?
+75:40 
+
+75:40 I sure had a big cable here somewhere.
+75:46 
+
+75:46 Anyway, when I find that picture, I
+75:48 
+
+75:48 would I will share it to you guys again
+75:49 
+
+75:49 when we get to PV system. But um yeah it
+75:53 
+
+75:53 is it is based on the reality of the
+75:56 
+
+75:56 operation. You have to plan ahead. You
+75:59 
+
+75:59 don't plan
+76:00 
+
+76:00 during your installation. You may have
+76:02 
+
+76:02 changes to your plan during an
+76:04 
+
+76:04 electrical installation. Bear that in
+76:06 
+
+76:06 mind. You have to work out the details
+76:10 
+
+76:10 where your power is coming from that the
+76:12 
+
+76:12 breaker has the cable capacity to deal
+76:14 
+
+76:14 with it. the the required capacity. The
+76:16 
+
+76:16 breaker, the distribution breaker
+76:20 
+
+76:20 is the cable that's supplying that
+76:22 
+
+76:22 breaker has the capacity if you're going
+76:23 
+
+76:23 to add more load to it.
+76:26 
+
+76:26 What size the cable you're going to use?
+76:27 
+
+76:27 Do you have room in the breaker panel in
+76:30 
+
+76:30 the distribution panel to connect
+76:32 
+
+76:32 additional cables or you can put in
+76:34 
+
+76:34 additional breakers? Things like these
+76:35 
+
+76:35 need to be considered ahead. What is the
+76:37 
+
+76:37 current the installation you're dealing
+76:39 
+
+76:39 with? Why is the rated current of the
+76:41 
+
+76:41 machine that you're installing?
+76:43 
+
+76:43 Then you size the cable appropriately.
+76:46 
+
+76:46 You need to get loss. You need to get a
+76:48 
+
+76:48 cable trays, a route that you're going
+76:50 
+
+76:50 to run these cables, whether going to be
+76:52 
+
+76:52 underground, above ground, clip to wall,
+76:55 
+
+76:55 enclosed cable trays, open cable trays.
+76:59 
+
+76:59 You need to plan ahead. All right? And
+77:01 
+
+77:01 it's very important as an engineer that
+77:03 
+
+77:03 when you're doing design that you take
+77:04 
+
+77:04 these things into consideration. The
+77:06 
+
+77:06 last thing you want is to go and say,
+77:08 
+
+77:08 "Hey, I have the wrong cable or the
+77:10 
+
+77:10 breaker that that you were planning to
+77:12 
+
+77:12 connect to. That breaker don't have the
+77:13 
+
+77:13 capacity and when you turn on the
+77:15 
+
+77:15 machine the breaker trip. Why? Because
+77:16 
+
+77:16 it was a low low current rated breaker
+77:20 
+
+77:20 and the cable supplying it cannot handle
+77:21 
+
+77:21 the operation and you have to clean up
+77:23 
+
+77:23 the installation going back all the way
+77:24 
+
+77:24 back to the bus bar. By that time you
+77:26 
+
+77:26 lose your job. All right? Cost the
+77:28 
+
+77:28 company money and delays in your
+77:30 
+
+77:30 project. So these things must be taken
+77:33 
+
+77:33 into consideration. Very important to
+77:35 
+
+77:35 size cable correctly.
+77:39 
+
+77:39 rakers also to be sized correctly and
+77:41 
+
+77:41 plan ahead. Work a plan out. You know
+77:44 
+
+77:44 these things. You design them before you
+77:47 
+
+77:47 start your installation. Am I clear?
+77:53 
+
+77:53 >> Yes sir.
+77:54 
+
+77:54 >> Yes sir.
+77:54 
+
+77:54 >> Yes sir.
+77:57 
+
+77:57 >> All right. So we were dealing with
+77:58 
+
+77:58 automatic transfer switch and I know we
+77:60 
+
+77:60 diverted quite a bit. All right. in
+78:02 
+
+78:02 automatic transfer switch because
+78:03 
+
+78:03 there's a question that was asked by
+78:05 
+
+78:05 someone whether is only be loss of power
+78:07 
+
+78:07 that automatically automat a transfer
+78:10 
+
+78:10 switch kicks in automatically it's not
+78:13 
+
+78:13 only in loss of power loss of phase a
+78:16 
+
+78:16 low voltage situation then the question
+78:18 
+
+78:18 was asked if do you program these things
+78:20 
+
+78:20 in automatic transfer switch or you can
+78:23 
+
+78:23 activate and deactivate them based on
+78:25 
+
+78:25 the manufacturer of the switch and the
+78:28 
+
+78:28 design of what the features that
+78:30 
+
+78:30 automatic switch has. All right. These
+78:32 
+
+78:32 are research that has to be done to meet
+78:35 
+
+78:35 your need. You do not want to put an
+78:37 
+
+78:37 automatic transfer switch there that
+78:39 
+
+78:39 will not detect a loss of phase or a
+78:42 
+
+78:42 loss or low voltage. All right? You want
+78:45 
+
+78:45 to protect your system and switch off
+78:47 
+
+78:47 whatever that low voltage or is coming
+78:50 
+
+78:50 from or the loss of phase is coming from
+78:52 
+
+78:52 and isolate your power and switch in
+78:56 
+
+78:56 either utility or generator that's going
+78:57 
+
+78:57 to supply the required phases. All
+78:60 
+
+78:60 right. All right for the operation. All
+79:02 
+
+79:02 right, I want to move on. I spend more
+79:05 
+
+79:05 than enough time on automatic transfer
+79:07 
+
+79:07 switch. There is
+79:10 
+
+79:10 these this basically different types of
+79:12 
+
+79:12 I got a lot of notes here. All right,
+79:14 
+
+79:14 it's good that you read these notes and
+79:16 
+
+79:16 try to understand you know
+79:20 
+
+79:20 these notes here. There may be questions
+79:22 
+
+79:22 coming from from from from
+79:25 
+
+79:25 automatic transfer switch notes but I
+79:27 
+
+79:27 want you to understand this one here
+79:28 
+
+79:28 because we did dealt with just now open
+79:32 
+
+79:32 transition
+79:34 
+
+79:34 and we just talk about open transition
+79:36 
+
+79:36 and we talk about closed transition. All
+79:38 
+
+79:38 right and what the term I was using is a
+79:41 
+
+79:41 term that you know you hear about
+79:44 
+
+79:44 probably you know we talk about
+79:47 
+
+79:47 no
+80:01 
+
+80:01 that was the term I was using.
+80:09 
+
+80:09 Return means that if you have switched
+80:11 
+
+80:11 off basically from utility power and
+80:15 
+
+80:15 you've gone to generator which is your
+80:17 
+
+80:17 backup power for whatever reason. All
+80:19 
+
+80:19 right, a breaking return means that
+80:21 
+
+80:21 you're isolated. There's a physical
+80:23 
+
+80:23 disconnect with both generator and
+80:25 
+
+80:25 utility before that whatever the next
+80:27 
+
+80:27 power get onto the bus bar. A breaking
+80:30 
+
+80:30 return is basically all right an open
+80:32 
+
+80:32 transition in the term that we're going
+80:34 
+
+80:34 to use now. open transition
+80:38 
+
+80:38 and a no break return is a closed
+80:40 
+
+80:40 transition. That's just so you guys
+80:42 
+
+80:42 understand because I was using these
+80:44 
+
+80:44 terms here before. A closed transition.
+80:49 
+
+80:49 All right. Closed transition, open
+80:52 
+
+80:52 transition mean there's a break, it
+80:54 
+
+80:54 opens. No break. It was closed always.
+80:58 
+
+80:58 All right. So what what I want to
+80:59 
+
+80:59 quickly run through here is I will start
+81:01 
+
+81:01 to the open transition.
+81:04 
+
+81:04 All right. And in the open transition
+81:06 
+
+81:06 here, you can see we had to have source
+81:08 
+
+81:08 when I mean source one again when I mean
+81:10 
+
+81:10 source one and source two. So you know
+81:13 
+
+81:13 your source one could be source one
+81:16 
+
+81:16 could be a generator.
+81:20 
+
+81:20 And if you can see just for you to
+81:21 
+
+81:21 understand what this is telling this can
+81:23 
+
+81:23 be utility.
+81:26 
+
+81:26 All right. So you can understand as we
+81:28 
+
+81:28 follow through this drawing here.
+81:31 
+
+81:31 All right.
+81:33 
+
+81:33 Now in a open transition you see here
+81:36 
+
+81:36 you have source one. Basically here this
+81:39 
+
+81:39 breaker was closed source two breaker
+81:41 
+
+81:41 was open source one breaker open and as
+81:46 
+
+81:46 you get to there there are different
+81:47 
+
+81:47 transition each block let me let me go a
+81:50 
+
+81:50 little bit slower here each block here
+81:52 
+
+81:52 or rectangle means there are different
+81:55 
+
+81:55 phases in your transition. All right of
+81:59 
+
+81:59 power. So let's say in in a normal
+82:03 
+
+82:03 operation you you're supplying utility
+82:06 
+
+82:06 source one
+82:09 
+
+82:09 let me just make a switch here so I can
+82:12 
+
+82:12 explain this a little bit more in in in
+82:14 
+
+82:14 in line with what we are dealing with
+82:16 
+
+82:16 utility make a switch here I'll call
+82:18 
+
+82:18 that utility and call this generator for
+82:20 
+
+82:20 the ease of the explanation
+82:22 
+
+82:22 all right so let's say an operation for
+82:25 
+
+82:25 example manufacturing plant your primary
+82:28 
+
+82:28 source of power to the plant was
+82:30 
+
+82:30 utility. All right. So utility here is
+82:34 
+
+82:34 what we refer to as your source one. The
+82:36 
+
+82:36 break is closed. Everything is fine with
+82:39 
+
+82:39 your load. When a ATS switch in
+82:42 
+
+82:42 operation, say for example, I lost
+82:45 
+
+82:45 source one meaning I lost the utility
+82:47 
+
+82:47 power. What's how the sequence of
+82:50 
+
+82:50 operations is going to be? For example,
+82:52 
+
+82:52 when I lost utility power, meaning that
+82:54 
+
+82:54 this breaker here, right, source one, I
+82:57 
+
+82:57 need to switch. When I lost utility, my
+82:60 
+
+82:60 ATS automatic transfer switch will have
+83:02 
+
+83:02 to move to generator power because I
+83:05 
+
+83:05 have it in auto mode. Automatically
+83:07 
+
+83:07 going to switch on and bring the
+83:08 
+
+83:08 generators online. So here everything is
+83:11 
+
+83:11 normal. My source one is working. Then I
+83:14 
+
+83:14 have a failure in utility power. When I
+83:17 
+
+83:17 have a failure in utility power, you see
+83:19 
+
+83:19 here source one gener the utility power
+83:22 
+
+83:22 the breakers open.
+83:24 
+
+83:24 Generator start up that mean there's a
+83:26 
+
+83:26 dead bus. There's no power to the bus.
+83:30 
+
+83:30 The both breakers are open and then when
+83:34 
+
+83:34 generator is is speed builds up 50 Hz
+83:38 
+
+83:38 415 volts only then the source to come
+83:41 
+
+83:41 online on the bus bar. So here we have a
+83:44 
+
+83:44 open transition or a break in return.
+83:48 
+
+83:48 All right, [clears throat]
+83:50 
+
+83:50 I I use the word return but so there's a
+83:52 
+
+83:52 breaking power there. I got to explain
+83:54 
+
+83:54 that again one more time. Close
+83:56 
+
+83:56 transition is different here. Similar
+83:58 
+
+83:58 situation as above. I was using utility
+84:02 
+
+84:02 as my main source of power. Then there's
+84:06 
+
+84:06 a problem with utility. All right. And
+84:08 
+
+84:08 when there's a problem with utility and
+84:10 
+
+84:10 I want to switch switch over to source
+84:13 
+
+84:13 two, I do not in this case here I have
+84:16 
+
+84:16 to establish this a little bit
+84:18 
+
+84:18 differently. I don't lost power. I want
+84:19 
+
+84:19 to switch power. All right. I want to
+84:22 
+
+84:22 switch power from source one to source
+84:25 
+
+84:25 two. I must establish that for you to
+84:27 
+
+84:27 understand this second rectangle here. I
+84:30 
+
+84:30 want to switch power from source one to
+84:34 
+
+84:34 source two. But I don't want any
+84:37 
+
+84:37 breaking power to my bus bar. So I
+84:40 
+
+84:40 synchronize source one and source two
+84:42 
+
+84:42 with both breakers on the bus bar
+84:45 
+
+84:45 connected to the load. Only after
+84:47 
+
+84:47 they're synchronized and source two come
+84:49 
+
+84:49 online. only then do I isolate source
+84:53 
+
+84:53 one which is utility power. All right.
+84:56 
+
+84:56 And if I go back and rephrase what I was
+84:58 
+
+84:58 saying earlier and I'm not going to say
+85:00 
+
+85:00 I'm not going to use the term loss in
+85:02 
+
+85:02 power now
+85:05 
+
+85:05 I have to move from source one to source
+85:08 
+
+85:08 two utility power. I want to switch to
+85:11 
+
+85:11 generator power. For me to do that in a
+85:14 
+
+85:14 open transition system with for example
+85:17 
+
+85:17 in one with a single breaker that we
+85:20 
+
+85:20 have on a ATS I have to isolate both of
+85:23 
+
+85:23 them. Both breakers cannot be closed at
+85:25 
+
+85:25 the same time. Physically in that case
+85:27 
+
+85:27 it was not possible.
+85:29 
+
+85:29 All right. And some cases there are
+85:31 
+
+85:31 mechanically a mechanical interlocks
+85:33 
+
+85:33 that prevent that from happening. If I
+85:36 
+
+85:36 want to switch from source one that's
+85:38 
+
+85:38 utility to generator in this case I have
+85:39 
+
+85:39 to open both breaker and that's where
+85:42 
+
+85:42 here I lost power the load everything is
+85:43 
+
+85:43 is down total blackout here and only
+85:46 
+
+85:46 then do I close generator power and then
+85:49 
+
+85:49 load basically get back power on and the
+85:52 
+
+85:52 operation starts again.
+85:55 
+
+85:55 The difference here is that you only
+85:57 
+
+85:57 release power from one
+86:00 
+
+86:00 here
+86:02 
+
+86:02 when the second one was already online
+86:05 
+
+86:05 meaning that it was supplying power to
+86:07 
+
+86:07 the bus bar. So we have both source of
+86:10 
+
+86:10 power to the bar. They're both
+86:11 
+
+86:11 synchronized everything is fine voltage
+86:14 
+
+86:14 and frequency and only then do I release
+86:17 
+
+86:17 the utility power for my load. So in
+86:20 
+
+86:20 this case the load there's no loss in
+86:22 
+
+86:22 power here and the operation keep
+86:24 
+
+86:24 running smoothly.
+86:26 
+
+86:26 All right. There are as again mentioned
+86:27 
+
+86:27 they are manual, automatic,
+86:29 
+
+86:29 non-automatic mode of operation
+86:32 
+
+86:32 [snorts] on ATS and they're just I just
+86:34 
+
+86:34 put some breakers here. So you who never
+86:36 
+
+86:36 seen a a a breaker some some of the
+86:39 
+
+86:39 breakers are switch
+86:41 
+
+86:41 these are just general type of breaker
+86:43 
+
+86:43 molded case. We do circuit breakers in
+86:46 
+
+86:46 one of the one slide in one of the
+86:48 
+
+86:48 session. This is some pictures that I
+86:51 
+
+86:51 pull out randomly and put here. All
+86:54 
+
+86:54 right.
+86:56 
+
+86:56 So for ATS again these are very
+86:60 
+
+87:00 important information. These are
+87:02 
+
+87:02 information that you know you can be
+87:04 
+
+87:04 tested on. All right.
+87:08 
+
+87:08 I will not necessarily ask you to draw
+87:10 
+
+87:10 us a tree source utility utility
+87:12 
+
+87:12 generator diagram. I'm not that's
+87:15 
+
+87:15 outside of what we require for you to
+87:17 
+
+87:17 do. All right. Neither would I ask you
+87:20 
+
+87:20 this here but it's a good information
+87:21 
+
+87:21 for you to know. All right. I may ask
+87:24 
+
+87:24 you on this one here
+87:27 
+
+87:27 and on these conditions here. Very
+87:29 
+
+87:29 important.
+87:31 
+
+87:31 Any question?
+87:35 
+
+87:35 >> You guys are seeing that drawing that
+87:37 
+
+87:37 I've been scrolling through just now.
+87:40 
+
+87:40 Yes. No.
+87:43 
+
+87:43 >> No sir.
+87:44 
+
+87:44 >> No off
+87:48 
+
+87:48 >> and nobody said nothing.
+87:50 
+
+87:50 I don't realize I was not sharing that
+87:52 
+
+87:52 drawing and I went through the entire
+87:53 
+
+87:53 operation and no nobody said a word.
+87:56 
+
+87:56 >> It would have I was going to say
+87:58 
+
+87:58 something sorry but they say it was my
+87:60 
+
+87:60 problem.
+88:02 
+
+88:02 >> Goodness mercy. I can't imagine I
+88:04 
+
+88:04 actually went through an entire section
+88:06 
+
+88:06 here and nothing was showing online and
+88:11 
+
+88:11 nobody said nothing.
+88:14 
+
+88:14 >> Sorry, I just come with the whole class
+88:16 
+
+88:16 cuz I thought it was my problem.
+88:18 
+
+88:18 >> Okay. All right, so let's get back
+88:20 
+
+88:20 online. All right, automatic transfer
+88:22 
+
+88:22 switches.
+88:31 
+
+88:31 All right, we're talking about
+88:33 
+
+88:33 definitions, different ATS transition
+88:36 
+
+88:36 type. All right, we're talking about
+88:39 
+
+88:39 open transition.
+88:41 
+
+88:41 And in open translation I was just
+88:43 
+
+88:43 explaining this here and and I realized
+88:46 
+
+88:46 that nobody was following anything and
+88:48 
+
+88:48 nobody said nothing. All right. So you
+88:51 
+
+88:51 guys need to say these things you know I
+88:52 
+
+88:52 need to get a feedback from the class
+88:54 
+
+88:54 that you guys are following. It's
+88:55 
+
+88:55 important that when we move on to a
+88:57 
+
+88:57 topic that you're clear on what we're
+88:59 
+
+88:59 dealing with. All right.
+89:04 
+
+89:04 >> Yes sir.
+89:04 
+
+89:04 >> Am I getting true to everybody here?
+89:08 
+
+89:08 >> Jayen.
+89:10 
+
+89:10 Yes, sir.
+89:10 
+
+89:10 >> Frank Wad. Troy Phillips.
+89:13 
+
+89:13 >> Yes, sir.
+89:14 
+
+89:14 >> Troy Phillips. Is this your first class?
+89:16 
+
+89:16 Troy Phillips?
+89:17 
+
+89:17 >> No, sir. No.
+89:19 
+
+89:19 >> Okay. Leon Pad,
+89:23 
+
+89:23 you're following. We're moving too fast.
+89:25 
+
+89:25 You're missing anything here?
+89:28 
+
+89:28 >> No sir.
+89:29 
+
+89:29 >> Christopher Eiffel.
+89:35 
+
+89:35 Sandia Singh
+89:38 
+
+89:38 >> following sir.
+89:42 
+
+89:42 >> Trevon
+89:44 
+
+89:44 Shimmer Adams.
+89:48 
+
+89:48 >> Yes sir. Following excellently.
+89:49 
+
+89:49 >> Seion Smith.
+89:53 
+
+89:53 Yeah. I have a limited number of persons
+89:55 
+
+89:55 in class today. I'm not sure why so many
+89:57 
+
+89:57 persons are absent. Darren Darren not
+90:02 
+
+90:02 following sir. Clyde Robinson.
+90:06 
+
+90:06 >> Yes, sir. Good to go. Thank you very
+90:08 
+
+90:08 much.
+90:09 
+
+90:09 >> Elisha. Elisha Clark.
+90:15 
+
+90:15 >> Yes, sir. Following Elisa. My name is
+90:18 
+
+90:18 >> Elisa. Elisa. Elisa. Darren. Josiah.
+90:23 
+
+90:23 >> Darren. Josiah.
+90:26 
+
+90:26 >> Following her.
+90:27 
+
+90:27 >> Good. All right. So basically I'm going
+90:30 
+
+90:30 to draw what you have on screen because
+90:31 
+
+90:31 I went through that just now and I
+90:33 
+
+90:33 didn't realize that nobody was looking
+90:34 
+
+90:34 at the picture. I'm just basically going
+90:36 
+
+90:36 to put exactly what is there on board.
+90:39 
+
+90:39 Hopefully these illustrations sometimes
+90:41 
+
+90:41 when you see them when you're drawing
+90:42 
+
+90:42 you kind of remember them a little bit
+90:43 
+
+90:43 more than just a static drawing.
+90:47 
+
+90:47 All right. So in the first stage of a
+90:50 
+
+90:50 transition and let's say we are dealing
+90:52 
+
+90:52 with open transition
+90:57 
+
+90:57 means that you're transitioning the word
+90:59 
+
+90:59 transition mean you're transitioning
+91:01 
+
+91:01 from one power source to a different
+91:05 
+
+91:05 power source either from utility to
+91:09 
+
+91:09 generator or from generator to utility.
+91:14 
+
+91:14 All right. Utility means like GPL and
+91:17 
+
+91:17 your generator of course like your
+91:19 
+
+91:19 standby generator.
+91:21 
+
+91:21 All right.
+91:23 
+
+91:23 Excuse me. So open transition
+91:27 
+
+91:27 meaning at some point in the transition
+91:30 
+
+91:30 from one power source to the next power
+91:32 
+
+91:32 source to your plant or the operation
+91:36 
+
+91:36 means that there is a break in that
+91:37 
+
+91:37 transition. It is open meaning both
+91:40 
+
+91:40 breakers of the source power which is
+91:43 
+
+91:43 source one
+91:46 
+
+91:46 which we can say utility
+91:50 
+
+91:50 source two which is your generator.
+91:56 
+
+91:56 Meaning that when you're transitioning
+91:58 
+
+91:58 power from one source to the next in a
+92:02 
+
+92:02 open transition, it means that the
+92:03 
+
+92:03 breaker for both of them at one point in
+92:08 
+
+92:08 the transitioning period,
+92:11 
+
+92:11 both breakers are open and there is no
+92:14 
+
+92:14 power. If you use again a bus bar, the
+92:17 
+
+92:17 copper bar, I'm just using one single
+92:19 
+
+92:19 line here. But of course there are three
+92:21 
+
+92:21 lines four lines sorry a red yellow blue
+92:26 
+
+92:26 neutral just for better illustration it
+92:28 
+
+92:28 means that
+92:32 
+
+92:32 the circuit breaker
+92:34 
+
+92:34 your CB all right [clears throat] you
+92:38 
+
+92:38 have lost power completely
+92:41 
+
+92:41 all right in an open transition and
+92:42 
+
+92:42 there's no power on the bar
+92:46 
+
+92:46 right all right and to going through the
+92:47 
+
+92:47 sequence of the transition
+92:52 
+
+92:52 All right. And this was my main source
+92:54 
+
+92:54 of power mean this breaker just this is
+92:56 
+
+92:56 representing this circuit breaker here.
+92:59 
+
+92:59 One point to the next when it breaker
+93:02 
+
+93:02 close power move from here or current
+93:04 
+
+93:04 move from here to here. All right.
+93:08 
+
+93:08 One is open
+93:10 
+
+93:10 and one is closed. That's normal
+93:12 
+
+93:12 operation. All right. You're feeding the
+93:15 
+
+93:15 load. This is your load from the bus bar
+93:17 
+
+93:17 like motortos and computers and machines
+93:20 
+
+93:20 and whatever.
+93:22 
+
+93:22 All right, your next step is that you
+93:24 
+
+93:24 want to switch from source one and you
+93:27 
+
+93:27 want to go to source two. The only
+93:30 
+
+93:30 possible means of an open transition
+93:33 
+
+93:33 system or open transition or automatic
+93:36 
+
+93:36 transfer switch
+93:39 
+
+93:39 that has an open transition. The only
+93:41 
+
+93:41 possible mode of that operation is like
+93:43 
+
+93:43 this here.
+93:46 
+
+93:46 where both circuit breakers on on source
+93:50 
+
+93:50 one and source two has to be open. All
+93:53 
+
+93:53 right, there's no power connected to
+93:55 
+
+93:55 these here. All right, your load
+93:58 
+
+93:58 equals zero amps basically if I can put
+94:02 
+
+94:02 it that way. Load equal to here you're
+94:05 
+
+94:05 running normal operation. They both has
+94:08 
+
+94:08 to be open before you switch from one
+94:11 
+
+94:11 from one to two. And the next stage of
+94:14 
+
+94:14 the operation if I put that down with a
+94:16 
+
+94:16 little joint. This is very basic. All
+94:18 
+
+94:18 right. This is open. Then you close is
+94:21 
+
+94:21 this here. This is source one. Source
+94:24 
+
+94:24 two. This is my load here connect to the
+94:27 
+
+94:27 to the bus bar. Meaning at this point
+94:30 
+
+94:30 here the break on [clears throat] source
+94:32 
+
+94:32 two is closed and there's power to the
+94:34 
+
+94:34 load. Open transation. Excuse me. All
+94:38 
+
+94:38 right. The other point I was going to
+94:40 
+
+94:40 was making when I was explaining the
+94:42 
+
+94:42 notes that nobody was seeing on online
+94:44 
+
+94:44 was a system called close transition.
+94:53 
+
+94:53 All right. And then close transition.
+94:55 
+
+94:55 Again, I have the same situation here. I
+94:57 
+
+94:57 have source one. I'm just going to use
+94:59 
+
+94:59 source one. We're really behind time.
+95:00 
+
+95:00 We're supposed to get past PV system
+95:04 
+
+95:04 today. All right. Source one. source two
+95:06 
+
+95:06 and I have my load here L and I have
+95:09 
+
+95:09 everything is fine and nice one breaker
+95:11 
+
+95:11 is open I'm supplying power using
+95:14 
+
+95:14 utility here source one is my utility in
+95:16 
+
+95:16 this case everything is fine but I need
+95:19 
+
+95:19 to switch to source two and I'm using a
+95:21 
+
+95:21 closed transition there's no breaking
+95:23 
+
+95:23 power the next step in this operation is
+95:27 
+
+95:27 this here I have a case where I have to
+95:29 
+
+95:29 synchronize and bring my source one and
+95:32 
+
+95:32 source two synchronize both of the
+95:34 
+
+95:34 breakers are closed close at the same
+95:36 
+
+95:36 time supplying power to the to the load
+95:38 
+
+95:38 center or the bus bar. Both of them are
+95:41 
+
+95:41 closed but they can only close when
+95:43 
+
+95:43 they're synchronized meaning voltage and
+95:45 
+
+95:45 frequency.
+95:47 
+
+95:47 Important and only after that my third
+95:50 
+
+95:50 phase of my operation or transition
+95:53 
+
+95:53 sorry my third transitioning stage is
+95:55 
+
+95:55 that source one breaker then opens and
+95:59 
+
+95:59 source two will remain closed and
+96:01 
+
+96:01 there's no breaking power to my load. My
+96:04 
+
+96:04 load will continue or the plant will
+96:06 
+
+96:06 continue to operate. That's a closed
+96:09 
+
+96:09 transition. Am I clear?
+96:12 
+
+96:12 >> Yes sir.
+96:12 
+
+96:12 >> Right.
+96:13 
+
+96:13 >> Yes.
+96:14 
+
+96:14 >> All right. So I need to close this. I
+96:17 
+
+96:17 think we spend enough time. So I'm just
+96:19 
+
+96:19 explaining that you guys was not looking
+96:20 
+
+96:20 this you can be tested on this section
+96:22 
+
+96:22 here from here. Very important that you
+96:24 
+
+96:24 understand this here. Close open
+96:27 
+
+96:27 transition modes of operation.
+96:30 
+
+96:30 All right. I'll post these notes up.
+96:33 
+
+96:33 This part is just for your information
+96:35 
+
+96:35 above here. All right. Three power
+96:37 
+
+96:37 source is just a good illustration. Two
+96:39 
+
+96:39 power source. Two power source. It's
+96:43 
+
+96:43 good illustration. It's good to know.
+96:45 
+
+96:45 All right.
+96:48 
+
+96:48 You can't be tested. And this is just
+96:49 
+
+96:49 some example of some circuit breakers
+96:51 
+
+96:51 here.
+96:52 
+
+96:52 All right. I need to move on. If there's
+96:54 
+
+96:54 no question on automatic transfer
+96:56 
+
+96:56 switch, I need to move on and move on
+96:58 
+
+96:58 pretty quick.
+97:01 
+
+97:01 I only get 8 minutes more, but I want to
+97:02 
+
+97:02 start. I want to intro want to introduce
+97:04 
+
+97:04 this this this topic here. Any question?
+97:08 
+
+97:08 Everybody following? Everybody's okay so
+97:10 
+
+97:10 far?
+97:11 
+
+97:11 >> Yes, sir. Clear.
+97:12 
+
+97:12 >> Okay. Go, sir. Please move on.
+97:14 
+
+97:14 >> All right. So, I need to move on here
+97:17 
+
+97:17 quickly. Let me share this. This
+97:18 
+
+97:18 information will be posted on Moodle.
+97:21 
+
+97:21 So, don't don't worry too much about it.
+97:22 
+
+97:22 All information that we discuss here in
+97:24 
+
+97:24 class, we will be doing that. We're
+97:26 
+
+97:26 still on power generation here.
+97:29 
+
+97:29 All right. But I want to move on to a
+97:31 
+
+97:31 section of power generation. All right.
+97:33 
+
+97:33 There are different I just draw some
+97:34 
+
+97:34 pictures here of some things. I wanted
+97:36 
+
+97:36 to do some open and close loop uh close
+97:39 
+
+97:39 sorry open and close cycle um turbines.
+97:43 
+
+97:43 Again as I mentioned some of you may be
+97:45 
+
+97:45 working with when you finish with with
+97:49 
+
+97:49 the
+97:50 
+
+97:50 uh oil and gas in the oil and gas
+97:52 
+
+97:52 system. All right. Before I get to this
+97:55 
+
+97:55 but you know there are there are
+97:57 
+
+97:57 different turbines here. I have here
+97:60 
+
+98:00 natural gas system
+98:02 
+
+98:02 as an example of a few things here
+98:04 
+
+98:04 quickly just for information purposes.
+98:07 
+
+98:07 All right, the gas to shore project
+98:09 
+
+98:09 that's going on right now in Wales. All
+98:11 
+
+98:11 right, they're using a closed cycle uh
+98:14 
+
+98:14 [clears throat]
+98:15 
+
+98:15 a closed cycle turbine closed cycle gas
+98:18 
+
+98:18 tine system closed cycle. All right,
+98:21 
+
+98:21 this gas to shore project if the FPSOs
+98:25 
+
+98:25 then we we have basically in the country
+98:27 
+
+98:27 presently two major supplier of services
+98:31 
+
+98:31 to the FPSOs
+98:33 
+
+98:33 on our offshore. We have MODC right now
+98:37 
+
+98:37 that's running a few. We have SBM.
+98:41 
+
+98:41 SBM that's running a few and they have
+98:43 
+
+98:43 one a couple MODC has another one
+98:45 
+
+98:45 building and SBM has two more planned.
+98:47 
+
+98:47 one is coming in January, sailing in
+98:49 
+
+98:49 January. They have close cycle and SBM
+98:54 
+
+98:54 has open cycle.
+98:56 
+
+98:56 All right, this is the prime mover we're
+98:58 
+
+98:58 dealing with here. This is your prime
+99:01 
+
+99:01 mover, right? Which is your gas turbine.
+99:05 
+
+99:05 Remember that, right? Your alternator. I
+99:08 
+
+99:08 want to drill this in your alternator.
+99:11 
+
+99:11 The principle of power generation that
+99:13 
+
+99:13 we did with state and ro and and and
+99:17 
+
+99:17 excitation
+99:19 
+
+99:19 will not change.
+99:22 
+
+99:22 Are we clear with that? So your
+99:24 
+
+99:24 alternator which has your rotor and your
+99:26 
+
+99:26 stator with your excitation depends on
+99:29 
+
+99:29 the type of excitation will be
+99:31 
+
+99:31 different. You can have AC or DC
+99:34 
+
+99:34 excitation or static excitation. And the
+99:36 
+
+99:36 three groups that we can generally put
+99:37 
+
+99:37 them into your power generation where
+99:41 
+
+99:41 you generate power for your operation,
+99:43 
+
+99:43 it has to come from your alternator.
+99:45 
+
+99:45 What turns your rotor on the alternator
+99:49 
+
+99:49 is your turbines or internal gas um
+99:52 
+
+99:52 internal combustion engine, nuclear
+99:54 
+
+99:54 energy plant. You know, you can use a
+99:56 
+
+99:56 wind turbine, steam turbine, hydro. All
+100:01 
+
+100:01 right, just want to be clear in these
+100:03 
+
+100:03 cases here. You can have a in a gas to
+100:06 
+
+100:06 shore project at close cycle gas turbine
+100:09 
+
+100:09 or open cycle gas turbine which is your
+100:12 
+
+100:12 prime movers.
+100:14 
+
+100:14 This is a key for electricity
+100:16 
+
+100:16 generation. So let's move on quickly.
+100:18 
+
+100:18 Then I have near
+100:21 
+
+100:21 we call photov voltaic system. There's a
+100:23 
+
+100:23 now a very important the country is
+100:26 
+
+100:26 moving ahead fast is now catching up
+100:27 
+
+100:27 with with guess the rest of the
+100:28 
+
+100:28 Caribbean in um in photovoltaic system.
+100:32 
+
+100:32 And I have five minutes more to
+100:33 
+
+100:33 introduce us here. PV which we refer to
+100:35 
+
+100:35 as PV. All right. PV is we refer to the
+100:39 
+
+100:39 term as photo
+100:42 
+
+100:42 volic
+100:44 
+
+100:44 system. All right. With the photons the
+100:46 
+
+100:46 light photons and I'm not going to get
+100:48 
+
+100:48 in detail. That's not the the reason for
+100:50 
+
+100:50 this or the extent of this course. All
+100:52 
+
+100:52 right. When the light hit those those
+100:55 
+
+100:55 panels that are specifically designed
+100:57 
+
+100:57 and there are different designs of of
+100:59 
+
+100:59 solar panels you know
+101:03 
+
+101:03 that lighting energy will release they
+101:05 
+
+101:05 release the photon will release
+101:07 
+
+101:07 electrons and there's certain design of
+101:09 
+
+101:09 the principle inside those solar panels
+101:13 
+
+101:13 with semiconductors or whatever the
+101:15 
+
+101:15 detail is you will research that all
+101:18 
+
+101:18 right and we have in photovotic system
+101:21 
+
+101:21 we have what we call current we will
+101:23 
+
+101:23 just use a general term here current all
+101:25 
+
+101:25 right produce here so we use light on a
+101:29 
+
+101:29 panel this very basic all right hit that
+101:32 
+
+101:32 panel out of this panel here based on
+101:34 
+
+101:34 the design of different panels you have
+101:37 
+
+101:37 current I produce here all right the
+101:41 
+
+101:41 technology on this here is drastically
+101:42 
+
+101:42 well it's changing rapidly and it's
+101:45 
+
+101:45 improving in terms of efficiency all
+101:47 
+
+101:47 right the the width of these panels are
+101:50 
+
+101:50 remaining the same and the output
+101:52 
+
+101:52 current is increasing or the wattage of
+101:54 
+
+101:54 the panels are increasing. That's more
+101:56 
+
+101:56 research and and more more efficient in
+101:59 
+
+101:59 terms of losses are reducing. All right,
+102:02 
+
+102:02 loss less losses on the panel and more
+102:04 
+
+102:04 current output. So basically you have
+102:07 
+
+102:07 current here produced when light light
+102:10 
+
+102:10 hits these panels.
+102:12 
+
+102:12 This will be very much interested in how
+102:14 
+
+102:14 we harness this current here and use it
+102:17 
+
+102:17 in our our power generation or
+102:19 
+
+102:19 electricity generation. That's what we
+102:22 
+
+102:22 key in this section of our course. All
+102:24 
+
+102:24 right. And this current that is produced
+102:25 
+
+102:25 here, who can tell me what type of
+102:27 
+
+102:27 current that is? Is it AC or DC current?
+102:31 
+
+102:31 >> DC.
+102:32 
+
+102:32 >> DC current.
+102:34 
+
+102:34 >> Some said AC. I hear two terms quickly
+102:36 
+
+102:36 here.
+102:37 
+
+102:37 >> AC DC.
+102:38 
+
+102:38 >> DC. AC. DC. Which one?
+102:41 
+
+102:41 >> DC.
+102:41 
+
+102:41 >> Direct current.
+102:43 
+
+102:43 >> Direct current. Sir.
+102:45 
+
+102:45 >> All right. Which one we want to settle
+102:47 
+
+102:47 on? AC.
+102:50 
+
+102:50 Direct current.
+102:52 
+
+102:52 >> Direct current.
+102:54 
+
+102:54 >> Direct current. Direct current. All
+102:55 
+
+102:55 right. It seems like we get some
+102:56 
+
+102:56 consensus here. All right. So, what we
+102:58 
+
+102:58 have is direct what we call direct
+103:01 
+
+103:01 current
+103:03 
+
+103:03 or we refer to DC direct current. That's
+103:05 
+
+103:05 more like a stable graph is not
+103:08 
+
+103:08 alternating like in a AC current where
+103:10 
+
+103:10 we have as mentioned again just
+103:13 
+
+103:13 repeating alternating. You have your
+103:16 
+
+103:16 rotor is turning there's a pole on the
+103:18 
+
+103:18 rotor. Say for example your north pole
+103:20 
+
+103:20 is pushing the electrons around the
+103:22 
+
+103:22 copper uh cable because the
+103:25 
+
+103:25 electromagnetic induction and the
+103:26 
+
+103:26 electromotive force is produced is what
+103:28 
+
+103:28 pushing the electrons in one direction.
+103:30 
+
+103:30 As the rotor turns and the and the pole
+103:33 
+
+103:33 changes the positive side of the pole
+103:35 
+
+103:35 pulls the electrons back in the reverse
+103:38 
+
+103:38 direction. So we have a base of way the
+103:41 
+
+103:41 the rotor magromagnetic field on the
+103:43 
+
+103:43 rotor is away from the poles on the
+103:46 
+
+103:46 stator. It's not going to be always
+103:49 
+
+103:49 maximum. It's going to gradually
+103:51 
+
+103:51 increase and decrease in every phase.
+103:53 
+
+103:53 All right? And there's just one phase.
+103:55 
+
+103:55 You have the maximum point when the pole
+103:57 
+
+103:57 is on one either positive or negative.
+103:60 
+
+103:60 In this case, it's positive. And and
+104:02 
+
+104:02 maximum this is I I'm diverting too much
+104:05 
+
+104:05 here to repeat a point. That's very
+104:07 
+
+104:07 important. All right. AC DC alternating
+104:12 
+
+104:12 current direct current in this case is
+104:14 
+
+104:14 direct current. All right. Now we need
+104:17 
+
+104:17 to harvest that direct current and we
+104:19 
+
+104:19 need to use it for utility homes and
+104:22 
+
+104:22 utility and plant operation. And the
+104:25 
+
+104:25 point is I'm going to make is that you
+104:26 
+
+104:26 can have multiple panels. Each panel are
+104:28 
+
+104:28 designed differently. All right.
+104:30 
+
+104:30 Manufacturing make them differently in
+104:31 
+
+104:31 their design and the efficiency as I
+104:34 
+
+104:34 mentioned before is improving. You can
+104:36 
+
+104:36 have before when we were just started we
+104:38 
+
+104:38 were running around about 364 watts per
+104:40 
+
+104:40 panel. Now I can find panel that can
+104:43 
+
+104:43 give me greater than 450 W same
+104:46 
+
+104:46 dimension. All right. So the efficient
+104:49 
+
+104:49 getting more efficient meaning that the
+104:51 
+
+104:51 space that they occupy it will be the
+104:53 
+
+104:53 same but the output power increases. All
+104:55 
+
+104:55 right. So quickly is establish this here
+104:59 
+
+104:59 in one minute. All right. I can have
+105:01 
+
+105:01 multiple panels
+105:03 
+
+105:03 mounted on a on a roof of a plant. All
+105:06 
+
+105:06 right. I can have multiple panels and
+105:08 
+
+105:08 all these panels here are producing DC
+105:10 
+
+105:10 direct current.
+105:11 
+
+105:11 And I can have say I have
+105:15 
+
+105:15 1,000 panels
+105:18 
+
+105:18 and at 1,000 panels at um let me use an
+105:22 
+
+105:22 exact figure here. I think the one that
+105:24 
+
+105:24 I have on your picture here is 400 and
+105:26 
+
+105:26 or it's 300.
+105:33 
+
+105:33 That's 365.
+105:35 
+
+105:35 Um anyway, I'm going to use I know there
+105:38 
+
+105:38 more than that right now. 400 on the use
+105:40 
+
+105:40 460 watts. All right. So, if I have
+105:43 
+
+105:43 a,000 panels at 460 watts, what's the
+105:46 
+
+105:46 output power on these panels?
+105:50 
+
+105:50 What do I do?
+105:56 
+
+105:56 Multiply by,000 by 460. That's the most
+105:58 
+
+105:58 obvious thing to do, right? It's not a
+106:00 
+
+106:00 trick question.
+106:01 
+
+106:01 >> It depends on the how they're connected,
+106:04 
+
+106:04 right? But yeah, if if they're
+106:06 
+
+106:06 connected, um I think is
+106:09 
+
+106:09 I can't remember right now but one
+106:12 
+
+106:12 connection in series you either multiply
+106:13 
+
+106:13 it and the other one um one if they're
+106:16 
+
+106:16 connected in parallel the watts will
+106:18 
+
+106:18 remain the same. No, no. I'm I'm listen
+106:20 
+
+106:20 to the question. It's not a trick
+106:22 
+
+106:22 question. I have a thousand panels. The
+106:24 
+
+106:24 question is at 460 watts per panel.
+106:26 
+
+106:26 What's the power output of those panels?
+106:28 
+
+106:28 I have nothing to do with my connection.
+106:29 
+
+106:29 Has nothing to do with anything. All
+106:31 
+
+106:31 right.
+106:32 
+
+106:32 >> Straight multiply.
+106:33 
+
+106:33 >> Fine. That's all I'm asking. All right.
+106:35 
+
+106:35 It's all a trick question.
+106:37 
+
+106:37 >> Right. So, this a straight
+106:38 
+
+106:38 multiplication. Now, each panel I must
+106:41 
+
+106:41 now I'm developing this term here. I'm
+106:43 
+
+106:43 say each panel each panel has a current
+106:46 
+
+106:46 rating I. Each panel output a specific
+106:50 
+
+106:50 amount of current. All right? And they
+106:53 
+
+106:53 have a certain rated voltage. So we have
+106:56 
+
+106:56 voltage and we have current. We have two
+106:58 
+
+106:58 terms now we adding in. This was just
+106:60 
+
+106:60 general power of a,000 panels. All
+107:03 
+
+107:03 right. So if each panel can generate
+107:08 
+
+107:08 say 7.5 amp per panel.
+107:13 
+
+107:13 All right. I have 7 amp 7.5 amps per
+107:16 
+
+107:16 panel.
+107:18 
+
+107:18 and I have a thousand panels. How many
+107:20 
+
+107:20 amps can I produce?
+107:28 
+
+107:28 >> It's not a trick question again you know
+107:29 
+
+107:29 it's a very simple question.
+107:36 
+
+107:36 >> How much current I can produce? Sandia
+107:38 
+
+107:38 Sandia Singh tell me how much current I
+107:40 
+
+107:40 can get. I have a th000 panels. One
+107:42 
+
+107:42 panel is rated at 7.5 amps. What is the
+107:44 
+
+107:44 total amps I could get? Total total I
+107:48 
+
+107:48 total I
+107:52 
+
+107:52 sing Sandia Singh tell me what's my
+107:54 
+
+107:54 total I what do I do to get my total I
+107:58 
+
+107:58 current Ernesto
+108:02 
+
+108:02 Leon pad
+108:08 
+
+108:08 the resar
+108:11 
+
+108:11 sorry multip by00 which will give you
+108:14 
+
+108:14 7500 amp
+108:17 
+
+108:17 7500 amps. It says 7500.
+108:24 
+
+108:24 You mean what? 7500.
+108:26 
+
+108:26 >> All right.
+108:27 
+
+108:27 >> That's what you get.
+108:29 
+
+108:29 >> 7,500. Yeah.
+108:30 
+
+108:30 >> 10,500 amps.
+108:32 
+
+108:32 >> Yeah.
+108:32 
+
+108:32 >> All right. Good. So, [snorts] it's a
+108:34 
+
+108:34 straight multiplication basically. So,
+108:36 
+
+108:36 it's 1,000 multiply by 7.5. All right.
+108:39 
+
+108:39 [clears throat]
+108:40 
+
+108:40 7,500 amps. That's a lot of current that
+108:43 
+
+108:43 you need to deal with. All right. So
+108:47 
+
+108:47 what happens is that
+108:50 
+
+108:50 you have some restrictions on inverters
+108:53 
+
+108:53 to move because in your operation we
+108:55 
+
+108:55 just established that my panels I
+108:58 
+
+108:58 producing DC current and in in your in
+109:01 
+
+109:01 your home and in manufacturing plant we
+109:06 
+
+109:06 dealing with
+109:07 
+
+109:07 the distribution of power power
+109:09 
+
+109:09 distribution we're dealing with
+109:10 
+
+109:10 alternating current. All right. So if
+109:14 
+
+109:14 you need to harness the power all right
+109:17 
+
+109:17 from my panels which is DC current that
+109:20 
+
+109:20 is these panels are giving out I must be
+109:23 
+
+109:23 able to move it from a direct current to
+109:26 
+
+109:26 an AC current which is alternating
+109:28 
+
+109:28 current.
+109:30 
+
+109:30 And to do that of course I have to use
+109:32 
+
+109:32 what we call inverters.
+109:38 
+
+109:38 And inverters is what move it from DC to
+109:41 
+
+109:41 AC. But I have a problem here.
+109:46 
+
+109:46 Excuse me. I have 7,500
+109:49 
+
+109:49 arms to deal with if I just make a
+109:51 
+
+109:51 single a simple a simple connection, you
+109:54 
+
+109:54 know, on [clears throat] these here.
+109:58 
+
+109:58 So now because we have some limitations
+110:00 
+
+110:00 of how the inverters can handle the
+110:04 
+
+110:04 amount of current that these panels are
+110:06 
+
+110:06 are sending out and the design of these
+110:08 
+
+110:08 inverters, you have to do use some
+110:11 
+
+110:11 theory. All right. And I think somebody
+110:14 
+
+110:14 mentioned that a little bit earlier. How
+110:16 
+
+110:16 can we harness this 7,500 amps and make
+110:21 
+
+110:21 it useful such that an inverter that is
+110:24 
+
+110:24 rated?
+110:30 
+
+110:30 I had a picture of a inverter somewhere
+110:33 
+
+110:33 probably showing the next
+110:36 
+
+110:36 in the next session that we have. All
+110:38 
+
+110:38 right. There certain rating you have.
+110:40 
+
+110:40 This is a key point here. An inverter.
+110:43 
+
+110:43 All right.
+110:45 
+
+110:45 Inverter
+110:47 
+
+110:47 that moves it from DC coming from here.
+110:51 
+
+110:51 We establish a whole principle of moving
+110:53 
+
+110:53 that power to AC out so that you can use
+110:56 
+
+110:56 it. This is useful for the operation of
+110:58 
+
+110:58 your home. All the appliances are AC.
+111:02 
+
+111:02 All right. In the manufacturing plant,
+111:04 
+
+111:04 your machines, the motors run on
+111:06 
+
+111:06 alternating current.
+111:09 
+
+111:09 Your inverter has a limitation on the
+111:11 
+
+111:11 input
+111:14 
+
+111:14 on the DC side of the input there's a
+111:16 
+
+111:16 range there that he can handle.
+111:20 
+
+111:20 All right. And because of the
+111:22 
+
+111:22 limitations there because of course
+111:24 
+
+111:24 inverters are getting more efficient
+111:26 
+
+111:26 again every day they're getting cheaper
+111:28 
+
+111:28 and more efficient. All right.
+111:31 
+
+111:31 You must be able to take into
+111:33 
+
+111:33 consideration that input range that the
+111:36 
+
+111:36 inverter has. So even though you have a
+111:39 
+
+111:39 thousand panels mounted and you have a
+111:42 
+
+111:42 lot of current that it can generate you
+111:44 
+
+111:44 have a limitation that your inverter DC
+111:47 
+
+111:47 side of the inverter the input it can
+111:50 
+
+111:50 handle and not only the current it also
+111:54 
+
+111:54 has a limit on your voltage input.
+112:01 
+
+112:01 All right.
+112:03 
+
+112:03 He has a limitation on how much voltage
+112:05 
+
+112:05 that he can handle on the inputs. Has a
+112:07 
+
+112:07 limitation on how much current he can
+112:09 
+
+112:09 handle on the on the input before you
+112:10 
+
+112:10 generate an AC output.
+112:16 
+
+112:16 And if I can if I'm dealing with DC
+112:18 
+
+112:18 current
+112:20 
+
+112:20 all right most likely my voltage coming
+112:22 
+
+112:22 in my input voltage will be my wires
+112:26 
+
+112:26 will be live and neutral. Yes.
+112:31 
+
+112:31 from my panels.
+112:32 
+
+112:32 >> Negative.
+112:34 
+
+112:34 >> Yeah.
+112:34 
+
+112:34 >> Okay. Good. So, at least a few still
+112:36 
+
+112:36 following. All right. And I haven't I
+112:39 
+
+112:39 haven't lost everybody. I'm not saying
+112:41 
+
+112:41 everybody's lost, by the way. So, you
+112:44 
+
+112:44 have to be care. I'm asking these
+112:45 
+
+112:45 questions because they're key for
+112:47 
+
+112:47 electrical engineers. You're going out
+112:48 
+
+112:48 there. You must know the difference
+112:50 
+
+112:50 between AC. You must know the difference
+112:52 
+
+112:52 between DC and AC. And they must know
+112:55 
+
+112:55 the difference between positive and
+112:57 
+
+112:57 negative. All right? and live and
+112:59 
+
+112:59 neutral AC systems you have live and
+113:02 
+
+113:02 neutral DC is positive and negative all
+113:04 
+
+113:04 right these are key foundational
+113:06 
+
+113:06 concepts right all right you need to
+113:08 
+
+113:08 remember that if you you do that that's
+113:10 
+
+113:10 fine if you have not known that remember
+113:11 
+
+113:11 that so your voltage you have a DC volt
+113:15 
+
+113:15 um yes positive and negative you have
+113:17 
+
+113:17 positive and negative here DC current
+113:21 
+
+113:21 there's also limitations to that on the
+113:23 
+
+113:23 input inverter input all right so even
+113:27 
+
+113:27 though I can do was I can get a total of
+113:29 
+
+113:29 7,500 amps. I have a limitation on my
+113:32 
+
+113:32 input and I have a based on the rating
+113:34 
+
+113:34 on the inverter. I have also how much I
+113:37 
+
+113:37 can actually invert out. All right. And
+113:41 
+
+113:41 my rating on my AC side of course going
+113:44 
+
+113:44 to be fixed based on the design or what
+113:46 
+
+113:46 you have requested because on the output
+113:49 
+
+113:49 of the inverter the output
+113:52 
+
+113:52 you can have a single phase
+113:57 
+
+113:57 or your output can also be three-phase.
+114:01 
+
+114:01 All right you inverted this output here
+114:04 
+
+114:04 and this output here is going to be AC.
+114:06 
+
+114:06 After inverting this DC, you have can
+114:10 
+
+114:10 either get a single phase or you can
+114:12 
+
+114:12 have a three-phase output on the voltage
+114:15 
+
+114:15 side and then the current side of course
+114:18 
+
+114:18 you have in this case going to be
+114:19 
+
+114:19 alternating current.
+114:21 
+
+114:21 If you are buying a system for your home
+114:25 
+
+114:25 a a photovoltaic system for your home
+114:28 
+
+114:28 you will buy an inverter that can
+114:30 
+
+114:30 deliver three-phase power. All right.
+114:35 
+
+114:35 Yes, Mr. Robinson.
+114:42 
+
+114:42 Mr. Robinson. Darren not Robinson's just
+114:45 
+
+114:45 gone. Jayen Singh.
+114:48 
+
+114:48 >> Yes, sir.
+114:50 
+
+114:50 >> Yes. Sadiki Duncan.
+114:55 
+
+114:55 Joshua Thomas.
+114:57 
+
+114:57 >> Yes, sir.
+114:58 
+
+114:58 >> Montel Tobin.
+115:01 
+
+115:01 Christopher.
+115:02 
+
+115:02 >> Yes, sir.
+115:03 
+
+115:03 >> Jit Chararma.
+115:05 
+
+115:05 No, sir. Unless you live in Europe.
+115:07 
+
+115:07 >> No, sir. That's the one I'm looking for.
+115:10 
+
+115:10 You will not buy a three-phase inverter
+115:13 
+
+115:13 for your home.
+115:16 
+
+115:16 All right. You'll buy a singlephase
+115:18 
+
+115:18 inverter because your home your your
+115:21 
+
+115:21 refrigerator don't work on three-phase.
+115:24 
+
+115:24 All right? Your microwave doesn't work
+115:26 
+
+115:26 on three-phase.
+115:28 
+
+115:28 Your music system doesn't work on
+115:30 
+
+115:30 three-phase. Your television set doesn't
+115:32 
+
+115:32 work on three-phase.
+115:34 
+
+115:34 Your lights in your home doesn't work on
+115:36 
+
+115:36 three phase. That's in your home.
+115:38 
+
+115:38 Remember, at the distribution point, it
+115:41 
+
+115:41 comes out from the transformer and is
+115:43 
+
+115:43 supplied to your home as single phase.
+115:46 
+
+115:46 All right? Remember that. So when you're
+115:48 
+
+115:48 buying inverters, I was trying to
+115:50 
+
+115:50 establish a point. There are different
+115:52 
+
+115:52 inverters. The output type, you have to
+115:54 
+
+115:54 be careful when you're buying them for
+115:55 
+
+115:55 industrial application.
+115:58 
+
+115:58 You'll buy three-phase inverter output
+115:60 
+
+115:60 that has a three-phase inverter.
+116:02 
+
+116:02 Uh the output has three phases output.
+116:05 
+
+116:05 The inverter has three phases output for
+116:07 
+
+116:07 industrial use
+116:09 
+
+116:09 for your home. This is what you're going
+116:12 
+
+116:12 to want to buy a single phase. There are
+116:14 
+
+116:14 difference. That's what the point I'm
+116:15 
+
+116:15 trying to to to establish here. There
+116:17 
+
+116:17 are different types of inverters
+116:21 
+
+116:21 based on the rating on the input side
+116:25 
+
+116:25 that can handle what how much voltage
+116:27 
+
+116:27 range how much current range on the
+116:29 
+
+116:29 input and then the limitations on the
+116:32 
+
+116:32 output. That's the rating on the
+116:34 
+
+116:34 inverter. They're different types.
+116:37 
+
+116:37 All right. And then you're going to be
+116:38 
+
+116:38 either it's a singlephase output on the
+116:40 
+
+116:40 voltage side or it's a three-phase
+116:43 
+
+116:43 output on the voltage side. And then the
+116:44 
+
+116:44 amount of current that it can actually
+116:47 
+
+116:47 invert. Those are key factors in
+116:50 
+
+116:50 inverters. Very, very important. All
+116:53 
+
+116:53 right, it's different. They're not just
+116:54 
+
+116:54 go over the count pick up an inverter
+116:56 
+
+116:56 and say I'm going to put this in my
+116:58 
+
+116:58 operation or in my home. You need to
+116:60 
+
+117:00 establish what is it that you're going
+117:01 
+
+117:01 to be buying based on the need. All
+117:04 
+
+117:04 right.
+117:05 
+
+117:05 So now that we have 7,500 amps and we
+117:08 
+
+117:08 establish we have a a window meaning
+117:10 
+
+117:10 that I have a range my range on my on
+117:14 
+
+117:14 the current input
+117:17 
+
+117:17 I and on the voltage input this is for
+117:22 
+
+117:22 the inverter.
+117:25 
+
+117:25 I now need to see how I can harness
+117:26 
+
+117:26 7,500 amps per inverter that I can work
+117:31 
+
+117:31 with. And let's say for example I buy an
+117:33 
+
+117:33 inverter that is a three-phase. I'm just
+117:35 
+
+117:35 going to take this out again. That was
+117:36 
+
+117:36 only for reference. I have a three-phase
+117:38 
+
+117:38 inverter output. Our inverter has a
+117:41 
+
+117:41 input. Listen, input DC output
+117:48 
+
+117:48 threephase
+117:51 
+
+117:51 AC.
+117:52 
+
+117:52 And I I would I now start to put some
+117:54 
+
+117:54 figures to my inverter.
+117:57 
+
+117:57 I say I rate it at 50. I make it very
+117:60 
+
+117:60 small. In this case, 50 kilowatt is my
+118:02 
+
+118:02 rated.
+118:04 
+
+118:04 power for my inverter. I'm calling it a
+118:07 
+
+118:07 50 kilowatt.
+118:10 
+
+118:10 So in 50 kilowatt I have a limitation.
+118:13 
+
+118:13 All right. On my input when I buy this
+118:15 
+
+118:15 inverter is 50 kilowatt. I say this can
+118:17 
+
+118:17 only handle in 50 kilowatt. I can only
+118:21 
+
+118:21 handle on the input current a range from
+118:24 
+
+118:24 say one
+118:28 
+
+118:28 100. I'm going use some this are some
+118:30 
+
+118:30 theoretical figures here. All right.
+118:33 
+
+118:33 100 amps to 300 amps
+118:38 
+
+118:38 on my input. On my output, I can I can
+118:41 
+
+118:41 deliver 250 amps
+118:45 
+
+118:45 three phase.
+118:48 
+
+118:48 All right. And this 250 amps three-phase
+118:52 
+
+118:52 means that it is a sum of all three
+118:56 
+
+118:56 phases current. Yes or no?
+118:58 
+
+118:58 >> Yes, sir.
+118:60 
+
+118:60 >> Yes or no? I'm not hearing clearly. No,
+119:03 
+
+119:03 no. Separately each one of them is 250
+119:06 
+
+119:06 amps.
+119:07 
+
+119:07 >> All right. It means that each phase is
+119:10 
+
+119:10 250 amp. My red, my yellow, and my blue
+119:14 
+
+119:14 is rated at the output is rated at 250
+119:18 
+
+119:18 amps.
+119:20 
+
+119:20 All right. So now that I started to put
+119:23 
+
+119:23 some specification down on my inverter,
+119:27 
+
+119:27 I have some issues here with these
+119:30 
+
+119:30 amount this this amount of current that
+119:32 
+
+119:32 the thousand
+119:34 
+
+119:34 panels is generating. So right away in
+119:37 
+
+119:37 my investment, I know that I have bought
+119:39 
+
+119:39 too many panels.
+119:41 
+
+119:41 I'm overspending.
+119:44 
+
+119:44 And if I'm going to connect up my
+119:46 
+
+119:46 panels, I must connected them such that
+119:49 
+
+119:49 I can have an input range of my input
+119:53 
+
+119:53 current can only be that on my that's on
+119:56 
+
+119:56 my current side. On my voltage side, on
+119:59 
+
+119:59 my input,
+120:02 
+
+120:02 I'm just I'm all over the board here,
+120:04 
+
+120:04 right? But just follow me. Voltage
+120:06 
+
+120:06 input. I have a range again.
+120:09 
+
+120:09 All right. A DC range that I'm dealing
+120:11 
+
+120:11 with range. Sorry, not DC, but positive
+120:14 
+
+120:14 from a negative.
+120:17 
+
+120:17 And I'm not going to establish a range
+120:18 
+
+120:18 here, but I have a range. I just put a
+120:20 
+
+120:20 value. I put some 90
+120:23 
+
+120:23 to say 200.
+120:26 
+
+120:26 All right.
+120:28 
+
+120:28 I have a range that I'm working with
+120:31 
+
+120:31 based on the specification of my
+120:33 
+
+120:33 inverter.
+120:36 
+
+120:36 And I I have I was thinking I was
+120:38 
+
+120:38 thinking about buying a thousand panels,
+120:40 
+
+120:40 but only realized I can if I I connect
+120:42 
+
+120:42 up those panels in a certain way, I can
+120:45 
+
+120:45 have 7,500 amps. But I now looking back
+120:48 
+
+120:48 at my project, I delay realize that my
+120:52 
+
+120:52 input I have a range on my input, I
+120:54 
+
+120:54 range on my output. All right, I have
+120:57 
+
+120:57 limitations on the voltage input. You
+120:59 
+
+120:59 know, I have to do some thinking. How
+121:03 
+
+121:03 about I can go about making this voltage
+121:06 
+
+121:06 system work for you or for me? And if I
+121:09 
+
+121:09 go with 50 kilowatt, what is it I'm
+121:12 
+
+121:12 going to buy? How many panels do I need
+121:14 
+
+121:14 for get first of all 50 kilowatt my
+121:17 
+
+121:17 rated capacity of my inverter?
+121:20 
+
+121:20 If a panel is 460 watts, how many panels
+121:24 
+
+121:24 do I need?
+121:26 
+
+121:26 All right. So, if I got 460 watts and I
+121:29 
+
+121:29 got 50 kilowatt, that's 50,000 watts.
+121:33 
+
+121:33 divided by 460. This give you an idea of
+121:36 
+
+121:36 how many panels I'm starting with.
+121:40 
+
+121:40 And I know the current rating of my
+121:42 
+
+121:42 panel is 7.5 amps.
+121:45 
+
+121:45 I know what the total current I can get
+121:47 
+
+121:47 from my panel. But I have a limitation
+121:48 
+
+121:48 that I can work with. I have to work
+121:51 
+
+121:51 with. So therefore, if I have a
+121:53 
+
+121:53 limitation, I must connect my panels in
+121:56 
+
+121:56 a certain orientation. And we close it
+121:58 
+
+121:58 tonight because I exceeded the time by 2
+121:60 
+
+122:00 minutes. and we continue the session on
+122:02 
+
+122:02 Thursday. Unfortunately, we cannot get
+122:03 
+
+122:03 to the I really wanted to get to the end
+122:05 
+
+122:05 of this here, but we'll deal with the
+122:08 
+
+122:08 rest on Monday. Any questions so far?
+122:10 
+
+122:10 What you think about those things? Any
+122:11 
+
+122:11 question?
+122:13 
+
+122:13 Anybody have any question?
+122:15 
+
+122:15 >> No, sir.
+122:16 
+
+122:16 >> No. All right. We continue on tourism.
+122:20 
+
+122:20 We stop here for today.
+122:23 
+
+122:23 >> Thanks a lot, sir.
+122:24 
+
+122:24 >> Okay, sir.
+122:27 
+
+122:27 >> Thank you. Righty. All right.

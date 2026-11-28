@@ -1,0 +1,2398 @@
+00:01 All right, good afternoon class. Uh it's
+5:00 we start today's session. Um I want
+00:06 to quickly review
+uh a brief review of what we have
+00:10 completed on on Tuesday. Um we dealt
+with electricity generation and for you
+00:18 to generate electricity there's a few
+basic things that need to happen. um
+00:23 take into consideration the guys who
+discovered these these
+00:28 excellent
+um breakthrough Friday lens flming and
+00:35 establish some laws. So for electricity
+to be produced, we know that the
+00:41 magnetic field that has been created
+around the rotor
+00:47 can only be created when you apply
+excitation
+00:53 current to it. I All right, that's just
+a quick review. So ES is the excitation
+01:01 system here. And when you put that
+current in to this coil on the rotor,
+01:07 you have electromagnetic field created.
+And when this rotor, the prime mover,
+01:12 all right, move this rotor shaft. And
+this rotor cuts this this field cuts the
+01:18 sta coil. These are coils of copper wire
+here. All right. Copper wires. Current
+01:24 is induced into those wires. And we talk
+about induction of current. basically is
+01:30 not necessarily mean the electron is
+moving from here into here. No induced
+01:35 electricity where you created that
+electromotive force that's been created.
+01:41 All right? with this based on the
+strength of this magnetic field and the
+01:45 loose electrons
+in the copper atom. You know the loose
+01:51 guys there you start to align them in a
+certain direction and this direction of
+01:55 the electron flow is dependent on where
+the rotor position is in relative to the
+02:03 state of coil.
+All right. So there is these free
+02:07 electrons on the on the copper atoms and
+there are millions of them in here.
+02:12 are forced in one direction based on the
+rotation of the shaft and reverses the
+02:20 direction which we're going to get into
+today. And that's where we have
+02:25 those free electrons been moving along
+into where we tap off on the generator.
+02:30 What we call line one, line two, and
+line three is a three-phase system. And
+02:36 these lines here is where you basically
+have your electrical current
+02:42 present here. Means that if you connect
+a motor onto this point here, that motor
+02:47 will spin a three-phase motor. All
+right? So simple thing you must have an
+02:53 excitation system. And you're talking
+about excitation system. excitation
+02:58 system here where we have a we we put
+live and a neutral here on the rotor
+03:05 coils. All right,
+it's correct. So the rotor we have to
+03:11 make sure that the current on this rotor
+here
+03:15 here and we have them labeled live and
+neutral
+03:20 from the excitation system that's
+connected to the generator. Correct.
+03:24 plus
+>> no sir positive and negative
+03:29 >> right so it has to be we're dealing with
+DC because the current that we applying
+03:34 here to this rotor coil to create this
+magnetic field all right has to be a DC
+03:40 current we establish that so you cannot
+be live and neutral so whenever you're
+03:44 dealing with DC system you have to be a
+positive and a negative all right
+03:49 and without that you cannot have that
+field form or without this field cutting
+03:52 the coil you can't the state of co you
+cannot have current being produced here
+03:57 and in excitation system we have
+different type of exitation I've seen
+04:00 some good answers in your in your report
+your your assignment that I've done
+04:05 through so far DC and we also have
+static all right the general category
+04:09 that most of the books will will will
+group them under we dealt with an
+04:14 example of the AC excitation system and
+we know that you can determine the
+04:19 excitation system because at the end of
+the day what you need to be flowing here
+04:24 all right
+is DC current. So an AC excitation
+04:30 system you can divide this into brush
+and brushless system
+04:35 and the brushless system we did an
+example of one where we use this
+04:39 permanent magnet to create the magnetic
+field that the pilot excited which is a
+04:44 stator will produce the voltage. All
+right. And that voltage will be sent to
+04:48 the AVR
+automatic voltage regulator. And that
+04:52 AVR will then control
+that STA excitation level. All right.
+04:58 And then there's a this is all connected
+here. All right. The rotor here current
+05:04 is induced
+basically then rectified and then comes
+05:09 in here as DC into the system. That's a
+bit of permanent magnet system. We have
+05:14 a brushless excit excitation system that
+do not use brush. Very common.
+05:21 All right. DC excitation system is not
+very common. Now they phase them out
+05:25 that when we used to use commutator
+strip and brushes with commutator strip
+05:30 you mechanically interchange the voltage
+instead of getting DC voltage here with
+05:34 a rectifier block in DC excitation
+system. You'll find that with commutator
+05:39 strip on the shaft basically on the
+rotor. So I'm just going to switch this
+05:43 out here.
+The the the current basically you have
+05:48 here segments of commutator strip and
+then we have brushes on them. It's a
+05:51 copper strip here. All right. And
+brushes and mechanically as the shaft
+05:56 turns it switches the basically the AC
+voltage into DC is a mechanical
+06:00 conversion is we don't want to get into
+te of that. This is not very common
+06:04 these days is older generator. You have
+these commitator strip with brushes very
+06:10 difficult to maintain and they're very
+easy to damage on the on the strip them
+06:14 you know can easily get damaged if the
+brush wear down and it's not replaced in
+06:18 time you start to brushing the copper
+strip and for sometimes you have them
+06:21 the copper strips shorted out there are
+problems with the coils burning out the
+06:25 coils and it's a very complicated system
+uh it's oldfashioned it's been there for
+06:29 many years work for those generators
+until we come back to static exitation
+06:34 and AC exitation systems which is now
+very common. All right. So, we have to
+06:39 have excitation system. We must control
+the level of excitation that goes to the
+06:45 pilot exciters that supply the DC power
+that goes to the coil on the rotor. This
+06:52 coil is what produces magnetic field.
+This magnetic field cuts the state coil
+06:56 that is stationary. And out of that
+induced current, we have L1, L2, L3 is
+07:02 phase one, two and three. Common terms
+in English system. red, yellow, blue
+07:06 phases and these phases and we said
+we're dealing with a 415 volt system 50
+07:10 Hz. All right. Of course there there are
+different voltage of three-phase system.
+07:16 You can also have 220 240 volts, 460
+volts, uh 480 volts, 380 volts, depends
+07:23 on which country you're dealing with.
+All right, common is 415 50 Hz. All
+07:28 right, that's what are going to appear
+here. What I want to concentrate now
+07:32 that we have current produced at this
+point I want to take it from this point
+07:36 and we move on in today's lesson. All
+right. So I'm going to clean this up.
+07:41 Any question? Anything that you guys not
+clear about and you want to quickly
+07:44 review before we move on to this part of
+electrical electrical power generation
+07:51 or electrical current generation. Any
+question?
+07:55 Anything you're not clear of before we
+move off of excitation system? No.
+08:02 No question.
+Great. So, what we're going to do is
+08:22 deal with a section of the generator
+that I just mentioned that we have
+08:26 current
+produced. So, I'm going to also redraw
+08:30 something here. So now we have let's say
+this is the power that's coming from the
+08:34 generator here and we call this line one
+line two line three and this is out of
+08:41 the stata of the generator
+and this is where power is and we're
+08:48 talking about three-phase generator but
+remember also in AC system alternating
+08:53 current in those system we also have
+singlephase. All right. So let's first
+08:59 determine on a singlephase system. If I
+draw you is very common
+09:07 a synicidal graph here right
+09:14 on this graph here is representing
+something here
+09:20 if I put this axis here and I come up
+here and I just put this as a maximum
+09:23 here
+and I can call this here let's use
+09:27 current voltage in this case Vmax All
+right.
+09:32 All right. Let me continue this way. And
+this is with time t here. All right. So
+09:36 we need to understand here
+this
+09:40 senocidal waveform. We have current
+being produced basically from L1, L2, L3
+09:48 from the generator. We know that the
+current that is produced basically
+09:55 the amount of current is determined by
+the load demand. All right. So there
+10:02 demand for power in the generator is
+rated I go just at random numbers 500
+10:06 amps maximum
+above the board there. 500 amps.
+10:13 All right.
+your generator can be running at 50 at
+10:17 the beginning when you start up your
+your your generator can be just
+10:20 supplying at this point here 50 amps.
+All right. So if the generator and the
+10:26 question a quick question I want to ask
+again
+10:29 if I'm rating my generator at
+when you purchase a generator and the
+10:34 generator is rating at maximum 500 amp
+say for example 150 kilowatt
+10:40 kilowatt generator 500 amps is rated at
+my question to you is is it a
+10:47 combination of 500 amps across all three
+phases is that correct
+10:55 The total arms across all three phases.
+11:04 Anyone is brave enough to answer.
+11:08 >> Yes sir.
+>> Cummings. All three combination all
+11:12 three phases. All right. I will call a
+few persons just to get some some
+11:17 answers here. I'll just categorize them
+all. Three phases.
+11:23 Um who next cham sing
+11:31 any answer from you?
+11:37 Seion Smith was it? What's what do you
+think? That's correct. All three phases
+11:44 total 500 amps for a generator that's
+rated at 500 amps. This is accommodation
+11:48 on line one, line two, line three.
+Henry, Javier.
+11:53 >> Yes, sir. I think so.
+>> All three. So, we get another one says
+11:57 all three here.
+>> Courtney Haynes, uh, Jayon Singh,
+12:05 Nathan Chong,
+>> sorry, I think it would be all three
+12:08 too.
+>> All three. Nathan,
+12:15 Anoir.
+>> Yes, sir.
+12:18 >> All three.
+>> I think so. Yeah. Razar
+12:23 Audrey
+12:27 Christina
+12:32 >> uh yes sir I think it's all three
+>> combination of the three phases Sadiki
+12:36 Duncan
+12:42 Dant Blair any
+>> all three all three all three all three
+12:49 were missing here calling or Montel
+12:56 Darren Darren not
+>> I think it's going to be power phase 500
+13:01 amps per phase
+>> so I [snorts] get a different answer
+13:04 here power phase
+who who agree with with
+13:10 Darren
+Draj
+13:14 >> Shimar Shamar agree anyone else
+all All right, that's good enough. So,
+13:21 let's look at it. All right, let's see
+what is it that we dealing with. That's
+13:25 the reason why I need to get to the
+graph. So, let's let's think about
+13:27 what's happening. And I'm going to put a
+I'm just going to pull out an alternator
+13:32 here. All right,
+with the rotor, this is your my rotor.
+13:37 This is my STA here. I'm just going to
+make it very small so that we can match
+13:41 something here.
+All right, this is my rotor here. This
+13:45 is my STA here. All right. So, just bear
+with me here. Just make it very small.
+13:51 Let's assume we have our excitation
+system, you know, at the back here. I
+13:56 don't have to put that in. Excitation
+system is present. All right. And this
+13:60 gu is turning. All right. We have a
+magnetic field form here
+14:05 around sorry from this rotor here
+because it calls it there. It's not the
+14:10 best representation of a magnetic field.
+So, what happens is this here. So, let's
+14:14 go through and see which answer is
+correct. Whether it's all combination of
+14:18 all or as a few of the guys said is
+separate per phase. All right. All or
+14:25 perph phase. Two answers.
+14:31 Magnetic field. I put it in red. This is
+my coil here. Right. Right. So what
+14:37 happening here is right as this rotor
+turns the prime mover is turning this
+14:44 rotor here and the coil is on
+this rotor which is DC current from the
+14:50 excitation system controlled by our
+automatic voltage regulator and I have
+14:56 these guys coming out here L1 L2 L3. All
+right. So when when you you if you put a
+15:03 cross-sectional area here, if you put a
+cross-sectional area here,
+15:08 you know, and I produce a pole here and
+a pole here. All right, I'm looking in
+15:13 here. So this here my STA coil here.
+All right, it's connected to and I have
+15:20 another set of coil here and I'm
+connected here.
+15:26 All right, and let's say inside of here
+I have my rotor. This is this guy here,
+15:30 my rotor. This is my sta here. S t a t o
+r. This is my rotor here. All right. And
+15:37 this guy is turning in that direction.
+All right. So imagine I'm looking in to
+15:42 the generator in this way. This is a
+coil of wire here.
+15:47 All right. They're linked.
+And I'm going to take out one end here
+15:53 of this wire here.
+This is the output. All right. Assuming
+15:58 that the rotor already have exitation
+system, everything is okay. I'm just
+16:02 putting here now the output from this
+generator here. I'm just representing
+16:06 two poles here. All right, I'm dealing
+with one single phase at this case.
+16:11 We're going to establish it into three
+phases as we go and we determine which
+16:14 one of the two answers this is going to
+be correct when we finished. All right.
+16:19 So
+this rotor here is already excited,
+16:24 right? We have an excitation system.
+Current is going there. Here we have a
+16:27 magnetic field created and it started to
+turn. All right. At this point here, if
+16:33 I work on a magnetic field, let's say
+for example, just for demonstration
+16:36 purposes, I have a bar magnet like for
+example this here. I have a north pole
+16:42 and a south pole. All right? I have my
+my magnetic field which is typically how
+16:48 it it is in in reality something forming
+like this here. All right? And then
+16:54 these move from north to south basically
+leave the north and go to south.
+16:59 All right.
+17:04 This is basically this magnet here.
+Let's assume this is a m this a magnet
+17:09 I'm showing here. This here my rotor.
+This guy here. When you have excitation
+17:14 current on this coil that is around here
+on the rotor wrap around the rotor. And
+17:20 if you see the drawing, I I put the
+drawing in the slide just for
+17:25 demonstration. So you understand what I
+mean. The rotor has if you notice here,
+17:29 this is a rotor here. This is a coil.
+All right? You're seeing my screen. Yes.
+17:34 You see this brownish color here.
+>> You guys are seeing
+17:38 >> right and the outside is a state. You
+see some lines going across the state.
+17:43 These are copper coils also. Right?
+So what happens is the rotor has
+17:49 electromagnetic field and it's turning.
+Yes. So it created this magnetic field.
+17:54 This here N and S and north it creates a
+north and a south pole also.
+17:59 All right. Based on how the winding is
+wound on the rotor, clockwise or
+18:05 anticlockwise, you will have two poles
+created on the rotor. When the when the
+18:10 it becomes a uh
+electromagnet with current flowing
+18:16 around the coils, this becomes an
+electromagnet. You have fields created
+18:20 like these here. All right? And as this
+guy turn, all right, the strength of the
+18:24 field, all right, the the strongest area
+in the magnet. All right? where you have
+18:30 the strongest magnetic field strength.
+Let's say for example these are you
+18:34 start to line up these fields start to
+line up at this point here. All right
+18:40 you have current induced in the in the
+copper coil you push the electrons in
+18:45 one direction I have current flowing.
+All right. So at this point here I I
+18:50 really started bad. Let me let me let me
+change my to represent my graph I wanted
+18:55 to do. I'm gonna just change alignment
+of my rotor. This is my rotor here and
+19:00 my north pole and my south pole. I have
+the fields created internally when you
+19:07 have excitation current here. All right.
+Let's see. Okay, we got a fields like
+19:13 that and I'm parallel to the poles
+basically on my sta the state poles
+19:21 here. That's where the with poles is
+where you of course on the stator you
+19:25 can have multiple poles depends on the
+speed that your generator is rated at.
+19:31 All right, you have the number of poses
+then that determines basically with a
+19:35 formula the number of poles and the
+frequency. All right, that is required
+19:41 and the speed of the generator. So let's
+say this is two poles here and on the
+19:46 state and coils are wrapped around it
+and my rotor also create a north and
+19:51 south pole. It becomes electromagnet and
+at this point here there's not much of
+19:56 the electromagnetic field here. The
+magnetic field is cutting these coils on
+19:60 my STA. This is a sta coil here. All
+right. At this point when the rotor is
+20:06 turning but is in parallel for example
+in a singlephase system I'm working with
+20:10 at this point here not so much magnetic
+electromagnetic induction is taking
+20:16 place and basically there's there's a my
+zero point in the start of my voltage
+20:22 but the electromotive force here is very
+low or almost zero. My voltage here is
+20:27 at a zero point. All right. At this
+point, I'm starting here at zero. All
+20:32 right. So, what happened here now is
+that I'm turning. My rotor is turning.
+20:37 I'm going to move the direction of the
+rotor here. I'm going to just change
+20:41 this here. All right. The direction
+because remember your your prime mover
+20:46 is turning that rotor. All right. And
+I'm going to just give it a different
+20:50 angle.
+All right. Just bear with me here. A
+20:54 different angle.
+Let's say this is my rotor here. Now my
+20:58 north pole and my south pole. I have my
+field here. Electromatic field created.
+21:04 All right.
+And now this electromagnetic field as
+21:08 you're turning remember you're moving
+clockwise.
+21:11 All right. This guy is turning the prime
+mover is turning it. He started to cut
+21:16 the coils here. So as he started to this
+these fields is getting closer to the
+21:21 copper coils is pushing the
+electromotive force that has been
+21:24 created is pushing the free electrons
+now to flow in one direction. All right
+21:29 in this wire here it started to flow in
+one direction. All right and this is
+21:35 where the the voltage I'm just using a
+voltage reference here. All right, the
+21:40 voltage start to increase or my
+electrootive force is increasing as my
+21:45 field gets stronger meaning that it's
+it's getting closer to the state of
+21:50 coils here. All right. And my voltage
+here that is induced is incre
+21:54 increasing. My my electromotive force
+that is produced is increasing as you
+21:59 get closer and closer and closer. So now
+I'm turning my my magnet is in this
+22:06 direction. My north, my south pole. Bl.
+I'm just going to draw back the fields
+22:10 in just a representation here. I have
+maximum flux linkage at that point with
+22:16 my state of coil and at that point in my
+graph is the maximum point here. All
+22:22 right.
+All right. Maximum electromotive force
+22:25 at that point. Then I'm started to
+change direction. Remember it's a
+22:30 continuous 360 revolution. I'm moving
+now in this direction. My north pole,
+22:34 south pole. Same field here. Excitation
+current is already present here. I might
+22:39 feel and they're moving away from the
+the stator coil here. Uh and as you move
+22:46 away the electromotive force started to
+decrease because there's less flux
+22:50 linkages with the copper coil here
+around my sta. All right, there's the
+22:54 sta here and these linkages here. So
+this is my field here, magnetic field.
+23:02 Excuse my drawing. I'm not the best
+artist. All right. And I'm getting
+23:07 less flux linkages here. And my I'm not
+sure what the force is decreasing. All
+23:12 right. And you're going to decrease to
+the point where it's not giving justice.
+23:16 I'm just going to draw it bigger here.
+23:22 And this is my two poles here.
+23:27 So co is a wire here. Link here. Wire
+comes here.
+23:32 One end here. One end here.
+And this is my magnet. My my rotor here
+23:39 is my rotor. R O T O R. This is my
+stator.
+23:43 All right.
+This is a field electromotive
+23:48 electromagnetic field that's been
+created because of the excitation
+23:51 current that's flowing through the wires
+that's wound around the rotor. So I'm at
+23:56 this direction. I was moving. And
+remember the rotor is turning, right?
+24:00 And I'm at this point here where you
+have no flux linkages basically with
+24:04 these coils on the STA. That's when I
+move all the way. I'm at this point here
+24:09 with zero. All right? Electromotive
+force is all zero. All right? And then
+24:14 as you go in the reverse direction, this
+is where al the word alternating current
+24:18 comes in. All right? You have to
+remember that. It's always referred to
+24:22 that the south pole being, you know,
+referred to maybe as as a positive and
+24:27 your north pole as being your negative.
+And the electron charge is positive or
+24:32 negative.
+24:36 >> Negative.
+>> Negative. Right. Excellent. So your
+24:40 electron and this is going to explain
+now how we end up with the second part
+24:44 here. Electron is negative in terms of
+the charge. Right? So thinking that your
+24:49 north pole,
+we have a north a north here and a
+24:52 south. All right. And we have free
+electrons in these copper wires here.
+24:58 And when the north pole was here, the
+north being the negative, he was pushing
+25:02 the electrons in one direction. All
+right? Let's say we have a lamp here.
+25:07 You know, just put it like that
+direction. Was pushing the electrons in
+25:10 that direction because a negative and a
+negative force electron in one
+25:14 direction. Of course, is repelling. All
+right? But then when the when the salt
+25:19 pole started to come and it started to
+go in this direction, the electrons
+25:22 started to reverse direction.
+All right, the positive start to attract
+25:27 the electrons and start to pull them
+back in this direction. All right, and
+25:30 this is where you have and you're
+pulling them because you still have flux
+25:34 linkages when the south pole gets up on
+top. Let's just make a representation
+25:38 here. I'm now realign back. Let's say
+like this here, south and north. All
+25:42 right. And this is my still my rotor.
+I'm just representing it as a magnet is
+25:48 an electromagnet.
+All right. And at this point here, it's
+25:52 pulling back the electrons in that
+direction. And then that's happening.
+25:55 Remember, it's two poles. One is going
+and then one is pulling the electrons.
+25:58 One is pushing the electrons and one is
+pulling the electrons. All right. As it
+26:03 as a link with the poles here on the
+stator. All right. So, one is moving in
+26:08 the direction. They get the electrons
+moving in that direction based on how
+26:12 the poles are changing as as a rotor
+turns and the change is this is a
+26:18 negative section here is created by that
+change where in one direction the north
+26:23 pole is pushing the electrons you get to
+maximum then you move it away from the
+26:27 poles you get less electromotive force
+to zero and then just in the reverse
+26:32 direction the electrons are coming back
+you form this section of the graph here
+26:38 and this is basically when you make one
+complete cycle when this rotor here. All
+26:43 right, this rotor R make one complete
+revolution around the sta coil. All
+26:50 right, you have this graph being formed.
+All right, so you push in one direction
+26:55 because of the north pole and then you
+pull because of the south pole. You have
+26:58 a maximum electromotive for force formed
+because of the flux linkages at the
+27:02 field strength is at the maximum point.
+All right. And then they start to move
+27:06 away. Less flux linkages, less induced
+current, less electromotive force, a
+27:12 small uh I would say use the word less
+not force gets point zero when this is
+27:16 parallel. No flux linkages and then in
+the reverse direction. All right, that's
+27:21 when you have maximum flux linkages
+again because of the positive and the
+27:27 negative side of the rotor.
+the poles that are form of the rotor.
+27:33 One is pushing the electrons and one is
+pulling the electrons. This is a
+27:36 negative section. All right? You will
+have voltage form here and you have
+27:41 voltage here. All right? So you have a
+complete cycle when you make one
+27:45 complete cycle. This is what's happening
+here. Now come back to the point all are
+27:51 one phase. In a single phase that we
+just tried to represent here not the
+27:56 best representation. All right. in a
+single phase. This is what is produced
+28:01 when the rotor make one complete
+revolution. But what's happening here
+28:05 now is you're on this entire section
+here.
+28:12 All right? There's no basically no
+electromotive force, no electric. You
+28:16 have it on the negative side.
+You know, all here these are these are
+28:20 space that are wasted basically from
+here. this point here when the the the
+28:26 point here and I'm going draw a graph
+here when the rot is turning this
+28:31 section when the the magnetic field is
+not linked with any coil you know this a
+28:36 wasted energy basically the prime mover
+is moving but it's only when the rotor
+28:39 reach here and reach here the the
+linkages here linkages here blocks
+28:44 linkages only then you actually have
+voltage form or current produced all
+28:50 right these two points there but in this
+section here nothing is happening but
+28:56 your prime mover still have to consume
+energy to turn that rotor. So a
+29:01 singlephase system we can say is not
+very efficient all right in these areas
+29:06 here but only efficient when the
+linkages with the coil of the stator
+29:10 happens maximum linkages all right a
+little bit here and a little bit here
+29:14 you know you we can put the word max
+here you know minimum here you know when
+29:23 on this direction it's like a zero here
+minimum maximum flux linkages and you
+29:29 have m zero
+you know minimum maximum minimum zero as
+29:34 that rotor turns. So it is not a very
+efficient system. So now but you did
+29:40 produce in one phase or you just produce
+one waveform and that's one revolution.
+29:46 All right. And a revolution is mean of
+course the road to make one complete
+29:50 turn inside of the stator. One
+revolution. So if I take this out and I
+29:56 say hey listen I'm going to add in my
+stator now instead of using one pole you
+30:03 know let's say for example I use an
+additional pole at 120° apart you know
+30:11 from the first one so 120° away all
+right so if I put it in a circle and I
+30:16 divide this up into three I'll have
+something like this here you know let's
+30:20 say and I move this here and let's say I
+put Another pole here winding here on
+30:26 the on the STA. I add copper wire onto
+this here.
+30:32 All right.
+And this do a link.
+30:37 All right. And I have my output. Just
+bear with me. Just I try to put it next
+30:42 to the graph so you can understand. But
+I also would have this one to begin
+30:45 with. These two were linked also
+cause and then I have power coming out
+30:51 here.
+All right. Voltage current and my my
+30:56 rotor is still here. My rotor is still
+there. Still being excited.
+31:01 But look look what happens now. I have a
+maximum point here. I have a maximum
+31:05 point here. Flux linkages and flux link.
+I have coil now taking up those dead
+31:09 spaces. All right. As the rotor turns.
+So I have current now is going to be
+31:14 induced into this coil here. Current is
+going to be induced into this coil here.
+31:18 As you turn a different part of that
+360° rotation, I have linkages here and
+31:23 I have linkages here. So my graph can no
+longer be all right. I'm just going to
+31:28 shift this down a little bit here. This
+graph here uh you guys are following so
+31:34 far. Just just bear with me because we
+>> Great. Now what's happening here? Now I
+31:41 had one phase and I have current induced
+and I have a Vmax here, maximum
+31:47 electromotive force produced here, max
+here. But I now added some some coils
+31:54 here in a dead space on my STA to make
+use because the prime mover still have
+31:58 to move the rotor regardless of what. So
+might as well why is he moving? Capture
+32:03 it some current in this area. Capture
+some in this area and I added a second
+32:07 phase there. All right. So your maximum
+is not going to be the same as when it
+32:12 was with one. So at this point here,
+this is this is my north pole. This is
+32:17 my south pole. All right. This was the
+graph that was represented here. All
+32:22 right. And let's call this here uh phase
+one. All right. Or line one. Let's say
+32:28 line one. Okay. We're working with line
+one. Let's say this was line one graph.
+32:32 All right. That's when the guy was a
+line there. But now as the the rotor
+32:36 move all right the rotor is moving right
+that's north here becomes south it's
+32:42 turning we have some linkages of flux
+here all right and at the same time a
+32:48 little bit here on line one and on line
+two I still have a little bit but when
+32:54 it was at this point here so bear with
+me I'm going to go back because I missed
+32:58 the point initially when it was this
+point here north and south when this one
+33:02 was maximum line one almost maximum.
+What happens to line two? Line two was
+33:07 basically almost at zero. Yes, there's
+no linkages here. Yes or no?
+33:15 When line one, let's call this here line
+one. Uh come out here. This is line one.
+33:23 This is line two. This is line two.
+Right. So line one is when the rotor was
+33:29 aligned with maximum flux linkages with
+the state of coil. All
+33:33 right, we had maximum um linkage here.
+This was my Vmax here. But when I was at
+33:39 Vmax, maximum electromotive force here
+at that point. What happened to line
+33:45 two? The how many how much current or
+voltage is produced here? Electromotive
+33:49 force is produced here. How much current
+is produced here? All right, we have
+33:52 minimum or zero at that point. So
+meaning that at that point here, one of
+33:57 them has to be zero. All right. So if I
+pull another graph here at that point
+34:01 here the electromotive force that has
+been created in here in line two is
+34:07 basically zero when this one here is at
+maximum at this point here. But as this
+34:13 turn
+you guys following you understand why
+34:17 this okay great
+>> so I'm now moving I'm now moving my
+34:22 magnet which is my ro is turning
+remember my my ali my my prime mover is
+34:27 still running but this is happening so
+fast I'm slowing it down here to just
+34:31 for us to understand
+I have some linkages here with both of
+34:37 the the coils some linkages with both
+all right So you know you have some
+34:43 linkages here and it's going to come
+down. So there is at this point here is
+34:48 this one is reducing as you turn away
+this one is coming down is this
+34:52 direction. All right. And similarly now
+this one here also is that this
+34:57 direction here you still have some
+linkages but because of again the north
+35:01 and south pole is we created the north
+pole pushes the electron the south pole
+35:06 pushes the electron and there are two
+poles form on the rotor. So at this
+35:10 point here, I'm moving and I'm coming
+closer to this guy here and this guy
+35:15 here. So I'm getting closer. So if I
+shift this here a few degrees more, I'm
+35:19 getting closer here to that. Just change
+the feel there. And you know more is
+35:26 being engaged on this here and less in
+this guy here. All right.
+35:32 All right. So what's happening is now I
+start to get to the maximum point. All
+35:38 right. Well, not there. I'm starting to
+get to the maximum point with this guy
+35:42 here.
+So as it turns a little bit more, I'm
+35:47 going to get to the maximum here voltage
+produced. But at the same time, I'm
+35:51 getting less of this guy here engaged in
+here. So this voltage is dropping. And
+35:56 when I'm reaching the zero point is when
+this guy here is like this. Here the
+35:60 rotor is aligned like that. My north and
+my south. All right. I have maximum
+36:04 here.
+minimum engage in line one. All right.
+36:10 So at this point here is when I'm link
+fully linked with line line two maximum
+36:16 electromagnetic induction.
+All right. Maximum but at this point I
+36:22 have zero linkages with line one. So my
+electromotive force here is zero but I
+36:27 have a maximum here. And the cycle
+continues and that happens all the time.
+36:33 And I only have two phases which is line
+one and line two. All right. So, I want
+36:38 to take this out. All right. And I'm
+going to make it a the drawing is going
+36:43 to be a little bit more complicated. So,
+I go back here my generator. I'm just
+36:48 cross-sectional representation of my
+generator.
+36:54 All right.
+And remember, I'm just going to divide
+36:59 this into three here.
+This 120° here, 120° here, 120° here.
+37:06 Yeah. So, if I I'm just going to make it
+simple here. Before it was just so
+37:11 straightforward for understanding. I'm
+going to put one here. I'm going to put
+37:15 one here. Opposite. We'll have another
+one here. All right.
+37:20 Opposite here. I'll put another one
+here. See? Opposite here. Another one
+37:25 here. So, what I've just done is
+separated my face by 13 120° apart. So
+37:31 my three-phase now I'm getting into
+three phase. I add two more. All right.
+37:35 So I add a set of wire here. Uh another
+phase here. And my STA. This is my STA.
+37:41 All right. I just added an additional
+one here. All right. And the link.
+37:45 Remember this guy. This is this is my
+L1. I'm above the board. Sorry you you
+37:51 guys are not seeing on top. [snorts] But
+let's put it down a little bit below.
+37:55 Yeah, that's L1. That's my L1 here.
+Let's say this was my L L2. This was my
+38:02 L2 here. My L3 L3. I'm just causing them
+L1 L2. This is basically coils, but I'm
+38:08 trying to represent the the line that's
+bringing out the voltage and the current
+38:11 here. L1, L2, L3. They appear. All
+right.
+38:16 All right. So, let's put back in the
+rotor and see what's happening. Now, my
+38:19 rotor is is is this is my rotor here
+with the with the field form still has
+38:24 excitation. My engine, my prime mover is
+still running. All right. And I'm
+38:30 turning inside this sta. This is fixed
+and stationary. This is my sta here. All
+38:36 right. So at L1 again, I was at maximum
+in L1 and I'm turning. All right.
+38:44 I've changed the orientation of L1, L2,
+and L3. So you we have to now look and
+38:50 see how we are with L3 added an
+additional set of coil that's added on
+38:55 my stator and I'm moving in this
+direction. The rotor is moving in this
+38:59 direction and it's moving and it's
+getting to L3. So I have to add when it
+39:04 was at maximum here L1 was at maximum
+flux linkages. All right maximum
+39:09 electromotive force in that coil is
+pushing the electron. So your voltage
+39:15 basically is that force that is created.
+That's what voltage is. All right? Your
+39:20 voltage is that jewels per kilum or the
+work done against those electrons in the
+39:26 free electrons in the copper wire in the
+stator. That's what pushes the the
+39:30 electrons along. All right, that's that
+force there. So I have maximum here and
+39:35 then I'm turning. All right, and I'm
+turning turning my rotor is moving and
+39:40 I'm somewhere between here. Now let's
+say I'm here say north again and south.
+39:45 All right.
+This is my field here. This is my rotor
+39:49 R that is turning with the excitation
+system and everything that is on it. All
+39:54 right. So I'm moving away from L1. I was
+at maximum and then it started to
+39:59 decrease as I move away from these
+coils. I'm going go heading in this
+40:03 direction. All right. I'm getting less
+but at the same time I'm getting closer
+40:09 to a maximum on L3. So I have to have a
+L3 that's on the positive side somewhere
+40:14 that is somewhere start to be at a
+maximum somewhere. Let me look back at
+40:19 the graph before I get that graph wrong.
+Draw it wrong and then we got all mixed
+40:25 up. Right. So one is there not
+necessarily represented exactly as I
+40:30 have it on that board.
+40:34 The other one is on the negative side
+actually. All right, it's more coming
+40:38 like in this direction but on the
+maximum of the reverse side. All right,
+40:44 this graph is going to give me problem
+to draw that but I want to explain that
+40:47 and you can always look on your screen
+and see how that graph is formed. All
+40:51 right. So they're gonna start to get as
+they move away from L1 get to L3. You
+40:55 start to get a maximum here. But on the
+actually on the reverse side
+40:59 turns same thing is going to happen to
+L2
+41:03 moving away from one is going to get one
+going to be max one going to start to
+41:07 get less. One is going to be at zero at
+some point in time. And and I'm not
+41:10 going to try to draw that how we have it
+there on that graph. But the idea is and
+41:15 the principle is what's important. Look
+at a graph and you can draw that as you
+41:18 turn you're moving away from L1 to get
+into L3. Then you're going to get to L2.
+41:23 The strength of the magnetic field is
+going to increase and decreases as you
+41:26 go. All right.
+Strength of the magnetic field is
+41:30 engaging the copper coils on the STA I
+should say. All right. I'm pushing and
+41:35 one direction and pulling as the poles
+reverses as you move. All right. And
+41:39 then you have that three-phase graph
+that is formed on your screen there. All
+41:44 right. I'm not going to attempt to draw
+that there. So now what's happening and
+41:48 we get back to the point whether all the
+phase or are or is a combination of only
+41:53 one phase of current is induced and
+that's this is going to answer the
+41:57 question when I rate my generator the
+generator basically is a three-phase
+42:01 generator three-phase generator. So
+remember now I'm inducing current into
+42:08 L1 and L2. At the same time I'm inducing
+current into L3 and I'm going to get
+42:13 some into L L2 also. Depends how I'm
+just label this L2. This going to be L3
+42:19 L L3 here and L2 here or L2 or L3
+doesn't matter. So
+42:25 current is induced here current is
+induced here. All right. And current is
+42:30 induced here. At the same time here on
+the reverse side when the pole switches
+42:34 you have current here also right. So
+what happen is it's not that they are
+42:41 isolated. The phases are not isolated. I
+have a maximum point that is going to
+42:45 form between if we deal with one a
+maximum here and I'm going to get a
+42:51 maximum here but on the negative half
+cycle a maximum here L1. So I'm going to
+42:56 have maximum current being induced here.
+Maximum current when I have maximum flux
+43:01 linkage based on the rating of the
+generator. I'm going to have maximum
+43:05 current induced in L3 here. One on the
+positive and one on the negative based
+43:10 on where the poles of the the rotor is.
+Similarly on L2 I'm going to have a
+43:16 maximum current going to induce when
+this guy is cutting here. This fell
+43:20 reach here and is aligned like this
+here. All right. Maximum here. All
+43:24 right. You'll have a maximum point here.
+You'll have a maximum point here. And
+43:29 you have a maximum point at this point
+here. I should put it there instead.
+43:32 It's under the negative side because of
+the reverse effect of the the electrons
+43:37 based on the positive and negative of
+the
+43:41 rotor. So if I can produce maximum here,
+maximum here. All right. And I have at
+43:48 some point in the graph is you have a
+maximum going to be somewhere around
+43:52 here.
+All right, three max here. Max point
+43:56 where I have maximum electromotive
+force, maximum flux linkage, maximum
+44:02 electrons being being pushed in one
+direction.
+44:05 Then it means that I have current here,
+my current IAX. I can have a IAX here
+44:12 and I can have a IAX here and this IAX
+is a different phases in the rotation.
+44:18 All right. It means that I have current
+here going to be equal to what is here
+44:22 going to be equal to what is in here
+because it's the same excitation that's
+44:25 applied to this rotor
+rotor coils and as it turns. So it means
+44:31 that this guy here and this guy here are
+completely independent in terms of we're
+44:36 only only in at the point where the
+degree phase shift away from these coils
+44:44 here. But you still have a one point
+where this guy going to be maximum. This
+44:48 going to be maximum and this going to be
+maximum. So my L1 and the point come
+44:52 back to my L1 and my L2 and my L3 is not
+the sum of these guys here. But each one
+44:60 will have their own maximum points. All
+right.
+45:05 So let's say I'm rated for 500.
+When this rotor is aligned with L3
+45:12 all right in L3 and you have maximum
+flux linkage L3 will be 500 amps in that
+45:17 coil. All right when it turns all right
+and it's fully aligned with L2
+45:28 I have maximum 500
+induced amps here.
+45:34 All right. Based on of course assume the
+load is maximum demand from the
+45:38 generator. When I'm aligned
+here the rotor is aligned here. Let's
+45:44 say put a north and south.
+I will have 500 here.
+45:51 All right.
+So it is not a case where it's a
+45:55 division of 500 as a rated point of the
+generator. When they rate the generate
+45:60 at 500 amps, it means that all three
+phases will have 500 amps produced as
+46:08 the maximum output of the generator.
+46:14 Uh, am I clear on that explanation?
+>> Yes, sir.
+46:19 >> Yes, sir. Very clear.
+>> Yes, sir.
+46:21 >> Great. So I'm going to just clean this
+out here now
+46:26 and we're going to move a little bit
+further away from there. We still at we
+46:30 just produced we done the generator. We
+are producing current. All right.
+46:37 And we just produce this three-phase
+current.
+46:44 So remember a few things is going to
+happen. You need to control. I'm going
+46:48 to draw back now. I'm going go back to
+the generator. I'm just going to draw a
+46:51 nice small generator here. All right,
+I'm put a prime mover on it.
+46:57 Let's see. You got the excitation.
+That's my PM. I'm just using an
+46:60 abbreviation PM prime mover. All right,
+this is my alternator here. And my
+47:05 alternator, of course, have my rotor R
+and my STA S. Now there's a few things
+47:11 that need to be considered is that you
+cannot just have this rotor turning when
+47:16 you you know you have power output L1,
+L2, L3. All right, you have current
+47:24 output and this current output here is
+the demand is depend on the load on the
+47:30 generator. The output of the generator
+is depend on the load. That's where the
+47:33 demand is coming from. Load is basically
+things like your motors,
+47:38 your lights, any machinery.
+All right, that's a load demand.
+47:44 Computers, whatever. Whatever consume
+power, that's a load and they connected
+47:48 to your bus bar. We'll get on to that a
+little bit later on. And it supplies
+47:54 power.
+Now what happens is that these loads
+47:58 basically varies
+in terms of your nature the operation
+48:03 let's assume you use a manufacturing
+plant in the morning nobody's at work
+48:08 everybody know coming in the lights
+start to come on whatever whatever the
+48:11 demand on the generator assuming
+generator is your base load for that
+48:14 operation
+all right
+48:19 you could find out as it start to turn
+on motors big motors and light all right
+48:23 demand on the generator increases
+So you just can't leave a generator with
+48:28 an alternator, a prime mover with a
+shaft and an excitation system. You have
+48:34 to have what we call we call here
+control. You need to control certain
+48:39 parameters within your generator. It's
+very very important. And this control
+48:45 right is protection.
+All right. You can have control for
+48:50 protection. All right. And I say not
+only protection and we talk about
+48:54 protection. Protection on the the
+engine.
+48:58 All right. I say engine but prime mover
+here. Your prime mover plus your
+49:04 alternator.
+You must have some form of protection.
+49:08 But not only that,
+you want stability in your supply. All
+49:13 right? So you want to say let's say your
+supply now stable or we use the word
+49:18 stable
+output.
+49:23 All right. So you want some stable
+output. So you need some control system
+49:26 that can be able to and I only have two
+categories here but we can expand on
+49:31 these here
+a little bit. So again a generator is
+49:36 not just a primov alternator state rotor
+and power out to the plant. your
+49:42 protection is coming. For example, let's
+say you're rated at 500
+49:47 amps maximum your generator is rated is
+415 volts and we're going to be using a
+49:53 standard is 50 Hz.
+That's my rating. Maximum rating of my
+49:57 generator. So, if I'm rating my
+generator at 450 volts, let me change
+50:01 this a little bit. I put 1,000 amps. All
+right. 1,000 amps.
+50:07 Yeah. So Hammed at this point L1
+I'm at what 250 300 amps and L2 is 300
+50:16 L3 is 300 maximum output reser
+based on the rating in the generator
+50:26 1,000 amps.
+>> Yes sir.
+50:29 O
+50:34 we just went through the fact that
+>> so oh you're saying it's a
+50:38 >> L1 L2 and L3 so this here is 1,000 this
+here is 1,000
+50:44 this here is 1,000 that means when you
+rated each phase can supply 1,000 amps
+50:50 all right
+>> good so we have motors start to
+50:55 basically turn on on the operation and
+these are motors. All right. I I should
+51:00 have mentioned here 1,000 amps and I'm
+at 1,000
+51:04 RPM. You must have fixed speed also. All
+right.
+51:10 So, your frequency if you look back on
+your screen somewhere there you'll see
+51:15 you have some formula what your
+frequency equal to. All right. These are
+51:19 all you don't build a generator by
+guess. All right. You build a generator
+51:25 based on principle.
+So
+51:30 frequency is determined by P, N, and
+what's that? 120. That's your formula
+51:37 here. What is P? What is N? These need
+to be determined also because now we're
+51:43 talking about control. You have big
+motors coming into play. And I want the
+51:48 frequency to remain at 50 Hz. I don't
+want my frequency to be fluctuating up
+51:54 and down. That is not good. So in my
+control system on generators I need to
+52:00 have certain protection and I will have
+to have things like what we call we
+52:05 introduced this before. I'm going to put
+it back here a VR.
+52:11 All right. And then in addition to that
+because we're talking about frequency we
+52:16 need to add what we call in in generator
+term G O V E N O R. All right. And this
+52:22 governor has nothing to do with like the
+head of state or the head of a province
+52:26 or something some ruling person. All
+right. In this case, this governor
+52:32 and in these generators coming out, we
+have them an electronic governor
+52:37 controls all right your speed of your
+generator. So on my shaft here on my
+52:44 alternator, all right, you usually have
+at some point what we call a magnetic
+52:50 pickup. All right. So a magnetic pickup
+basically is a sensor just somewhere on
+52:57 that shaft at some point. I'm just
+representing it here on the rotor shaft
+53:02 that's going to sense
+the speed of that shaft. All right,
+53:08 we're not going to get into the tier of
+it and based on that signal from the
+53:11 sensor is going to go back to the
+governor and the governor is connected
+53:15 to your fuel solenoid.
+All right, and increases and decrease or
+53:19 open and close those fuel solenoids
+depends on the feedback signal is
+53:24 getting to control because I want
+protection. I want to control my
+53:27 frequency or the speed. All right, so
+that's one control. My AVR
+53:36 again their motors, lights and
+stationary machines start to start up.
+53:40 The demand on the generator the low
+demand in terms of current demand is
+53:43 increasing. My automatic voltage
+regulator need to regulate. All right,
+53:49 the excitation current and it says
+voltage regulator and then I'm talking
+53:53 about excitation current. But by now you
+should be able to grasp that the fact
+53:58 that the electromotive force that
+voltage we refer to as voltage the work
+54:04 done on the electrons on the stator coil
+all right is responsible for the current
+54:10 output. All right. So your autoatic
+voltage regulated regulates the
+54:15 electromotive force. All right.
+On these coils, three electrons on the
+54:21 STA coil and it controls the level of
+excitation current that is going to this
+54:26 rotor here. So it's very important you
+do that because if you have a the block
+54:31 load and again I'm going to go back to
+the example we had on Tuesday. Let's say
+54:35 our excitation current here was 5 amps.
+5 amps in I'm just using a theoretical
+54:42 figure here but just enough to give us
+on the output here on the generator 100
+54:47 amps
+per phase. All right. So line 1 L line 2
+54:52 L line three was only delivering 100
+amps because it only had lights on.
+54:59 Demand is increasing. motor motor
+basically start to come unload the and a
+55:05 couple things happen when you start to
+switch on this motor here. All right.
+55:10 The demand that is coming directly from
+these wires here that is connected to
+55:14 the bus bar. All right. The demand is
+going to the motor here is demanding
+55:20 current flow. The motor need rotational
+magnetic field to be created for it to
+55:24 work. It demands that current. All
+right. Increasing this eventually the
+55:28 inertia. get over inertia, high starting
+current. What happens to the speed of
+55:34 this generator here, the rotor, the
+rotor speed is going to decrease. All
+55:39 right? Because with the initial start of
+the motor then kicks in my governor
+55:44 because he's measuring. I'm just going
+to put something here, a little broken
+55:47 arrow, and I'm going to put here a
+closed loop control and call it G.
+55:52 And across here, I'm just going to take
+this off here. I'm just put the
+55:56 excitation system. Let's put it here.
+I'm going call this here AVR.
+56:04 I'm just going to draw it. This is where
+the rotor exciter coils are.
+56:09 It's a closed loop. Again, he's getting
+that current from somewhere on the
+56:12 exciter. I assume it's a, you know,
+brushless system.
+56:16 I have two control system in place. Now,
+I have a motor that comes in. My
+56:21 governor is sensing what the of course
+they calibrated system. They don't just
+56:25 make it put a sensor there and assume
+that's going to be the voltage when this
+56:29 the generator is at at a th00and uh RPM
+and what the voltage is going to be when
+56:34 it has zero RPM. So you must calibrate
+these governor based on the sensor
+56:38 output. They not just put the sensor in
+there. They calibrated to know what's
+56:42 minimum but it's maximum output that
+this sensor is going to give. That's
+56:48 where they test it in the plant before
+they send them out. So let's get back on
+56:51 on track here.
+When the motor comes in and it start to
+56:56 demand greater than you know what it was
+initially 100 amps was was being
+57:01 produced from each one of the lines is a
+three-phase motor. So each phase is
+57:06 delivering was delivering 100 amps on
+the generator. Now the the demand went
+57:10 to 300 amps or 100 to 300
+out of the this line one L2 L3 from the
+57:17 generator. The speed of this rotor shaft
+will drop from you maybe you may not
+57:23 notice it but with a precise control
+there going to be a drop in the speed
+57:26 instead of,000 RPM you may get out get
+down to about 995 RPM. The frequency
+57:32 here is going to change, right? As long
+as my speed changes, right? My frequency
+57:36 is going to change. They're directly
+related. And this is P is a number of
+57:40 poles.
+So, as the speed changes from 1,000 RPM,
+57:45 my frequency changes. Yes or no?
+57:54 Is my frequency is going to change when
+the speed of the generator change?
+57:58 >> Yes sir.
+>> Right. is going to change. All right,
+58:02 this this N here is basically
+>> RPM,
+58:07 >> right? When my speed changes, my F
+changes because they're direct
+58:10 relationship here between my frequency F
+and my my speed. So, what happens is
+58:17 that this governor picks up that there
+is a slight drop in the speed. I move
+58:20 from 1,000 RPM,
+let me put it here. This motor here,
+58:26 this is now at he's moved from here.
+Here it was 1,000
+58:32 RPM and at this point here when the
+motor comes in and kicks in my speed
+58:37 drop to say 995
+RPM my frequency will move from at this
+58:43 point here it was nice and stable at 50
+Hz
+58:47 and at this point here I'm at 49 say 7
+hertz. Let's put some approximate value.
+58:54 So my governor kicks senses that there
+is a drop in speed in my generator.
+59:00 All right, my AVR all right senses
+because the AVR is there are feedback
+59:07 that goes to the AVR. This feedback is
+coming from potential transformers that
+59:12 is connected across these coils here.
+The wire sorry that is coming out from
+59:16 the STA your your power wires here. You
+can have potential transformers there or
+59:21 you can have current transformers that
+are feeding back
+59:27 a signal to your your AVR. So your AVR
+recognizes,
+59:33 right, he's getting a signal that is
+coming back that hey, listen, I have a a
+59:37 a drop in my voltage. All right, and I
+need to do something about it. My my
+59:43 governor senses that the speed in the
+shaft is changing and he need to do
+59:48 something about it. So this governor
+here is directly linked all right and
+59:54 it's going to I have to come all the way
+back here to let's assume it's a
+59:59 internal combustion engine in this case
+I should my prime mover in this case is
+60:03 an internal combustion engine and this
+guy is directly connected here to the
+60:08 fuel
+solenoid.
+60:14 So when he senses a drop, he runs into a
+drop in speed here. Listen, I need to
+60:18 send more fuel to my engine. All right?
+So you can, you know, there's a demand
+60:22 there. My engine need more fuel to rev
+up to increase back to get back to speed
+60:27 because he's a control. All he does, my
+governor is controlling the speed. He
+60:31 want to ensure,000 RPM. My AVR senses a
+drop in voltage.
+60:36 All right? And he need to now increase
+that electromotive force which is my
+60:40 voltage. the work that is done in kulums
+or jewles per kilum he need to increase
+60:46 the work that is going to be done
+against the electrons here so he started
+60:50 to send more current AVR to the exciter
+here to from the exciter sorry to the
+60:55 rotor here all right and this field
+started to get stronger I was at 5 amps
+61:01 in this case here I was at 5 amps
+excitation current and I moved the AVR
+61:06 we say hey listen let's put some more
+excitation current move this to 20 amps
+61:10 a stronger magnetic field, stronger
+electromotive force. So my my voltage
+61:15 now start to get back in sync. So at
+this point here, my voltage probably was
+61:20 4 say 13 volts. I'm just using
+references.
+61:25 No, which one was that? That was 100,
+right? This was at 415 volts here at
+61:30 1,000 RPM. 100
+uh was this value? 50 Hz. All right.
+61:37 Only 100 amp output from my generator.
+It moved to 300 amps. My speed dropped
+61:43 to 995. My frequency dropped to 49.7
+when the motor comes in. All right. And
+61:49 then my
+we're dealing with voltage. You're
+61:52 right. My volt here at this point here
+is say 4 say 12 volts. I'm 3 volts below
+62:01 what my rated voltage is. So what the
+AVR does, as I said, that's the guy that
+62:06 controls the exitation current. He
+increases that field strength, the
+62:10 strength of the magnetic field. The
+electromotive force now is getting
+62:14 stronger. All right? And it compensate
+for that drop that he had before. Push
+62:18 more electrons out. All right? And I'm
+getting back out automatically. You
+62:22 don't see this, but it changes very
+fast. When that happens, the AVR kicks
+62:26 in. He balances everything out here back
+to 415 volts. All right. This happened.
+62:31 This governor kicks in, sends more fuel
+to the internal combustion engine, gets
+62:35 back to 50 Hz here. My RPM now get back
+to 1,000 RPM and I'm in a balanced
+62:40 phase. I'm controlling all right a
+stable output because of that increasing
+62:46 demand of 300 amps from my motor on the
+generator. And that's how the control
+62:51 system works. But then again, you also
+have to have protection where your
+62:55 protection system where you don't
+basically exceed.
+63:00 I'm going to clean all this out here and
+let's say that I'm rated at any question
+63:05 before I move on to continue with
+protection. Any questions so far? We are
+63:10 following
+63:13 >> sir.
+63:16 Sadiki, Sadiki, Duncan,
+63:23 Josiah, any question
+63:31 Cummings,
+come on. You guys need to respond.
+63:35 That's the only way you're going to know
+if you you want to stand before I move
+63:38 on. All right. You need to open your
+mic, say yes, no for a question.
+63:44 So, Seion Smith.
+63:50 All right.
+63:54 >> So, we at protection here and I'm rated
+at a,000 amps. That's my rating here.
+64:02 Maximum rating. But then I have my load
+started to creep up. And my load, which
+64:07 is a demand from the plant, is getting
+to maximum,000 amps. And then another
+64:14 motor kicks in and I go to there are
+some
+64:18 percentages of over current that the
+generator is rated for. And let's say I
+64:23 gone to 1200 amps output here. I have
+1200 here. A 1200 here 1200. My my
+64:30 generator is rated at 1,000.
+You right away what's happening is
+64:35 you're putting extra strain on
+on the few things here. my AVR.
+64:42 My AVR based on the rating of the
+generator, this this coil here on the on
+64:49 this alternator here, the the field
+coil, but they can only handle so much
+64:56 excitation current. All right. And the
+coils that are wound on my stator here
+65:03 is only rated to handle, you know, a
+little bit above, of course, is a little
+65:07 percentage above a thousand amps. But I
+started to get to the extreme where
+65:11 these coils here start to overheat
+because I'm pushing a lot more electrons
+65:15 through them and the cross-sectional
+area of those copper wires is reaching
+65:21 the limit. All right? And it start to
+overheat. So I cannot allow this system
+65:28 to keep going and exceeding my rated
+capacity because they are designed with
+65:34 a certain crosssectional area. The
+copper wires that on my stator on my L1,
+65:40 L2, L3 is taking the current out. my
+rotor, my excitation system, my AVRs,
+65:47 they are rated for that specific value
+because you don't sell a generator rated
+65:53 for,000 amps and put copper wire on it
+that can basically handle 2,000 amps is
+65:58 not economic sense because copper is
+expensive, right? So, you rate it just
+66:03 with a certain percentage above what it
+is. But the problem is going to come
+66:07 when I reach here and there there are
+issues here and these things happen. So
+66:12 you need to protect all right the
+situation and there's where in your
+66:16 control panel a generator is again says
+you you doesn't they don't sell a
+66:20 generator by itself it comes with
+control panels or let's say draw a
+66:25 little block here to represent a
+instrument panel for the generator for
+66:29 example
+66:34 >> over current sorry
+>> overcurren yes so right away your
+66:38 overcurren protection is going to kick
+in so to prevent the generator from the
+66:43 coils some the wires there to overheat
+and burn which is what happens if you if
+66:48 your protection system on the generator
+doesn't work. All right. Your overcurren
+66:53 protection system kicks in and it shuts
+the breaker. Basically this breaker
+66:58 opens the breakers. You disconnect the
+breaker from the
+67:01 this is the connection here. It just
+opens and isolate the load
+67:07 which is the motor in this case. That's
+your motor.
+67:10 the big motors and that come on and
+protect the generator because you've
+67:15 exceeded your rated capacity.
+Similarly, a thing can happen where
+67:20 you're over speed. trip can come in
+where the governor senses over speed on
+67:25 the generator. That protection system
+kicks in and instead of this generator
+67:30 here over speed and it runs and they get
+out of control because remember the
+67:35 governor he going to be sending fuel to
+the fuel sol internal combustion engine
+67:42 you can have a case where the speed
+started to increase beyond a,000 RPM.
+67:47 All right, because of the low demand,
+your oversp speed protection must kick
+67:52 in. That's why protection system is
+important. We have cases, all right,
+67:56 where
+the rotor flies out from the alternator
+68:03 and of course it it it creates serious
+problem and I think that happened. We
+68:09 had a issue like that at one time at I
+don't know if you guys there may be one
+68:13 person in this class here from Burbies
+when I see Albian sugar estate we had an
+68:18 issue like that once
+right and we have over the over speed
+68:23 protection system on that generator was
+not working. You have over speed
+68:27 convection situation it get out of
+control and it breaks off lick out this
+68:32 entire housing kill somebody a plant one
+of the plant operator it's a serious
+68:37 very serious condition and in this case
+it was an internal combustion engine but
+68:42 you can have a prime mover that is a
+steam turbine also and it can be wind
+68:46 turbines you've seen pictures of wind
+turbines getting out of control all
+68:50 right so protection system is very very
+important reverse virus is very
+68:55 important
+Also we have over voltage we want to
+68:59 ensure that equipment when you're
+delivering power to an operation
+69:03 operation do not only have motors you
+have very sensitive loads of course in
+69:08 your home you have computers in
+manufacturing plants you have your PLC's
+69:12 your programmable logic controllers you
+have very sensitive HMIs these are
+69:17 electronic devices where the tolerances
+for over current is very very small in
+69:23 terms of also your frequency spikes,
+rung outs. You need to protect these
+69:28 guys here. Apart of if you're using a
+uninterrupt uninterrupted power supply,
+69:35 you want to ensure that you maintain
+certain parameters. All right? And this
+69:40 is where protection system kicks in.
+And it's not only you protect the
+69:46 generator, but you also protect your
+machine. You sense the machine. one
+69:52 machine that could cost millions of
+dollars. PLC's, HMIs, frequency drives
+69:58 could burn, motor could burn, keep your
+operation down. If you don't have a
+70:03 spare part, you're out of operation for
+several days, weeks.
+70:08 You need stable output. You need
+protection. I've just dealt with a few
+70:11 of them here. There are generators that
+have over temperature. So, I'm just
+70:16 going to clean some space here.
+You have over temperature.
+70:22 You have oil pressure.
+I'm talking about internal combustion
+70:26 engine protection here. All right.
+Assuming that by move in this case is an
+70:31 internal combustion engine. That's what
+we started the discussion with in this
+70:34 case. All right. Because the internal
+combustion engine will have oil. All
+70:39 right. So we have over temperature, we
+have oil pressure, low oil pressure. All
+70:44 right. High
+coolant temperature. So over temperature
+70:48 could be either with your coolant.
+It can also be with your over
+70:53 temperature with your oil
+temperature of the oil because in the
+70:57 gearbox there's oil in there and in the
+cooling system you need to cool the
+71:02 engine. The engine itself will have a
+radiator on it and the radiator system
+71:06 will have a the radiator will have
+that's a separate system that will send
+71:10 cool liquid through the engine. You need
+to cool that engine. you not you need
+71:14 protection on that because if you don't
+you can have serious problems serious
+71:18 consequences of overheating. So all
+these are protection systems that are
+71:21 built into a generator. So it's not just
+in a generator is there just to deliver
+71:25 1,000 amps 1,000 RPM 415 volts 50 Hz.
+You need to protect the engine. You need
+71:31 to protect the consumer which is your
+load center and equipment there. And a
+71:37 generator of course are expensive and
+there are problems because when your
+71:41 generator trips out and we'll get down
+to that later on where we have generator
+71:45 running in parallel you have a a a the
+consequences if you do not have spinning
+71:51 re reserve in your in your in your power
+plant. The the spiraling effect is that
+71:57 the load from one generator gets thrown
+to the other. It exceed the current
+72:01 limit to that generator. That generator
+kicks out the other one cannot handle
+72:04 it. that one kicks out and they have a
+total power failure and I think that's
+72:08 what's coming in Guyana right now
+because we don't have reserve capacity
+72:12 in our system
+before we move on any question here
+72:16 because I want to make one more point on
+this before we I clean this up here any
+72:20 question
+>> no sir
+72:23 >> no sir
+>> right
+72:26 now
+the point is when my low demand
+72:31 increases This
+I'm going to put back here my rotor
+72:35 here. R O T O R.
+72:44 Why does a generator
+consume more fuel?
+72:49 All right. Why does it consume consume
+more fuel as the demand the low demand
+72:54 increases?
+All right.
+72:58 Why do you think that happens when I was
+the generator could be running? Look at
+73:04 this here. I'm going to I'm going to
+clean this out a little bit just to ex
+73:07 explain uh to get to this point. Take
+off a little thing here. All right. So,
+73:12 here my generator is running. I'm rated
+at 1000 amps. I'm only delivering at
+73:19 this point on my load here 100 amps.
+My speed is maintained. All right. and
+73:26 and that's 1,000 RPM.
+And my voltage is fine, 415 volts. My
+73:34 frequency is good at 50 Hz. And by the
+way, frequency,
+73:38 your frequency at 50 Hz means that your
+rotor is cutting.
+73:46 All right, I'm going make a complete
+revolution around the stator
+73:51 50 times per second. So let me establish
+this point before I get to what I'm
+73:58 saying. This is one revolution here with
+my say my Vmax
+74:04 here maximum voltage I can have my
+maximum current IMAX my graph my
+74:10 syncidal form when I'm on the positive
+this based on the poles I'm just of
+74:15 course going to be three I'm just
+drawing one all right just remember I
+74:18 don't want to mess up the others here
+somewhere around whatever there is three
+74:21 of them there three of them here all
+right three phases so
+74:28 what happens Here is I'm just showing
+one phase. When the rotor make one
+74:33 revolution, you have one senocidal
+waveform. All right. 50 Hz means that
+74:40 this rotor has turned around the stator
+360° complete rotation 50 times in 1
+74:48 second. So in 1 second, if I start a a
+clock uh stopwatch, I have 50 of these
+74:56 forms. 50. All right. of these here
+waveform
+75:01 in 1 second I have 50 of these here
+produced by this generator. That's why
+75:08 the generator is rated at 50 Hz. If it's
+a 60 Hz I made 60 revolution around the
+75:14 stator in 1 second.
+So, what happens at these zero points
+75:19 here, which I didn't mention, you're not
+going to see these zero points in your
+75:23 lights in your home, but actually your
+light is flickering, but it's flickering
+75:29 so fast that your eyes cannot see it.
+It's happening at 50 times per second.
+75:36 You're passing these zero points in the
+three phases. And I put another one
+75:40 somewhere here. All right.
+You're passing these zero points here,
+75:45 but you cannot notice it, right? It's so
+fast 50 times per second or 60 times per
+75:52 second. All right, that's 60 revolutions
+of the rotor around the status. So,
+75:57 you're going to be producing, you know,
+all these here in the different phases.
+76:03 60 or 50 based on the generator rating
+or the rating of your frequency in your
+76:10 area.
+So, I'm going to take out just a point
+76:13 of note on that. So, let's get back to
+what I was going to say here.
+76:18 Um, right, we're determining the fuel
+consumption on a generator. The question
+76:24 I'm I'm I'm asking is
+why does a generator
+76:29 consume more power, more more fuel? All
+right, why?
+76:37 Let's try to figure this out. So I'm at
+1,00 RPM
+76:43 and when you think about this I'm at 50
+Hz. Everything is fine here. All right.
+76:47 And my voltage is stable. 415 volts. And
+here my generator is outputting. I'm
+76:52 1,000 RPM. I'm outputting here say 200
+amps.
+76:58 All right. And that 200 amps is a
+combination of line one, line two, and
+77:03 line three. Rizar
+77:07 how many
+77:11 >> that was a question right so we move on
+so at 200 amps
+77:17 I'm stable
+so now my demand my load demand is
+77:23 increasing and the demand is moving to
+600
+77:29 amps on my load the load is not
+demanding 600 arms amps. My RPM is still
+77:36 1,000 RPM because my governor has kicked
+in and it's sending more fuel. I was
+77:42 going to really not going to say sending
+more fuel, but I was trying to explain
+77:45 the reason my hertz is stable and my
+voltage is also stable here. So what's
+77:51 happening at this point here
+is my the engine and I'm assuming here
+77:59 my internal combustion engine in this
+case is my prime mover.
+78:05 He has remember this he has to turn this
+rotor there's a magnetic field that is
+78:10 been created here.
+All right. And that magnetic field as
+78:15 you move from 200 amps to 600 amp by
+excitation current increases. The
+78:22 magnetic field here gets stronger. All
+right. So the flux linkages here with my
+78:28 stator coil is is more flux linkages.
+All right. But I still need to maintain
+78:33 RPM so that I can maintain frequency.
+All right. But the difference here now
+78:39 is the strength of this magnetic field.
+And that is what this engine has to move
+78:44 against
+basically on this rotor a stronger
+78:47 magnetic field. So when my when the
+governor in increases or opens the fuel
+78:54 solenoid more to send more fuel
+to the engine that's because of the load
+79:00 demand has increased
+and because the strength of the magnetic
+79:04 field is more work that has to be done
+on this rotor shaft here. more work has
+79:10 to be done because the strength of the
+speed is increasing and it's turning.
+79:15 So you want to maintain that these
+parameters with an increase in demand
+79:20 but also an increase in fuel
+because of the increased work that this
+79:25 engine has to put out on this shaft of
+this rotor is consuming more fuel.
+79:31 All right. Any question?
+79:40 Yes, sir.
+>> Everybody's clear.
+79:43 Leon Pad
+clear.
+79:51 Gil. Mr. Gil.
+79:56 Yes, sir. Clear.
+80:06 Adams.
+>> Yes, sir. Understood.
+80:10 >> Gam Draj.
+>> Clear, sir.
+80:15 >> Anoir, don't be afraid, you know, before
+we move on, you start to get a little
+80:19 bit more complicated.
+>> Yes, sir. Clear for now.
+80:21 >> All right. As we move on, because we're
+moving on to a different section of
+80:25 power generation. We just produce
+current. We stabilize everything. We're
+80:28 consuming it and the effect of
+consumption of this current. Um, Yogush
+80:35 Punjar.
+80:38 >> Yes, sir.
+>> Chevron Mintosh. How about you?
+80:44 >> Clear so far. I s I was thinking the
+same thing you explained, but I was
+80:47 waiting for you to give us a chance to
+explain it.
+80:52 >> Oh, okay. I should have asked you then.
+You got to earn a half a point, half a
+80:56 mark towards your coursework, man.
+>> That's all right. Did raise my hand, but
+80:60 um you didn't.
+>> Oh, sorry. I didn't I didn't see that. I
+81:02 didn't look on the screen. I'll give you
+another opportunity. Don't worry.
+81:05 Ernesto Felix,
+81:10 sir.
+>> Joshua Thomas.
+81:13 >> Clear sir.
+>> Shaquan Buen.
+81:18 That's correct. M
+sir.
+81:23 >> Mr. Bowen, you're related to the boy as
+C headquart on Vicen Road.
+81:30 >> No, sir.
+>> Curtney Haynes, you're clear.
+81:40 All right. Seems like Christina
+Christina Singh Christ thought I saw
+81:46 that name here.
+81:52 Yeah, Christina, you're clear.
+Any questions?
+81:58 >> Um, no questions so far, sir.
+>> Great. All right. So, now we have
+82:06 Oh, I'm going to make the generator
+smaller because we are moving away from
+82:09 the generator. Now, let me get back
+here.
+82:14 This is my generator here. G. And all I
+have here now is power L1, L2, L3. I'm
+82:23 going to call this here my red, yellow,
+the conventional English labeling, red,
+82:29 yellow, blue faces. All right. And you
+see the wire, the color of the copper
+82:34 wire that's coming out here is my red,
+my yellow, and blue. Of course, the
+82:38 convention now has changed. We'll get to
+that a little bit later, where the
+82:42 colors are now silver, orange, brown,
+white.
+82:46 So red, yellow, blue is common color
+you'll see. And of course you have your
+82:51 neutral end coming out of the generator.
+And I have my load here. This is
+82:57 basically just feeding my bus bar. All
+right. This is connected to what we call
+83:02 a bus bar. And the bus bar basically is
+we call sometimes you refer to that as
+83:09 your load center. All right. Your load
+center or your distribution point. At
+83:15 this point here, your generator is
+feeding your bus bar. And here, at this
+83:20 point here, I'm taking the power off
+into subreers. I have on my bus bar,
+83:27 your main copper bars them. I will show
+you some pictures on that, but I want to
+83:31 get to a point before we close to this
+session. So, I'm going to just skip a
+83:34 little bit. And I have my distribution
+here. Let's say this is my the office.
+83:38 There's a circuit breaker here. CB,
+another circuit breaker on the bus bar.
+83:43 Circuit breaker. This is the office.
+This is the plant.
+83:48 All right. And I'll just leave a two of
+them. And in the plant, this generator
+83:53 is rated at gain 1,000 R um amps. I'm
+above the board amps 50 Hz
+84:01 15 volts 1,000 RPM.
+RPM.
+84:07 All right.
+So
+84:11 this plant
+is a manufacturing plant. Plant will
+84:16 consist of things like motors.
+Of course we have lights.
+84:22 We have the electronic part of this very
+sensitive part of the operation. Your
+84:26 automation systems your let's say PLC's
+HMIs
+84:33 contacttors breakers compressors the
+whole works. All right.
+84:40 And
+we must remember a couple things here
+84:44 that even though coming out of your
+generator, we have a nice I'll just draw
+84:49 one phase. I'm not going to get this
+very complicated. One cycle, right? One
+84:57 cycle.
+Remember at 50 Hz your rotor is moving
+85:02 around the sta 50 times in one second to
+produce a 50 Hz system. That means
+85:08 you're producing 50 complete waveform
+in 1 second. Right? With the positive
+85:15 and the negative changing the poles of
+the alternator changing positions 50
+85:20 times per second as you go around.
+This is a nice waveform here. Clean and
+85:26 nice smooth. We have our max. Let's say
+a V max here.
+85:31 The waveform can get distorted.
+85:36 All right. The waveform can get
+distorted
+85:40 because of the load that is connected to
+the generator.
+85:46 All right? So, the load that is
+connected the generator can't distort
+85:51 your your waveform because we're saying
+that and and and listen to this again.
+85:55 I'm just repeating this. The amount of
+the excitation
+85:59 depends on the load current, the load
+power factor and the speed of the
+86:04 machine. All right. The more excitation
+is required with a large load current
+86:12 and this can result in the result in a
+reduction in speed and a lagging power
+86:18 factor. So I'm going to repeat that
+again and see if I can put back
+86:21 everything in the same context. The
+amount of excitation
+86:26 All right. On this generator, it depends
+on your load current. These guys here,
+86:34 what's your demand? It depends on your
+load current, the load power factor.
+86:39 Well, I'm going to point here because
+most of this is affected on the plant.
+86:43 The load power factor and the speed of
+the machine. the more excitation
+86:52 is required with a large load current.
+So if the demand here is is great,
+86:59 we require a larger excitation and this
+can reduce in this this can reduce as we
+87:05 explained earlier this drop in the speed
+of the generator
+87:09 and it can result in a lagging power
+factor and that brings him to the point
+87:15 that I want to make. Now I said we're
+going to jump into a point here call uh
+87:19 introduce here what we call power
+87:28 factor.
+All right. So power factor and listen to
+87:33 again they said the more excitation
+that is that's required because of the
+87:40 larger load
+the more excitation they put on because
+87:44 the larger load can result in a reducing
+the speed of the generator but of course
+87:50 the the the generator is a closed loop
+system where the governor kicks in by in
+87:54 opening the fuel solenoid send more fuel
+to the engine to maintain the speed at
+87:59 that th00and rpm but Because of doing
+that all right at initially it reduces
+88:04 the speed but then at the same time it
+creates what we call a lagging power
+88:10 factor
+88:14 and now we get to this point that I want
+to explain here.
+88:18 So
+my generator is rated now and I'm going
+88:22 to add another addition point. Say I'm
+rated at a power factor. I'm just going
+88:28 to add this. It's not common that they
+will rate the generate power factor. I'm
+88:31 just going to put it there at this value
+a power factor of one.
+88:37 All right. So this is my rating. What
+that means is that my
+88:43 current
+I'm going draw a different color graph
+88:47 here.
+This is my I
+88:50 that is coming out of here. My I
+my current I. All right. And this is V
+88:57 voltage. That's the electromotive force.
+That's the forces pushing the electrons
+89:01 because the strength of the magnetic
+field has increased because of the low
+89:04 demand.
+And at this point in my graph
+89:11 here
+89:14 at this point here, I have to use this
+color here in my graph this is only I'm
+89:20 just representing one phase by the way.
+Just say this is line one, right? This
+89:24 is only line one. just so they confuse
+if I put three phases there you're not
+89:29 going to get grassic concept because of
+the confusion I can't even draw that
+89:33 graph with the three phases so just line
+one I'm just putting a single waveform
+89:39 starting at a zero point here all right
+and my current and my voltage remember
+89:45 my current and my voltage I haven't put
+both of them at the same maximum because
+89:50 they're not necessarily going to be at
+the same peak
+89:53 all right the peak's going to be
+different my current could be 200 amps
+89:57 and my voltage could be 415 volts. So
+I'm just going to represent and show a
+90:00 little offset there. But what is
+important at this point here all right
+90:05 at one say on when my rotor is moving
+into my this is my rotor here this is my
+90:11 sta all right and I just take an instant
+say this was one state of coil here
+90:16 state coil here state coil coil coil
+coil and when my rotor was I'm just
+90:21 taking an instant you know you just move
+all right a little bit away I just
+90:26 created one waveform but by time you
+reach all the way around I would have
+90:30 produced
+50 of these guys here on that one phase
+90:35 just so they reinforce that point to you
+guys.
+90:40 And during that
+revolution 360 degrees revolution.
+90:47 All right.
+In in 50 seconds. Sorry, I I made one
+90:52 mistake just now. In 50 seconds. Sorry,
+I made 50 in one second. I'm just
+90:59 getting crazy here. probably because of
+that cricket that is starting one
+91:05 second. All right, I have 50
+revolutions.
+91:10 All right, and that equivalent to 50
+hertz here. All right, so in one second
+91:15 I stand up and I start a clock and I
+come around here, I have 50 of these
+91:20 here just to correct what I just said.
+50 times the move around. I would have
+91:25 made 50 of these waveforms for line one
+in one second.
+91:31 During those 50 wave the 50 waveforms
+that produce my phase at this point here
+91:37 my current and my voltage I and my V are
+in phase
+91:47 there's no phase shift here
+I'm in phase my my my peak points are
+91:54 different but I'm in phase
+but what they are saying is that as a
+92:00 load demand increases
+all right it affects my power factor
+92:07 all right so in this case here when my
+phase my current and my voltage is in
+92:11 phase all right my power factor is one I
+have no displacement in the phase of the
+92:19 generator
+but then I started to bring in this
+92:24 motor here I turn this guy on the demand
+demand current demand increases my
+92:31 excitation current here increases
+when my excitation current increases.
+92:37 All right, I start to have phase shifts.
+Why? Because in the plant I just turn on
+92:45 this fella here is a three-phase
+induction motor.
+92:54 And when I turn this three-phase
+induction motor on, a couple things
+92:59 happens here. I'm going to take I don't
+need this anymore. So I'm going to take
+93:02 this out. This is also for reference. So
+good to have some visuals. Sometimes at
+93:08 this point it doesn't add any value. So
+I'm going to draw another graph here.
+93:12 This is a graph that is coming like this
+here.
+93:16 I'm just reproducing this here. on this
+graph.
+93:20 When the motor turns on, a couple things
+happen,
+93:27 blue.
+93:32 This is my V and this is my I my current
+that before the motor was on, I was at a
+93:39 power factor one. My phase shift here,
+everything was in phase. My current
+93:43 number of voltage is in phase. My motor
+turns on and my current here started to
+93:49 log the voltage by a phase shift here
+pi.
+93:55 All right. So I have a difference here
+in the phase here
+93:58 where the current started to lag the
+voltage
+94:02 as a result of this increase in load and
+the increased excitation that occurs
+94:07 because of this increase in load demand.
+The reason for this phase shift
+94:16 is because of the principle of operation
+of this motor.
+94:21 It's a three-phase
+induction motor.
+94:27 And for a motor to work and I've just
+used a screw cage motor for example
+94:34 for that rotor to turn on the motor
+because the motor has a rotor also on a
+94:40 stator for the rotor to turn and the
+motor can have connected to it. I'm just
+94:45 going to representation here of the M. I
+can have on the motor shaft here. I can
+94:49 have a pump P. I can have a fan. These
+are things can be connected to a motor.
+94:56 All right. I can have a you can have a
+gear box connected to it. When this
+94:60 motor started to turn
+your stator,
+95:05 all right, just like a generator, the
+STA has coil. So this the current that
+95:10 is coming out from the generator which
+is is going to be supplied here.
+95:15 I'm going to start to stop using L1, L2,
+and L3. And we're going to be moving to
+95:22 what we just established my red, my
+yellow, and my blue phases. It's
+95:27 connected a three-phase motor.
+I have to have three lines connected to
+95:32 it. Power lines. Line one, line two,
+line three. In this case, is now becomes
+95:36 red. The same as red, yellow, blue.
+It's applying current to the motor. And
+95:42 the motor for that rotor to turn and
+turn a pump here to deliver water
+95:46 somewhere H2O somewhere downstream
+you need to create that rotational
+95:54 magnetic field inside this motor.
+96:00 All right. But that field to be created
+the STA that taking the power because
+96:04 the STA is a stationary part
+is creating that field. You have some
+96:09 mag electromagnetic induction on the
+rotor
+96:13 and in induction motor you don't have
+the rotor is not necessary have a coil
+96:17 on it.
+All right. So I'm not getting going get
+96:23 on into principle motor operation.
+That's for you on another course. I just
+96:26 want to explain the principle of power
+generation or some of the effect of
+96:30 power generation. All right, that
+happens because of your load and the
+96:34 excitation current increase
+because this here creates
+96:42 that electromagnetic field. You need
+that rotation electromagnetic field.
+96:46 That field that is created.
+All right, that electromagnetic field
+96:51 that is created by the stator, it takes
+that current. It requires current to do
+96:57 that. Just like on the alternator rotor,
+a need on the field coil for the rotor
+97:02 and the DC current. All right, to be to
+create a magnetic field in this case on
+97:07 the motor is a AC
+current at the alternating current is
+97:11 applied to the stator is creating a
+magnetic field.
+97:18 That magnetic field that is created is
+consuming current I.
+97:25 that magnetic field is to to create that
+magnetic field it requires current I and
+97:32 by taking the current from the of course
+you know L1 the line that we're using
+97:37 we're just using L1 here this power line
+here of course is voltage and current on
+97:43 that
+15 volts and X current it can be
+97:47 whatever the rating of the motor is for
+example in this case here whatever is is
+97:52 consuming
+the current that is drawn to create this
+97:57 magnetic field here is what created this
+phase shift away from the voltage
+98:05 started to do work on the motor and
+because of that this current started to
+98:11 lag the voltage because of this motor
+this magnetic field that is created here
+98:16 the work that that current is doing by
+creating the magnetic field it started
+98:21 to shift away by a by
+this degree. All right. Five is a symbol
+98:29 and we refer to as our power factor.
+That phase shift
+98:35 away from the voltage. And that phase
+shift
+98:42 in this case here we create what we call
+in this case when you're using the
+98:47 induction motor a lagging power factor
+where my current right that's supplied
+98:54 by the same wire. It's not two wire. One
+carry the voltage one carry the current.
+98:59 The same wire on line one and it's going
+to be the same on line two and it's
+99:04 going to be same on line three. Exactly.
+I'm just using line one as a reference.
+99:09 I'm using just using one cycle as a
+reference.
+99:14 The current started to move away from
+the voltage and start to lag the voltage
+99:20 by this angle here. And this
+displacement angle is what we refer to
+99:25 as our power factor. In this case, it's
+a lagging power factor
+99:30 because I let the magnetic field that
+this current is used the work that he's
+99:35 doing now and is not useful work.
+I must make that very clear as we get
+99:42 into power factor. All that this this
+current is doing in this case here is
+99:47 creating that magnetic field that
+section of the current because we're
+99:51 going to break this down. Now this
+current that is coming from let me draw
+99:55 it here from L1 um red yellow blue take
+this out and put this red phase here I
+100:01 need to start to get you guys to
+accustomed to that my red my yellow and
+100:06 my blue phases I can represent three
+graphs different graph I'm just
+100:10 representing one at that fraction of a
+second that creates just one cycle
+100:17 and I start to move away by this angle
+here because of this magnetic field that
+100:22 need to be created to create that
+rotational
+100:26 force to move that rotor on the motor
+cause a displacement here and they're no
+100:33 longer in sync. I am now experiencing
+or my load is because of the load I'm
+100:38 experiencing a lagging power factor
+and this same current here in the same
+100:45 single wire here. All right, start to do
+a couple things here now. All right.
+100:51 He's creating a magnetic field, but at
+the same time, this pump, this rotor,
+100:57 the the shaft of the rotor on the motor
+need to turn the pump. So, I have to
+101:03 have some useful work
+happen on this
+101:08 pump. So, the motor has to transfer some
+useful work to turn
+101:13 that pump. The shaft will turn and
+connected to the shaft is this pump. But
+101:18 I have to have some useful work taking
+place there. And at the same time I have
+101:23 all I need before I can produce a useful
+work. I also need to create a magnetic
+101:27 field for us before I can actually do
+any work. But this magnetic field is
+101:33 creating a lag in the waveform of my
+current
+101:39 by and displacing it by this angle here.
+And this angle is and it's creating
+101:44 started to create problems for my well I
+start to use the word problems I
+101:48 shouldn't say that it start to affect my
+waveform
+101:53 and then it start to affect my
+transmission current transmission
+101:57 efficiency.
+All right. So
+102:04 I'm going to push this further. I want
+you guys to come back fresh on the next
+102:08 session as we establish this point
+because it gets a little bit more
+102:11 complicated as we do work on power
+generation
+102:15 and I'm going to pause at this point in
+time and ask if there's any question at
+102:19 at up to what we have finished today.
+102:33 >> No sir.
+Everybody's clear. It's good. It's good
+102:39 to know. So, a couple questions for the
+class. Um, I'm looking for I need to
+102:46 finalize this class list on your group.
+Uh, is there a Nathan Wadd? I've never
+102:51 seen him logged into the system as yet.
+Can anyone in this class confirm there's
+102:57 a Nathan Waddle? Welcome, Javier.
+Clyde Robertson,
+103:04 Merchant, Courtney Haynes, James Grant,
+Judy Cares, Chideshard Das,
+103:12 Lyanna
+Cummings,
+103:15 Franklin Joseph. Is any person class
+with those names right now?
+103:22 >> Sir, I could confirm. Uh, B comments
+Robinson.
+103:27 Uh
+103:31 those are people I person with us.
+>> They're still in the class.
+103:36 >> Yes.
+>> All right. So they they're missing out
+103:39 because I haven't seen them
+online as yet. I haven't seen them on
+103:45 Moodle
+>> and the deadline for a submission of
+103:48 assignment is tonight. There's no
+extension to that just to make sure you
+103:51 know. And I need to clean up the
+classes. We'll get to that as we get
+103:54 further along into the course. I've
+established some groups and in the next
+103:58 session there I need to explain a few
+things to you in terms of your lab
+104:04 because there's some your course
+supposed to finish by December your
+104:08 final exam and your lab's going to be in
+January. I had some discussions with
+104:13 your HOD
+and we'll work out a plan that we need
+104:18 to discuss in some point in time as we
+go forward but the groups remain. If
+104:21 there's any person that's name is not in
+the group just indicate those that class
+104:26 list was downloaded from mood from sorry
+your your student registration system.
+104:33 So you know may be persons that is not
+in that class list as in the class just
+104:37 let me know so that I can add you to a
+group. All right so that's it for this
+104:42 evening guys. See you on Tuesday 5:15
+next week
+104:50 if there's no questions.
+104:58 I'm a good rest of the air.

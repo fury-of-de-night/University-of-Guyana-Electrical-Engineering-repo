@@ -1,0 +1,7426 @@
+00:20 All
+00:30 
+
+00:30 right, good afternoon class. Uh it's
+00:32 
+
+00:32 5:15
+00:34 
+
+00:34 and we start today's session. Uh so a
+00:38 
+
+00:38 quick recap
+00:41 
+
+00:41 from last week
+00:45 
+
+00:45 is we still on generator power generator
+00:49 
+
+00:49 talking about we we have already
+00:50 
+
+00:50 generated power. We need to protect the
+00:53 
+
+00:53 generator. And of course, manufacturers
+00:57 
+
+00:57 usually don't just make a generator
+01:02 
+
+01:02 output and connect it to the main bus or
+01:06 
+
+01:06 in generators in parallel to other buses
+01:09 
+
+01:09 uh a bus with other generators and leave
+01:11 
+
+01:11 it there. As we talk about protection
+01:13 
+
+01:13 and for example the prime mover, if I
+01:15 
+
+01:15 use an internal combustion engine as an
+01:16 
+
+01:16 example of a prime mover.
+01:19 
+
+01:19 that there are different prime movers.
+01:22 
+
+01:22 We talk about
+01:24 
+
+01:24 they have [clears throat] wind as an
+01:26 
+
+01:26 example, steam turbines, gas turbines.
+01:30 
+
+01:30 All right? And if you deal with an
+01:31 
+
+01:31 internal combustion engine in this case,
+01:34 
+
+01:34 it's very common.
+01:41 
+
+01:41 We talk about protection, the need to
+01:43 
+
+01:43 protect this internal combustion engine.
+01:45 
+
+01:45 All right? And you can have protection
+01:46 
+
+01:46 system. For example, we mentioned a few
+01:48 
+
+01:48 of them, but if we're going to deal with
+01:49 
+
+01:49 specifically the prime mover, all right,
+01:52 
+
+01:52 we talk about high coolant temperature
+01:58 
+
+01:58 is an example.
+01:60 
+
+01:60 High cooling temperature, we mention low
+02:03 
+
+02:03 oil pressure.
+02:07 
+
+02:07 Talk about oversp speed trip.
+02:12 
+
+02:12 All right.
+02:13 
+
+02:13 So high coolant temperature meaning that
+02:16 
+
+02:16 the engine usually will send coolant
+02:19 
+
+02:19 through the engine because the engine is
+02:20 
+
+02:20 going to be running 24 hours. Depends on
+02:23 
+
+02:23 the type of generator if it's standby
+02:25 
+
+02:25 generator or it's a base load generator.
+02:29 
+
+02:29 It could be running for 24 hours 7 days
+02:31 
+
+02:31 a week unless you you get maintenance
+02:34 
+
+02:34 stop for maintenance. Your cooling
+02:36 
+
+02:36 temperature could go very high if your
+02:39 
+
+02:39 radiator that cools or the system that
+02:41 
+
+02:41 cools the coolant that that travels
+02:43 
+
+02:43 through the engine. If that fails, for
+02:45 
+
+02:45 example, you want to protect the engine,
+02:48 
+
+02:48 you have a temperature sensor on
+02:52 
+
+02:52 somewhere on your your engine block. All
+02:54 
+
+02:54 right? And constantly measure the the
+02:56 
+
+02:56 the temperature of that coolant and they
+02:59 
+
+02:59 say set point there. Usually the the
+03:01 
+
+03:01 manufacturer will determine what's the
+03:03 
+
+03:03 set temperature could be. Say it can be
+03:05 
+
+03:05 hey listen if you go above 75° anything
+03:08 
+
+03:08 above that you trip you you create to
+03:10 
+
+03:10 protect the engine you stop you're
+03:12 
+
+03:12 basically you trip the breaker and the
+03:14 
+
+03:14 the basically engine goes offload low
+03:16 
+
+03:16 oil pressure if the oil pump basically
+03:18 
+
+03:18 you need lubrication within the engine
+03:21 
+
+03:21 if the oil pressure is low for whatever
+03:23 
+
+03:23 reason the pump fail or there's no oil
+03:25 
+
+03:25 the oil leak out for any reason or the
+03:27 
+
+03:27 filter is blocked you want to stop the
+03:29 
+
+03:29 engine because you don't want the the
+03:31 
+
+03:31 pistons to seize or the crankshaft to
+03:33 
+
+03:33 seize
+03:34 
+
+03:34 You you want to protect the engine and
+03:35 
+
+03:35 that will also trip the breaker over
+03:38 
+
+03:38 speed trip and over speed trip could
+03:40 
+
+03:40 this is a gain if the engine get beyond
+03:43 
+
+03:43 the rated speed. Say for example,
+03:45 
+
+03:45 typical speed could be a,000 RPM for
+03:47 
+
+03:47 mediumsiz generator. There are different
+03:49 
+
+03:49 sizes and if you go there's a small
+03:52 
+
+03:52 percentage above that that the engine is
+03:54 
+
+03:54 rated for above that percentage rated
+03:57 
+
+03:57 above 1,000 RPM. You want to protect
+04:01 
+
+04:01 that engine
+04:03 
+
+04:03 over speed. So of course at the back as
+04:05 
+
+04:05 as I mentioned there there's a magnetic
+04:07 
+
+04:07 pickup usually be on the shaft there
+04:10 
+
+04:10 that will constantly monitor and feed
+04:12 
+
+04:12 back that signal into the control panel
+04:15 
+
+04:15 and when the sensors is above that rated
+04:18 
+
+04:18 speed you will trip the generator and
+04:21 
+
+04:21 protect it. All right very very
+04:23 
+
+04:23 important and not only when the
+04:26 
+
+04:26 generator and we'll talk a little bit
+04:28 
+
+04:28 about this in our next session. For
+04:31 
+
+04:31 example, if the generator is working by
+04:34 
+
+04:34 itself
+04:36 
+
+04:36 connected to the bus and supplying
+04:38 
+
+04:38 power, it is fine. You can control the
+04:41 
+
+04:41 speed of the generator with the
+04:42 
+
+04:42 governor. But let's say we started, we
+04:44 
+
+04:44 discuss a little bit of that today. The
+04:47 
+
+04:47 generator is working in what we use the
+04:49 
+
+04:49 term parallel.
+04:51 
+
+04:51 Parallel meaning that we have multiple
+04:53 
+
+04:53 generators connected to the bus. All
+04:55 
+
+04:55 right? And when a generator is working
+04:57 
+
+04:57 in parallel, meaning again as I have a
+04:60 
+
+04:60 bus bar here, I can have generator one,
+05:03 
+
+05:03 generator 2, generator 3, generator 4
+05:06 
+
+05:06 connected and supplying power to my bus.
+05:09 
+
+05:09 And this is distributing power to the to
+05:12 
+
+05:12 the you know the main the sub panels.
+05:15 
+
+05:15 I'm talking about industry here. All
+05:17 
+
+05:17 right. Similar situation in the grid.
+05:20 
+
+05:20 you you know this bus you're going to
+05:22 
+
+05:22 refer to this bus as an infinite bus
+05:24 
+
+05:24 because you have multiple generators
+05:25 
+
+05:25 supplying current to this this bus bar
+05:28 
+
+05:28 when you're working in parallel over
+05:30 
+
+05:30 speed trip is very very important all
+05:33 
+
+05:33 right there's where it's important to
+05:35 
+
+05:35 point out critical meaning that and
+05:37 
+
+05:37 again as I said we will deal I want a
+05:40 
+
+05:40 new session basically to deal with this
+05:43 
+
+05:43 this point here what we call in parallel
+05:46 
+
+05:46 we're referring to a term what we call
+05:49 
+
+05:49 droop setting
+05:50 
+
+05:50 All right, your droop
+05:52 
+
+05:52 setting
+05:54 
+
+05:54 all right on the generator will help to
+05:56 
+
+05:56 prevent
+05:58 
+
+05:58 all right your generator from getting to
+05:60 
+
+05:60 the point where it is being motorized or
+06:03 
+
+06:03 it gets to the point of oversp speed.
+06:06 
+
+06:06 All right and this droop setting is on
+06:07 
+
+06:07 your governor and we deal a little bit
+06:10 
+
+06:10 more on this here when we deal with in
+06:13 
+
+06:13 our next session I want I want a
+06:16 
+
+06:16 basically a fresh start on that topic by
+06:18 
+
+06:18 itself. So in generating parallel you
+06:21 
+
+06:21 need to control your over speed your
+06:22 
+
+06:22 generator speed because I just give a a
+06:25 
+
+06:25 a pointer here. Say for example
+06:29 
+
+06:29 generator number you have three
+06:30 
+
+06:30 generators here on board. This tree is
+06:32 
+
+06:32 on board. Generator one is now
+06:35 
+
+06:35 synchronized and it's you put this
+06:37 
+
+06:37 generator on board here and this
+06:39 
+
+06:39 generator frequency is higher than the
+06:43 
+
+06:43 the bus frequency or this grid frequency
+06:45 
+
+06:45 here and let's say this is I'm above the
+06:47 
+
+06:47 board. Sorry, I was right here. This is
+06:49 
+
+06:49 50 Hz and this generator just
+06:51 
+
+06:51 synchronize and get on board. All right,
+06:54 
+
+06:54 is at 50.5 hertz. All right. What
+06:58 
+
+06:58 happens in a case like this here without
+07:00 
+
+07:00 a proper droop setting with generator in
+07:02 
+
+07:02 parallel, you end up in a condition
+07:04 
+
+07:04 where you can have over speed condition
+07:05 
+
+07:05 and you can damage the generator. This
+07:08 
+
+07:08 generator here will try to pull this
+07:09 
+
+07:09 entire bus system here to match its
+07:12 
+
+07:12 frequency. And this generator have a
+07:14 
+
+07:14 finite rating. This could be rated say
+07:17 
+
+07:17 you know 10 megawws five megawatt or
+07:19 
+
+07:19 just some big values here. All right.
+07:22 
+
+07:22 And imagine these here are 10 tens 10
+07:25 
+
+07:25 megawatt here megawatt megawatt just
+07:29 
+
+07:29 more more like a a a utility system.
+07:33 
+
+07:33 This will try to take the load off of
+07:34 
+
+07:34 this generator to bring this bus
+07:37 
+
+07:37 frequency to match its frequency. And by
+07:40 
+
+07:40 doing that you're going to over you're
+07:41 
+
+07:41 going to have a condition here. Uh you
+07:43 
+
+07:43 can have overcurren
+07:46 
+
+07:46 situation. All right. And that can
+07:47 
+
+07:47 create a trip because you're trying to
+07:49 
+
+07:49 bring the bus frequency to match this
+07:51 
+
+07:51 frequency which is impossible. That
+07:53 
+
+07:53 cannot happen. So there's certain a
+07:57 
+
+07:57 system that is called droop that
+07:60 
+
+07:60 protects generator like that that is
+08:02 
+
+08:02 working in parallel and for getting to a
+08:04 
+
+08:04 condition of over speed. You try to
+08:07 
+
+08:07 speed up the generator. to pull the load
+08:10 
+
+08:10 and then you will pull 10 20 30 megawatt
+08:12 
+
+08:12 and it's only rated at 10 you have a
+08:14 
+
+08:14 serious situation there. All right and
+08:16 
+
+08:16 that's why droop settings is very
+08:17 
+
+08:17 important. On the alternator side we
+08:20 
+
+08:20 have over current we can have condition
+08:22 
+
+08:22 of over voltage protection and remember
+08:24 
+
+08:24 we deal with protection. This is on the
+08:26 
+
+08:26 engine or the prime mover site on
+08:28 
+
+08:28 internal combustion engine on the
+08:30 
+
+08:30 alternate we can have over voltage.
+08:33 
+
+08:33 We can have over current.
+08:36 
+
+08:36 All right, we can have a condition
+08:37 
+
+08:37 called reverse
+08:39 
+
+08:39 virus.
+08:41 
+
+08:41 This is an example here and this is
+08:43 
+
+08:43 protecting the alternator side of this
+08:45 
+
+08:45 of the of the generator. This is the
+08:47 
+
+08:47 engine side and they can have more than
+08:49 
+
+08:49 these here. All right, I'm just listing
+08:52 
+
+08:52 the general the more common type that
+08:54 
+
+08:54 generators will have. All right. Over
+08:56 
+
+08:56 current of course is a situation where
+08:58 
+
+08:58 the generator is trying to uh you know
+08:60 
+
+08:60 the load is demanding more from the
+09:01 
+
+09:01 generator. Generator reach the rated
+09:03 
+
+09:03 capacity and that protection system will
+09:06 
+
+09:06 trip the breaker and put the generator
+09:08 
+
+09:08 offline. Similarly with over voltage all
+09:11 
+
+09:11 right you don't want the voltage to go
+09:12 
+
+09:12 above the rated voltage. That's a
+09:14 
+
+09:14 protection also over I mentioned over
+09:17 
+
+09:17 current twice. All right overurren
+09:20 
+
+09:20 reverse vars over voltage. All right.
+09:24 
+
+09:24 Reverse bars again with the system can
+09:28 
+
+09:28 collapsing magnetic field can cause you
+09:30 
+
+09:30 know induction onto the alternator and
+09:32 
+
+09:32 creates a reverse condition. There are
+09:35 
+
+09:35 protection system for that. You don't
+09:37 
+
+09:37 want the system to motoriz your
+09:39 
+
+09:39 generator to motorized. There also
+09:40 
+
+09:40 reverse virus protection. We deal a
+09:42 
+
+09:42 little bit on varss in this session. So
+09:45 
+
+09:45 that's basically on some protection
+09:47 
+
+09:47 system on on on generators. There's not
+09:49 
+
+09:49 an infinite list there.
+09:54 
+
+09:54 is the common type. All right,
+09:57 
+
+09:57 so
+10:01 
+
+10:01 we got to move on to
+10:05 
+
+10:05 what we left off with. Any question?
+10:12 
+
+10:12 >> Question.
+10:13 
+
+10:13 >> No, sir.
+10:13 
+
+10:13 >> No. All right. So, we go back to the
+10:15 
+
+10:15 point where we are dealing with a term
+10:18 
+
+10:18 called power factor. All right. On
+10:21 
+
+10:21 Thursday we will we have to do
+10:22 
+
+10:22 generators. We we have just to let you
+10:25 
+
+10:25 know we do automatic transfer switches
+10:28 
+
+10:28 to be done generators in parallel.
+10:31 
+
+10:31 All right. And this will involve the
+10:32 
+
+10:32 droop droop setting on generators and we
+10:36 
+
+10:36 basically wrap up that section of of of
+10:40 
+
+10:40 this of our course. We also mentioned uh
+10:43 
+
+10:43 briefly we talk about a prime mover and
+10:46 
+
+10:46 things that you probably will know. I'll
+10:48 
+
+10:48 add an additional slide.
+10:51 
+
+10:51 Your prime mover is basically what turns
+10:53 
+
+10:53 the alternators by now. You everybody
+10:55 
+
+10:55 knows that we're dealing with an
+10:56 
+
+10:56 internal combustion engine, but they are
+10:58 
+
+10:58 prime movers in there that's going to be
+11:01 
+
+11:01 common now in Guyana. For example, your
+11:04 
+
+11:04 gas toshore project. All right. Using
+11:07 
+
+11:07 gas turbines, your prime mover in this
+11:10 
+
+11:10 case is a gas turbine. All right. A
+11:12 
+
+11:12 closed cycle. We call what they call a
+11:14 
+
+11:14 closed cycle gas turbine. That's a gas
+11:18 
+
+11:18 to shore project. And then for any of
+11:20 
+
+11:20 you got an opportunities maybe some of
+11:21 
+
+11:21 you guys may be working there in the
+11:23 
+
+11:23 future but then you also an opportunity
+11:26 
+
+11:26 if you get a chance to work on any of
+11:28 
+
+11:28 these SBM
+11:31 
+
+11:31 you know not SLB probably SBM modc
+11:36 
+
+11:36 these guys here in these FPSOs
+11:39 
+
+11:39 all right they're prime mover
+11:43 
+
+11:43 all right your your gas shore project
+11:46 
+
+11:46 would would incorporate prime mover so
+11:48 
+
+11:48 the gas turbines with a closed cycle
+11:50 
+
+11:50 system. The FPSOS's for example, I know
+11:54 
+
+11:54 the one that has been built now in
+11:55 
+
+11:55 Singapore. All right. From SBM is a open
+11:60 
+
+11:60 cycle.
+12:02 
+
+12:02 Open
+12:03 
+
+12:03 cycle. All right. The prime mover which
+12:06 
+
+12:06 is your gas turbine
+12:09 
+
+12:09 is an open cycle system. All right.
+12:14 
+
+12:14 So we have
+12:16 
+
+12:16 and these prime movers again we already
+12:19 
+
+12:19 dealt with how the alternator on the
+12:22 
+
+12:22 alternator side of current is produced
+12:23 
+
+12:23 that will remain that will not change
+12:25 
+
+12:25 you will have to have excitation system
+12:28 
+
+12:28 DC current to your alternator field coil
+12:30 
+
+12:30 but this the the prime mover is going to
+12:34 
+
+12:34 be different all right there are
+12:36 
+
+12:36 different prime movers internal
+12:37 
+
+12:37 combustion engines we mentioned steam
+12:39 
+
+12:39 turbines like in gauu in the sugar
+12:41 
+
+12:41 company they use the bagas They burn the
+12:44 
+
+12:44 bagas in boilers, huge boilers or
+12:47 
+
+12:47 80,000. For example, at Blairmont, I'm
+12:51 
+
+12:51 just gonna divert a little bit here.
+12:53 
+
+12:53 There were two by 80,000
+12:56 
+
+12:56 ton tons of steam per hour and one was I
+13:01 
+
+13:01 think was at 70,000 tons steam. There
+13:03 
+
+13:03 were three boilers.
+13:07 
+
+13:07 All right.
+13:08 
+
+13:08 And these boilers here will produce
+13:11 
+
+13:11 steam at pressures above 20. They're so
+13:14 
+
+13:14 close to bars of pressure. That's our
+13:16 
+
+13:16 pressure here.
+13:18 
+
+13:18 And the steam temperature is superheated
+13:20 
+
+13:20 steam. All right. If I can remember
+13:22 
+
+13:22 well,
+13:24 
+
+13:24 it's probably 250° F. I I maybe not
+13:28 
+
+13:28 absolutely sure about this steam
+13:31 
+
+13:31 temperature. All right. But superheated
+13:33 
+
+13:33 steam. There's no water vapor remaining
+13:35 
+
+13:35 in that steam. That's steam that's
+13:37 
+
+13:37 greater than of course 100° Celsius. Now
+13:40 
+
+13:40 this steam pressure here this steam that
+13:42 
+
+13:42 these boiler produces right will do a
+13:45 
+
+13:45 few things. They will run the mill they
+13:47 
+
+13:47 will run turbines that turns the mills
+13:50 
+
+13:50 and also they will run the the steam
+13:54 
+
+13:54 turbines.
+13:58 
+
+13:58 All right and these steam turbines have
+14:01 
+
+14:01 alternators connected to them. And the
+14:03 
+
+14:03 principle of course of generator the
+14:05 
+
+14:05 generating current generating principle
+14:07 
+
+14:07 remains the same. What is different
+14:09 
+
+14:09 here? You have a you have steam on
+14:11 
+
+14:11 turbine blades. All right, that's
+14:13 
+
+14:13 turning the rotor because of the the
+14:16 
+
+14:16 temp the pressure and the temperature.
+14:20 
+
+14:20 All right,
+14:22 
+
+14:22 that's acting on those turbine blades
+14:24 
+
+14:24 that will create a rotational movement
+14:27 
+
+14:27 and then the alternator turns and the
+14:29 
+
+14:29 simple the principle of electricity
+14:31 
+
+14:31 generation that we dealt with in detail
+14:33 
+
+14:33 happens there. All right. So the steam
+14:35 
+
+14:35 turbine is different from open cycle and
+14:38 
+
+14:38 this and and close cycle gas turbine you
+14:41 
+
+14:41 know where you're actually using heat
+14:43 
+
+14:43 exchangers here to to to
+14:46 
+
+14:46 burn that gas to cause expansion you
+14:50 
+
+14:50 know to move expansion that creating
+14:52 
+
+14:52 that that pressure and on those turbine
+14:54 
+
+14:54 blades in these systems here. All right.
+14:57 
+
+14:57 And the word open means that you exhaust
+14:59 
+
+14:59 that whatever is produced in that
+15:00 
+
+15:00 combustion cycle exhaust and this one is
+15:02 
+
+15:02 recycle cool and recycle. All right. So
+15:05 
+
+15:05 there's a difference in the mechanical
+15:08 
+
+15:08 part of generating systems. All right.
+15:11 
+
+15:11 And they can be they can vary but these
+15:13 
+
+15:13 are common in in Guyana. We have steam
+15:14 
+
+15:14 turbines and now in the in the SPF
+15:17 
+
+15:17 FPSO's open cycle um uh turbines gas
+15:21 
+
+15:21 turbines and in the gas to shore project
+15:24 
+
+15:24 that is hopefully will come on board.
+15:26 
+
+15:26 will have closed cycle system as your
+15:29 
+
+15:29 prime mover. All right, the alternator
+15:31 
+
+15:31 side of everything remains the same in
+15:33 
+
+15:33 terms of the principle of electricity
+15:35 
+
+15:35 generation.
+15:37 
+
+15:37 All right, so we can move on and back to
+15:42 
+
+15:42 what we wanted to wanted to deal with
+15:44 
+
+15:44 today power factor.
+15:46 
+
+15:46 All right. And this very very important
+15:48 
+
+15:48 topic at least you guys by now to let
+15:51 
+
+15:51 you know that
+15:55 
+
+15:55 test and exam questions will come
+15:57 
+
+15:57 generation power generation. All right.
+15:60 
+
+15:60 So pay pay attention you you don't
+16:02 
+
+16:02 understand something please ask the
+16:03 
+
+16:03 question when in in any break that I
+16:05 
+
+16:05 have in our discussion.
+16:09 
+
+16:09 Make sure that you're clear absolutely
+16:11 
+
+16:11 clear. All right. So you have an
+16:13 
+
+16:13 opportunity to
+16:16 
+
+16:16 to
+16:41 
+
+16:41 right. So you know you have a fair
+16:43 
+
+16:43 opportunity and you know gaining full
+16:45 
+
+16:45 marks on those questions. All right. So
+16:47 
+
+16:47 we deal with power factor as I mentioned
+16:51 
+
+16:51 in our last session. I I I
+16:55 
+
+16:55 mentioned the point that your load
+16:57 
+
+16:57 current the amount of excitation I will
+16:60 
+
+16:60 just repeat that's very very important.
+17:01 
+
+17:01 The amount of excitation right it
+17:04 
+
+17:04 depends on the load current. The load
+17:05 
+
+17:05 current is basically your load like your
+17:07 
+
+17:07 motors and your computers and your
+17:09 
+
+17:09 machines.
+17:11 
+
+17:11 depends the amount of excitation depends
+17:13 
+
+17:13 on the load current. Your load power
+17:16 
+
+17:16 factor and the speed of the machine. All
+17:18 
+
+17:18 right. The more excitation is required
+17:20 
+
+17:20 with large lower current will reduce and
+17:22 
+
+17:22 reduce speed and a lagging power factor.
+17:26 
+
+17:26 So as the excitation current increases
+17:28 
+
+17:28 that means there's a more demand for
+17:30 
+
+17:30 current more the increase in the load.
+17:33 
+
+17:33 All right your power factor reduces. And
+17:36 
+
+17:36 by understanding
+17:38 
+
+17:38 power factor all right you must
+17:41 
+
+17:41 understand the importance of power
+17:43 
+
+17:43 factor by understanding this this term
+17:45 
+
+17:45 here all right and why is it important
+17:48 
+
+17:48 in industry good so we just saying that
+17:52 
+
+17:52 when you have a generator that is rated
+17:56 
+
+17:56 all right I say power factor we refer to
+17:59 
+
+17:59 now as a power factor of one or unity
+18:03 
+
+18:03 all right when we mention that term that
+18:05 
+
+18:05 you have a power factor of unity. All
+18:07 
+
+18:07 right. It means that
+18:10 
+
+18:10 on your graph, it's in a silo graph.
+18:14 
+
+18:14 I'm just going to pull one phase. All
+18:17 
+
+18:17 right. And let me get this absolutely
+18:19 
+
+18:19 clear here. All right. So, we have one
+18:23 
+
+18:23 phase
+18:26 
+
+18:26 in a three-phase system.
+18:35 
+
+18:35 And let's say this is your current I
+18:37 
+
+18:37 your voltage V. I remember and let me
+18:42 
+
+18:42 last time we got just 50 Hz system
+18:45 
+
+18:45 and 60 Hz system. We have both 50 and 60
+18:49 
+
+18:49 Hz or 50 cycle and 60 cycle system in
+18:52 
+
+18:52 Guyana. All right. In in the Georgetown
+18:55 
+
+18:55 and its surroundings the six cycles. I
+18:57 
+
+18:57 know in Burbies and some other part of
+18:60 
+
+19:00 uh the country there are 50 cycles and
+19:03 
+
+19:03 there are also voltages differences
+19:05 
+
+19:05 where 240 volts and 110 you know 120
+19:09 
+
+19:09 it's kind of a little confusing but
+19:10 
+
+19:10 that's what the reality of the situation
+19:12 
+
+19:12 is. So who can tell me what what is
+19:15 
+
+19:15 meant by 50 Hz and 60 Hz?
+19:19 
+
+19:19 When you say your 50 Hz system or 60 Hz
+19:22 
+
+19:22 system, what it really means in terms of
+19:24 
+
+19:24 of your generator, your rotor, your STA,
+19:28 
+
+19:28 what's 50 Hz?
+19:30 
+
+19:30 >> Sorry that we getting um 50 complete
+19:32 
+
+19:32 cycles per second,
+19:35 
+
+19:35 >> right?
+19:35 
+
+19:35 >> From generator,
+19:37 
+
+19:37 >> right? Right. So your your rotor on a 50
+19:39 
+
+19:39 Hz system, that's correct. um a strafon.
+19:44 
+
+19:44 All right, let's draw a small thing
+19:46 
+
+19:46 here. Your rotor here is turning here 50
+19:50 
+
+19:50 times. You make 50 revolution in in one
+19:53 
+
+19:53 second. This here make 50 revolution.
+19:55 
+
+19:55 You make 50 of this guy here. All right.
+19:58 
+
+19:58 From here to [snorts] here. All right.
+20:01 
+
+20:01 Cycle. You make 50 of those. And
+20:03 
+
+20:03 remember, there are three phases. I'm
+20:04 
+
+20:04 only take one of of a three-phase system
+20:07 
+
+20:07 on a generator. I only pull one phase
+20:10 
+
+20:10 out. But they make 50 of these cycles in
+20:14 
+
+20:14 one second. That's a 50 Hz system. 60
+20:16 
+
+20:16 times in one second. This guy turns
+20:18 
+
+20:18 around in the alternator. The engine is
+20:20 
+
+20:20 connected here, the prime mover, and it
+20:22 
+
+20:22 turns 60 times in one second. That is
+20:25 
+
+20:25 referred to as a 60 Hz system. All
+20:28 
+
+20:28 right. So pulling one cycle, all right,
+20:32 
+
+20:32 one re one revolution of that generator
+20:35 
+
+20:35 on one of the phase. All right. And I
+20:38 
+
+20:38 match my current on my voltage. I'm in
+20:40 
+
+20:40 phase here. Basically, they're not out
+20:42 
+
+20:42 of phase. All right. My current and my
+20:44 
+
+20:44 voltage is in phase at this point when
+20:46 
+
+20:46 I'm a power factor one. All right. I'm
+20:49 
+
+20:49 producing my power factor at one. But
+20:52 
+
+20:52 your power factor is determined by the
+20:54 
+
+20:54 load. We must mention that. All right.
+20:57 
+
+20:57 But I'm just using a typical example
+20:58 
+
+20:58 here. At a power factor of one, I have
+21:01 
+
+21:01 no phase displacement between my current
+21:03 
+
+21:03 and my voltage. Yeah.
+21:06 
+
+21:06 So
+21:08 
+
+21:08 I now started to change the scenario
+21:11 
+
+21:11 here. All right. And on the generator
+21:16 
+
+21:16 I'm
+21:17 
+
+21:17 is supplying load to my bus bar or my
+21:23 
+
+21:23 distribution center where all the
+21:25 
+
+21:25 subreers are connected or breakers are
+21:28 
+
+21:28 connected and the sub panels are
+21:30 
+
+21:30 connected. So I have my G here just just
+21:33 
+
+21:33 to make a graphical
+21:36 
+
+21:36 representation of what I'm saying here.
+21:38 
+
+21:38 I have my generator here, G, supplying
+21:41 
+
+21:41 power to my bus bar here, B
+21:47 
+
+21:47 bus bar.
+21:49 
+
+21:49 And on this bus bar here,
+21:52 
+
+21:52 I have breakers connected.
+21:55 
+
+21:55 All right. And they had copper bars
+21:57 
+
+21:57 rated a specific have specific current
+21:59 
+
+21:59 rating. Line one, line two, line three,
+22:02 
+
+22:02 and my neutral. And you have a earth.
+22:04 
+
+22:04 This is also earthed. We have a separate
+22:06 
+
+22:06 section for
+22:08 
+
+22:08 all right and these are my breakers here
+22:11 
+
+22:11 B
+22:13 
+
+22:13 and this is supplying machine one
+22:17 
+
+22:17 you know and machine two machine three
+22:19 
+
+22:19 machine four this might be admin
+22:21 
+
+22:21 building I'm just using a big example
+22:23 
+
+22:23 here right and these machines here can
+22:26 
+
+22:26 have induction motors your admin
+22:29 
+
+22:29 building will have things like computers
+22:34 
+
+22:34 all right and mentioning specific
+22:36 
+
+22:36 examples here because these are on your
+22:39 
+
+22:39 machine you have motors and these are
+22:42 
+
+22:42 inductive loads in computers you have
+22:45 
+
+22:45 switch mode power supplies and in this
+22:47 
+
+22:47 computer on this switch mode electronic
+22:49 
+
+22:49 devices your switch mode power supplies
+22:52 
+
+22:52 do have nonlinear distortion of your
+22:55 
+
+22:55 waveform all right and those nonlinear
+22:58 
+
+22:58 distortion basically create lagging
+23:01 
+
+23:01 power factors your machine induction
+23:04 
+
+23:04 motors that on your machine. All right,
+23:07 
+
+23:07 they are the ones that contributed the
+23:09 
+
+23:09 most to lagging power factors. So I'm
+23:12 
+
+23:12 bringing in a term here we call now
+23:15 
+
+23:15 lagging
+23:17 
+
+23:17 which is very common
+23:20 
+
+23:20 power factor
+23:22 
+
+23:22 and I also have a term we call leading
+23:24 
+
+23:24 power factor.
+23:27 
+
+23:27 All right. Now, what we going to be
+23:28 
+
+23:28 dealing with because leading is is not
+23:30 
+
+23:30 very common that you're you have a a
+23:33 
+
+23:33 condition where
+23:35 
+
+23:35 the current is leading your voltage.
+23:41 
+
+23:41 All right? So, this is the guy that
+23:42 
+
+23:42 we're going to be dealing with this fell
+23:44 
+
+23:44 here. Very common in industry where you
+23:46 
+
+23:46 have lagging power factor on your grid
+23:49 
+
+23:49 also.
+23:51 
+
+23:51 So based on the load these loads here in
+23:54 
+
+23:54 your distribution network in your plant
+23:58 
+
+23:58 your power factor will change where your
+24:01 
+
+24:01 current waveform is no longer in phase
+24:04 
+
+24:04 with your voltage. All right, let's say
+24:07 
+
+24:07 this is your Vmax here and let's say
+24:10 
+
+24:10 this is 415 volts. So just a typical
+24:12 
+
+24:12 example there. I have a Vmax here and I
+24:14 
+
+24:14 have my current
+24:17 
+
+24:17 with a lagging power factor caused by
+24:20 
+
+24:20 induction motors.
+24:22 
+
+24:22 There's a displacement between if I pull
+24:24 
+
+24:24 this graph down and I come across here
+24:27 
+
+24:27 and I pull my volt put back my voltage
+24:29 
+
+24:29 in
+24:35 
+
+24:35 here. Let me see if I can get this red
+24:37 
+
+24:37 marker here to give me back a current
+24:39 
+
+24:39 graph.
+24:41 
+
+24:41 Oh,
+24:46 
+
+24:46 all right. I'm going to change that
+24:47 
+
+24:47 current to black.
+24:51 
+
+24:51 All right. So this is my I and this is
+24:54 
+
+24:54 my V here. So with the presence of those
+24:58 
+
+24:58 induction motors and those electronic
+25:00 
+
+25:00 components I find now that this was in
+25:04 
+
+25:04 phase at that point everything was
+25:05 
+
+25:05 passing through that those points zero
+25:07 
+
+25:07 points at the same time. But now I have
+25:11 
+
+25:11 a phase displacement here. All right.
+25:16 
+
+25:16 And that phase displacement is where my
+25:18 
+
+25:18 current is lagging my voltage.
+25:21 
+
+25:21 All right. So that displacement is is a
+25:26 
+
+25:26 variable displacement meaning that based
+25:29 
+
+25:29 on your load. All right.
+25:33 
+
+25:33 That displacement can vary.
+25:36 
+
+25:36 All right. It based on the load and the
+25:38 
+
+25:38 amount of induction or induction motors
+25:42 
+
+25:42 and transformers and electronic
+25:44 
+
+25:44 components that you have in your system.
+25:48 
+
+25:48 All right. So now this here. This guy
+25:51 
+
+25:51 here is what we're going to be dealing
+25:52 
+
+25:52 with. And that in this case here is a
+25:54 
+
+25:54 lagging power factor where my current
+25:56 
+
+25:56 start to lag my voltage and is displaced
+25:58 
+
+25:58 by that angle there on my on my graph
+26:01 
+
+26:01 here. All right. So, I'm going to clean
+26:03 
+
+26:03 this out. I have to take this out
+26:05 
+
+26:05 because I need to put something on board
+26:08 
+
+26:08 here. I'm going to take this out here
+26:15 
+
+26:15 and I'm going to draw a triangle now
+26:17 
+
+26:17 that represent this here for
+26:19 
+
+26:19 mathematical calculations basically so
+26:21 
+
+26:21 you can understand it a little bit
+26:22 
+
+26:22 better. So if I put a triangle on board
+26:25 
+
+26:25 here
+26:34 
+
+26:34 it's not big enough. All right let's
+26:37 
+
+26:37 leave it like that.
+26:40 
+
+26:40 And I going to put my graph back in this
+26:42 
+
+26:42 way here.
+26:44 
+
+26:44 I'm going to use the current here
+26:48 
+
+26:48 on this angle here. This fell here. That
+26:51 
+
+26:51 displacement angle. I'm going to
+26:53 
+
+26:53 represent that displacement angle here
+26:55 
+
+26:55 on the graph. All right. That's the
+26:57 
+
+26:57 angle of displacement there. All right.
+27:00 
+
+27:00 I'm going represent it here.
+27:03 
+
+27:03 And on this graph here, I must also your
+27:07 
+
+27:07 generator G. All right, G. I'm going to
+27:11 
+
+27:11 put a little block there. When he send
+27:13 
+
+27:13 power out to your bus bar
+27:18 
+
+27:18 or to the grid,
+27:21 
+
+27:21 he sends power out. And that total
+27:24 
+
+27:24 power,
+27:27 
+
+27:27 I must define this term before we get to
+27:29 
+
+27:29 this here. that total power
+27:33 
+
+27:33 you call that total power your apparent
+27:36 
+
+27:36 power so we introducing now a new term
+27:41 
+
+27:41 all right when we are when you guys were
+27:44 
+
+27:44 working in DC circuits you know power is
+27:47 
+
+27:47 equal to IV current times your voltage
+27:49 
+
+27:49 you're fine and satisfied with that in
+27:51 
+
+27:51 DC circuits and analysis that's good
+27:54 
+
+27:54 enough but we are now dealing with AC
+27:56 
+
+27:56 circuits AC alternating current all
+27:59 
+
+27:59 right circuits
+27:60 
+
+27:60 your generator. Now your total power is
+28:04 
+
+28:04 referred to as your apparent
+28:07 
+
+28:07 apparent
+28:10 
+
+28:10 power.
+28:13 
+
+28:13 All right. Now this apparent power
+28:17 
+
+28:17 you have
+28:20 
+
+28:20 two components in there.
+28:23 
+
+28:23 All right. supplies apparent power and
+28:26 
+
+28:26 that apparent power has two components
+28:29 
+
+28:29 and your components you have here all
+28:32 
+
+28:32 right
+28:34 
+
+28:34 is component one I'm going to break this
+28:37 
+
+28:37 down further
+28:39 
+
+28:39 and we explain each term we have what we
+28:41 
+
+28:41 call real power
+28:44 
+
+28:44 and then we have what we call reactive
+28:46 
+
+28:46 power
+28:52 
+
+28:52 all right real power a reactive power.
+28:56 
+
+28:56 That's my total power my generator sends
+28:58 
+
+28:58 out sends out in that power that the
+29:03 
+
+29:03 component that you have real and you
+29:05 
+
+29:05 have reactive.
+29:08 
+
+29:08 This is measuring volt amps is basically
+29:11 
+
+29:11 a volt voltage times your amps. All
+29:14 
+
+29:14 right, VA.
+29:16 
+
+29:16 All right, your real power is your
+29:19 
+
+29:19 kilowatt. All right, that's your energy
+29:23 
+
+29:23 that's used for that's doing useful
+29:25 
+
+29:25 work. All right, with heat dissipated.
+29:29 
+
+29:29 That's your real power component of your
+29:31 
+
+29:31 total power. And then you have your
+29:34 
+
+29:34 reactive power which is your V a
+29:38 
+
+29:38 and V is volt amp your volt amp but it's
+29:43 
+
+29:43 a reactive component of that power.
+29:47 
+
+29:47 All right. So your generator sends power
+29:50 
+
+29:50 out. Call that your apparent power. All
+29:54 
+
+29:54 right? And that apparent power is made
+29:55 
+
+29:55 up of your real power and your reactive
+30:00 
+
+30:00 power. And the units are and uniquely
+30:03 
+
+30:03 different. All right? They're uniquely
+30:06 
+
+30:06 different.
+30:08 
+
+30:08 So now that we understand that when we
+30:10 
+
+30:10 talking about power output from a
+30:12 
+
+30:12 generator, we now understand that hey
+30:14 
+
+30:14 listen this power has two components in
+30:16 
+
+30:16 it in terms of real and reactive.
+30:21 
+
+30:21 And now we try to understand this term
+30:23 
+
+30:23 your real reactive and apparent power by
+30:28 
+
+30:28 moving this graph into a triangle format
+30:31 
+
+30:31 to show where the power factor comes
+30:33 
+
+30:33 into play that determines where is your
+30:35 
+
+30:35 apparent power where is your reactive
+30:37 
+
+30:37 power where is your real power.
+30:40 
+
+30:40 All right. So the displacement angle
+30:41 
+
+30:41 here so we can get back on on screen
+30:43 
+
+30:43 here. Now our displacement angle here is
+30:47 
+
+30:47 this angle here. All right. And if I put
+30:50 
+
+30:50 on my graph now, it's a right angle. All
+30:53 
+
+30:53 right, it's a right angle triangle. I
+30:57 
+
+30:57 have here my real power is listed on
+31:02 
+
+31:02 this axis here. And this is in kilowatt.
+31:07 
+
+31:07 This is my apparent power.
+31:13 
+
+31:13 This is in volt amps. Now this guy here
+31:17 
+
+31:17 is my reactive power.
+31:24 
+
+31:24 All right. And this is in bars both amps
+31:28 
+
+31:28 reactive.
+31:30 
+
+31:30 All right.
+31:32 
+
+31:32 So now
+31:34 
+
+31:34 when we have inductive load
+31:37 
+
+31:37 in operation that's pulling current from
+31:40 
+
+31:40 your bus bar or from the grid as I
+31:43 
+
+31:43 mentioned in the last session
+31:46 
+
+31:46 for motor to operate all right
+31:51 
+
+31:51 for a motor to operate and we're not
+31:53 
+
+31:53 going to get into details in motor
+31:54 
+
+31:54 operation here. All right.
+31:60 
+
+31:60 You have to create a magnetic field
+32:02 
+
+32:02 again, a rotating magnetic field. But in
+32:05 
+
+32:05 this case, in a motor, you're supplying
+32:06 
+
+32:06 the power. All right. On the induction
+32:09 
+
+32:09 motor to the stator, the stator windings
+32:13 
+
+32:13 creates a magnetic field and your rotor
+32:16 
+
+32:16 because of magnetic induction on your
+32:18 
+
+32:18 rotor. Iron core laminations are inside
+32:21 
+
+32:21 that builds to make that core up. It
+32:23 
+
+32:23 creates a rotation.
+32:26 
+
+32:26 So you need to create what we call a
+32:28 
+
+32:28 magnetic field. When you apply power to
+32:31 
+
+32:31 the motor stator, there's a magnetic
+32:33 
+
+32:33 field that need to be created.
+32:36 
+
+32:36 All right? That's like stored energy
+32:38 
+
+32:38 there. You have a magnetic field created
+32:41 
+
+32:41 that energy or that the current that is
+32:44 
+
+32:44 used. So let me let me change that term.
+32:47 
+
+32:47 the current that is used to create that
+32:51 
+
+32:51 magnetic field on a induction motor and
+32:55 
+
+32:55 this is one example we talk about switch
+32:56 
+
+32:56 mode power supplies all right to talk
+32:59 
+
+32:59 about we haven't mentioned transformers
+33:02 
+
+33:02 we haven't mentioned fluorescent
+33:03 
+
+33:03 balances those are all inductive load
+33:06 
+
+33:06 I'm just dealing with induction motor
+33:09 
+
+33:09 the major one that that is a major
+33:11 
+
+33:11 contributor to a lagging power factor
+33:14 
+
+33:14 and most industry
+33:17 
+
+33:17 All industry in fact that I have I'm
+33:20 
+
+33:20 aware of have induction motor. You know
+33:23 
+
+33:23 manufacturing plants have induction
+33:25 
+
+33:25 motor. So the magnetic field
+33:29 
+
+33:29 take some current from the generator
+33:33 
+
+33:33 and that current that creates a magnetic
+33:36 
+
+33:36 field all right is contributing. All
+33:38 
+
+33:38 right that's your reactive component. We
+33:40 
+
+33:40 recall now we are changing from reactive
+33:42 
+
+33:42 power. The component of that current is
+33:44 
+
+33:44 that's your reactive current there. It's
+33:46 
+
+33:46 only in the magnetic field. It's like a
+33:49 
+
+33:49 store energy. You understand? He's not
+33:51 
+
+33:51 doing any work, but it's just creating a
+33:52 
+
+33:52 magnetic field there so that that rotor
+33:54 
+
+33:54 could turn on that motor.
+33:58 
+
+33:58 The the heat that dissipated,
+34:01 
+
+34:01 all right, in the windings, all right,
+34:04 
+
+34:04 is your real power. That's the one that
+34:06 
+
+34:06 actually does the work. All right, you
+34:09 
+
+34:09 have your real power in kilowatt. All
+34:13 
+
+34:13 right. And the current the current that
+34:15 
+
+34:15 contributes to that
+34:17 
+
+34:17 to real power and current that
+34:20 
+
+34:20 contributes to reactive power.
+34:23 
+
+34:23 And the two of them make up your
+34:25 
+
+34:25 apparent power. So on my graph here, I
+34:30 
+
+34:30 have my total current here that my total
+34:32 
+
+34:32 power. I'm just switching between
+34:34 
+
+34:34 current and power here. All right, don't
+34:37 
+
+34:37 get confused. So my apparent power is my
+34:40 
+
+34:40 hypotenuse.
+34:43 
+
+34:43 As my
+34:46 
+
+34:46 my inductive load
+34:49 
+
+34:49 increases,
+34:50 
+
+34:50 meaning the generator here, there's a
+34:53 
+
+34:53 demand there's a greater demand for
+34:57 
+
+34:57 are or or more
+34:60 
+
+34:60 turned on in your operation. For
+35:02 
+
+35:02 example, compressor with that huge
+35:04 
+
+35:04 motors on them. All right? And you're
+35:07 
+
+35:07 switching on these motors. the demand
+35:11 
+
+35:11 for reactive power increases.
+35:15 
+
+35:15 All right? Because every motor
+35:18 
+
+35:18 must have for that induction motor to
+35:20 
+
+35:20 operate the the motor must create on the
+35:23 
+
+35:23 stator when you apply current to the
+35:25 
+
+35:25 stator that magnetic field.
+35:28 
+
+35:28 So as long as you turn an induction
+35:30 
+
+35:30 motor on the reactive power demand
+35:34 
+
+35:34 increases.
+35:36 
+
+35:36 your reactive power demand increases. So
+35:40 
+
+35:40 the displacement here on this graph here
+35:43 
+
+35:43 where the current is start to lag the
+35:45 
+
+35:45 voltage. All right, that displacement
+35:47 
+
+35:47 would increase.
+35:50 
+
+35:50 All right. All right. I move from here
+35:53 
+
+35:53 to here now and I'm at Q angle
+35:56 
+
+35:56 displacement Q2
+35:58 
+
+35:58 by that degrees because there's an
+36:01 
+
+36:01 increased demand. There's more motor
+36:03 
+
+36:03 turning on board. You must have a
+36:06 
+
+36:06 magnetic field being created on the
+36:08 
+
+36:08 stator of the motor. And as long that
+36:11 
+
+36:11 magnetic field is there, that is using
+36:13 
+
+36:13 just like stored energy. All right? And
+36:18 
+
+36:18 that is your reactive power. So now this
+36:21 
+
+36:21 angle here has moved. I'm just take this
+36:24 
+
+36:24 out here. And I have something like
+36:26 
+
+36:26 here. I'm going up here.
+36:30 
+
+36:30 And I have my Q two here. uh uh not Q
+36:35 
+
+36:35 sorry angle that's two all right so this
+36:41 
+
+36:41 component here is my reactive power
+36:44 
+
+36:44 and that increases as my
+36:48 
+
+36:48 angle of displacement or my or the
+36:51 
+
+36:51 current lags the voltage
+36:54 
+
+36:54 by a greater degree here
+36:57 
+
+36:57 this displacement angle here of course
+36:59 
+
+36:59 you can see on the graph increases that
+37:01 
+
+37:01 because your reactive component
+37:04 
+
+37:04 of your power increases.
+37:08 
+
+37:08 All right, everybody's following so far.
+37:12 
+
+37:12 >> Yes, sir.
+37:18 
+
+37:18 >> Yes.
+37:19 
+
+37:19 >> Yes, sir.
+37:19 
+
+37:19 >> Yes, sir.
+37:20 
+
+37:20 >> Yes, sir.
+37:20 
+
+37:20 >> I just I just have a question, sir. Um,
+37:23 
+
+37:23 >> go ahead. I was I was following in the
+37:25 
+
+37:25 textbook um
+37:30 
+
+37:30 and I think they were using for the same
+37:32 
+
+37:32 for the same triangle true power in the
+37:35 
+
+37:35 kilowatt. Um so for the purpose of the
+37:39 
+
+37:39 course which term do you prefer we use
+37:40 
+
+37:40 true power or total power? Cuz I think
+37:42 
+
+37:42 you have this total power.
+37:43 
+
+37:43 >> No there total power is different. True
+37:46 
+
+37:46 power is your real power. Total power is
+37:49 
+
+37:49 your appear apparent power. They're two
+37:50 
+
+37:50 different terms. You need to understand
+37:52 
+
+37:52 the difference. All right.
+37:55 
+
+37:55 Your true power is your real power. Your
+37:60 
+
+37:60 total power is your apparent power.
+38:03 
+
+38:03 >> Yeah. Good. Um I I I kind of run ran
+38:06 
+
+38:06 through this section from the textbook
+38:08 
+
+38:08 before and what they were saying is the
+38:09 
+
+38:09 apparent power the apparent power is the
+38:12 
+
+38:12 um the power drawn by the reactive load.
+38:16 
+
+38:16 >> What the apparent power is the power
+38:18 
+
+38:18 drawn by the reactive load.
+38:20 
+
+38:20 >> Yes.
+38:21 
+
+38:21 >> I I that doesn't that doesn't add up
+38:24 
+
+38:24 here. All right. This here is your
+38:26 
+
+38:26 >> this why I'm asking because um they they
+38:28 
+
+38:28 do have the um what they call the
+38:31 
+
+38:31 apparent power being the hypotenuse of
+38:33 
+
+38:33 the triangle,
+38:35 
+
+38:35 >> right? No, you don't mix up the term.
+38:37 
+
+38:37 Let me let me correct you on this here
+38:39 
+
+38:39 so you're not confused on this topic.
+38:42 
+
+38:42 All right. Your reactive power is not
+38:45 
+
+38:45 your total power.
+38:47 
+
+38:47 All right. Your total power
+38:50 
+
+38:50 total
+38:52 
+
+38:52 these these markers have failed me at
+38:54 
+
+38:54 the at the wrong moment here. All right.
+38:56 
+
+38:56 Total power. Let me put this there
+38:58 
+
+38:58 again. Your total power
+39:01 
+
+39:01 is equal to your apparent power. Your
+39:04 
+
+39:04 true power in some terms has a true
+39:06 
+
+39:06 power is the same as we call real power.
+39:11 
+
+39:11 All right.
+39:14 
+
+39:14 Reactive power is a component by itself.
+39:16 
+
+39:16 is here and your reactive power is not
+39:19 
+
+39:19 your total power. Your total power is
+39:21 
+
+39:21 made up of your in your term and what
+39:24 
+
+39:24 I'm saying your real or true power plus
+39:28 
+
+39:28 your reactive power. That's your total
+39:31 
+
+39:31 power or in our case on the hypotenuse
+39:33 
+
+39:33 your apparent power. All right? So
+39:36 
+
+39:36 remember that. Don't confuse the term.
+39:38 
+
+39:38 I'm sure the textbook is not wrong. You
+39:40 
+
+39:40 maybe have interpreted incorrectly.
+39:43 
+
+39:43 All right? So that's what it is. So
+39:45 
+
+39:45 there's some some textbooks that use
+39:47 
+
+39:47 true power. That's your real power.
+39:48 
+
+39:48 Total power is apparent power. Your your
+39:51 
+
+39:51 your total power is your your reactive
+39:53 
+
+39:53 power plus your real power. Any other
+39:56 
+
+39:56 question?
+39:58 
+
+39:58 >> No, sorry.
+39:59 
+
+39:59 >> Good. All right. So we keep real power
+40:02 
+
+40:02 to avoid any confusion. All right. And
+40:05 
+
+40:05 we continue. And this is our AP or
+40:08 
+
+40:08 apparent power here. All right. Or our
+40:11 
+
+40:11 total power.
+40:13 
+
+40:13 So as your re your induction
+40:18 
+
+40:18 or inductive motors come on board or or
+40:21 
+
+40:21 reactive loads come on board the
+40:24 
+
+40:24 displacement angle here increases or the
+40:27 
+
+40:27 lagging the current start to lag the
+40:28 
+
+40:28 voltage by a greater degree and that
+40:32 
+
+40:32 degree is where your reactive component
+40:34 
+
+40:34 of the power increases.
+40:37 
+
+40:37 All right you see here the opposite
+40:38 
+
+40:38 angle which is my reactive component of
+40:41 
+
+40:41 my power. All right, my reactive
+40:44 
+
+40:44 component of my power increases.
+40:47 
+
+40:47 Good. So now by just understanding that
+40:52 
+
+40:52 doesn't add any value to us in terms of
+40:55 
+
+40:55 how do we
+40:58 
+
+40:58 see the effect of a lagging power
+41:01 
+
+41:01 factor.
+41:03 
+
+41:03 We we see this nice graph. We see a
+41:05 
+
+41:05 triangle with a few nice thing that look
+41:07 
+
+41:07 impressive.
+41:08 
+
+41:08 But what what does it mean to a
+41:10 
+
+41:10 generator or or utility company? All
+41:14 
+
+41:14 right. When consumers like manufacturing
+41:17 
+
+41:17 plant has a great demand for reactive
+41:20 
+
+41:20 power from the grid or from your bus bar
+41:25 
+
+41:25 in a manufacturing plant.
+41:28 
+
+41:28 Good. So
+41:30 
+
+41:30 if you think about that your reactive
+41:31 
+
+41:31 power that the motor is consumed and I'm
+41:35 
+
+41:35 just dealing with an induction motor
+41:37 
+
+41:37 here. All right. Is consuming that
+41:40 
+
+41:40 reactive power and if I deal with not a
+41:45 
+
+41:45 grid, I'm just going to use a generator
+41:46 
+
+41:46 here from a manufacturing plant. That
+41:50 
+
+41:50 manufacturing plant has to supply this
+41:53 
+
+41:53 reactive power. That manufact
+41:56 
+
+41:56 manufacturing plant also have to supply
+41:58 
+
+41:58 the real power. I'm sorry. The the
+42:01 
+
+42:01 generator sorry in that plant has to
+42:03 
+
+42:03 supply the reactive power. Has to supply
+42:06 
+
+42:06 the real power. But there is a greater
+42:08 
+
+42:08 demand a great demand because of the
+42:11 
+
+42:11 lagging power factor of those induction
+42:13 
+
+42:13 motor for this component of the power.
+42:16 
+
+42:16 All right. You find that the cables
+42:20 
+
+42:20 that supply power
+42:22 
+
+42:22 to that machine that has this induction
+42:26 
+
+42:26 motor is taken up. All right. I'm just
+42:29 
+
+42:29 going to draw a little visual here. If I
+42:32 
+
+42:32 put a cable here and this is a
+42:34 
+
+42:34 cross-sectional area of the cable just
+42:36 
+
+42:36 to get get you to understand a little
+42:38 
+
+42:38 bit. All right. And I have my apparent
+42:42 
+
+42:42 power here AP from end to end of that
+42:45 
+
+42:45 cross-sectional area AP. All right. And
+42:49 
+
+42:49 my AP
+42:51 
+
+42:51 with with a very
+42:55 
+
+42:55 high power factor. All right. And we
+42:58 
+
+42:58 understand that what is high and what
+42:59 
+
+42:59 what it means by high and low as we
+43:01 
+
+43:01 start to do some calculations here. All
+43:03 
+
+43:03 right.
+43:05 
+
+43:05 With a I refer to now as a good power
+43:07 
+
+43:07 factor. I have a small displacement
+43:09 
+
+43:09 angle here T. All right. So my component
+43:14 
+
+43:14 in this cross-section area of my cable
+43:17 
+
+43:17 he's supplying and I'm going to just
+43:19 
+
+43:19 shade out just to get you to understand
+43:21 
+
+43:21 this here. Now in this cable is real
+43:24 
+
+43:24 power and this small section here is my
+43:29 
+
+43:29 reactive power RP.
+43:32 
+
+43:32 So my cable has in the cross-sectional
+43:34 
+
+43:34 area is supplying reactive power and
+43:37 
+
+43:37 real power because I have a very
+43:41 
+
+43:41 high power factor in my operation.
+43:45 
+
+43:45 But then of that that is before you
+43:49 
+
+43:49 start your plant in the morning. Say for
+43:50 
+
+43:50 example just to make it a little more
+43:53 
+
+43:53 real by by midm morning when all your
+43:57 
+
+43:57 motors in an operation and your motors
+43:60 
+
+43:60 are demanding reactive power from this
+44:03 
+
+44:03 generator this this cross-sectional area
+44:06 
+
+44:06 now I have to divide it differently same
+44:09 
+
+44:09 cable
+44:11 
+
+44:11 same cross-sectional area of the cable
+44:12 
+
+44:12 and let's say this cable is a 50 mm
+44:16 
+
+44:16 square using the English term of a cable
+44:18 
+
+44:18 three core a four core which is
+44:20 
+
+44:20 threephase and a neutral. All right. So
+44:24 
+
+44:24 I still have my total power that need to
+44:26 
+
+44:26 be traveled along this cable from the
+44:28 
+
+44:28 generator to the plant.
+44:31 
+
+44:31 What's happening here now is I I have to
+44:33 
+
+44:33 divide this differently where
+44:39 
+
+44:39 I have here
+44:42 
+
+44:42 reactive power has taken up a a a
+44:46 
+
+44:46 greater portion of that cable to supply
+44:47 
+
+44:47 only power for magnetizing reasons on
+44:52 
+
+44:52 those motor and my real reactive and my
+44:55 
+
+44:55 I have to spell this word a real power
+44:57 
+
+44:57 because it's two RPS is taking up that
+44:60 
+
+45:00 cross-sectional area before it was at
+45:03 
+
+45:03 this point here.
+45:06 
+
+45:06 So my cable is now consumed with
+45:08 
+
+45:08 supplying a lot more reactive power
+45:11 
+
+45:11 to my load. All right.
+45:14 
+
+45:14 And in that way it's become very
+45:16 
+
+45:16 inefficient
+45:18 
+
+45:18 because I'm fixed with the
+45:19 
+
+45:19 cross-sectional area of my cable and I'm
+45:23 
+
+45:23 have to supply reactive power that is
+45:25 
+
+45:25 doing no work on my load. But all it
+45:28 
+
+45:28 does is it creating a magnetic field or
+45:31 
+
+45:31 stored energy there. All right. My real
+45:34 
+
+45:34 power is the guy that does work. Heat
+45:36 
+
+45:36 dissipation that turns you know creating
+45:38 
+
+45:38 that motor to work on that motor. All
+45:42 
+
+45:42 right. It's a pump that is connected. So
+45:46 
+
+45:46 but then you have to supply it because
+45:47 
+
+45:47 the induction motor cannot run without
+45:49 
+
+45:49 reactive power. And this changes as more
+45:53 
+
+45:53 inductive load on common stream. You
+45:56 
+
+45:56 know the amount of reactive power that
+45:59 
+
+45:59 this cable has to supply to the load
+46:02 
+
+46:02 will increase when the demand or motor
+46:06 
+
+46:06 motor loads come on board
+46:09 
+
+46:09 but the cable size remains the same. So
+46:12 
+
+46:12 there's an effect on your operation.
+46:14 
+
+46:14 All right. So
+46:19 
+
+46:19 this power you still need this portion
+46:21 
+
+46:21 of the power here. You cannot do work on
+46:24 
+
+46:24 the motor cannot do useful work without
+46:27 
+
+46:27 real power. This section of the graph
+46:29 
+
+46:29 here
+46:32 
+
+46:32 you need to do that.
+46:34 
+
+46:34 So with a very low power factor. All
+46:38 
+
+46:38 right. As the power as the induction as
+46:41 
+
+46:41 inductive load
+46:43 
+
+46:43 increases
+46:45 
+
+46:45 your power factor gets lower
+46:49 
+
+46:49 and we see that in the calculations. Let
+46:51 
+
+46:51 me repeat that.
+46:53 
+
+46:53 As the inductive load increases,
+46:57 
+
+46:57 your power factor gets lower. I mean
+46:59 
+
+46:59 this displacement angle gets wider. All
+47:03 
+
+47:03 right? It's no longer like this in the
+47:04 
+
+47:04 morning. It started by midm morning.
+47:06 
+
+47:06 You're at this point here.
+47:09 
+
+47:09 All right. At angle two. And when all
+47:12 
+
+47:12 the inductive load comes on board,
+47:13 
+
+47:13 you're at angle three.
+47:17 
+
+47:17 All right? And meaning they're taking up
+47:19 
+
+47:19 more space on a cable just to supply
+47:21 
+
+47:21 power
+47:23 
+
+47:23 for the windings on the motor to create
+47:24 
+
+47:24 that magnetic field. But you that motor
+47:27 
+
+47:27 still need real power to run.
+47:31 
+
+47:31 So you're creating conditions here on
+47:34 
+
+47:34 this cable where if you do not connect
+47:38 
+
+47:38 as I mentioned earlier by just seeing
+47:40 
+
+47:40 the graph and this triangle how does
+47:42 
+
+47:42 that help you by understanding this? Now
+47:45 
+
+47:45 you need to know you have to deal with
+47:47 
+
+47:47 this problem here with a lagging power
+47:49 
+
+47:49 factor in an operation.
+47:51 
+
+47:51 You need to correct this. You want your
+47:54 
+
+47:54 cable
+47:56 
+
+47:56 to be you know as best as possible
+47:59 
+
+47:59 supply
+48:01 
+
+48:01 basically I'm just using an illustration
+48:03 
+
+48:03 here real power
+48:08 
+
+48:08 with a very small portion of reactive
+48:11 
+
+48:11 power.
+48:13 
+
+48:13 You want this to be this component to be
+48:16 
+
+48:16 as least as possible because that's not
+48:19 
+
+48:19 doing useful work. He's only creating a
+48:21 
+
+48:21 magnetic field. Store that energy there.
+48:23 
+
+48:23 All right. You want it to be like that.
+48:25 
+
+48:25 So basically what you want to do is to
+48:27 
+
+48:27 correct this. This is now an issue
+48:30 
+
+48:30 because you're overloading a cable here
+48:32 
+
+48:32 where you're just sending a large
+48:34 
+
+48:34 portion of reactive power. So you need
+48:35 
+
+48:35 to correct this lagging power and you
+48:37 
+
+48:37 want to get it to a point where your
+48:39 
+
+48:39 cable is supplying a lot more real power
+48:42 
+
+48:42 than reactive power. And to do that, you
+48:46 
+
+48:46 need to change and bring this current
+48:48 
+
+48:48 back
+48:50 
+
+48:50 as close as possible. This displacement
+48:53 
+
+48:53 angle, reduce that displacement angle
+48:55 
+
+48:55 and bring that current back as close as
+48:58 
+
+48:58 possible. All right, to your voltage.
+49:01 
+
+49:01 All right, so you want to get it. This
+49:03 
+
+49:03 is where on your graph,
+49:06 
+
+49:06 I'm just going to put it here in the
+49:09 
+
+49:09 middle here. If I put two lines here
+49:12 
+
+49:12 with two arrows, this is basically
+49:14 
+
+49:14 matching here. All right, I have my R I
+49:18 
+
+49:18 and my V. All right, that's a unity
+49:20 
+
+49:20 power factor.
+49:22 
+
+49:22 All right, no displacement. Current
+49:24 
+
+49:24 voltage here in this case here. All
+49:27 
+
+49:27 right, is like this. Uh why did I throw
+49:31 
+
+49:31 that here?
+49:34 
+
+49:34 They're in phase that is fine and in my
+49:37 
+
+49:37 cable here I have total my apparent
+49:41 
+
+49:41 power is equal to
+49:44 
+
+49:44 here in my cable apparent power is equal
+49:46 
+
+49:46 to my real power here I'm supplying pure
+49:50 
+
+49:50 real power that does work useful work
+49:53 
+
+49:53 all right real power here that's this
+49:56 
+
+49:56 point condition here that's this
+49:58 
+
+49:58 condition here and you want as much as
+50:02 
+
+50:02 possible possible in industrial system
+50:05 
+
+50:05 to get to get to this condition here so
+50:08 
+
+50:08 that you're you're being very efficient
+50:12 
+
+50:12 or your cable is now is maximized into
+50:14 
+
+50:14 supplying real power.
+50:18 
+
+50:18 Utility companies
+50:20 
+
+50:20 will penalize industry
+50:24 
+
+50:24 for a case where we have this
+50:27 
+
+50:27 displacement here between my current and
+50:31 
+
+50:31 my voltage or I have a what do you call
+50:33 
+
+50:33 I use the term a poor
+50:36 
+
+50:36 I'll use PF as power factor just bear
+50:39 
+
+50:39 with me because you're going to get a
+50:40 
+
+50:40 little bit clutter poor power factor
+50:44 
+
+50:44 utility company will penalize industry
+50:47 
+
+50:47 for that because in their transmission
+50:50 
+
+50:50 line
+50:52 
+
+50:52 the company's taking up space I'm I'm
+50:55 
+
+50:55 just trying to illustrate here in that
+50:58 
+
+50:58 transmission line when we have a poor
+51:00 
+
+51:00 power factor and it's no longer like
+51:02 
+
+51:02 this here and let me repeat this we have
+51:04 
+
+51:04 done as we done earlier all right
+51:11 
+
+51:11 angle triangle
+51:13 
+
+51:13 this is my angle of displacement here
+51:16 
+
+51:16 this is my reactant
+51:18 
+
+51:18 power here or my put let's put VR here
+51:22 
+
+51:22 and this is my kilowatt
+51:24 
+
+51:24 when a company has a situation like this
+51:26 
+
+51:26 here all right the utility company their
+51:31 
+
+51:31 transmission line is no longer apparent
+51:34 
+
+51:34 power is equal to kilowatt or true power
+51:37 
+
+51:37 your apparent power is now equal to two
+51:39 
+
+51:39 components here again I go back to what
+51:41 
+
+51:41 we have and the components here is my
+51:43 
+
+51:43 kilowatt takes up a portion and my my
+51:45 
+
+51:45 VAS takes up a portion or my my watts on
+51:48 
+
+51:48 my this is K bars I using one kilowatt
+51:51 
+
+51:51 it can be just watts or vs all right so
+51:54 
+
+51:54 instead of kilowatt I just use watts
+51:58 
+
+51:58 is now composed of two sections here and
+52:00 
+
+52:00 they penalize you for that because their
+52:02 
+
+52:02 transmission line is taken up on
+52:04 
+
+52:04 supplying to the company the virus as
+52:07 
+
+52:07 required by the moto and it's using up
+52:10 
+
+52:10 cross-sectional area because this is
+52:12 
+
+52:12 only rated for
+52:15 
+
+52:15 when you talk about cross-section
+52:16 
+
+52:16 sectional areas on cable. That's a
+52:19 
+
+52:19 copper cable is only rated for a
+52:23 
+
+52:23 specific amount of current that it can
+52:26 
+
+52:26 transfer
+52:28 
+
+52:28 from the generator to the consumer.
+52:31 
+
+52:31 All right? And that say that that that
+52:33 
+
+52:33 current is you know whatever that
+52:35 
+
+52:35 current is X value
+52:39 
+
+52:39 but when that current has a portion of
+52:41 
+
+52:41 and I going switch is only used for
+52:46 
+
+52:46 this portion of
+52:50 
+
+52:50 in this portion of the power but just
+52:52 
+
+52:52 the magnetizing field
+52:55 
+
+52:55 then you're taking up the capacity of
+52:57 
+
+52:57 this cable and let's say this cable I'm
+52:58 
+
+52:58 going to use for example use
+53:01 
+
+53:01 50 70 amps here somewhere around there I
+53:05 
+
+53:05 believe couldn't be accurate.
+53:08 
+
+53:08 All right. This current has to be
+53:10 
+
+53:10 divided into the ones that do real
+53:12 
+
+53:12 power.
+53:14 
+
+53:14 The current that produce real power and
+53:17 
+
+53:17 the current that produce reactive power.
+53:21 
+
+53:21 All right. So much for that. Any
+53:23 
+
+53:23 question up up to this point here? I
+53:26 
+
+53:26 need to clean all this out. Any
+53:28 
+
+53:28 question?
+53:32 
+
+53:32 No,
+53:35 
+
+53:35 >> no sir.
+53:39 
+
+53:39 >> We are following. That's the most
+53:40 
+
+53:40 important thing. Are we following what's
+53:42 
+
+53:42 happening here? Darren, not
+53:46 
+
+53:46 you clear?
+53:46 
+
+53:46 >> Yes, sir. No questions. Clear.
+53:51 
+
+53:51 Leon Passad, any questions?
+53:56 
+
+53:56 Not ahead, sir. Clyde Robertson.
+54:03 
+
+54:03 >> Yes.
+54:04 
+
+54:04 >> Is the reactive power mostly is like on
+54:09 
+
+54:09 running machines or just on startup?
+54:13 
+
+54:13 >> All right. You need to understand
+54:15 
+
+54:15 there's a difference here. You talk
+54:16 
+
+54:16 about running machine. You talk you're
+54:18 
+
+54:18 talking two different terms here. Kean
+54:20 
+
+54:20 coming. So let me put on board for the
+54:23 
+
+54:23 benefit of the class. You talk use a
+54:24 
+
+54:24 term called running machines.
+54:27 
+
+54:27 All right. And you put use a term called
+54:30 
+
+54:30 starters.
+54:32 
+
+54:32 All right. That's what you're saying.
+54:33 
+
+54:33 Yes.
+54:35 
+
+54:35 >> Those are the machine on startup like
+54:37 
+
+54:37 the condition of
+54:39 
+
+54:39 >> running machine on start up.
+54:42 
+
+54:42 >> Yeah.
+54:43 
+
+54:43 >> Okay. And you you're saying that if the
+54:46 
+
+54:46 reactive power is only on running
+54:48 
+
+54:48 machine on start up.
+54:51 
+
+54:51 >> Yeah. If the reacting if the reactor
+54:54 
+
+54:54 reactor power is more on startup than
+54:58 
+
+54:58 while it's running or is does it still
+55:02 
+
+55:02 or does it still like occupy that same
+55:04 
+
+55:04 amount of power?
+55:05 
+
+55:05 >> No, it it is going to be different. It
+55:08 
+
+55:08 is going to be different. I don't want
+55:10 
+
+55:10 to introduce that term right now on that
+55:13 
+
+55:13 explanation with the reason why. Let me
+55:15 
+
+55:15 hold that thought until I get down to
+55:17 
+
+55:17 what I want to. I don't want to
+55:18 
+
+55:18 introduce a new point in here and that
+55:20 
+
+55:20 you know that going to distract a little
+55:24 
+
+55:24 bit from what I'm trying to get at. But
+55:25 
+
+55:25 I want to explain something for you. It
+55:26 
+
+55:26 is not the same. Just leave it at that
+55:29 
+
+55:29 for now and we get back to that a little
+55:31 
+
+55:31 bit later on. All right. It's not the
+55:32 
+
+55:32 same.
+55:34 
+
+55:34 >> Yes.
+55:35 
+
+55:35 >> Good.
+55:37 
+
+55:37 Yogish. Yogish. Yogisher.
+55:40 
+
+55:40 I'm not sure. Get
+55:44 
+
+55:44 Jayon Singh question.
+55:48 
+
+55:48 No sir. Henry Javier Henry
+55:54 
+
+55:54 Adams.
+55:55 
+
+55:55 >> No sir.
+55:57 
+
+55:57 >> Shimar Adams. Any question?
+55:59 
+
+55:59 >> Following so far, sir.
+56:00 
+
+56:00 >> Good. All right. So, let's let's get
+56:03 
+
+56:03 back into some some of what I wanted to
+56:05 
+
+56:05 establish here because as I said, we now
+56:07 
+
+56:07 established that your lagging power
+56:10 
+
+56:10 factor is not good. I use the word here
+56:12 
+
+56:12 not good per operation. Not good. All
+56:14 
+
+56:14 right. A lagging power factor is not
+56:17 
+
+56:17 good. utility companies will penalize
+56:19 
+
+56:19 industry for for lagging power factor
+56:23 
+
+56:23 and they they put in their in their bill
+56:27 
+
+56:27 there's a clause there I call that
+56:30 
+
+56:30 clause and demand we call demand charge
+56:36 
+
+56:36 right
+56:38 
+
+56:38 and this demand charge
+56:41 
+
+56:41 is a significant portion of industrial
+56:44 
+
+56:44 utility bill your demand charge and that
+56:46 
+
+56:46 demand charge is because of a lagging
+56:50 
+
+56:50 power factor. That's why we categorize
+56:51 
+
+56:51 it as not good.
+56:54 
+
+56:54 All right. So now that we know that it
+56:56 
+
+56:56 is not good, it is a demand charge
+56:59 
+
+56:59 utility company
+57:01 
+
+57:01 applied to the industries. We need to
+57:04 
+
+57:04 deal with how can we move that current
+57:08 
+
+57:08 back because you're not going to get rid
+57:10 
+
+57:10 of induction motor. So let let's put
+57:14 
+
+57:14 that down there. Motors are getting
+57:17 
+
+57:17 efficient.
+57:19 
+
+57:19 All right, we're getting efficient
+57:20 
+
+57:20 motors
+57:23 
+
+57:23 and you got to get efficient as much as
+57:25 
+
+57:25 you can. But there is a limit to where
+57:27 
+
+57:27 you must have
+57:29 
+
+57:29 in motor principle of operation and we
+57:32 
+
+57:32 talk about induction motor here. You
+57:35 
+
+57:35 have to have that magnetizing field
+57:36 
+
+57:36 there from the stator for that motor to
+57:39 
+
+57:39 operate. So in the industry you're now
+57:42 
+
+57:42 going to get away from induction motor.
+57:44 
+
+57:44 So it's not a case where because of the
+57:46 
+
+57:46 demand charge I would remove all my
+57:48 
+
+57:48 induction motor. Then what do you
+57:50 
+
+57:50 replace them with?
+57:53 
+
+57:53 Yeah. You need to have a replacement.
+57:57 
+
+57:57 Good. So now that the fact that we can't
+57:59 
+
+57:59 replace them there they have their part
+58:01 
+
+58:01 there in industry induction motor. We
+58:04 
+
+58:04 need to see what we can do. First
+58:06 
+
+58:06 establish
+58:08 
+
+58:08 you know the relationship in your
+58:09 
+
+58:09 between your reactive power and your
+58:12 
+
+58:12 real power. Let's establish some
+58:14 
+
+58:14 relationship here. All right. So, let me
+58:16 
+
+58:16 going back to to this famous triangle
+58:18 
+
+58:18 here. All right.
+58:22 
+
+58:22 And it's a right angle triangle. Yeah.
+58:26 
+
+58:26 And I've already established that I have
+58:29 
+
+58:29 a drift away from where unity power
+58:32 
+
+58:32 factor were. This is my AP here.
+58:34 
+
+58:34 Apparent I'm just using abbreviation to
+58:36 
+
+58:36 less clutter in the graph. So, just
+58:38 
+
+58:38 follow me here. Apparent power or your
+58:40 
+
+58:40 total power. This here is my my vase
+58:43 
+
+58:43 here
+58:45 
+
+58:45 var this is my reactive power and this
+58:48 
+
+58:48 is my kilowatt
+58:50 
+
+58:50 my real power my true power and this is
+58:53 
+
+58:53 my angle of displacement here because
+58:55 
+
+58:55 again just to refer back to the graph
+58:56 
+
+58:56 it's always good to do that all right
+58:59 
+
+58:59 this is my zero point here
+59:02 
+
+59:02 this is my V and this is my I and this
+59:05 
+
+59:05 displacement here is this angle here all
+59:08 
+
+59:08 right represented on a graph
+59:12 
+
+59:12 All right. So
+59:15 
+
+59:15 let's work out what power factor is in
+59:17 
+
+59:17 from the graph. My PF power factor PF.
+59:21 
+
+59:21 All right.
+59:24 
+
+59:24 We are saying that my power factor is
+59:26 
+
+59:26 basically as a result of this
+59:27 
+
+59:27 displacement angle here. All right.
+59:31 
+
+59:31 So and my displacement angle is as a
+59:34 
+
+59:34 result of
+59:38 
+
+59:38 inductive loads.
+59:41 
+
+59:41 So if I put a few things on board here,
+59:44 
+
+59:44 this angle here, let's use some in a
+59:46 
+
+59:46 right angle triangle. Of course, by now
+59:48 
+
+59:48 everybody's must have some way of
+59:50 
+
+59:50 remembering, you know, this term S O H C
+59:54 
+
+59:54 A H T O A right all the way back from
+59:57 
+
+59:57 your maybe form one form two
+60:00 
+
+60:00 trigonometry. And this is who can
+60:03 
+
+60:03 remember what this is? This is
+60:07 
+
+60:07 my
+60:08 
+
+60:08 in a right angle triangle. Go back here
+60:11 
+
+60:11 quickly.
+60:15 
+
+60:15 >> S is equal to opposite over
+60:19 
+
+60:19 >> hypotenus. Hypotenus
+60:20 
+
+60:20 >> cos is equal to
+60:25 
+
+60:25 come on you.
+60:26 
+
+60:26 >> You can't forget this.
+60:28 
+
+60:28 >> Hypotenus,
+60:29 
+
+60:29 >> right? You can't forget this. This
+60:30 
+
+60:30 supposed to be with you from until you
+60:32 
+
+60:32 you finish your career. Adjacent
+60:34 
+
+60:34 [snorts] over hypotenuse and your tan is
+60:36 
+
+60:36 equal to the opposite over adjacent.
+60:38 
+
+60:38 This you I need to remember this because
+60:41 
+
+60:41 unless you remember this, you can't work
+60:43 
+
+60:43 the questions out
+60:45 
+
+60:45 in power factor calculations. All right,
+60:47 
+
+60:47 I just put that down there.
+60:50 
+
+60:50 So the sign of this angle here, all
+60:53 
+
+60:53 right, so let's establish a few terms
+60:55 
+
+60:55 here. The sign of this angle here is my
+60:58 
+
+60:58 opposite over my opp hypotenuse. All
+61:01 
+
+61:01 right? And which is my vase over my AP.
+61:05 
+
+61:05 So sign I establish a few few
+61:08 
+
+61:08 relationship here. Right? This only
+61:10 
+
+61:10 applies for right angle triangle.
+61:17 
+
+61:17 Sine of this angle here is my opposite
+61:20 
+
+61:20 which is this angle here which is my my
+61:23 
+
+61:23 VAS var [snorts]
+61:25 
+
+61:25 volt amps reactive or my reactive power
+61:30 
+
+61:30 divided by my hypotenuse which is my
+61:33 
+
+61:33 apparent power.
+61:36 
+
+61:36 All right. The cost of this angle here
+61:41 
+
+61:41 is equal to my adjacent.
+61:44 
+
+61:44 This is my kilowatt. My real power or
+61:47 
+
+61:47 true power.
+61:49 
+
+61:49 All right. Over my adjacent, which is my
+61:52 
+
+61:52 apparent power here, AP. All right. This
+61:55 
+
+61:55 is if I use kilowatt, I might just use
+61:57 
+
+61:57 use volt amps here.
+61:60 
+
+61:60 All right.
+62:02 
+
+62:02 VA volt amps. If I make it consistent
+62:04 
+
+62:04 with my units. All right. So basically
+62:10 
+
+62:10 my power factor is the cost of this
+62:13 
+
+62:13 angle which is my kilowatt
+62:16 
+
+62:16 over my apparent power over my volt
+62:20 
+
+62:20 amps. That's what my my relationship is
+62:24 
+
+62:24 is my kilowatt over my volts which is
+62:28 
+
+62:28 the true power divided by my apparent
+62:31 
+
+62:31 power.
+62:34 
+
+62:34 All right.
+62:36 
+
+62:36 So
+62:37 
+
+62:37 we establish that power factor is equal
+62:39 
+
+62:39 to
+62:41 
+
+62:41 all right. This is the cost of that
+62:43 
+
+62:43 angle
+62:46 
+
+62:46 my kilowatt over my volt amps. So this
+62:49 
+
+62:49 is here volt amps as a unit and this is
+62:52 
+
+62:52 real power here.
+62:54 
+
+62:54 unit kilowatt reactive
+63:00 
+
+63:00 power measures in volt amps reactive
+63:03 
+
+63:03 bars as a unit. All right, we're dealing
+63:06 
+
+63:06 with a unit there. So my power factor
+63:09 
+
+63:09 the cost of that angle is a kilowatt
+63:10 
+
+63:10 divided by my volt amps.
+63:14 
+
+63:14 So now that we have established [snorts]
+63:16 
+
+63:16 that and we can remember that this real
+63:18 
+
+63:18 power over react over total power is my
+63:23 
+
+63:23 power factor. We need to apply a few
+63:28 
+
+63:28 numbers here to see how the how the
+63:30 
+
+63:30 relationship works out. All right. So
+63:32 
+
+63:32 we're going to have to find some space
+63:35 
+
+63:35 here. And I'm going to take this out
+63:37 
+
+63:37 because this is no longer required.
+63:41 
+
+63:41 And let's say for example, I'm just
+63:44 
+
+63:44 going to put back a graph here because
+63:45 
+
+63:45 the graph would help you to visualize
+63:47 
+
+63:47 what we're dealing with.
+63:49 
+
+63:49 All right.
+63:52 
+
+63:52 This is my volt. This is my current
+63:54 
+
+63:54 here. And I have this angle here.
+63:58 
+
+63:58 All right. That's a lagging power factor
+64:01 
+
+64:01 that my current is lagging the voltage
+64:03 
+
+64:03 by this angle here. And let's say this
+64:05 
+
+64:05 angle here is 30°. I'm using that third.
+64:09 
+
+64:09 I use a bigger number here. 50°.
+64:13 
+
+64:13 All right. 50°.
+64:16 
+
+64:16 So
+64:18 
+
+64:18 we establish that the cost of this angle
+64:21 
+
+64:21 here is my power factor. So who can tell
+64:24 
+
+64:24 me what's the cost of 50?
+64:30 
+
+64:30 What's that equal to?
+64:31 
+
+64:31 >> 0.6.
+64:33 
+
+64:33 >> 0.6.
+64:35 
+
+64:35 Yeah.
+64:39 
+
+64:39 And let's say I move to cos of 30°. I'm
+64:44 
+
+64:44 moving a little bit closer here. 30°.
+64:47 
+
+64:47 What's that equal to?
+64:50 
+
+64:50 >> 0.8.
+64:51 
+
+64:51 >> 0.8. You said
+64:54 
+
+64:54 >> yes sir.
+64:55 
+
+64:55 >> Cos of 20° is equal to what?
+65:01 
+
+65:01 >> 0.9.
+65:02 
+
+65:02 >> 0.9.
+65:02 
+
+65:02 >> 0.9. Now I want you to show you the
+65:05 
+
+65:05 relationship here. Now what's happening
+65:07 
+
+65:07 here as my power factor here this is PF
+65:11 
+
+65:11 power factor here in this this column
+65:13 
+
+65:13 here when I cross of the angle
+65:16 
+
+65:16 as that power factor get higher or
+65:19 
+
+65:19 closer to one because one is unity
+65:21 
+
+65:21 that's one power factor is as I
+65:23 
+
+65:23 mentioned on the graph is when my
+65:26 
+
+65:26 voltage
+65:28 
+
+65:28 I my current I and my volt V there's no
+65:32 
+
+65:32 angle of displacement. So the two of
+65:34 
+
+65:34 them is at this point here
+65:39 
+
+65:39 right what is it cost
+65:43 
+
+65:43 of zero
+65:46 
+
+65:46 >> that will be 1/3
+65:48 
+
+65:48 >> right so my angle here there's no angle
+65:51 
+
+65:51 here my angle here is zero at this point
+65:53 
+
+65:53 here when I'm at at zero my power factor
+65:58 
+
+65:58 is one excellent there's no displacement
+66:01 
+
+66:01 between my voltage and my current
+66:03 
+
+66:03 they're in phase.
+66:05 
+
+66:05 All right. In this case here, I'm at cos
+66:09 
+
+66:09 50. I'm going to use some illustrations
+66:10 
+
+66:10 here now to see the relationship.
+66:13 
+
+66:13 I'm at 50° here.
+66:16 
+
+66:16 Displacement and let's call it Q1.
+66:20 
+
+66:20 Uh let's label him one two just a
+66:23 
+
+66:23 reference. Three four Q1 and a 50. See
+66:27 
+
+66:27 now my reactive component of my power
+66:29 
+
+66:29 here my uh my var here I have a a a
+66:33 
+
+66:33 bigger the magnitude there is is really
+66:36 
+
+66:36 really big magnitude there wide all
+66:39 
+
+66:39 right now that's at 50 but when I do a
+66:42 
+
+66:42 cost of 30 right all right my angle is
+66:45 
+
+66:45 changing I'm getting closer I'm getting
+66:47 
+
+66:47 down here let's take these things out
+66:50 
+
+66:50 there this a smaller angle here I'm 30
+66:52 
+
+66:52 degrees all right which is 08 my power
+66:56 
+
+66:56 factor is
+66:57 
+
+66:57 higher or closer to one. The amount of
+67:01 
+
+67:01 VAS here has now shrunk to this
+67:04 
+
+67:04 magnitude here. Right? That's correct.
+67:07 
+
+67:07 Before I was all the way up from here to
+67:09 
+
+67:09 here at 50. I'm now down to at this
+67:13 
+
+67:13 point I'm down to
+67:15 
+
+67:15 0.8 and my power factor that's 0.8 30°.
+67:20 
+
+67:20 Then I go on to 20.
+67:22 
+
+67:22 my displacement angle here. This is 20°
+67:27 
+
+67:27 displacement here. All right. Then my
+67:31 
+
+67:31 reactive power here component is getting
+67:33 
+
+67:33 smaller from here to here because I'm a
+67:36 
+
+67:36 0.9. 20° is 0.9. When I refer to my
+67:39 
+
+67:39 power factor, it's getting closer to
+67:41 
+
+67:41 one. And when I'm at zero, there's no
+67:44 
+
+67:44 displacement angle here. And at this
+67:46 
+
+67:46 point I'm just going to show again my my
+67:49 
+
+67:49 current and my voltage I and V angle is
+67:51 
+
+67:51 zero. My power factor here is one. All
+67:55 
+
+67:55 right.
+67:56 
+
+67:56 So the idea is that if I can reduce the
+67:59 
+
+67:59 magnitude of this guy here
+68:02 
+
+68:02 and bring I could bring my power factor
+68:04 
+
+68:04 down to a reasonably good power factor
+68:07 
+
+68:07 and in in industrial standard.
+68:10 
+
+68:10 All right. Industrial standard is not
+68:14 
+
+68:14 good is less than 0.95.
+68:18 
+
+68:18 All right. And I need to clear I can
+68:21 
+
+68:21 probably hear I would say good
+68:24 
+
+68:24 is greater than 0.95.
+68:26 
+
+68:26 And 0.95 is what we refer to this number
+68:29 
+
+68:29 here. The cost of the angle is that
+68:32 
+
+68:32 value there. And that's what your power
+68:34 
+
+68:34 factor is. All right.
+68:36 
+
+68:36 Your kilowatt divided by your apparent
+68:39 
+
+68:39 power. So as I get higher or closer to
+68:42 
+
+68:42 one
+68:44 
+
+68:44 greater than 0.95 is what you're look
+68:46 
+
+68:46 good industrial um what you say uh
+68:51 
+
+68:51 standard for power factor. So your
+68:53 
+
+68:53 demand charge
+68:56 
+
+68:56 your demand charge
+68:58 
+
+68:58 can reduce
+69:00 
+
+69:00 will not can will reduce as your power
+69:04 
+
+69:04 factor move in this direction here.
+69:08 
+
+69:08 All right. The more you pay, the less
+69:11 
+
+69:11 you pay. As your power factor gets down
+69:13 
+
+69:13 this way, you pay more. As you your
+69:16 
+
+69:16 graph heads in the direction, as your
+69:18 
+
+69:18 VAS demand
+69:20 
+
+69:20 increases,
+69:22 
+
+69:22 that means you're demanding more
+69:24 
+
+69:24 reactive power
+69:26 
+
+69:26 from the utility or your generator.
+69:31 
+
+69:31 and the your demand charge penalize you
+69:33 
+
+69:33 more because you remember the the cable
+69:35 
+
+69:35 principle the illustration you're taking
+69:37 
+
+69:37 up a lot more space in that fixed cable
+69:40 
+
+69:40 cross-sectional area that copper cable
+69:42 
+
+69:42 there
+69:44 
+
+69:44 to just send reactive power to the plant
+69:47 
+
+69:47 so the question is how now that we know
+69:50 
+
+69:50 that if I can reduce this this side of
+69:53 
+
+69:53 my graph here if this side of the graph
+69:56 
+
+69:56 I can reduce the side of the magnitude
+69:57 
+
+69:57 of this side here I can bring it down
+70:01 
+
+70:01 Then by doing that I can be in favor
+70:05 
+
+70:05 with
+70:07 
+
+70:07 the utility company. All right? Meaning
+70:09 
+
+70:09 that they charge you less and your
+70:12 
+
+70:12 company makes more profit.
+70:16 
+
+70:16 All right? Better power quality in terms
+70:19 
+
+70:19 of what you're consuming. And if just a
+70:22 
+
+70:22 generator for a manufacturing plant
+70:23 
+
+70:23 that's self-sufficient, your generator
+70:25 
+
+70:25 is now maximized. the cables are
+70:27 
+
+70:27 maximized
+70:29 
+
+70:29 in terms of supplying real power because
+70:30 
+
+70:30 your power factor is good. So let's
+70:32 
+
+70:32 examine now how can we get our power
+70:36 
+
+70:36 factor from not good to what we say
+70:40 
+
+70:40 good.
+70:41 
+
+70:41 All right. And we know they're going to
+70:43 
+
+70:43 this is what is established industrial
+70:44 
+
+70:44 wise. But we use some theoretical values
+70:47 
+
+70:47 here. Basically some random values to
+70:50 
+
+70:50 establish our calculations. All right.
+70:54 
+
+70:54 But everybody understand this principle
+70:55 
+
+70:55 here. What we are trying to establish
+70:57 
+
+70:57 here. Any question?
+71:00 
+
+71:00 Sing sandia sing any question?
+71:06 
+
+71:06 Are you following?
+71:11 
+
+71:11 Amir Jimidar
+71:16 
+
+71:16 question.
+71:18 
+
+71:18 >> Anoir Aziz?
+71:21 
+
+71:21 >> Yes sir. Following
+71:24 
+
+71:24 >> merchant.
+71:24 
+
+71:24 >> Yes sir.
+71:29 
+
+71:29 >> Gil Mr. Gilam
+71:32 
+
+71:32 Kamadel Gil. Any question?
+71:36 
+
+71:36 >> No sir. No question. Madonna Alstein,
+71:39 
+
+71:39 any question?
+71:42 
+
+71:42 >> No questions, sir.
+71:44 
+
+71:44 >> Jet Sharma,
+71:47 
+
+71:47 >> yes sir.
+71:48 
+
+71:48 >> Okay. Sadiki Duncan.
+71:52 
+
+71:52 >> No questions are unclear. I'm clear.
+71:53 
+
+71:53 >> Elisha Clark.
+71:57 
+
+71:57 Any question as we move on?
+72:02 
+
+72:02 Torian Torian
+72:08 
+
+72:08 >> clear sir Torian quales
+72:10 
+
+72:10 >> quales Joshua Thomas
+72:14 
+
+72:14 >> clear sir
+72:15 
+
+72:15 >> great seems like we are we are following
+72:17 
+
+72:17 so let's move on to what we want what I
+72:20 
+
+72:20 want to do now all right and and it's
+72:23 
+
+72:23 very important that you follow this here
+72:24 
+
+72:24 again I was mentioned that you may able
+72:26 
+
+72:26 to you probably will see questions like
+72:28 
+
+72:28 this in your final test in your final
+72:30 
+
+72:30 exam if you don't understand at the end
+72:32 
+
+72:32 of the session. All right, I'm sure that
+72:36 
+
+72:36 you you leave here with a very good
+72:38 
+
+72:38 understanding of what we're trying to
+72:39 
+
+72:39 achieve. All right, so I I going to draw
+72:41 
+
+72:41 again for one more time. I'm going to
+72:44 
+
+72:44 establish here
+72:50 
+
+72:50 my blue marker is more reliable.
+72:54 
+
+72:54 All right, going to go back here and I'm
+72:57 
+
+72:57 going to draw back this graph. I'm
+72:58 
+
+72:58 cleaning up everything here. All right.
+73:01 
+
+73:01 This is my angle here. This is my
+73:04 
+
+73:04 apparent power here. A I'm just using
+73:06 
+
+73:06 abbreviation. This is my V here, which
+73:10 
+
+73:10 is my reactive power. And this is my
+73:13 
+
+73:13 true power here, my kilowatt. I'm using
+73:15 
+
+73:15 the, you know, if I'm using a part, I
+73:17 
+
+73:17 must use volt amps here. All right. And
+73:19 
+
+73:19 this is my my power factor here. So
+73:23 
+
+73:23 let's say this power factor this company
+73:28 
+
+73:28 the power factor for this company on his
+73:30 
+
+73:30 graph when you do a quality analysis of
+73:33 
+
+73:33 course you have meters that you can
+73:34 
+
+73:34 connect to your grid to your bus bar and
+73:37 
+
+73:37 we give you an indication I'll probably
+73:39 
+
+73:39 show you what a typical graph looks like
+73:41 
+
+73:41 you know in your next session we may not
+73:43 
+
+73:43 get the time today to do that where you
+73:46 
+
+73:46 can analyze your power and basically
+73:48 
+
+73:48 from the from that meter you can able to
+73:53 
+
+73:53 what your power factor is, the actual
+73:54 
+
+73:54 value of your power factor. And with
+73:57 
+
+73:57 those values, you're able to get an idea
+73:59 
+
+73:59 as an engineer in your operation, what
+74:01 
+
+74:01 you need to do, you know, if you're
+74:03 
+
+74:03 going to do any correction, any
+74:04 
+
+74:04 correction is necessary. And how do you
+74:06 
+
+74:06 correctly correct your power factor and
+74:10 
+
+74:10 and from lagging to, you know, lagging
+74:13 
+
+74:13 bad lagging to a very good acceptable
+74:16 
+
+74:16 limit. All right? And let's say this
+74:19 
+
+74:19 company the power factor is is
+74:21 
+
+74:21 established at 0
+74:24 
+
+74:24 8. That's my power factor here. And
+74:27 
+
+74:27 what's the angle? 08 is my power factor.
+74:30 
+
+74:30 What's the corresponding cost inverse of
+74:32 
+
+74:32 that?8
+74:40 
+
+74:40 >> 36.8.
+74:42 
+
+74:42 >> All right. So 36.8°.
+74:44 
+
+74:44 So this is 36.8°.
+74:48 
+
+74:48 All right. And we establish that this
+74:49 
+
+74:49 0.8 might the power factor PF is equal
+74:54 
+
+74:54 to 0.8 is 36.8°.
+74:57 
+
+74:57 All right. Which is not good.
+75:00 
+
+75:00 We want to reduce that. All right. And
+75:03 
+
+75:03 we want to move
+75:05 
+
+75:05 not reduce in this case here
+75:08 
+
+75:08 increase the power factor.
+75:11 
+
+75:11 All right. Let me correct that. I want
+75:14 
+
+75:14 to increase the power factor. reduce the
+75:16 
+
+75:16 displacement between the current and the
+75:18 
+
+75:18 voltage. I want to move that power
+75:20 
+
+75:20 factor
+75:22 
+
+75:22 to
+75:24 
+
+75:24 industrial
+75:25 
+
+75:25 standard acceptable 0.95.
+75:30 
+
+75:30 All right, I want to move that to 0.95.
+75:37 
+
+75:37 So the question is how do we move that
+75:39 
+
+75:39 to 0.95 in the operation?
+75:43 
+
+75:43 All right. So we want to move that power
+75:45 
+
+75:45 factor.
+75:49 
+
+75:49 What angle is this here? Who can work
+75:50 
+
+75:50 the cross inverse of this here?
+75:57 
+
+75:57 Cross inverse of 0.95.
+75:60 
+
+75:60 >> 18.1
+76:02 
+
+76:02 >> 18.1 degrees. So I want to move it to
+76:06 
+
+76:06 this point here. I'm just going to draw
+76:08 
+
+76:08 this spit down and get my red marker to
+76:11 
+
+76:11 work. Just take out the numbers. So I'm
+76:13 
+
+76:13 just going to use
+76:15 
+
+76:15 one two. All right. This is one
+76:20 
+
+76:20 sorry where this dot dotted line is
+76:22 
+
+76:22 here. This point here is two. All right.
+76:27 
+
+76:27 So that for for me to and you need to
+76:30 
+
+76:30 understand this here very very key here.
+76:33 
+
+76:33 For me to move from 08 to a acceptable
+76:38 
+
+76:38 0.95 power factor, I need to need to
+76:42 
+
+76:42 reduce the amount of varss that I cons
+76:46 
+
+76:46 consume from the utility company or from
+76:48 
+
+76:48 the generator by this amount. This is
+76:52 
+
+76:52 the magnitude of reduction. This amount
+76:54 
+
+76:54 x here I need to reduce it by so that I
+76:57 
+
+76:57 can get to this point here in my graph.
+77:02 
+
+77:02 All right? So I can get to Q2
+77:05 
+
+77:05 uh angle two on my graph. I need to
+77:09 
+
+77:09 reduce my X. So we need to know what X
+77:11 
+
+77:11 is. My key in my calculation as an
+77:15 
+
+77:15 engineer in my operation that you guys
+77:17 
+
+77:17 going to be is I need my my my key here
+77:21 
+
+77:21 is X. What is that value X in VAS? V A R
+77:26 
+
+77:26 S volt amp reactive.
+77:30 
+
+77:30 Use V for now. volt amp reactive.
+77:34 
+
+77:34 What is our value going to be? And what
+77:36 
+
+77:36 is volt amp reactive? So now to correct
+77:41 
+
+77:41 power factor in industrial systems.
+77:45 
+
+77:45 All right. You need to use
+77:48 
+
+77:48 capacitors.
+77:51 
+
+77:51 Capacitor
+77:52 
+
+77:52 produces a leading current. And if you
+77:56 
+
+77:56 apply the correct amount of leading
+78:00 
+
+78:00 current
+78:02 
+
+78:02 to the grid or to that bus bar the
+78:05 
+
+78:05 correct amount, then you can move your
+78:08 
+
+78:08 current displacement.
+78:13 
+
+78:13 This guy here, you can move this guy in
+78:15 
+
+78:15 this direction here by applying the
+78:19 
+
+78:19 right value.
+78:22 
+
+78:22 All right? in terms of vss and by
+78:24 
+
+78:24 applying the right value how much
+78:26 
+
+78:26 capacitance because capacitor produces
+78:30 
+
+78:30 leading current means the capacitor your
+78:32 
+
+78:32 current leads the voltage
+78:36 
+
+78:36 in leading current all right so you need
+78:38 
+
+78:38 to move and by applying capacitor you're
+78:40 
+
+78:40 shifting this current back towards here
+78:43 
+
+78:43 and you're reducing this angle here
+78:45 
+
+78:45 you're moving in this direction here
+78:50 
+
+78:50 this apparent power you're bringing that
+78:53 
+
+78:53 apparent power down here. All right,
+78:56 
+
+78:56 your kilowatt remains the same. All
+78:58 
+
+78:58 right, but what is reducing here is your
+79:00 
+
+79:00 VAS.
+79:03 
+
+79:03 All right, you're moving it from this
+79:04 
+
+79:04 point to this point here by applying the
+79:07 
+
+79:07 right value of capacitors to your
+79:10 
+
+79:10 circuit, your AC circuit. In this case,
+79:13 
+
+79:13 your your bus bar directly to start of
+79:16 
+
+79:16 your motor, you know, on a capacitor
+79:19 
+
+79:19 bank that is automatically switching in
+79:21 
+
+79:21 and out values of capacitance.
+79:24 
+
+79:24 You can bring this guy back to close to
+79:27 
+
+79:27 what you want. It is acceptable in this
+79:29 
+
+79:29 case here. All right.
+79:31 
+
+79:31 So now
+79:33 
+
+79:33 we need to work out how can we get to
+79:35 
+
+79:35 that point and we need to value we need
+79:36 
+
+79:36 to know what's this value here that we
+79:39 
+
+79:39 can work with. All right. So to find
+79:43 
+
+79:43 that value
+79:45 
+
+79:45 and it's very simple maths here
+79:48 
+
+79:48 if I can use the graph and I call my
+79:51 
+
+79:51 initial value here let's say this is y
+79:55 
+
+79:55 the magnitude of this var here is y
+79:58 
+
+79:58 let's say that unknown this amount of
+79:60 
+
+80:00 unit volt amp reactive you don't know
+80:02 
+
+80:02 that's why y all right we can say that
+80:08 
+
+80:08 we need this this is if I'm dealing with
+80:10 
+
+80:10 this angle this is my opposite side of
+80:12 
+
+80:12 my triangle. Yes or no?
+80:18 
+
+80:18 Yes.
+80:20 
+
+80:20 >> Yes, sir.
+80:20 
+
+80:20 >> Right. It's opposite you guys. It's not
+80:22 
+
+80:22 a trick question. It's basic math here.
+80:25 
+
+80:25 All right. So, if this is my angle here,
+80:28 
+
+80:28 this is going to be the opposite side of
+80:30 
+
+80:30 my angle of my triangle. Sorry. I
+80:34 
+
+80:34 remember S O H C A H T O A.
+80:40 
+
+80:40 I need to find y. So what if I do if I'm
+80:44 
+
+80:44 using sine cos or tan
+80:47 
+
+80:47 I need to find y must be involved. That
+80:50 
+
+80:50 means my opposite side must be involved
+80:53 
+
+80:53 in my calculation in my in my formula.
+80:55 
+
+80:55 So either I use a sign or I use a tan
+80:58 
+
+80:58 because the sign has opposite over
+80:60 
+
+80:60 hypotenuse. My tan is opposite over
+81:03 
+
+81:03 adjacent. My kilowatt is fixed.
+81:09 
+
+81:09 So my kilowatt in this case here when
+81:11 
+
+81:11 I'm moving my power factor down is
+81:12 
+
+81:12 fixed. And let's say my kilowatt is 500.
+81:16 
+
+81:16 All right. In this case I'm using 500
+81:18 
+
+81:18 kilow. All right. This is fixed. This is
+81:22 
+
+81:22 my true power here. If you notice while
+81:25 
+
+81:25 this is moving this magnitude doesn't
+81:28 
+
+81:28 change.
+81:32 
+
+81:32 Following.
+81:37 
+
+81:37 >> Yes or no?
+81:38 
+
+81:38 >> Yes ma'am. Good.
+81:39 
+
+81:39 >> Yes, sir.
+81:39 
+
+81:39 >> All right. So, I have to either use my
+81:42 
+
+81:42 sign or my tan here, which is s is equal
+81:46 
+
+81:46 to opposite over hypotenuse. My tan is
+81:50 
+
+81:50 equal to opposite over adjacent.
+81:54 
+
+81:54 So, let's look at which one of the which
+81:56 
+
+81:56 one of the values that is known. Do we
+81:59 
+
+81:59 know the the total power or the apparent
+82:01 
+
+82:01 power? Do we know that value?
+82:05 
+
+82:05 >> No sir.
+82:06 
+
+82:06 >> We know. Do we know the true value or
+82:09 
+
+82:09 the true power? Sorry.
+82:11 
+
+82:11 >> Yes sir.
+82:12 
+
+82:12 >> Right. That's kilowatt. So then if I
+82:15 
+
+82:15 know the kilowatt and that kilowatt is
+82:17 
+
+82:17 on this is my opposite. Which side is
+82:20 
+
+82:20 this here? This is my
+82:25 
+
+82:25 >> adjacent.
+82:27 
+
+82:27 This is my adjacent side of my triangle.
+82:30 
+
+82:30 And I know my kilowatt. It's 500. So
+82:33 
+
+82:33 then I I will use my sign. Yes or no?
+82:38 
+
+82:38 No,
+82:39 
+
+82:39 >> right. I cannot use my sign. A few of
+82:41 
+
+82:41 you following at least. All right. I
+82:44 
+
+82:44 must use tan.
+82:46 
+
+82:46 All right. Because remember my objective
+82:48 
+
+82:48 I need to find y. I need to find what?
+82:51 
+
+82:51 First of all, what is this not? Sorry.
+82:53 
+
+82:53 My objective is to find x to move from
+82:56 
+
+82:56 08 to 0.95.
+82:58 
+
+82:58 And for me to find x,
+83:01 
+
+83:01 I cannot find x in this triangle. Let me
+83:05 
+
+83:05 just establish this here quickly.
+83:09 
+
+83:09 Right? If I put this graph this this
+83:12 
+
+83:12 this triangle here.
+83:15 
+
+83:15 All right. I have the sign side X here.
+83:18 
+
+83:18 But remember the triangle is no longer.
+83:21 
+
+83:21 All right. I have an angle here.
+83:24 
+
+83:24 You know a little messed up thing here.
+83:28 
+
+83:28 All right. You can actually you can
+83:30 
+
+83:30 actually do that. Let me just clean this
+83:33 
+
+83:33 point up here.
+83:38 
+
+83:38 All right. So, one was
+83:41 
+
+83:41 Q1.
+83:42 
+
+83:42 Was that This is Q2.
+83:46 
+
+83:46 A little kind of lip twisted here.
+83:49 
+
+83:49 That's a little better there.
+83:54 
+
+83:54 All right. So, when I go up to this
+83:56 
+
+83:56 point here, all right, this is no longer
+83:58 
+
+83:58 here a right angle triangle here, if you
+84:01 
+
+84:01 understand what I'm saying.
+84:03 
+
+84:03 Yeah,
+84:04 
+
+84:04 >> you right. You cannot use your
+84:08 
+
+84:08 Pythagoras as Pythagoras theorem,
+84:13 
+
+84:13 right? The sign s cos tan rule
+84:17 
+
+84:17 >> or your pyros theorem. Yeah, your
+84:18 
+
+84:18 hypotenuse equal to square of the
+84:20 
+
+84:20 opposite plus the square of the
+84:21 
+
+84:21 adjacent.
+84:22 
+
+84:22 >> All right, because this is no longer
+84:24 
+
+84:24 here a right angle triangle, which is
+84:26 
+
+84:26 was initially. So that's why you're
+84:28 
+
+84:28 forced to do what we're doing right now
+84:31 
+
+84:31 and applying tan is equal to your
+84:35 
+
+84:35 opposite over hypotenuse. So let's first
+84:39 
+
+84:39 deal with the first
+84:42 
+
+84:42 which is the big guy here. All right.
+84:45 
+
+84:45 And we're using the very first guy here,
+84:48 
+
+84:48 right? Using here. So we have to first
+84:50 
+
+84:50 do a few things here. This angle here we
+84:54 
+
+84:54 have to move this angle here. the power
+84:56 
+
+84:56 factor sorry into an angle which is
+84:58 
+
+84:58 36.8° 8° we cannot put tan of8
+85:04 
+
+85:04 remember your power factor is cos of the
+85:06 
+
+85:06 angle so you have to convert it to the
+85:09 
+
+85:09 to degrees here and then use tan of that
+85:13 
+
+85:13 you can't use tan of this here in this
+85:15 
+
+85:15 in this formula here right just just to
+85:18 
+
+85:18 clarify that small step that can make
+85:21 
+
+85:21 mist you can make mistake with so now
+85:24 
+
+85:24 that we move the cos inverse of8 and we
+85:26 
+
+85:26 have the angle of 36.8 8. I could do s I
+85:29 
+
+85:29 can do co I could do tan of this here.
+85:32 
+
+85:32 So let's work on this here. So the first
+85:34 
+
+85:34 one is
+85:36 
+
+85:36 0.8. I'm dealing with a big triangle.
+85:38 
+
+85:38 I'm trying to find y. All right. So I'm
+85:42 
+
+85:42 just going to establish tan of q1 is
+85:45 
+
+85:45 equal to opposite. And we're going to
+85:47 
+
+85:47 use this entire magnitude here which is
+85:50 
+
+85:50 y is equal to y over adjacent which is
+85:53 
+
+85:53 my kilowatt. And I have a kilowatt here
+85:56 
+
+85:56 500 that is constant. That's given 500.
+85:60 
+
+85:60 So my y is very simple. All right. Your
+86:03 
+
+86:03 transpose there is tan of
+86:06 
+
+86:06 that angle there
+86:10 
+
+86:10 times 500.
+86:12 
+
+86:12 All right. We following.
+86:16 
+
+86:16 So now I have what is y? That's very
+86:18 
+
+86:18 important. My first step. All right. If
+86:21 
+
+86:21 I can find y, I don't need to find
+86:25 
+
+86:25 this guy here. XY. Okay, let's call this
+86:27 
+
+86:27 here. I'm running out of letters here.
+86:29 
+
+86:29 Z, this guy here. All right,
+86:33 
+
+86:33 so now I'm going to use the second angle
+86:35 
+
+86:35 here, which is 18.1°.
+86:38 
+
+86:38 I'm going to say tan of
+86:43 
+
+86:43 angle two.
+86:45 
+
+86:45 All right, is equal to the opposite
+86:50 
+
+86:50 over my adjacent.
+86:53 
+
+86:53 No, what? Yeah. is equal to y in this
+86:57 
+
+86:57 case going to be zed my opposite here
+86:60 
+
+86:60 this portion of the graph is I wanted to
+87:02 
+
+87:02 find over 500 here all right
+87:08 
+
+87:08 no I I I'm I'm I'm screwing up
+87:10 
+
+87:10 everything here all right so tan is
+87:12 
+
+87:12 equal to opposite over adjacent
+87:17 
+
+87:17 I want to find my opposite my opposite
+87:20 
+
+87:20 is equal to my tan times my adjacent
+87:25 
+
+87:25 Right. So therefore
+87:27 
+
+87:27 Z is equal to tan of
+87:32 
+
+87:32 Q2 * my adjacent which is fixed this
+87:35 
+
+87:35 value here 500.
+87:41 
+
+87:41 >> All right we are following up to that
+87:43 
+
+87:43 point. Yes or no?
+87:47 
+
+87:47 >> Following sir.
+87:48 
+
+87:48 >> Great.
+87:48 
+
+87:48 >> Yes.
+87:49 
+
+87:49 >> So now it's go is very very simple. I I
+87:53 
+
+87:53 have the entire length here and if I
+87:56 
+
+87:56 have the entire length or the magnitude
+87:57 
+
+87:57 of my my reactive power
+88:01 
+
+88:01 and I wanted to find the key f is to
+88:04 
+
+88:04 move this point to where I can get to
+88:06 
+
+88:06 0.95.
+88:07 
+
+88:07 How do I get the the reactive power
+88:10 
+
+88:10 component on on this graph here? What do
+88:13 
+
+88:13 I do? I have two equations here. What do
+88:16 
+
+88:16 I do? Simple
+88:20 
+
+88:20 one step.
+88:25 
+
+88:25 My key is X. Remember the question mark
+88:28 
+
+88:28 is X. This portion here, that's what I
+88:30 
+
+88:30 got going to move it. That's what I
+88:32 
+
+88:32 displace the angle by to get to this
+88:34 
+
+88:34 point. I need to find this this guy
+88:37 
+
+88:37 here. The length of this line here. How
+88:39 
+
+88:39 do I get that? Come on, man. You guys
+88:42 
+
+88:42 got to be better than this here. So you
+88:44 
+
+88:44 solve for y first and then you simply
+88:47 
+
+88:47 minus um zed from y after solving for
+88:50 
+
+88:50 zed also
+88:51 
+
+88:51 >> minus z from y or y from zed. Which one?
+88:54 
+
+88:54 >> You're minusing
+88:56 
+
+88:56 zed from y.
+88:58 
+
+88:58 >> You mean zed minus y or you mean y
+89:01 
+
+89:01 >> z. Correct.
+89:02 
+
+89:02 >> Right. Correct. Good. So anybody
+89:05 
+
+89:05 disagree with this guy Trevon
+89:12 
+
+89:12 Das Bevon Das you disagree with him?
+89:16 
+
+89:16 >> No sir I agree.
+89:18 
+
+89:18 >> You agree?
+89:20 
+
+89:20 >> Agree.
+89:22 
+
+89:22 >> Rizar.
+89:26 
+
+89:26 >> Yes sir. I agree.
+89:28 
+
+89:28 >> You sure?
+89:31 
+
+89:31 >> Yes sir. I agree. Anybody disagree with
+89:34 
+
+89:34 with take y a minus on zed and I can
+89:37 
+
+89:37 find x. This is basic, right? Nothing
+89:41 
+
+89:41 complicated about this.
+89:44 
+
+89:44 We can agree on that. Yes.
+89:47 
+
+89:47 >> Yes sir.
+89:48 
+
+89:48 >> Good. So we solve for y. All right. So
+89:51 
+
+89:51 in this case you're going to be tan of
+89:55 
+
+89:55 this angle here
+89:57 
+
+89:57 36.8 8 * 500 and then you're going to be
+90:02 
+
+90:02 tan of
+90:04 
+
+90:04 18.1
+90:07 
+
+90:07 * 500 and then the simple x going to be
+90:10 
+
+90:10 equal this portion of the graph going to
+90:12 
+
+90:12 be equal to
+90:14 
+
+90:14 x going to be equal to y minus z. So you
+90:18 
+
+90:18 take the entire length you take off this
+90:20 
+
+90:20 portion and this is what remains and by
+90:23 
+
+90:23 finding for x that value going to be
+90:28 
+
+90:28 you know x is equal to I'll put a
+90:31 
+
+90:31 question mark here v I'm using kilowatt
+90:35 
+
+90:35 so I'm going to use kilovars
+90:41 
+
+90:41 all right that value in terms of the
+90:44 
+
+90:44 unit is kilovs and that's a reactive
+90:47 
+
+90:47 power reactive component of the power
+90:49 
+
+90:49 that you're going to be required in in
+90:50 
+
+90:50 terms of capacitance that going to be
+90:52 
+
+90:52 the reactive
+90:55 
+
+90:55 when you dealing with power factor. Let
+90:57 
+
+90:57 me explain this here.
+90:60 
+
+90:60 All right, in industrial power factor
+91:02 
+
+91:02 corrections. All right, the volt amp
+91:05 
+
+91:05 reactive in in in industry then going
+91:07 
+
+91:07 rate these capacitors and rate them in
+91:09 
+
+91:09 in VAS. volt amps reactive and the value
+91:13 
+
+91:13 and because you're in kilovars you have
+91:15 
+
+91:15 to now go on the catalog and pick the
+91:17 
+
+91:17 capacitor you don't remember your power
+91:21 
+
+91:21 factor is sometimes going to be 95.945
+91:26 
+
+91:26 you know 96
+91:29 
+
+91:29 you know you're not going to industry is
+91:30 
+
+91:30 not going to make a capacitor at uh 150
+91:34 
+
+91:34 vs in terms of value 151
+91:38 
+
+91:38 151.5 five basically to match what that
+91:42 
+
+91:42 value that you work out to be. You pick
+91:44 
+
+91:44 the one that is very close. Sometimes
+91:46 
+
+91:46 you go to 150, 160 var is kilovars,
+91:51 
+
+91:51 170, 175. You pick the one that is
+91:53 
+
+91:53 closer, not the exceed, but on the lower
+91:56 
+
+91:56 end. You don't want to push the power
+91:58 
+
+91:58 factor to leading is as bad as if it was
+92:00 
+
+92:00 lagging. So you want to move that
+92:02 
+
+92:02 current close by finding this x value.
+92:05 
+
+92:05 Who can work this out? What the value? I
+92:07 
+
+92:07 need the x actual value here. What's X
+92:09 
+
+92:09 equal to
+92:11 
+
+92:11 sir? X is going to be equal to 211.
+92:15 
+
+92:15 >> 211.
+92:17 
+
+92:17 >> Correct sir.
+92:18 
+
+92:18 >> 211 kilovs.
+92:23 
+
+92:23 All right. And this is a capac this is a
+92:25 
+
+92:25 capacitor size that you require the
+92:27 
+
+92:27 catalog. You may find you get 210 or
+92:31 
+
+92:31 maybe 205 and different different
+92:33 
+
+92:33 companies that produce capacitors. And
+92:35 
+
+92:35 that's where you need to connect and it
+92:36 
+
+92:36 has to be three-phase capacitors to your
+92:38 
+
+92:38 either your motor starter or onto your
+92:41 
+
+92:41 you don't want to put it on the bus bar
+92:42 
+
+92:42 because most times put it on the motor
+92:44 
+
+92:44 starter if you have multiple induction
+92:46 
+
+92:46 motor you calculate where on that point
+92:49 
+
+92:49 of the motor what the bars that is
+92:51 
+
+92:51 required to make bring that power factor
+92:54 
+
+92:54 down. You must of course test it first,
+92:57 
+
+92:57 right? But then this is individual. This
+92:59 
+
+92:59 is like one capacitor here
+93:01 
+
+93:01 that you apply in a three-phase
+93:03 
+
+93:03 capacitor on that specific motor to move
+93:06 
+
+93:06 that power factor down. Or if it's on a
+93:09 
+
+93:09 simple bus bar on an industrial scale, a
+93:11 
+
+93:11 manufacturing plant, you apply this
+93:13 
+
+93:13 state to the bus bar, which you can do
+93:15 
+
+93:15 that. All right, you're going to supply
+93:18 
+
+93:18 the amount of reactive power, this
+93:20 
+
+93:20 amount of reactive power. So the
+93:22 
+
+93:22 capacitor is doing that. So let let's
+93:24 
+
+93:24 get back and say now on the cable
+93:29 
+
+93:29 and let's move the manufacturing plant
+93:32 
+
+93:32 is pulling power from the grid. The
+93:34 
+
+93:34 cable that is supplying let's just get a
+93:36 
+
+93:36 theoretical example here. All right
+93:38 
+
+93:38 before
+93:40 
+
+93:40 you were supplying a large portion of
+93:43 
+
+93:43 that's Q1 of reactive power here. So you
+93:46 
+
+93:46 know you have your cross-sectional area
+93:49 
+
+93:49 is fixed the cable is fixed. For
+93:51 
+
+93:51 example, your apparent power here, which
+93:53 
+
+93:53 is your total power, and it was divided
+93:55 
+
+93:55 in here. A portion of this cable was
+93:57 
+
+93:57 carrying
+93:59 
+
+93:59 uh your VAS and a portion was carrying
+94:02 
+
+94:02 your kilowatt.
+94:04 
+
+94:04 All right? But then on your bus bar at
+94:08 
+
+94:08 the plant level, you're applying this
+94:11 
+
+94:11 capacitance here. Capacitor here to
+94:14 
+
+94:14 provide that reactive power. You don't
+94:16 
+
+94:16 need to take it from the grid here. This
+94:18 
+
+94:18 is a grid here or you know you're
+94:20 
+
+94:20 supplying power. You don't need to take
+94:21 
+
+94:21 it from here. You're taking it at your
+94:25 
+
+94:25 bus bar here. This capacitance you
+94:27 
+
+94:27 connect it to your bus bar. Red, yellow,
+94:29 
+
+94:29 blue. Proper calculations. All right. So
+94:32 
+
+94:32 what happens now is that this here we're
+94:35 
+
+94:35 removing that. You you don't need the
+94:37 
+
+94:37 grid to supply it.
+94:41 
+
+94:41 All right. You are providing that. So
+94:44 
+
+94:44 this portion here based on the
+94:45 
+
+94:45 calculation you are providing that with
+94:47 
+
+94:47 a capacitor this size here and you're
+94:50 
+
+94:50 able to move it down to the point I have
+94:53 
+
+94:53 angle Q2 which works out to be my power
+94:56 
+
+94:56 factor 96 18.1°
+94:59 
+
+94:59 so you're freed up the line you still
+95:01 
+
+95:01 have some part point of the operation
+95:02 
+
+95:02 might use a very small amount of vss
+95:05 
+
+95:05 here or kilovar very small but it's no
+95:08 
+
+95:08 longer that huge amount that was coming
+95:10 
+
+95:10 from the grid that was your skewing your
+95:12 
+
+95:12 power factor Here you're supplying that
+95:15 
+
+95:15 directly on your bus bar. So when you're
+95:17 
+
+95:17 supplying here, you know at this point
+95:20 
+
+95:20 here is where you know you connect your
+95:22 
+
+95:22 capacitor here. Three-phase red, yellow,
+95:25 
+
+95:25 blue. This are the this are the wire
+95:27 
+
+95:27 here.
+95:29 
+
+95:29 Sorry about this spacing here. This is
+95:31 
+
+95:31 bus bar distributing power. So at this
+95:33 
+
+95:33 point here,
+95:37 
+
+95:37 all right, you're supplying that
+95:39 
+
+95:39 reactive power. So you don't need it
+95:41 
+
+95:41 from the grid and you just free your
+95:43 
+
+95:43 cable up to supply real power. You free
+95:46 
+
+95:46 up the cross-sectional area in terms of
+95:48 
+
+95:48 capacity, current capacity to supply
+95:51 
+
+95:51 your real power. All right, I think we
+95:55 
+
+95:55 spend a lot of time on this here. Any
+95:56 
+
+95:56 question?
+96:02 
+
+96:02 We clear are you guys are clear with
+96:04 
+
+96:04 this here? Any
+96:07 
+
+96:07 any question on this here? Clear sir.
+96:10 
+
+96:10 Clear.
+96:11 
+
+96:11 >> Anyone anyone who do not understand ask
+96:14 
+
+96:14 your question now
+96:23 
+
+96:23 merchant
+96:29 
+
+96:29 >> dam
+96:33 
+
+96:33 sir.
+96:33 
+
+96:33 >> Good.
+96:35 
+
+96:35 All right.
+96:38 
+
+96:38 So there there are different way there
+96:41 
+
+96:41 are different ways that question could
+96:42 
+
+96:42 come. Now by doing this here and I need
+96:46 
+
+96:46 to get back to this guy that asked that
+96:49 
+
+96:49 question I think was it Trevon with
+96:52 
+
+96:52 starting current uh startup of motors.
+96:54 
+
+96:54 Who was that again? Remind me.
+96:57 
+
+96:57 >> It was me sir.
+96:58 
+
+96:58 >> Oh Achilan.
+96:60 
+
+96:60 All right. So I got to clear this out
+97:01 
+
+97:01 here. All right. Probably use another
+97:04 
+
+97:04 illustration here. Right. The question
+97:05 
+
+97:05 was
+97:07 
+
+97:07 your demand your power demand your
+97:09 
+
+97:09 reactive power demand
+97:12 
+
+97:12 on startup if you only have reactive
+97:14 
+
+97:14 power demand on start up. All right. And
+97:17 
+
+97:17 now we can examine a point in the next
+97:19 
+
+97:19 few minutes. So the question was your
+97:21 
+
+97:21 reactive power
+97:25 
+
+97:25 is only on
+97:27 
+
+97:27 start up
+97:30 
+
+97:30 of motors.
+97:32 
+
+97:32 All right. And that's a correct
+97:35 
+
+97:35 representation of your question there.
+97:36 
+
+97:36 Uh Keyn,
+97:40 
+
+97:40 the question was is it more reactive
+97:43 
+
+97:43 power on startup than when it's running
+97:46 
+
+97:46 when the motors are running
+97:47 
+
+97:47 >> more? So the question is more on right
+97:51 
+
+97:51 is that
+97:51 
+
+97:51 >> yeah the reason why I asked the question
+97:53 
+
+97:53 is because um we there's specialized
+97:57 
+
+97:57 breakers for startup of motor because
+97:59 
+
+97:59 some motors have high startup current.
+98:02 
+
+98:02 So they breakers sometimes have like a
+98:05 
+
+98:05 specification where on for a couple of
+98:08 
+
+98:08 seconds they they would allow more
+98:11 
+
+98:11 current than they rated for and then it
+98:13 
+
+98:13 goes back to normal like I'm running
+98:15 
+
+98:15 current. So let me say if the circuit
+98:16 
+
+98:16 breaker rated 30 amps and the motor
+98:19 
+
+98:19 startup is 50 the
+98:23 
+
+98:23 breaker would allow the current to go up
+98:24 
+
+98:24 to 50 and then it would go back down to
+98:26 
+
+98:26 30. So that's why I asking if the
+98:29 
+
+98:29 >> All right. All right. So just a just a
+98:31 
+
+98:31 clarification here ke
+98:33 
+
+98:33 don't feel any way about this a
+98:35 
+
+98:35 clarification what you're saying here is
+98:37 
+
+98:37 a different concept here all right you
+98:40 
+
+98:40 want to understand that right you said
+98:41 
+
+98:41 the breaker is designed for you of
+98:43 
+
+98:43 course you do have a little bit more a
+98:45 
+
+98:45 percentage more of on to deal with
+98:48 
+
+98:48 startup current on on breakers when they
+98:51 
+
+98:51 design them they don't design them to
+98:52 
+
+98:52 handle startup current all the time that
+98:55 
+
+98:55 full where startup current could be as
+98:57 
+
+98:57 high as 1.3 times your normal normal
+99:00 
+
+99:00 current. All right, your normal running
+99:02 
+
+99:02 current. Breakers are always going to be
+99:05 
+
+99:05 designed for that. But the principle
+99:07 
+
+99:07 here that we are dealing with is a
+99:08 
+
+99:08 complete I thought you were asking the
+99:10 
+
+99:10 question more relating to ball factor.
+99:12 
+
+99:12 All right, but you're talking more on
+99:14 
+
+99:14 breaker design. They always design
+99:16 
+
+99:16 circuit breakers on motor starters to
+99:18 
+
+99:18 handle your startup current which is
+99:20 
+
+99:20 always going to be higher than your
+99:21 
+
+99:21 running current. All right, but I
+99:24 
+
+99:24 thought you were coming in the direction
+99:25 
+
+99:25 and I'm going to explain this here. If
+99:28 
+
+99:28 there's more demand for reactive power
+99:31 
+
+99:31 on motor starts. So of course if your
+99:34 
+
+99:34 motor is start starting up normally all
+99:37 
+
+99:37 right as I said your your I I said 1.3
+99:42 
+
+99:42 times some is be as as as large as three
+99:44 
+
+99:44 times I I should use instead of 1.3 your
+99:48 
+
+99:48 normal running current. So let me
+99:50 
+
+99:50 explain a couple things here. I use some
+99:51 
+
+99:51 real world example
+99:54 
+
+99:54 an air compressor in an operation. All
+99:56 
+
+99:56 right. If if you go on on your FPSOS on
+100:01 
+
+100:01 board offshore, they have air
+100:03 
+
+100:03 compressors. A lot of air compressors
+100:06 
+
+100:06 there. These guys here, depends on the
+100:08 
+
+100:08 size of these compressors. It can be in
+100:10 
+
+100:10 the range of let's say you use a small
+100:12 
+
+100:12 one here. 100 kilowatt power um rating
+100:16 
+
+100:16 on that. I've been using kilowatt here.
+100:18 
+
+100:18 I just using the true power
+100:19 
+
+100:19 representation here. Your starting
+100:22 
+
+100:22 current for this guy here. All right.
+100:24 
+
+100:24 can go as high as when you're starting
+100:26 
+
+100:26 up because when you're starting up a
+100:28 
+
+100:28 compressor, the motor on this compressor
+100:30 
+
+100:30 here, right, there's a motor here. This
+100:33 
+
+100:33 guy is connected to all right, your
+100:36 
+
+100:36 compressor components. All right, that
+100:39 
+
+100:39 has to turn. There's a lot of things
+100:40 
+
+100:40 here that has to turn in here. All
+100:42 
+
+100:42 right, I'm not going to get into details
+100:43 
+
+100:43 on that. This is your motor here. This
+100:46 
+
+100:46 motor is taking power L1, L2, L3. trees
+100:50 
+
+100:50 space power red yellow blue in this case
+100:52 
+
+100:52 I'm using as a convention from the grid
+100:55 
+
+100:55 or from the generator to turn these
+100:57 
+
+100:57 components here so they can compress the
+100:60 
+
+100:60 air to develop say you want 100 100
+101:02 
+
+101:02 kilowatt or probably around two
+101:07 
+
+101:07 6 7 8 10 bars 10 by 160 it's a 200
+101:12 
+
+101:12 PSI pounds per square range all right
+101:15 
+
+101:15 that's a little probably about 175 175
+101:18 
+
+101:18 PSI Okay, you need that's your rated
+101:20 
+
+101:20 capacity 175 PSI of compressed air. So
+101:24 
+
+101:24 when this motor has to start up all
+101:27 
+
+101:27 right and in your elements you have what
+101:29 
+
+101:29 you call elements in industrial type
+101:31 
+
+101:31 compressors there gears and thing there
+101:33 
+
+101:33 are we call it elements that are meshing
+101:35 
+
+101:35 together you have to overcome that in
+101:38 
+
+101:38 the initial inertia. You have to create
+101:39 
+
+101:39 an initial inertia to turn all these
+101:42 
+
+101:42 elements here in this compressor.
+101:45 
+
+101:45 your demand when it get over that point
+101:48 
+
+101:48 your initial demand when you start the
+101:50 
+
+101:50 compressor that's the reason why your
+101:53 
+
+101:53 when we get down to motors and part of
+101:55 
+
+101:55 your assignment was different motor
+101:57 
+
+101:57 starting circuit there's a reason why
+101:59 
+
+101:59 that was in your assignment
+102:02 
+
+102:02 to overcome your high starting current
+102:05 
+
+102:05 all right you'd have different starting
+102:07 
+
+102:07 methods of starting motors in this case
+102:09 
+
+102:09 here for compressors you can have and
+102:11 
+
+102:11 again in your assignment when you do
+102:13 
+
+102:13 your research you will know you can have
+102:15 
+
+102:15 soft starters, you can have variable
+102:17 
+
+102:17 frequency drives, you can have uh rotor
+102:21 
+
+102:21 resistance starters, you can have star
+102:23 
+
+102:23 delta starters, your direct online
+102:25 
+
+102:25 starters. All right, soft starters. This
+102:28 
+
+102:28 is the guy. These are the the common
+102:32 
+
+102:32 efficient ones here. Soft starters and
+102:34 
+
+102:34 VFDs. Compressors are now are now coming
+102:36 
+
+102:36 with variable speed drives on them. So
+102:39 
+
+102:39 that what happens is that to overcome
+102:41 
+
+102:41 this in initial inertia that high demand
+102:44 
+
+102:44 your starting current could be at three
+102:45 
+
+102:45 times times 100 kilowatt in this case
+102:48 
+
+102:48 can give you
+102:51 
+
+102:51 let's say we're working with 90 amps
+102:54 
+
+102:54 your starting current could be 3 * 90
+102:56 
+
+102:56 which is 39. So 270 amps for a split a
+103:01 
+
+103:01 few seconds your starting current could
+103:03 
+
+103:03 go as high as 270 amps. All right,
+103:06 
+
+103:06 before your motor start to get up to
+103:08 
+
+103:08 speed. All right, so you need to cater
+103:10 
+
+103:10 for this here. What happens in an assume
+103:13 
+
+103:13 that this where the question was coming
+103:14 
+
+103:14 from the greatest penalty
+103:19 
+
+103:19 is coming when these things happen when
+103:21 
+
+103:21 you have this initial starting current.
+103:23 
+
+103:23 Your magnetic field here has to be
+103:26 
+
+103:26 really strong. The great demand all
+103:28 
+
+103:28 right of a strong magnetic field to
+103:31 
+
+103:31 overcome this inertia here to get this
+103:33 
+
+103:33 starting motion. All right. On this
+103:35 
+
+103:35 compressor motor and that's the reason
+103:37 
+
+103:37 why you get this high current and that
+103:38 
+
+103:38 initial demand for reactive power from
+103:41 
+
+103:41 this motor is where it's going to bring
+103:43 
+
+103:43 your power factor down. All right. So
+103:47 
+
+103:47 these high demand motors here like
+103:50 
+
+103:50 compressors for example in big induction
+103:52 
+
+103:52 motors motors and compressors big
+103:55 
+
+103:55 induction motors that initial starting
+103:57 
+
+103:57 current is going to affect your power
+103:59 
+
+103:59 factor. Of course, it is standard that
+104:02 
+
+104:02 the breaker is going to be designed to
+104:04 
+
+104:04 handle 270 amps for a few seconds. And
+104:07 
+
+104:07 the breaker not going to necessarily
+104:08 
+
+104:08 rate at 270 amps because after you get
+104:11 
+
+104:11 over this inertial starting of this
+104:13 
+
+104:13 motor and you're getting up to speed,
+104:15 
+
+104:15 this current is going to drop back to
+104:16 
+
+104:16 the normal running current at 90 amps
+104:19 
+
+104:19 rated current. That's standard. There's
+104:21 
+
+104:21 nothing complex about that industrial
+104:23 
+
+104:23 standard. They always design it like
+104:25 
+
+104:25 that. But what the the consequence of
+104:28 
+
+104:28 this high stacking current is what
+104:30 
+
+104:30 you're going to feel the effect of which
+104:31 
+
+104:31 is your lower power factor.
+104:34 
+
+104:34 So what happens is to overcome that
+104:36 
+
+104:36 companies that have multiple air
+104:38 
+
+104:38 compressors. All right, that has to run
+104:42 
+
+104:42 you know you have to have a you have a
+104:44 
+
+104:44 combined control I say a control system.
+104:47 
+
+104:47 I'm just going to use I'm not going to
+104:48 
+
+104:48 get in detail here. You have a a a
+104:51 
+
+104:51 starting control. So we use the word
+104:53 
+
+104:53 starting control.
+104:57 
+
+104:57 I'm just going to terminate like that
+104:59 
+
+104:59 system. And I have compressor one,
+105:02 
+
+105:02 compressor two,
+105:04 
+
+105:04 compressor three.
+105:07 
+
+105:07 All right. So what happens is that your
+105:08 
+
+105:08 pen your demand charge the demand charge
+105:12 
+
+105:12 that the utility company
+105:14 
+
+105:14 apply on your bill for for companies the
+105:17 
+
+105:17 demand charge. This is where they charge
+105:19 
+
+105:19 a company. All right. your that's your
+105:22 
+
+105:22 volt amps your they apply that in your
+105:26 
+
+105:26 in terms of volt amps or key can be kva
+105:28 
+
+105:28 kilov volt amps they applies a penalty
+105:30 
+
+105:30 clause and you look on the bill you can
+105:33 
+
+105:33 see a a demand charge and it can be as
+105:35 
+
+105:35 high in the kilov volt range
+105:38 
+
+105:38 what how they do this is that the meter
+105:40 
+
+105:40 they have a special meter that meters
+105:42 
+
+105:42 supply to the manufacturing plant
+105:46 
+
+105:46 they use what they call the peak demand
+105:48 
+
+105:48 charge
+105:50 
+
+105:50 all right peak means Meaning that when
+105:52 
+
+105:52 you're starting up your plant in the
+105:53 
+
+105:53 morning and you press start on one
+105:55 
+
+105:55 motor, your your demand your your power
+105:58 
+
+105:58 demand of course is going to increase
+106:00 
+
+106:00 from when it was running normal. You
+106:02 
+
+106:02 start a second motor is going to be an
+106:04 
+
+106:04 increase. Third motor, your demand is
+106:06 
+
+106:06 what the meter does is that every time
+106:08 
+
+106:08 the volt amps you know that they will
+106:11 
+
+106:11 register that value. Say first motor
+106:14 
+
+106:14 start the volts was at 50 you will re
+106:17 
+
+106:17 you will stay at 50. You start up a
+106:20 
+
+106:20 second motor, bigger motor or two, three
+106:21 
+
+106:21 of them in cons uh in succession. This
+106:24 
+
+106:24 jump to 90. It will remain at 90. Then a
+106:28 
+
+106:28 big compressor comes on and this old
+106:30 
+
+106:30 time demand move to 100. The meter value
+106:33 
+
+106:33 just register the highest value and it
+106:36 
+
+106:36 remains there until the meter guy or the
+106:38 
+
+106:38 utility company on the end of the month
+106:41 
+
+106:41 look at this value say hey here listen
+106:43 
+
+106:43 100 KVA and they apply a charge per KVA
+106:50 
+
+106:50 all right and that charge could be as
+106:52 
+
+106:52 high as in in Guyana could probably be
+106:54 
+
+106:54 maybe 130 I don't know what the value is
+106:56 
+
+106:56 probably $130 per kva 130 multiply by
+106:60 
+
+106:60 100 that's quite a bit here almost
+107:03 
+
+107:03 two $13,000. I'm sure it's more than
+107:06 
+
+107:06 this more than $130 for KVA. But what
+107:09 
+
+107:09 happens is that it just registers a
+107:11 
+
+107:11 peak. So that's where the control comes
+107:13 
+
+107:13 into play. And I was trying to explain
+107:15 
+
+107:15 this point here quickly. I have I'm one
+107:18 
+
+107:18 minute above time.
+107:20 
+
+107:20 So what happens to sequence control? The
+107:22 
+
+107:22 starting controller called sequence
+107:26 
+
+107:26 control. Sequence you do not start all
+107:29 
+
+107:29 three compressor at the same time. So
+107:31 
+
+107:31 that the demand your KVA kilo voltance
+107:34 
+
+107:34 demand your reactive current demand. All
+107:37 
+
+107:37 right
+107:39 
+
+107:39 in that is in this component is real
+107:43 
+
+107:43 power and reactive power. The reactive
+107:44 
+
+107:44 component demand is not increasing
+107:47 
+
+107:47 maximum when you start all three
+107:48 
+
+107:48 compressors at the same time. So what
+107:50 
+
+107:50 happens is that your sequence control
+107:53 
+
+107:53 will start compressor one first allow it
+107:56 
+
+107:56 to get to speed. You have a timer there
+107:57 
+
+107:57 and when that gets up to speed then it
+107:59 
+
+107:59 will start compressor number two. Then
+108:01 
+
+108:01 it can start compressor number three as
+108:02 
+
+108:02 required or it necessary can be in that
+108:05 
+
+108:05 sequence is how you program it so that
+108:07 
+
+108:07 you don't have all three compressors
+108:09 
+
+108:09 starting the same time. When the demand
+108:11 
+
+108:11 drops out in the plant in terms of
+108:13 
+
+108:13 compressor air demand compressor number
+108:15 
+
+108:15 one might drop out first and two alone
+108:17 
+
+108:17 may be running and when the demand comes
+108:19 
+
+108:19 back in you might want to start at
+108:21 
+
+108:21 compressor number three get a delay and
+108:23 
+
+108:23 then compressor number one. In that way
+108:26 
+
+108:26 you don't have a big peak or high demand
+108:28 
+
+108:28 for reactive power all right on your on
+108:31 
+
+108:31 your on your supply from either the bus
+108:33 
+
+108:33 bar or your grid. So sequence control
+108:36 
+
+108:36 helps with that. And again as I
+108:38 
+
+108:38 mentioned your soft starters soft
+108:41 
+
+108:41 starter meaning that you you slowly ramp
+108:43 
+
+108:43 up your compressor to speed based on
+108:46 
+
+108:46 that acceleration time that you program
+108:48 
+
+108:48 on it or your same on your variable
+108:50 
+
+108:50 frequency drive and you get an
+108:52 
+
+108:52 opportunity in your labs to work with
+108:53 
+
+108:53 variable frequency drive. You program
+108:55 
+
+108:55 the acceleration time so it slowly ramp
+108:58 
+
+108:58 up. So you don't have like a star delta
+109:00 
+
+109:00 starter which we're going to do later on
+109:02 
+
+109:02 in this course. a high starting current.
+109:05 
+
+109:05 You're starting in star then switch to
+109:07 
+
+109:07 delta and then you you know you run on
+109:10 
+
+109:10 delta because the theory that you have a
+109:12 
+
+109:12 lower starting a lower running current
+109:14 
+
+109:14 in delta. So there are different
+109:17 
+
+109:17 ways of controlling the high initial
+109:19 
+
+109:19 demand of power or or starting current
+109:23 
+
+109:23 from the your bus bar or the grill grid.
+109:26 
+
+109:26 And by controlling the high starting
+109:28 
+
+109:28 current, you control this guy here. And
+109:31 
+
+109:31 that has an effect on your power factor.
+109:35 
+
+109:35 All right, you guys understand that what
+109:38 
+
+109:38 we just explain? We just explained
+109:40 
+
+109:40 there. Get a better idea what's
+109:41 
+
+109:41 happening there.
+109:43 
+
+109:43 >> Yes, sir.
+109:44 
+
+109:44 >> All right.
+109:45 
+
+109:45 >> Good. Any question?
+109:50 
+
+109:50 No question. We're good.
+109:54 
+
+109:54 All right. So I put you guys in group.
+109:56 
+
+109:56 So come Thursday, you have your second
+109:58 
+
+109:58 group assignment. We need to get these
+109:59 
+
+109:59 out of the way. We're going to be moving
+110:01 
+
+110:01 on and we are going to finish off
+110:02 
+
+110:02 generators
+110:04 
+
+110:04 supplies. We have to do generators in
+110:06 
+
+110:06 parallel and I do a little bit group
+110:08 
+
+110:08 setting. I'll just explain a little bit
+110:10 
+
+110:10 on that in a fresh session on Thursday.
+110:12 
+
+110:12 I don't want to do that now. And then we
+110:14 
+
+110:14 move on to photovotelic system. That's
+110:16 
+
+110:16 where your second assignment is going to
+110:18 
+
+110:18 come into play. And that's a group
+110:19 
+
+110:19 assignment. You will get that by
+110:21 
+
+110:21 Thursday. All right. See you guys on
+110:22 
+
+110:22 Thursday.
+110:24 
+
+110:24 You mean Friday synchronizing generator?
+110:27 
+
+110:27 >> Is that Friday sir? Friday there sir.
+110:30 
+
+110:30 Thursday
+110:31 
+
+110:31 >> Friday Friday Friday Friday Friday 5:00.
+110:33 
+
+110:33 Sorry. Yeah that that is moved to Friday
+110:35 
+
+110:35 at 5. That is correct. So you guys on
+110:38 
+
+110:38 Friday at 5 if there's no question. Leon
+110:41 
+
+110:41 uh there's a guy who was asking a
+110:44 
+
+110:44 question in the chat.
+110:46 
+
+110:46 There's a Leon somebody still here.
+110:52 
+
+110:52 He's probably left already.
+110:56 
+
+110:56 >> A contact me a matter of contact either
+110:58 
+
+110:58 by email or phone.
+110:59 
+
+110:59 >> Yeah, I saw him send me an email. He
+111:01 
+
+111:01 submit his assignment late and I told
+111:03 
+
+111:03 you guys what the consequences of
+111:05 
+
+111:05 submitting a late assignment. All right.
+111:08 
+
+111:08 And I did saw an email that he sent with
+111:10 
+
+111:10 that assignment. He submitted late. All
+111:12 
+
+111:12 right.
+111:14 
+
+111:14 All right. That's it. See you.
+111:16 
+
+111:16 >> Okay. So the email so the email that he
+111:18 
+
+111:18 sent got through to you. Okay.
+111:20 
+
+111:20 >> Is it correct? He sent it to the correct
+111:21 
+
+111:21 email. I saw the assignment there but he
+111:23 
+
+111:23 submitted late. The closing time for
+111:24 
+
+111:24 that was was was gone. So yeah.
+111:29 
+
+111:29 >> Okay. Okay. Understood.
+111:31 
+
+111:31 >> All right. So if there's no question we
+111:33 
+
+111:33 you guys will be we finish for the

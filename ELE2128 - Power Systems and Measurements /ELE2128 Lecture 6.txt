@@ -1,0 +1,8158 @@
+00:01 Um what I want to do today as we started
+00:04 
+
+00:04 last week is to com continue with
+00:08 
+
+00:08 photovoltaic system and complete that
+00:10 
+
+00:10 today so we you guys can move along with
+00:11 
+
+00:11 your assignment and we talk about
+00:14 
+
+00:14 photovoltaic system we were we
+00:16 
+
+00:16 discussing the fact that
+00:19 
+
+00:19 you just don't know and pick up an
+00:21 
+
+00:21 inverter inverters are you have to when
+00:24 
+
+00:24 you're designing a system you have to
+00:25 
+
+00:25 know what type of inverter that you're
+00:27 
+
+00:27 buying. All right, that's the inverter
+00:29 
+
+00:29 that moves your your AC your DC from
+00:32 
+
+00:32 from your DC current to AC. So if you
+00:36 
+
+00:36 have a a panel, we're talking about your
+00:39 
+
+00:39 PV panel,
+00:41 
+
+00:41 you know, is to move this would be
+00:44 
+
+00:44 saying that this produces DC current. We
+00:47 
+
+00:47 basically can't use the DC current in
+00:49 
+
+00:49 industrial application except in you
+00:51 
+
+00:51 know when in in the electronics of
+00:53 
+
+00:53 component uh components and and control
+00:56 
+
+00:56 systems usually in industrial systems
+00:59 
+
+00:59 we're dealing with AC in your home
+01:00 
+
+01:00 you're also dealing with AC alternating
+01:03 
+
+01:03 current. So the idea is you need to move
+01:06 
+
+01:06 whatever is on the solar panel the
+01:08 
+
+01:08 different types of solar panel you move
+01:10 
+
+01:10 you need to move that DC into AC. So you
+01:13 
+
+01:13 basically need an inverter as I
+01:15 
+
+01:15 mentioning before. You need an inverter
+01:19 
+
+01:19 and that inverter is going to move it to
+01:21 
+
+01:21 AC. Now we have to be just discussed
+01:25 
+
+01:25 uh early in the week the the point that
+01:28 
+
+01:28 you're just going to pick up an inverter
+01:31 
+
+01:31 over the counter. All right. If you're
+01:33 
+
+01:33 working on a a domestic installation
+01:36 
+
+01:36 that's installation for your homes. All
+01:38 
+
+01:38 right. You want an inverter. There are
+01:40 
+
+01:40 different types. All right. So
+01:42 
+
+01:42 industrial, you have the industrial.
+01:46 
+
+01:46 All right? Then we have the domestic. I
+01:47 
+
+01:47 just put them into two categories.
+01:50 
+
+01:50 Basically, if you're dealing with
+01:51 
+
+01:51 industrial, we're talking about
+01:52 
+
+01:52 three-phase
+01:55 
+
+01:55 output,
+01:57 
+
+01:57 domestic with about singlephase
+02:00 
+
+02:00 output. All right. So your inverter
+02:06 
+
+02:06 basically got to know what type of
+02:07 
+
+02:07 inverter you're dealing with. Now as we
+02:10 
+
+02:10 determine the type of inverter, we need
+02:12 
+
+02:12 to work on the range of the inverter.
+02:14 
+
+02:14 This is type here.
+02:17 
+
+02:17 All right. We need to work on what range
+02:19 
+
+02:19 we're working with.
+02:21 
+
+02:21 All right. And again, industrial
+02:24 
+
+02:24 domestic for domestic use. You're not
+02:26 
+
+02:26 going to use an inverter that could and
+02:28 
+
+02:28 there's a really huge mansion more than
+02:32 
+
+02:32 20 20 kilowatt. Maximum 10 kilowatt is
+02:35 
+
+02:35 normal. Well, extreme 3 to 5 kilowatt is
+02:38 
+
+02:38 normal. All right. Your range is very
+02:40 
+
+02:40 important. All right. So, your range
+02:43 
+
+02:43 meaning that and I use the word range
+02:45 
+
+02:45 against a size because your inverter has
+02:48 
+
+02:48 you know your rating and your rating
+02:52 
+
+02:52 that's why I want to use the word range
+02:54 
+
+02:54 here. Your rating. So, you're working
+02:56 
+
+02:56 with single phaser. For example, if
+02:58 
+
+02:58 again you're dealing with a domestic
+02:60 
+
+02:60 system,
+03:02 
+
+03:02 you have to work with work with the
+03:04 
+
+03:04 rating of of that inverter type that
+03:07 
+
+03:07 you're going to be purchasing. And
+03:11 
+
+03:11 you would deal with say for example a
+03:13 
+
+03:13 single phase. I'm going to just break
+03:15 
+
+03:15 down single phase.
+03:17 
+
+03:17 If you your your frequency in your area
+03:19 
+
+03:19 is 50 Hz and we deal with 50 Hz.
+03:23 
+
+03:23 All right. And we need to now put an
+03:26 
+
+03:26 current here. I AC. I put a question
+03:29 
+
+03:29 mark and it I'm specific why I'm using
+03:31 
+
+03:31 AC there. You put a question mark. All
+03:34 
+
+03:34 right. So if you're dealing with
+03:35 
+
+03:35 domestic
+03:37 
+
+03:37 system and we want to size that system,
+03:40 
+
+03:40 you have to work. Now for for example
+03:42 
+
+03:42 your load, you need to do a load study
+03:44 
+
+03:44 in your home. How much current you're
+03:47 
+
+03:47 consuming. All right. You have a
+03:49 
+
+03:49 refrigerator which is common now. A
+03:51 
+
+03:51 microwave is common. You have computers.
+03:52 
+
+03:52 You have security lights. You have a
+03:54 
+
+03:54 little bit gadgets, a television, stove,
+03:57 
+
+03:57 and let's say for your example, you come
+03:59 
+
+03:59 up with a total of two
+04:01 
+
+04:01 dot dot dot
+04:04 
+
+04:04 uh 3 kilowatt.
+04:07 
+
+04:07 All right, in terms of power, all right,
+04:10 
+
+04:10 total of 3 kilowatt. That's your
+04:12 
+
+04:12 consumption um your load. Sorry. All
+04:14 
+
+04:14 right, load. So, if you're going to
+04:17 
+
+04:17 start to work on your rating, all right,
+04:19 
+
+04:19 so I'm going to add here. You need a 3
+04:20 
+
+04:20 kilowatt system.
+04:22 
+
+04:22 on a 3 kilow system you got to work
+04:24 
+
+04:24 with. Now, what are they? And I come
+04:26 
+
+04:26 back to this point here.
+04:28 
+
+04:28 All right, the inverter you're going to
+04:29 
+
+04:29 be choosing and
+04:33 
+
+04:33 in your voltage what's very important is
+04:35 
+
+04:35 that if you choose a 3 kilowatt
+04:37 
+
+04:37 inverter, all right, a 3 kow inverter,
+04:39 
+
+04:39 look at the ranges there. We talk about
+04:41 
+
+04:41 the range of the voltage range your
+04:44 
+
+04:44 voltage
+04:47 
+
+04:47 range that that you're going to be that
+04:49 
+
+04:49 is your this inverter is going to
+04:50 
+
+04:50 basically
+04:52 
+
+04:52 uh come with the technical
+04:53 
+
+04:53 specification.
+04:55 
+
+04:55 All right. And that voltage range can go
+04:58 
+
+04:58 as high as say from you can come with
+05:01 
+
+05:01 and I'll just use an example that I have
+05:02 
+
+05:02 for you an exact value up to 800 volts
+05:05 
+
+05:05 on this case here.
+05:10 
+
+05:10 All right. So I pull this so you guys
+05:12 
+
+05:12 can able to look at these specifications
+05:14 
+
+05:14 as we move
+05:16 
+
+05:16 here. Right there.
+05:19 
+
+05:19 Right. This example here we have a range
+05:21 
+
+05:21 of voltage range of
+05:25 
+
+05:25 UDC 200 to 800 volts.
+05:30 
+
+05:30 All right. So we work with a 200 to 800
+05:34 
+
+05:34 volts. And now this is very important.
+05:38 
+
+05:38 All right.
+05:40 
+
+05:40 is very important from for for for
+05:43 
+
+05:43 a specific reason because if you're
+05:45 
+
+05:45 working with, you know, 3 kilowatt, you
+05:49 
+
+05:49 need to determine how many panels you're
+05:51 
+
+05:51 going to be, you know, you're going to
+05:52 
+
+05:52 be using. And I get some pictures of
+05:54 
+
+05:54 actual panels um power on these panels.
+05:58 
+
+05:58 So, let's use exact values here. And on
+06:00 
+
+06:00 this panel here, we're going to use the
+06:03 
+
+06:03 highest range. They're now far past 375
+06:05 
+
+06:05 watts. That's going about 460. say let's
+06:08 
+
+06:08 use 375 watts per panel.
+06:12 
+
+06:12 So one of these panel here is equivalent
+06:14 
+
+06:14 to 375 watts. All right. So if you're
+06:17 
+
+06:17 doing it with 3 kilowatt, you're talking
+06:19 
+
+06:19 about 3,000 watts. You divide that by
+06:22 
+
+06:22 375
+06:24 
+
+06:24 and you get an approximate number of
+06:26 
+
+06:26 panels that you're going to require in
+06:28 
+
+06:28 the system. Who can work that out for me
+06:30 
+
+06:30 quickly?
+06:40 
+
+06:40 How many panels?
+06:42 
+
+06:42 Nobody working this out. No calculators.
+06:46 
+
+06:46 >> Eight.
+06:47 
+
+06:47 >> Eight, sir.
+06:48 
+
+06:48 >> Eight.
+06:49 
+
+06:49 >> Yeah.
+06:50 
+
+06:50 >> All right. So, we have eight panels.
+06:56 
+
+06:56 Eight panels.
+06:60 
+
+06:60 All right. So now we have we have worked
+07:03 
+
+07:03 with this guy here. We we got a few data
+07:05 
+
+07:05 that we working with here. All right.
+07:08 
+
+07:08 And we know we have to get now another
+07:10 
+
+07:10 one here. We talk about range here. What
+07:12 
+
+07:12 range you're dealing with? Type. Good.
+07:14 
+
+07:14 So we're dealing with the panel. I'm
+07:15 
+
+07:15 just going to put here now. I mean I'm
+07:18 
+
+07:18 all over the place as usual. Right. The
+07:20 
+
+07:20 main main headings here. This is your
+07:22 
+
+07:22 panels here.
+07:25 
+
+07:25 Number is equal to 8. And we need the
+07:27 
+
+07:27 specification in the panel. I'm going to
+07:29 
+
+07:29 pull values directly from here. All
+07:31 
+
+07:31 right. Your short circuit current at 9.8
+07:34 
+
+07:34 amps. Open circuit voltage 48. All
+07:37 
+
+07:37 right. Maximum peak power 9.42.
+07:42 
+
+07:42 That's your peak. That's on your
+07:43 
+
+07:43 current. Sorry. And your voltage is 39.8
+07:45 
+
+07:45 on max.
+07:48 
+
+07:48 All right. Good. That's on test
+07:50 
+
+07:50 conditions.
+07:52 
+
+07:52 And we can work with your
+07:56 
+
+07:56 current value at
+07:59 
+
+07:59 9.86 or 375 9.86 amps. So in panel in
+08:03 
+
+08:03 each panel now we have I is equal to
+08:05 
+
+08:05 9.86
+08:07 
+
+08:07 amps.
+08:09 
+
+08:09 That's our current rating here. Right.
+08:20 
+
+08:20 Right. We can work with that.
+08:23 
+
+08:23 Good. So, we have eight panels. We have
+08:26 
+
+08:26 that specification here. And let's I
+08:27 
+
+08:27 need the voltage also. Sorry. The
+08:30 
+
+08:30 voltage DC
+08:32 
+
+08:32 at maximum peak power, we're going to
+08:34 
+
+08:34 use 39.80.
+08:37 
+
+08:37 All right. M PP. All right. Your volt DC
+08:42 
+
+08:42 at maximum peak power 39.84
+08:47 
+
+08:47 80
+08:49 
+
+08:49 39.8 8 0. All right. So, this is all for
+08:54 
+
+08:54 the panels. So, we have a couple factors
+08:56 
+
+08:56 we have to deal with this. This is we
+08:58 
+
+08:58 talking about the inverter here. We talk
+08:60 
+
+08:60 about the panel here. We talk about a
+09:02 
+
+09:02 domestic installation. All right.
+09:06 
+
+09:06 So, if I have 11 panels uh eight panels,
+09:09 
+
+09:09 sorry. So, eight panels
+09:14 
+
+09:14 can work out to if I work some rough
+09:16 
+
+09:16 values here and one panel is 39.8. 8
+09:20 
+
+09:20 vol. I'm going to do a multiplication
+09:23 
+
+09:23 here. I'm just going to multiply 39.8
+09:26 
+
+09:26 just to put some reference value to deal
+09:28 
+
+09:28 with 39.8
+09:30 
+
+09:30 multiply that by 8. Somebody can give me
+09:32 
+
+09:32 that 8 is 64 972
+09:36 
+
+09:36 and 678 34 that's 31 38.4 is that
+09:41 
+
+09:41 correct.
+09:42 
+
+09:42 >> Yes sir.
+09:42 
+
+09:42 >> Correct sir.
+09:43 
+
+09:43 >> Right.
+09:44 
+
+09:44 >> Correct. So now
+09:47 
+
+09:47 here I have a total of 318.4
+09:50 
+
+09:50 volts. If I if I work just a straight
+09:53 
+
+09:53 multiplication.
+09:55 
+
+09:55 All right. Now there's some principle
+09:56 
+
+09:56 that you have to follow. Some basic
+09:58 
+
+09:58 electrical principle that has to be
+10:01 
+
+10:01 followed when you're working with PV
+10:03 
+
+10:03 system. All right. Some basic ones that
+10:05 
+
+10:05 you need to follow. And this is to do
+10:07 
+
+10:07 with as we get to bigger system. This is
+10:10 
+
+10:10 only eight panels. All right. And
+10:13 
+
+10:13 remember your your your key here and I
+10:15 
+
+10:15 use the word range because this is very
+10:17 
+
+10:17 important when you're doing um
+10:19 
+
+10:19 industrial type application.
+10:21 
+
+10:21 Uh 200 to 800 volts.
+10:25 
+
+10:25 This for example is fine. I can just
+10:28 
+
+10:28 work on that and I can end up with you
+10:31 
+
+10:31 know 3 or 18 volts. If I add all the
+10:34 
+
+10:34 panels and put them in a series circuit
+10:36 
+
+10:36 then I can up with with pretty basically
+10:38 
+
+10:38 what I wanted to. Everything is fine and
+10:40 
+
+10:40 nice. So if I put it in a series
+10:43 
+
+10:43 circuit, let me just move this voltage
+10:44 
+
+10:44 here. Total 318 or you hold this value
+10:47 
+
+10:47 here for a while VDC and I'm going to
+10:50 
+
+10:50 explain a few basic things that need you
+10:52 
+
+10:52 need to understand when you're designing
+10:54 
+
+10:54 your system. If I connect up my p my
+10:57 
+
+10:57 panel all rights
+11:03 
+
+11:03 based based on based on your
+11:06 
+
+11:06 specification of your inverter. This is
+11:08 
+
+11:08 your key guys going to guide you in how
+11:10 
+
+11:10 you're going to set up your your your
+11:12 
+
+11:12 system because not you're going to buy
+11:14 
+
+11:14 your inverter first and decide this how
+11:16 
+
+11:16 you're going to do the installation
+11:19 
+
+11:19 you have to work out your installation
+11:20 
+
+11:20 first what your expected outcome of the
+11:22 
+
+11:22 project sizes is going to be and then
+11:24 
+
+11:24 you decide hey listen based on this
+11:26 
+
+11:26 inverter this is going to be the range
+11:28 
+
+11:28 of voltage I'm working with all right
+11:31 
+
+11:31 and this this basically this connection
+11:33 
+
+11:33 that I'm putting on on board here what
+11:35 
+
+11:35 typically come to mind when you see a a
+11:38 
+
+11:38 a connection like this here
+11:42 
+
+11:42 >> a series circuit
+11:44 
+
+11:44 >> series right you're looking like a
+11:45 
+
+11:45 series circuit
+11:47 
+
+11:47 very important all right we we go back
+11:50 
+
+11:50 as I mentioned some basic principles so
+11:51 
+
+11:51 when I do something like this here and I
+11:54 
+
+11:54 put in another string here
+11:58 
+
+11:58 I'm more looking like what type of
+11:59 
+
+11:59 circuit
+12:03 
+
+12:03 that's a series parallel no a series we
+12:06 
+
+12:06 connect the bottom
+12:08 
+
+12:08 All right.
+12:11 
+
+12:11 >> Now it's series parallel.
+12:14 
+
+12:14 >> All right. So now the principle here as
+12:17 
+
+12:17 I mentioned earlier the basic principle
+12:19 
+
+12:19 that's going to be followed is is is a
+12:22 
+
+12:22 series parallel configuration of your
+12:24 
+
+12:24 panel with with eight panels. This is
+12:27 
+
+12:27 very simple. All right. If I connect up
+12:29 
+
+12:29 eight panels in series I'm just going to
+12:31 
+
+12:31 link them here because I don't have the
+12:32 
+
+12:32 space on the board to go all the way up.
+12:34 
+
+12:34 All right. I have eight panels here
+12:36 
+
+12:36 connected in series. And if I'm working
+12:39 
+
+12:39 voltage in series, what do I do? Is the
+12:41 
+
+12:41 voltage in series the same or voltage in
+12:44 
+
+12:44 series not the same?
+12:48 
+
+12:48 >> It's not the same. Sorry. In series.
+12:50 
+
+12:50 >> In series, they're not the same, right?
+12:52 
+
+12:52 So we have V going to be equal V total
+12:55 
+
+12:55 going to be equal to like V1. All right.
+12:59 
+
+12:59 Bum bum. Plus to you know put a three
+13:01 
+
+13:01 dot here to V8. Yes.
+13:04 
+
+13:04 plus you know whatever these voltage
+13:05 
+
+13:05 because across each of these we just use
+13:08 
+
+13:08 the word components there's a voltage
+13:11 
+
+13:11 drop across each each one of because
+13:13 
+
+13:13 each has a resistance all right so the
+13:16 
+
+13:16 sum of the voltage in this series
+13:17 
+
+13:17 circuits is basically the total of V1
+13:20 
+
+13:20 plus V8 which is a voltage drop across
+13:22 
+
+13:22 here here here and here all right so
+13:25 
+
+13:25 basically I can total up all these
+13:27 
+
+13:27 voltages here V total now I can go V
+13:32 
+
+13:32 your V total
+13:36 
+
+13:36 uh the let me I can't I can't do that
+13:38 
+
+13:38 here. So VT and I have eight panels.
+13:41 
+
+13:41 Yes, you look at where we're heading
+13:43 
+
+13:43 because we're dealing with the range
+13:44 
+
+13:44 here and why it's critical to follow
+13:47 
+
+13:47 what the specifications of the inverter
+13:49 
+
+13:49 is. I have a total of VDC of 39.8. So it
+13:52 
+
+13:52 going to be 39.8
+13:55 
+
+13:55 plus 39.8
+13:57 
+
+13:57 and I go that eight times. Yes. So what
+14:00 
+
+14:00 my V total is going to be which you had
+14:02 
+
+14:02 earlier 318.8 is that correct?
+14:06 
+
+14:06 >> 318.4 4,
+14:08 
+
+14:08 >> right? 4 volts DC plus I was just going
+14:12 
+
+14:12 to put a three dot there because we're
+14:14 
+
+14:14 dealing with eight of them, right? One
+14:16 
+
+14:16 panel one, panel two, panel three, four,
+14:19 
+
+14:19 five, six, 7 and 8. All right. So
+14:23 
+
+14:23 basically we have now realized that my
+14:25 
+
+14:25 total voltage if I connect up my panel
+14:27 
+
+14:27 my my my panels in series I can actually
+14:30 
+
+14:30 meet the specification of my inverter.
+14:33 
+
+14:33 All right, I'm within the range of 200
+14:36 
+
+14:36 to 800 volts. I've met the
+14:38 
+
+14:38 specification. I'm fine for my domestic
+14:41 
+
+14:41 application. It's very simple. I can
+14:44 
+
+14:44 space them out on on top of my, you
+14:46 
+
+14:46 know, my roof and connect them in
+14:49 
+
+14:49 series, you know, and I'm good to go.
+14:51 
+
+14:51 I'm meeting the within the range of the
+14:53 
+
+14:53 voltage input of the inverter. And I
+14:56 
+
+14:56 have a current
+14:57 
+
+14:57 at maximum peak power. At maximum peak
+15:01 
+
+15:01 power, I have a current of 9.86 86 amps.
+15:03 
+
+15:03 So I basically can deliver you know 9.86
+15:07 
+
+15:07 amps out of my system because why is
+15:11 
+
+15:11 9.86 because current now I go to the
+15:13 
+
+15:13 second point of our simple basic
+15:15 
+
+15:15 electrical system current in series I in
+15:19 
+
+15:19 series is
+15:21 
+
+15:21 different or the same
+15:23 
+
+15:23 >> is the same.
+15:24 
+
+15:24 >> Is the same right? Equal the same. So if
+15:27 
+
+15:27 one of my panel is basically rated at
+15:30 
+
+15:30 9.86 86 amps. I'm expecting my my output
+15:35 
+
+15:35 is going to be 9.86. Is that correct?
+15:39 
+
+15:39 >> Correct, sir.
+15:40 
+
+15:40 >> Right. But my voltage, I've just added
+15:43 
+
+15:43 up my voltage. So, I'm I'm fine with my
+15:45 
+
+15:45 domestic installation. I could go ahead
+15:47 
+
+15:47 and do my connection and move along
+15:51 
+
+15:51 merily. And what I want to deal with
+15:53 
+
+15:53 today is actually the electrical
+15:55 
+
+15:55 circuits that you're working with. how
+15:57 
+
+15:57 you can design your electrical circuits
+15:59 
+
+15:59 to deliver power to your application
+16:01 
+
+16:01 which is and I'm going go now I'm skip
+16:03 
+
+16:03 now on domestic this is basically to
+16:05 
+
+16:05 tell you what you're looking at the
+16:07 
+
+16:07 basic things you you're looking at how
+16:09 
+
+16:09 you're going to go about making your
+16:10 
+
+16:10 connection based on the simple principle
+16:12 
+
+16:12 of electricity all right some simple
+16:14 
+
+16:14 principles and that's for domestic
+16:16 
+
+16:16 applications here and if I now starting
+16:18 
+
+16:18 to move away and I don't have a domestic
+16:20 
+
+16:20 application I'm dealing with I working
+16:22 
+
+16:22 with the industry now and it's very
+16:24 
+
+16:24 getting very common as I said where
+16:27 
+
+16:27 where Guy is catching up to the rest of
+16:28 
+
+16:28 the Caribbean and I'm dealing with a
+16:30 
+
+16:30 system and I'm going to work with a
+16:32 
+
+16:32 system I want to design at 200 kilowatt
+16:35 
+
+16:35 I make a big jump from from 3 kilowatt
+16:38 
+
+16:38 I'm working with a system that I have to
+16:41 
+
+16:41 put in an industrial plant you know at
+16:44 
+
+16:44 200 kilowatt so at 200 kilowatt for us
+16:47 
+
+16:47 we need to determine a few things here
+16:49 
+
+16:49 how many panels do we need to to achieve
+16:52 
+
+16:52 that power and let's use the lower lower
+16:55 
+
+16:55 wattage the I said we had greater than
+16:57 
+
+16:57 four 75 now panels going out to 460 but
+17:01 
+
+17:01 let's work with 375 that's on your
+17:03 
+
+17:03 screen a picture that you took of a
+17:04 
+
+17:04 sigation on on a panel 375 so 200
+17:08 
+
+17:08 kilowatt basically is 200,000
+17:11 
+
+17:11 divided by 375
+17:14 
+
+17:14 which is per panel watts per panel I
+17:17 
+
+17:17 convert 200 kilowatt I move kilowatt to
+17:20 
+
+17:20 watts basically multiply by th00and I
+17:22 
+
+17:22 have 200,000 I divide by 375 Five and I
+17:26 
+
+17:26 get how many panels?
+17:28 
+
+17:28 >> 533.
+17:30 
+
+17:30 >> 523. All right.
+17:32 
+
+17:32 >> 33. 33.
+17:34 
+
+17:34 >> 33. 33. All right. So now if I have that
+17:37 
+
+17:37 number panel, remember we're dealing
+17:39 
+
+17:39 with with a a domestic system was nice
+17:42 
+
+17:42 and easy. My calculations were very
+17:43 
+
+17:43 straightforward in terms of current and
+17:45 
+
+17:45 voltage. And I'm dealing with a 200
+17:47 
+
+17:47 kilowatt system. So now I'm going to go
+17:49 
+
+17:49 and pick up on an industrial picture of
+17:51 
+
+17:51 a industrial type.
+17:54 
+
+17:54 Here
+17:57 
+
+17:57 I'm going to pull the specification that
+17:58 
+
+17:58 I have here. This is industrial type now
+18:01 
+
+18:01 and I have a inverter here. This is my
+18:03 
+
+18:03 inverter here. This is the key here. I
+18:06 
+
+18:06 need to decide now the inverter that I'm
+18:07 
+
+18:07 going to working with. And let's say I'm
+18:09 
+
+18:09 dealing with a 200 kow system. I can do
+18:11 
+
+18:11 with one thing. I can deal with one
+18:13 
+
+18:13 inverter total power 200 kW. I can do
+18:16 
+
+18:16 with two inverters at 100 100 kow. I can
+18:19 
+
+18:19 do with four inverters at 50 50. you
+18:23 
+
+18:23 don't mismatch the power rating on them
+18:25 
+
+18:25 because you're going to have problems in
+18:27 
+
+18:27 synchronizing. That's something we
+18:28 
+
+18:28 experience. I can tell you that. So,
+18:30 
+
+18:30 let's work with some of the values that
+18:32 
+
+18:32 we have here. Voltage DC max. So, the
+18:35 
+
+18:35 specification here max
+18:38 
+
+18:38 is equal to 1,000 volts.
+18:41 
+
+18:41 And my key component here VDC maximum at
+18:44 
+
+18:44 maximum VDC
+18:47 
+
+18:47 DC at MPPP maximum peak power. All
+18:51 
+
+18:51 right. I have a range of 590 to 1,000.
+18:53 
+
+18:53 590 to 1,000 volts here. All right. My
+18:59 
+
+18:59 short circuit current and IDC max. Let's
+19:02 
+
+19:02 use 180 amp. I is equal to 180 amps. I
+19:08 
+
+19:08 will stay with the specification on my
+19:09 
+
+19:09 inverter for now because this is my key
+19:11 
+
+19:11 here. Now, oh, I miss Yeah, I got
+19:15 
+
+19:15 actually got a voltage 1,00 volts. VDC
+19:18 
+
+19:18 max is that VDC. Good. So, my panel
+19:22 
+
+19:22 I going to put back to specification on
+19:23 
+
+19:23 the panel that we were working with
+19:25 
+
+19:25 before because I'm using the same 375
+19:27 
+
+19:27 watt panel
+19:31 
+
+19:31 here. All right. So, the voltage at MPP
+19:36 
+
+19:36 for that was 39.8 at my panels. I'm
+19:39 
+
+19:39 going to put a heading here called
+19:40 
+
+19:40 panels. My voltage at maximum peak power
+19:44 
+
+19:44 was 39.8 volts. So I'm using the same
+19:47 
+
+19:47 value because I'm using a 375 watt
+19:50 
+
+19:50 panel. All right.
+19:53 
+
+19:53 And my current in this case was 9. 86 I.
+19:59 
+
+19:59 I'm using 9.86 here amps.
+20:03 
+
+20:03 But now it gets a little bit tricky
+20:05 
+
+20:05 because I have 533 panels. If I connect
+20:09 
+
+20:09 533 panels in series. All right.
+20:14 
+
+20:14 And I wouldn't going to put down 533
+20:16 
+
+20:16 panels here. Let's say panel one 2 3 4.
+20:21 
+
+20:21 And I keep going and I I I connect all
+20:24 
+
+20:24 uh 533 panels in series. Then my voltage
+20:28 
+
+20:28 is going to be 533.
+20:31 
+
+20:31 All right. Multiply by
+20:34 
+
+20:34 what's my voltage? 39.8.
+20:38 
+
+20:38 Yeah.
+20:40 
+
+20:40 Is that correct? Because I'm adding 53
+20:42 
+
+20:42 panels, right? I'm I'm in series. How
+20:44 
+
+20:44 much this works out to be?
+20:47 
+
+20:47 >> 21,000.
+20:49 
+
+20:49 >> 21,000.
+20:51 
+
+20:51 >> All right, that's my DC volts here. Now,
+20:54 
+
+20:54 right away, I need to put a red circle
+20:56 
+
+20:56 in this here.
+20:58 
+
+20:58 And the reason why I want to put that in
+20:60 
+
+20:60 red because if I connect them in series,
+21:02 
+
+21:02 the inverter I planning to buy, my
+21:04 
+
+21:04 inverter, right? And this is a 100
+21:07 
+
+21:07 kilowatt
+21:09 
+
+21:09 inverter. I have a designing a 200
+21:11 
+
+21:11 kilowatt system. My inverter rated at
+21:15 
+
+21:15 100 kilowatt. All right. I have a range
+21:19 
+
+21:19 here that this inverter can handle which
+21:22 
+
+21:22 is 590 to 1,000 volts. So basically it
+21:26 
+
+21:26 tells me right away that I can connect
+21:28 
+
+21:28 my my system in my panels in series.
+21:30 
+
+21:30 Yes.
+21:33 
+
+21:33 >> No sir.
+21:34 
+
+21:34 >> No sir.
+21:34 
+
+21:34 >> No sir. You cannot connect in series.
+21:37 
+
+21:37 >> Oh, okay. Great. So, you guys are
+21:39 
+
+21:39 following me then. I cannot no longer
+21:41 
+
+21:41 connect them in series because my
+21:43 
+
+21:43 voltage if I add them up in series, I
+21:45 
+
+21:45 have 21,000 is outside of the
+21:48 
+
+21:48 specification. And this is a three-phase
+21:49 
+
+21:49 by the way. I'm say I'm in the
+21:50 
+
+21:50 industrial type. As we determined, we
+21:53 
+
+21:53 have the singlephase inverters and we
+21:54 
+
+21:54 have three-phase inverters and outside
+21:56 
+
+21:56 the range of the inverter input. And
+21:58 
+
+21:58 these are the input voltage here in the
+22:00 
+
+22:00 DC side. All right. on the DC side
+22:05 
+
+22:05 that's are coming from the panel. This
+22:06 
+
+22:06 is my input and there's a range and
+22:08 
+
+22:08 there's a reason why they give you a
+22:09 
+
+22:09 range because you can have multiple
+22:11 
+
+22:11 different number panels coming in. All
+22:13 
+
+22:13 right, that's what they design
+22:14 
+
+22:14 inverters. Good. They don't give a
+22:16 
+
+22:16 specific value. So now I need to do some
+22:19 
+
+22:19 some mathematics here. And if I use
+22:21 
+
+22:21 a,000 volts as my maximum voltage. Yeah.
+22:26 
+
+22:26 And let's say I use a,000 volts and I
+22:29 
+
+22:29 divide 21 21,000
+22:32 
+
+22:32 volts and divide it by a,000. This is my
+22:34 
+
+22:34 maximum. I take out this here and take
+22:36 
+
+22:36 out this three. I equal to how much? 21.
+22:41 
+
+22:41 21
+22:42 
+
+22:42 >> right?
+22:44 
+
+22:44 >> What would 21 means to somebody in this
+22:46 
+
+22:46 class? It means what? I could do what?
+22:52 
+
+22:52 >> Up to 21 in series. Bas basically 21 21
+22:55 
+
+22:55 in series and
+22:58 
+
+22:58 >> right right
+23:00 
+
+23:00 >> right so you you do 21 series right
+23:03 
+
+23:03 that's it that's that's that's the
+23:05 
+
+23:05 answer I'm looking for it's a smart way
+23:07 
+
+23:07 to dig it to say that so basically I'm
+23:09 
+
+23:09 saying now I could do 21
+23:13 
+
+23:13 series circuits
+23:16 
+
+23:16 all right at maximum a 1000 volts I can
+23:18 
+
+23:18 do 20 I'm not going to draw 21 of these
+23:20 
+
+23:20 here at all the normal panels I could do
+23:23 
+
+23:23 21 series circuits.
+23:27 
+
+23:27 All right,
+23:30 
+
+23:30 you guys need to follow this. So you're
+23:32 
+
+23:32 going to understand this principle of
+23:33 
+
+23:33 how we're going to work this out. And
+23:34 
+
+23:34 say let's say I have 21 of them. I'm not
+23:37 
+
+23:37 going to put 21. I have 21 and each one
+23:39 
+
+23:39 of them is a th00and thousand volts and
+23:42 
+
+23:42 21 21 of these circuits. But if I have
+23:46 
+
+23:46 21 of them is is going to be smart also,
+23:50 
+
+23:50 you know, because
+23:53 
+
+23:53 you can work a little bit backward. You
+23:55 
+
+23:55 know, you can go back and say, "Hey,
+23:56 
+
+23:56 listen. I don't necessarily need to put
+23:58 
+
+23:58 533 panels, you know, in a series
+24:00 
+
+24:00 circuit. I can also say that I can work
+24:03 
+
+24:03 with five uh 375 watts, which is
+24:06 
+
+24:06 equivalent to a 39.8 volts per I'm
+24:09 
+
+24:09 sorry, 375 watt panel, 39.8 volts per
+24:13 
+
+24:13 panel. If I'm going to 21 of these
+24:14 
+
+24:14 circuits, then I can just check and see
+24:16 
+
+24:16 if I'm in in specification. Multiply
+24:19 
+
+24:19 that by um how many panels would I need?
+24:23 
+
+24:23 All right. So, I I have 21 I determined
+24:27 
+
+24:27 that I could work with 21 series
+24:30 
+
+24:30 circuits.
+24:32 
+
+24:32 All right. And that's going to give me a
+24:33 
+
+24:33 maximum of a,000 volts. So, 1,000 volts.
+24:37 
+
+24:37 And if I divide this here by th00and all
+24:40 
+
+24:40 right that will give me the number of
+24:41 
+
+24:41 panels that I can work with
+24:45 
+
+24:45 on my series circuit. How much do I work
+24:47 
+
+24:47 out with?
+24:48 
+
+24:48 >> 25.
+24:49 
+
+24:49 >> How much? How many?
+24:50 
+
+24:50 >> 25. 25.
+24:52 
+
+24:52 >> Right. So each of my each of my And now
+24:55 
+
+24:55 I'm going to use a word here. Strings.
+24:60 
+
+24:60 All right. Each of my strings. I have 21
+25:03 
+
+25:03 strings. I'm just going to put them
+25:05 
+
+25:05 here. 21. All right. Has 25 panels
+25:10 
+
+25:10 and the 25 panels 25 multiplied by 39.8
+25:14 
+
+25:14 gives me what? 1,000 volts. Yes.
+25:18 
+
+25:18 >> Correct sir.
+25:19 
+
+25:19 >> Right.
+25:19 
+
+25:19 >> Yes sir.
+25:20 
+
+25:20 >> So then basically I have 21
+25:24 
+
+25:24 I have 21 strings. I call these here.
+25:27 
+
+25:27 Now you refer to these as strings. All
+25:30 
+
+25:30 right. I have 21 strings and I have a
+25:33 
+
+25:33 maximum of a,000 volts here on each
+25:35 
+
+25:35 string. So I'm meeting my specification.
+25:38 
+
+25:38 So now the next principle as we
+25:40 
+
+25:40 mentioned earlier that I want to apply
+25:43 
+
+25:43 so I can able to maximize all right my
+25:46 
+
+25:46 current and voltage capacity of my
+25:47 
+
+25:47 panels. What do I do? I connect them in
+25:51 
+
+25:51 >> parallel.
+25:52 
+
+25:52 >> Parallel.
+25:53 
+
+25:53 >> All right. So I started to parallel
+25:54 
+
+25:54 these guys here. Yeah.
+25:58 
+
+25:58 And I'm going to try to get this here,
+25:59 
+
+25:59 but you guys got to follow the graphics
+26:01 
+
+26:01 here because I can't do 21 strings,
+26:04 
+
+26:04 right? So, basically, I'm coming out
+26:06 
+
+26:06 here here and I'm smartly now decided
+26:09 
+
+26:09 that listen, I have a big system, a huge
+26:12 
+
+26:12 number of panels. I have limitations on
+26:14 
+
+26:14 my input input voltage on my inverter.
+26:18 
+
+26:18 Then using the knowledge that I gained
+26:20 
+
+26:20 through the you know my university I can
+26:23 
+
+26:23 in first year whatever I can able to say
+26:26 
+
+26:26 listen I can do it in series and I can
+26:28 
+
+26:28 do it in parallel and I can work
+26:30 
+
+26:30 backward and come to what I really need.
+26:32 
+
+26:32 I need basically to have a fairly good
+26:34 
+
+26:34 amount of current coming out of my
+26:35 
+
+26:35 system to supply my industrial
+26:36 
+
+26:36 application and that could able to be
+26:39 
+
+26:39 basically a 200 kowatt system. All right
+26:42 
+
+26:42 to deliver x number of amps.
+26:45 
+
+26:45 So now I have 21 strings and each string
+26:50 
+
+26:50 has 25 panels. All right. And every 25
+26:54 
+
+26:54 panels I have a,000 volts per string. So
+26:56 
+
+26:56 you know across here now I don't have to
+26:58 
+
+26:58 worry. All right. My voltage in parallel
+27:01 
+
+27:01 will be the
+27:04 
+
+27:04 >> same. So I have I have my voltage here.
+27:07 
+
+27:07 Positive and my negative. All right.
+27:09 
+
+27:09 Going to be a,000 volts. 1,000 volts DC.
+27:13 
+
+27:13 So, I'm fine here. When I finish up my
+27:15 
+
+27:15 string and I make my electrical
+27:17 
+
+27:17 connections, I'm fine. And I can now be
+27:19 
+
+27:19 able to meet the specification on the
+27:21 
+
+27:21 input voltage, which is my DC input for
+27:25 
+
+27:25 my panels. But there's also safety
+27:27 
+
+27:27 precautions. And when you're designing
+27:29 
+
+27:29 your panel and your strings, all right,
+27:32 
+
+27:32 as you start to put your strings
+27:33 
+
+27:33 together, you will want to basically put
+27:35 
+
+27:35 your strings and separate out your
+27:36 
+
+27:36 strings. You know, you may want to even
+27:38 
+
+27:38 go instead of putting a,000 volts, you
+27:42 
+
+27:42 know, I may say, "Hey, listen. And I can
+27:43 
+
+27:43 use, you know, 20. I have 21 strings. I
+27:47 
+
+27:47 can put 10 strings in parallel. Think
+27:51 
+
+27:51 about this. Follow me carefully here. I
+27:53 
+
+27:53 can put 10 of the strings.
+27:55 
+
+27:55 And listen to the reason here. In
+27:57 
+
+27:57 parallel. And I put another 11 strings
+28:01 
+
+28:01 in parallel. Yeah. And I could parallel
+28:04 
+
+28:04 the two strings because my voltage will
+28:06 
+
+28:06 be the same. Yes or no? All right. But
+28:09 
+
+28:09 what happened by doing I'm working and
+28:12 
+
+28:12 separating out my strings is that I
+28:14 
+
+28:14 going to put these here on a I need to
+28:17 
+
+28:17 have some protection here. All right, a
+28:19 
+
+28:19 circuit breaker
+28:21 
+
+28:21 up on on top the roof that going to
+28:24 
+
+28:24 control 10 strings and another circuit
+28:26 
+
+28:26 breaker here on my roof. All right,
+28:29 
+
+28:29 they're going to control another 11
+28:31 
+
+28:31 strings. And why would you want to do
+28:32 
+
+28:32 that?
+28:35 
+
+28:35 You don't want to put everything
+28:36 
+
+28:36 basically on one complete circuit
+28:38 
+
+28:38 breaker. It's good. Sometime you can
+28:40 
+
+28:40 have four different circuit breakers
+28:42 
+
+28:42 depends on the size of your system and
+28:44 
+
+28:44 divide up the number of strings them. So
+28:47 
+
+28:47 here I have CB1 and CB2 meaning that if
+28:51 
+
+28:51 for any reason one set of string go down
+28:54 
+
+28:54 or one system goes down I still
+28:57 
+
+28:57 generating power here. All right. And
+28:59 
+
+28:59 these things do sometimes have problems.
+29:02 
+
+29:02 All right. and you can shut the whole
+29:03 
+
+29:03 system down. So you basically try to
+29:05 
+
+29:05 also for safety too, you can separate
+29:08 
+
+29:08 out your strings. They might have 10 of
+29:10 
+
+29:10 them. All right, 10 strings. That was 10
+29:12 
+
+29:12 series strings
+29:15 
+
+29:15 connecting in parallel to a circuit
+29:17 
+
+29:17 breaker. All right, and I have 11
+29:20 
+
+29:20 strings that's 25 panels connected in
+29:24 
+
+29:24 series. And then the strings connected
+29:26 
+
+29:26 in parallel separated by a circuit
+29:28 
+
+29:28 breaker. All right. And I connect this
+29:30 
+
+29:30 two circuit breaker also. the power from
+29:32 
+
+29:32 this here in parallel because I'm still
+29:33 
+
+29:33 want to maintain my voltage input of
+29:36 
+
+29:36 1,000 volts to meet the requirement for
+29:39 
+
+29:39 my inverter and then I send this two
+29:41 
+
+29:41 power here DC no sorry I send this two
+29:45 
+
+29:45 power here my live and my neutral right
+29:49 
+
+29:49 >> yeah negative
+29:51 
+
+29:51 >> no why
+29:54 
+
+29:54 >> we sure
+29:56 
+
+29:56 reach the inverter at the end
+29:60 
+
+29:60 >> positive and negative
+30:02 
+
+30:02 You're sure?
+30:02 
+
+30:02 >> DC.
+30:03 
+
+30:03 >> Good. Correct. That's right. Positive
+30:05 
+
+30:05 and negative. That's right. Positive.
+30:07 
+
+30:07 You're dealing with DC.
+30:09 
+
+30:09 >> Positive and negative.
+30:11 
+
+30:11 I send my wires down here at this point
+30:14 
+
+30:14 for my circuit breaker down to my
+30:18 
+
+30:18 inverters and add directly to my
+30:20 
+
+30:20 inverters. There are certain
+30:22 
+
+30:22 requirements. So before I move and clean
+30:24 
+
+30:24 this out, we have move a little bit here
+30:26 
+
+30:26 and we get to this point. We are clear
+30:28 
+
+30:28 up to this point here.
+30:30 
+
+30:30 Yes. No. Yes sir.
+30:32 
+
+30:32 >> Correct sir. But um I see us overlooking
+30:35 
+
+30:35 the uh current value or we going to get
+30:37 
+
+30:37 it adjusted the max current 100 um 180s.
+30:45 
+
+30:45 Do we design with both in mind or do we
+30:47 
+
+30:47 focus on voltage and low force?
+31:05 
+
+31:05 Sorry, if you're speaking, you're muted,
+31:06 
+
+31:06 right?
+31:45 
+
+31:45 Yeah, sorry. Yeah, I realized that.
+31:47 
+
+31:47 Yeah, I was muted. That was deliberate.
+31:49 
+
+31:49 Sorry about that. Uh, right. So, you was
+31:51 
+
+31:51 you guys were saying what are we clear
+31:52 
+
+31:52 up to this point? Are we following any
+31:54 
+
+31:54 things that we need to to to to deal
+31:57 
+
+31:57 with here? We talking about somebody
+31:58 
+
+31:58 mentioned the word quarantine just now.
+32:01 
+
+32:01 Yes sir. We were designing um looking
+32:03 
+
+32:03 only at the MPPP um VDC,
+32:07 
+
+32:07 >> right?
+32:07 
+
+32:07 >> But um do we also have to consider the
+32:10 
+
+32:10 max current?
+32:10 
+
+32:10 >> Yes. Yes. Yes. I didn't mention that
+32:12 
+
+32:12 because
+32:13 
+
+32:13 >> once we start doing parallel strings,
+32:15 
+
+32:15 we're going to be increasing the current
+32:18 
+
+32:18 and from the basic check I did already
+32:20 
+
+32:20 21 by by uh
+32:23 
+
+32:23 >> not 21 strings. I think we working with
+32:26 
+
+32:26 no 21 strings we working with. I
+32:28 
+
+32:28 remember there's 25 panels in series and
+32:30 
+
+32:30 21 strings.
+32:32 
+
+32:32 >> Yes. What's the current Why is the
+32:33 
+
+32:33 current Hold on. Hold on. Hold on. Don't
+32:35 
+
+32:35 jump too fast. Take it one step at a
+32:37 
+
+32:37 time. I'm dealing with one string here.
+32:39 
+
+32:39 All right. If I'm in series here, I have
+32:42 
+
+32:42 9.86 amps, right? So that's 20. That's
+32:45 
+
+32:45 21 of this here. So it's right. It's 21
+32:47 
+
+32:47 multiplied by that. That's work out to
+32:49 
+
+32:49 be your money because the current here
+32:51 
+
+32:51 is going to be 9.86 per string in
+32:54 
+
+32:54 series. All right. And then it start to
+32:56 
+
+32:56 string start to go in parallel. Then it
+32:58 
+
+32:58 start to multiply that. How how many
+32:59 
+
+32:59 that came out to be?
+33:02 
+
+33:02 >> Um 207
+33:04 
+
+33:04 >> 207 amps. All right. So I'm in some
+33:08 
+
+33:08 minor issues here because we have not
+33:09 
+
+33:09 considered that and we have exceeded.
+33:12 
+
+33:12 All right. Let's see if we exceeded
+33:14 
+
+33:14 that. Let me look back at the input on
+33:15 
+
+33:15 this inverter here.
+33:17 
+
+33:17 >> You may have to do
+33:18 
+
+33:18 >> hold a second. Hold there. All right.
+33:22 
+
+33:22 IDC max. Right. My DC max has been
+33:24 
+
+33:24 exceeded. All right, very good point.
+33:27 
+
+33:27 I've exceeded my input current here. So,
+33:31 
+
+33:31 what I need to do now, all right, I need
+33:35 
+
+33:35 to probably work back the number of
+33:37 
+
+33:37 strings that I have, right? I need to
+33:39 
+
+33:39 reconsider the number of strings at the
+33:41 
+
+33:41 same time try to look back at the
+33:43 
+
+33:43 voltage that I have here per string. So,
+33:46 
+
+33:46 we need to go back to the designing
+33:47 
+
+33:47 board. Go ahead. Go ahead,
+33:49 
+
+33:49 >> sir. Um would we be solving that when we
+33:52 
+
+33:52 separate the strings into uh
+33:55 
+
+33:55 into the 10 and 11 strings cuz I think
+33:57 
+
+33:57 >> Oh yeah right right exactly exactly
+33:59 
+
+33:59 exactly right right you know we we're
+34:01 
+
+34:01 more focused on here exactly because
+34:03 
+
+34:03 this going to be divided up differently
+34:04 
+
+34:04 here that's correct so we fine
+34:07 
+
+34:07 >> yeah
+34:09 
+
+34:09 part of the system
+34:10 
+
+34:10 >> yeah exactly you still get current
+34:12 
+
+34:12 generating in the second se section
+34:14 
+
+34:14 let's deal with the 10 strings so in the
+34:16 
+
+34:16 10 strings I have uh 98.6 6 amps. All
+34:20 
+
+34:20 right. 98.6 amps on this string here.
+34:24 
+
+34:24 And this one is how many multiply?
+34:29 
+
+34:29 Um
+34:36 
+
+34:36 >> 11 9.86. Huh?
+34:38 
+
+34:38 >> 108.
+34:40 
+
+34:40 >> 108.5
+34:41 
+
+34:41 amps. Right.
+34:43 
+
+34:43 Right. So, right. We have two separate
+34:45 
+
+34:45 strings. One string delivering 98.6 6
+34:48 
+
+34:48 amps and one delivering 105 108.5 amps.
+34:51 
+
+34:51 And just to follow but make sure
+34:52 
+
+34:52 everybody's understanding my current for
+34:55 
+
+34:55 each panel is 9.86 amps. So if I'm
+34:60 
+
+34:60 connecting in series, right, I will have
+35:03 
+
+35:03 9.86 amps on one string. But if I'm
+35:07 
+
+35:07 connecting
+35:09 
+
+35:09 10 of those strings in parallel, my
+35:11 
+
+35:11 current changes. All right? So it's not
+35:14 
+
+35:14 going to be the same. I need to add my
+35:16 
+
+35:16 current. my IT all right my I total all
+35:20 
+
+35:20 right going to be equal to the I1 + I up
+35:23 
+
+35:23 to 11
+35:24 
+
+35:24 all right I need to add up these current
+35:26 
+
+35:26 on each one of the panel and that
+35:28 
+
+35:28 basically brings us up to 98.6 amps but
+35:31 
+
+35:31 the other string has 11 so it's going to
+35:34 
+
+35:34 be the same thing we do there's going to
+35:35 
+
+35:35 be 9.86 amps for every string that's in
+35:38 
+
+35:38 series and is there's 11 strings now in
+35:41 
+
+35:41 parallel so it's going to be 11 * 9.86
+35:44 
+
+35:44 86 amps and that works out to be take
+35:46 
+
+35:46 this out because this is we have already
+35:48 
+
+35:48 divide up the strings here 108.5 amps.
+35:51 
+
+35:51 So we are following so far we are good
+35:53 
+
+35:53 up to this point.
+35:56 
+
+35:56 >> Yes sir.
+35:57 
+
+35:57 >> Clear. Anoir as is.
+36:02 
+
+36:02 >> Yes sir.
+36:03 
+
+36:03 >> Clyde Robinson.
+36:05 
+
+36:05 >> Yes sir.
+36:06 
+
+36:06 >> Good to go.
+36:07 
+
+36:07 >> Good. Good. Christina Singh.
+36:12 
+
+36:12 Yes.
+36:14 
+
+36:14 Christina Singh, you're following?
+36:17 
+
+36:17 >> Yes, you're following so far.
+36:20 
+
+36:20 >> And I have 17 persons in the class
+36:23 
+
+36:23 today. Any reason why the class is small
+36:24 
+
+36:24 today? By the way, I usually you know
+36:27 
+
+36:27 you your your for your final exam, you
+36:29 
+
+36:29 need 75% of attendance. I know Zoom has
+36:33 
+
+36:33 been faithfully logging all attendances
+36:35 
+
+36:35 in classes so far. You guys realize
+36:37 
+
+36:37 that?
+36:38 
+
+36:38 Yeah.
+36:40 
+
+36:40 You need 75% attendance to reach to
+36:42 
+
+36:42 write your final exam. So just share
+36:44 
+
+36:44 that information. Good. So I can clean
+36:46 
+
+36:46 this out here and move on. Yes. I need
+36:47 
+
+36:47 to go down to the actual circuit here
+36:49 
+
+36:49 now. Design
+36:51 
+
+36:51 >> clear.
+36:52 
+
+36:52 >> Yes.
+36:53 
+
+36:53 >> Okay. Good.
+36:54 
+
+36:54 >> Yes, sir.
+36:55 
+
+36:55 >> All right. Let me just remember some
+36:56 
+
+36:56 values here. I'm just going to put out
+36:58 
+
+36:58 the 98.6 here and put out 108.5.
+37:02 
+
+37:02 And then I have 25 25 panels per string.
+37:07 
+
+37:07 All right. And I have 10 strings. I have
+37:10 
+
+37:10 11 string. Good. This is Yeah. Take this
+37:12 
+
+37:12 out here.
+37:22 
+
+37:22 Right. Now remember my design is 200
+37:26 
+
+37:26 kilowatt.
+37:27 
+
+37:27 All right. That's my project power. All
+37:30 
+
+37:30 right. That's my design for my project.
+37:33 
+
+37:33 All right. It's very very important very
+37:34 
+
+37:34 important to understand that there are
+37:36 
+
+37:36 certain regulations in certain countries
+37:39 
+
+37:39 and based on the development of the
+37:42 
+
+37:42 electrical system in that country you're
+37:44 
+
+37:44 going to your regulations and your
+37:45 
+
+37:45 requirements become stricter all right
+37:49 
+
+37:49 and some places in the Caribbean for
+37:51 
+
+37:51 example and the reason why I'm saying
+37:52 
+
+37:52 that when you're designing your system
+37:54 
+
+37:54 you must follow what the regulations is
+37:56 
+
+37:56 asking you for that's the electrical
+37:58 
+
+37:58 codes and what are the electrical codes
+38:00 
+
+38:00 saying concerning PV system. All right,
+38:03 
+
+38:03 we have not done domestic wiring yet.
+38:05 
+
+38:05 There are certain codes that apply to
+38:06 
+
+38:06 domestic wiring and such as such also to
+38:10 
+
+38:10 industrial wiring and and for example
+38:13 
+
+38:13 there is one electrical code in a
+38:14 
+
+38:14 country in the Caribbean that said that
+38:17 
+
+38:17 for every 100 kilowatt
+38:21 
+
+38:21 system total in terms of PV power or if
+38:25 
+
+38:25 there's inverter capacity you must have
+38:28 
+
+38:28 a separate
+38:31 
+
+38:31 isolator
+38:35 
+
+38:35 Now there are two terms I want to show
+38:38 
+
+38:38 you here. There's one called an isolator
+38:41 
+
+38:41 is one called a circuit
+38:43 
+
+38:43 breaker. And for those that don't have
+38:46 
+
+38:46 that industrial experience, they are
+38:48 
+
+38:48 completely different.
+38:50 
+
+38:50 An isolator of a circuit, electrical
+38:54 
+
+38:54 circuit is different from a circuit
+38:55 
+
+38:55 breaker. Both have protection. This is
+38:59 
+
+38:59 automatic protection. This is manual
+39:03 
+
+39:03 protection basically a protection or
+39:05 
+
+39:05 manual isolation automatic isolation
+39:08 
+
+39:08 manual.
+39:10 
+
+39:10 So my isolator
+39:13 
+
+39:13 all right and the the requirement can
+39:16 
+
+39:16 state that if you have a 100 kilowatt
+39:19 
+
+39:19 inverter and above and I'm saying that
+39:22 
+
+39:22 that's applicable to Guyana. I know it's
+39:25 
+
+39:25 applicable to somewhere else. All right.
+39:27 
+
+39:27 You must have certain isolation in your
+39:30 
+
+39:30 circuit. So very important when you're
+39:33 
+
+39:33 designing, you're designing based on
+39:35 
+
+39:35 what I'm asking on my requirement that
+39:37 
+
+39:37 100 kilowatt and above must have that
+39:40 
+
+39:40 circuit isolated. So that's a DC side of
+39:44 
+
+39:44 the circuit I'm talking about here.
+39:46 
+
+39:46 All right. So let's go. I have and I'm
+39:51 
+
+39:51 I'm just going to make a roof here. I
+39:53 
+
+39:53 have all my panels on the roof. All
+39:55 
+
+39:55 right. All the panels already located
+39:57 
+
+39:57 here on the roof to make it easy so I
+39:60 
+
+39:60 can able to establish the circuit
+40:01 
+
+40:01 properly. And I have DC coming down in
+40:04 
+
+40:04 two strings. Basically I have string
+40:06 
+
+40:06 number one isolated a circuit breaker
+40:09 
+
+40:09 positive and a negative. All right. I
+40:12 
+
+40:12 have with a CB1 circuit breaker number
+40:14 
+
+40:14 one that's on the roof. I have a CB
+40:18 
+
+40:18 circuit breaker number two. And I have
+40:20 
+
+40:20 another string coming down here from the
+40:22 
+
+40:22 roof. All right.
+40:24 
+
+40:24 And I have my live and I have my neutral
+40:26 
+
+40:26 here. Yeah.
+40:32 
+
+40:32 >> Positive and negative set.
+40:34 
+
+40:34 >> Okay. Okay. Okay. All right. Yep. That's
+40:36 
+
+40:36 correct. Positive. I just checking. I'm
+40:40 
+
+40:40 going to always do this here. I've seen
+40:42 
+
+40:42 engineers who make these mistakes here.
+40:44 
+
+40:44 All right.
+40:46 
+
+40:46 Positive and negative.
+40:48 
+
+40:48 Now this is my two wires here
+40:52 
+
+40:52 and my designing of my circuit is very
+40:55 
+
+40:55 very critical as we gone through the
+40:58 
+
+40:58 entire section from the beginning. You
+41:01 
+
+41:01 have to design your system properly.
+41:04 
+
+41:04 Meaning that I have some options here
+41:07 
+
+41:07 and some options here for my 533 I think
+41:11 
+
+41:11 was panels.
+41:14 
+
+41:14 Each panel has two wires.
+41:18 
+
+41:18 Right. I have an option
+41:21 
+
+41:21 of bringing down 533
+41:25 
+
+41:25 multiply by two wires
+41:28 
+
+41:28 from my roof.
+41:30 
+
+41:30 All right? Because you have a positive
+41:32 
+
+41:32 and a negative for every panel. We're
+41:34 
+
+41:34 dealing with DC. So I can have and you
+41:37 
+
+41:37 can decide which is better for you. But
+41:40 
+
+41:40 I know what is going to be best for me
+41:41 
+
+41:41 if I'm going to be doing a design.
+41:44 
+
+41:44 >> You know the connections. you you know
+41:46 
+
+41:46 the connections up on the roof and just
+41:48 
+
+41:48 bring down probably the strengths.
+41:51 
+
+41:51 >> No, I I I'm I'm not asking you what
+41:53 
+
+41:53 you're going to be doing. I'm just
+41:55 
+
+41:55 establishing two options that you have.
+41:57 
+
+41:57 All right.
+41:58 
+
+41:58 >> Okay.
+41:59 
+
+41:59 >> So, there are some people that will drop
+42:05 
+
+42:05 you know in a contract bring all the
+42:07 
+
+42:07 wires from the panels and the strings
+42:08 
+
+42:08 them. All right.
+42:11 
+
+42:11 >> And they bring them down and they
+42:14 
+
+42:14 isolate
+42:15 
+
+42:15 You know, it happens. I've seen it. All
+42:18 
+
+42:18 right. All the 11 string and the 10
+42:20 
+
+42:20 strings of wire comes down to your your
+42:23 
+
+42:23 your isolating point. All right. That's
+42:25 
+
+42:25 an option. You could do that or you know
+42:28 
+
+42:28 in you do where you you have your
+42:30 
+
+42:30 circuit breaker, you connect all your
+42:32 
+
+42:32 wires here. But the key point is your
+42:35 
+
+42:35 cable. We're dealing with cable. Now we
+42:38 
+
+42:38 started to work engineering principle
+42:40 
+
+42:40 here. Your cable sizing is very
+42:43 
+
+42:43 important because I'm dealing with all
+42:46 
+
+42:46 right 98.6
+42:48 
+
+42:48 amps and I'm dealing with 108.5
+42:51 
+
+42:51 amps. So I'm going to use a nice small
+42:55 
+
+42:55 cable to save some money. I'm going to
+42:57 
+
+42:57 use a 1.5 mm square cable. Yes or no?
+43:01 
+
+43:01 You you guys know everybody will know
+43:02 
+
+43:02 what I'm talking about in terms of cable
+43:03 
+
+43:03 sizing if you want the experience.
+43:05 
+
+43:05 >> Hope.
+43:06 
+
+43:06 >> All right. So I'm going to choose the
+43:08 
+
+43:08 cheapest cable. I'm going because I want
+43:10 
+
+43:10 to save money. I'm go to the store and
+43:12 
+
+43:12 ask him, "Man, what is the smallest
+43:13 
+
+43:13 cable you get?" You know, I have project
+43:15 
+
+43:15 costs to to meet and deadlines to meet
+43:17 
+
+43:17 and I want to cut costs. So, I'm going
+43:20 
+
+43:20 to go to the electrical guy and say,
+43:21 
+
+43:21 "Hey, give me the smallest cable you
+43:22 
+
+43:22 have. I just need to connect up two
+43:24 
+
+43:24 circuits." Yes or no? That's what you're
+43:25 
+
+43:25 going to do.
+43:27 
+
+43:27 >> No, sir.
+43:29 
+
+43:29 >> No, sir.
+43:29 
+
+43:29 >> All right. So, Lyanna, let me ask Lyanna
+43:31 
+
+43:31 Cummings. Lyanna, what's it how what's
+43:34 
+
+43:34 your approach on this here? How we going
+43:36 
+
+43:36 to do this DC connection here? I've got
+43:38 
+
+43:38 to take this cable down from my circuit
+43:40 
+
+43:40 breaker one and circuit breaker two and
+43:41 
+
+43:41 I need to bring them down from the roof.
+43:44 
+
+43:44 What's your approach? Tell me what
+43:46 
+
+43:46 you're going to do in terms of cabling.
+43:49 
+
+43:49 What's the first thing you got to
+43:50 
+
+43:50 decide?
+43:52 
+
+43:52 Cummings,
+44:06 
+
+44:06 >> Christopher Eiffel.
+44:09 
+
+44:09 >> Sorry, sir. First thing, um, we won't be
+44:12 
+
+44:12 able to use 1.5 cabling.
+44:15 
+
+44:15 Um,
+44:16 
+
+44:16 >> all right.
+44:17 
+
+44:17 But you're going right. You're not going
+44:20 
+
+44:20 to use 1.5 because the maximum for my
+44:22 
+
+44:22 recall on 1.5. You're not going to get
+44:24 
+
+44:24 more than 17 18 amps out of it. And the
+44:26 
+
+44:26 reason why I am dealing with this here,
+44:28 
+
+44:28 I have two strings that one string is
+44:30 
+
+44:30 98.6 amps and 108. So just tell me
+44:32 
+
+44:32 basically what you're going to do. You
+44:34 
+
+44:34 don't have to design everything here.
+44:35 
+
+44:35 Now I want you just to think and tell me
+44:36 
+
+44:36 what is it that you're going to be
+44:37 
+
+44:37 looking for. You're going to pick up
+44:39 
+
+44:39 your your
+44:42 
+
+44:42 your cable guide. That's the first thing
+44:43 
+
+44:43 you look at your cable guide. Yes or no?
+44:48 
+
+44:48 Yes,
+44:50 
+
+44:50 you pick up a cable, a safer AEI cable
+44:53 
+
+44:53 or look online for the guide. Is that
+44:56 
+
+44:56 what you wanted to do? Madonna Alstein,
+44:60 
+
+44:60 let me ask you.
+45:02 
+
+45:02 Madonna Alstein
+45:07 
+
+45:07 Jit Sharma.
+45:11 
+
+45:11 Yes, sir. I um
+45:14 
+
+45:14 I would uh look at the uh length of the
+45:18 
+
+45:18 run and also well you put those into a
+45:21 
+
+45:21 there's some online calculators or
+45:24 
+
+45:24 there's um guys at NEC or or other um
+45:29 
+
+45:29 other bodies would provide you to to
+45:31 
+
+45:31 help you size these things,
+45:35 
+
+45:35 >> right? But you can help yourself, right?
+45:37 
+
+45:37 because I just circled two current
+45:39 
+
+45:39 values here. And the point I wanted to
+45:42 
+
+45:42 get to you guys, you will have to look
+45:43 
+
+45:43 in your cable guide. If you use the AE
+45:46 
+
+45:46 cables, the electrical, you know, your
+45:48 
+
+45:48 American gauge or the English mm, you
+45:51 
+
+45:51 know, mm square and the the maker of the
+45:53 
+
+45:53 cable, if you go to the guide, the cable
+45:56 
+
+45:56 chart, you already know your current
+45:58 
+
+45:58 you're working with, you're working with
+46:00 
+
+46:00 98.6 amps. And to remember this is your
+46:04 
+
+46:04 DC, right? DC. So they remember in your
+46:07 
+
+46:07 cable chart, you're going to look down
+46:09 
+
+46:09 your cable chart, you know, and you're
+46:11 
+
+46:11 going to see the different
+46:14 
+
+46:14 uh let's say you have five amps here, 20
+46:18 
+
+46:18 amps, and I have 30 amps and I have 100
+46:22 
+
+46:22 amps. I'm going put some theoretical
+46:24 
+
+46:24 value here, amps here on one column
+46:27 
+
+46:27 here. And I've I have here
+46:31 
+
+46:31 uh I I'm working with the DC section.
+46:34 
+
+46:34 This section is AC. Up to here is DC.
+46:37 
+
+46:37 This is open.
+46:40 
+
+46:40 This is trunking
+46:42 
+
+46:42 underground.
+46:44 
+
+46:44 All right. And this cable size here,
+46:46 
+
+46:46 let's say this is 10 mm. No, this going
+46:49 
+
+46:49 to be 1.5
+46:53 
+
+46:53 2.5
+46:55 
+
+46:55 6
+46:57 
+
+46:57 100
+46:59 
+
+46:59 20
+47:01 
+
+47:01 50 mm squared.
+47:04 
+
+47:04 m².
+47:06 
+
+47:06 All right. And DC, I'm just dealing with
+47:08 
+
+47:08 a three core cable.
+47:12 
+
+47:12 So if I look on my chart,
+47:15 
+
+47:15 I'm going back to JIT here. Which one of
+47:18 
+
+47:18 the cable size would I choose?
+47:21 
+
+47:21 This is my open means that open meaning
+47:24 
+
+47:24 the cable running. Open conduit. All
+47:27 
+
+47:27 right. In trunking is enclosed on the
+47:29 
+
+47:29 ground is on the ground. And there are
+47:30 
+
+47:30 different current ratings for each. I'm
+47:32 
+
+47:32 just using it open because on the roof
+47:35 
+
+47:35 when I bringing all my cables on the
+47:36 
+
+47:36 roof. All right. In an open cable tray.
+47:39 
+
+47:39 All right. I just mount them in open
+47:41 
+
+47:41 cable tray basically. And I'm bringing
+47:42 
+
+47:42 them my plus or my negative.
+47:45 
+
+47:45 So, so air jimmy
+47:48 
+
+47:48 which one of the cable I will choose
+47:50 
+
+47:50 here 1.5 2.5 6 20. All right. Or 50 mm
+47:55 
+
+47:55 square
+47:57 
+
+47:57 for my first string.
+48:01 
+
+48:01 Ernesto Felix,
+48:06 
+
+48:06 >> sorry, the rating on the um left side is
+48:09 
+
+48:09 the amps.
+48:12 
+
+48:12 >> Yeah,
+48:14 
+
+48:14 Nathan Chong.
+48:17 
+
+48:17 Nathan,
+48:19 
+
+48:19 >> I would use the 50 mm square.
+48:22 
+
+48:22 >> All right, so Nathan's going to choose
+48:24 
+
+48:24 50 mm square.
+48:26 
+
+48:26 Amir, Anoir as is. You disagree with
+48:30 
+
+48:30 him?
+48:34 
+
+48:34 Sir, I ain't sure.
+48:36 
+
+48:36 >> You're not sure?
+48:37 
+
+48:37 >> Yeah.
+48:37 
+
+48:37 >> What is it that you're not sure about?
+48:39 
+
+48:39 Tell me what is not what was it that
+48:40 
+
+48:40 make you unsure.
+48:44 
+
+48:44 >> Um,
+48:46 
+
+48:46 >> don't be afraid. You got to get past
+48:47 
+
+48:47 this here. This is basic we're dealing
+48:49 
+
+48:49 with. Huh? Foundation knowledge.
+48:52 
+
+48:52 >> No, I think like I think I just z for a
+48:54 
+
+48:54 while. I think I think I know where we
+48:56 
+
+48:56 at right now.
+48:57 
+
+48:57 >> What's that?
+48:58 
+
+48:58 >> I zone out for a while. will be that
+49:00 
+
+49:00 right now.
+49:03 
+
+49:03 >> I'm I'm not here. I'm hearing you clear.
+49:05 
+
+49:05 Where is that amir? Anir
+49:09 
+
+49:09 >> I zone out for a while. I ain't sure
+49:10 
+
+49:10 will be that right now.
+49:12 
+
+49:12 >> Oh, you're zooming out.
+49:13 
+
+49:13 >> You better zoom back into this class,
+49:15 
+
+49:15 boy. This is one of your project. All
+49:17 
+
+49:17 right,
+49:18 
+
+49:18 >> you better zoom back in very quick.
+49:20 
+
+49:20 Shear Adams.
+49:23 
+
+49:23 >> Yes, sir. So, if it's the first um
+49:25 
+
+49:25 string you're looking at, which is in
+49:26 
+
+49:26 98.6, six. You can use uh the six if if
+49:31 
+
+49:31 it is that you're I'm not seeing the
+49:33 
+
+49:33 amposity.
+49:34 
+
+49:34 >> You're using the six. You said
+49:36 
+
+49:36 >> I'm trying to find out what's the aacy
+49:38 
+
+49:38 that you have next to the six because
+49:40 
+
+49:40 I'm not seeing it clear.
+49:45 
+
+49:45 All right, let me just put the A here.
+49:48 
+
+49:48 Let make it better. This one is 30. All
+49:51 
+
+49:51 right, one is 100. I think this is 150
+49:54 
+
+49:54 here. Um, you seeing it any clearer now?
+49:57 
+
+49:57 >> Yes, I'm seeing it there now.
+49:59 
+
+49:59 >> All right. So, tell me.
+50:02 
+
+50:02 >> So, the other um which is still
+50:06 
+
+50:06 30
+50:08 
+
+50:08 >> here
+50:10 
+
+50:10 >> no below
+50:11 
+
+50:11 >> here.
+50:12 
+
+50:12 >> Yeah. Yeah.
+50:12 
+
+50:12 >> 20
+50:13 
+
+50:13 >> the four string
+50:14 
+
+50:14 >> 20 mm square
+50:15 
+
+50:15 >> for the four string because the four
+50:17 
+
+50:17 string is 98.6.
+50:19 
+
+50:19 >> All right. String one
+50:22 
+
+50:22 is equal to 98.6 amps. And you said
+50:25 
+
+50:25 you're going to use a 20 mm square
+50:29 
+
+50:29 which is equivalent of say 100 amps.
+50:35 
+
+50:35 That's what you want to choose.
+50:38 
+
+50:38 >> But it would be Yeah. But it would be
+50:39 
+
+50:39 safer safer to use the same size cable.
+50:42 
+
+50:42 So I would choose the 50 for the both
+50:44 
+
+50:44 strings coming up.
+50:46 
+
+50:46 >> So you better going to change it to 50.
+50:48 
+
+50:48 That's what we're saying. Yes.
+50:49 
+
+50:49 >> Yeah. If we keep it at the same size.
+50:51 
+
+50:51 >> Keep it in the same size. But that was
+50:53 
+
+50:53 not the reason if I'm going to do that.
+50:55 
+
+50:55 All right? Because remember if I'm I'm
+50:58 
+
+50:58 at a maximum of 100 amp for 20 mm square
+51:01 
+
+51:01 and 98.6
+51:03 
+
+51:03 which is close to the maximum current
+51:05 
+
+51:05 capacity of that cable. You need to have
+51:07 
+
+51:07 some room there. Yeah.
+51:10 
+
+51:10 >> Times when you Yeah. You want to get
+51:12 
+
+51:12 some flexibility there. 1.2 times that
+51:15 
+
+51:15 rating is is a safe bet to work with. So
+51:17 
+
+51:17 1.2 * 98.6 six will give you the total
+51:20 
+
+51:20 you really want to use as a gauge to
+51:22 
+
+51:22 calculate your current or your cable
+51:24 
+
+51:24 sizing. You have to have some extra
+51:26 
+
+51:26 capacity there. You don't want to max
+51:27 
+
+51:27 that cable out. Yeah. So, you don't do
+51:30 
+
+51:30 it because you want uniformity.
+51:32 
+
+51:32 All right? Because if I say my my string
+51:35 
+
+51:35 one string was 5 amps here and my other
+51:38 
+
+51:38 string was 108 amps. Would you want to
+51:41 
+
+51:41 use 50 amp 50 mm square cable to balance
+51:44 
+
+51:44 it out or you're working on the
+51:46 
+
+51:46 >> right the economics is not going to work
+51:47 
+
+51:47 out and it's not good electrical
+51:49 
+
+51:49 principle. Yeah. 5 amps I can just go
+51:51 
+
+51:51 with a one a 2.5 mm cable and then you
+51:55 
+
+51:55 don't need that. The cost between a 2.5
+51:57 
+
+51:57 mm cable and a 50 mm cable is huge when
+51:60 
+
+51:60 you deal with copper cable especially
+52:02 
+
+52:02 long cables. Yeah. So just be careful
+52:04 
+
+52:04 that you don't work with with balancing
+52:06 
+
+52:06 out. I just want you to make sure to get
+52:07 
+
+52:07 the terms right. 28.5. All right. next.
+52:10 
+
+52:10 6. So you don't necessarily want to even
+52:14 
+
+52:14 it out in terms of string one and string
+52:15 
+
+52:15 two. You got to work with capacity here.
+52:18 
+
+52:18 Cable capacity and cable sizing is one
+52:20 
+
+52:20 of the biggest mistakes people can make
+52:22 
+
+52:22 when they have fires and plants.
+52:24 
+
+52:24 All right. In installation, remember
+52:26 
+
+52:26 this when you have fires.
+52:29 
+
+52:29 All right.
+52:30 
+
+52:30 >> Yes, sir.
+52:31 
+
+52:31 >> Most of the time, most of the time is a
+52:34 
+
+52:34 cable sizing or the breaker sizing is
+52:37 
+
+52:37 incorrect. All right. You have short
+52:39 
+
+52:39 circuits. Yes, you will have that, you
+52:43 
+
+52:43 know, but the cable sizing could be
+52:45 
+
+52:45 wrong, you know, because typically you
+52:48 
+
+52:48 will go, you know, I can remember,
+52:51 
+
+52:51 well, I won't say this, but um
+52:56 
+
+52:56 again, if you if you're not
+52:58 
+
+52:58 knowledgeable in in in these things, you
+52:60 
+
+52:60 go to the the electrical guy in the
+53:02 
+
+53:02 shop, you want you don't want to buy a
+53:04 
+
+53:04 set of cable, it might say, you know, I
+53:06 
+
+53:06 have three size of cable here. I have
+53:08 
+
+53:08 1.5 2 mm and and 4 mm square flex three
+53:12 
+
+53:12 core and you call some prices and if
+53:14 
+
+53:14 you're not familiar with the current
+53:16 
+
+53:16 principle then you say hey listen give
+53:17 
+
+53:17 me the cheapest one you know you go with
+53:19 
+
+53:19 the cheapest one and that's not you know
+53:22 
+
+53:22 reliable in terms of the rating for that
+53:24 
+
+53:24 appliance or that circuit that you're
+53:27 
+
+53:27 wiring for. So your principle right to
+53:30 
+
+53:30 work with some extra capacity on your
+53:31 
+
+53:31 cable and do it properly because in your
+53:34 
+
+53:34 cable chart you can have AC section you
+53:36 
+
+53:36 have DC section all right where you have
+53:39 
+
+53:39 your your DC section of cable and your
+53:41 
+
+53:41 and you even in the AC separated out
+53:44 
+
+53:44 into one phase and then you have the
+53:47 
+
+53:47 second set where you have three phase
+53:49 
+
+53:49 and there are different cable types and
+53:51 
+
+53:51 then you have the current capacities of
+53:53 
+
+53:53 the cable whether being open your
+53:54 
+
+53:54 multi-cable open because your your heat
+53:56 
+
+53:56 on the cable affect also your resistance
+53:58 
+
+53:58 of the cable and that affects your
+53:60 
+
+53:60 current capacity of the cable. Whether
+54:02 
+
+54:02 it be in in trunking, enclosed or
+54:04 
+
+54:04 underground, they have a different
+54:06 
+
+54:06 current rating for each category. All
+54:09 
+
+54:09 right? And when you specking these
+54:10 
+
+54:10 things as engineers, you want to ensure
+54:13 
+
+54:13 that you do your groundwork properly.
+54:17 
+
+54:17 Understand, Mr. Shimar?
+54:19 
+
+54:19 >> Yes, sir.
+54:20 
+
+54:20 >> Right. So, just don't even it out. You
+54:22 
+
+54:22 know, that's not what you want to do.
+54:23 
+
+54:23 Don't even it out. Work for your
+54:26 
+
+54:26 capacity properly. Yeah. So you want to
+54:28 
+
+54:28 get some extra capacity. So you want to
+54:30 
+
+54:30 go with your 150 amps which is a 50 mm
+54:34 
+
+54:34 square cable and basically it's mounted
+54:36 
+
+54:36 in the open mean that the cable just
+54:38 
+
+54:38 runs along inside a a cable tray along
+54:40 
+
+54:40 the wall air cool. All right. And that
+54:44 
+
+54:44 will carry you to 150
+54:47 
+
+54:47 150 amps you know each each one of the
+54:50 
+
+54:50 core in the cable.
+54:52 
+
+54:52 >> Sorry.
+54:53 
+
+54:53 >> Yes. A question. Sorry for interrupting.
+54:55 
+
+54:55 I I get that the current capacity per
+54:58 
+
+54:58 conductor is different when in air um
+55:01 
+
+55:01 when in air, when in trunking or
+55:02 
+
+55:02 underground, but is that like a is that
+55:05 
+
+55:05 like a an unwritten rule that
+55:08 
+
+55:08 >> No, it's a written
+55:09 
+
+55:09 >> document. No, no, no. The what I'm
+55:11 
+
+55:11 referring to multiplying the expected
+55:14 
+
+55:14 current the expected capacity that you
+55:17 
+
+55:17 you know whatever the current carrying
+55:19 
+
+55:19 capacity we expect multiply by 1.2.
+55:22 
+
+55:22 >> No, no, that's not written. That's not
+55:23 
+
+55:23 that's not written. That's my thought.
+55:25 
+
+55:25 But but that's based on my research and
+55:28 
+
+55:28 experience. I will I was just used about
+55:30 
+
+55:30 1.2 based again.
+55:33 
+
+55:33 >> Let me let me explain this here. And I
+55:35 
+
+55:35 want just want to say this case is not a
+55:36 
+
+55:36 written rule.
+55:37 
+
+55:37 >> Mhm.
+55:38 
+
+55:38 >> It depends on your installation because
+55:40 
+
+55:40 you're not going to go back on your roof
+55:42 
+
+55:42 after you done your uh finish your
+55:44 
+
+55:44 design and add another 10 panel here or
+55:46 
+
+55:46 another 10 here on the same circuit. I'm
+55:48 
+
+55:48 not expecting that's going to happen in
+55:50 
+
+55:50 this installation here. you know, I'm
+55:52 
+
+55:52 going to use a 1.2 mm. But if I'm going
+55:54 
+
+55:54 to work on installation in a factory,
+55:56 
+
+55:56 for example, I'm building a new plant or
+55:58 
+
+55:58 putting a new machines and I have future
+56:01 
+
+56:01 expansion that's going to come and
+56:03 
+
+56:03 stream because your capital expenditure
+56:05 
+
+56:05 for this year is X. Your capital
+56:06 
+
+56:06 expenditure for the other year is Y. I'm
+56:08 
+
+56:08 going to put in new machines here and
+56:10 
+
+56:10 I'm designing my bus bar. I'm not going
+56:13 
+
+56:13 to design my bus bar with the bus bar
+56:14 
+
+56:14 capacity of 1.8 copper bars at 1.2
+56:17 
+
+56:17 times. All right, that current capacity
+56:21 
+
+56:21 of the your required load. No, you you
+56:24 
+
+56:24 have to think on your future expansion
+56:27 
+
+56:27 and this case here this is not the
+56:29 
+
+56:29 written rule and I want to clarify that
+56:31 
+
+56:31 there's a good question is a good
+56:32 
+
+56:32 pointer in this case is a fixed rule.
+56:35 
+
+56:35 I'm not going to expand.
+56:37 
+
+56:37 >> Yes. Um, so what what you're saying is
+56:42 
+
+56:42 when you're choosing the cable size, the
+56:45 
+
+56:45 most I guess critical factor would be
+56:48 
+
+56:48 your installation method or your
+56:51 
+
+56:51 carrying capacity.
+56:52 
+
+56:52 >> Your carrying capacity and your
+56:55 
+
+56:55 installation method. I mean your your
+56:56 
+
+56:56 installation method will determine your
+56:58 
+
+56:58 capacity current. I haven't put any
+56:59 
+
+56:59 value here. All right. This current here
+57:02 
+
+57:02 might this might be 4 amps. This might
+57:04 
+
+57:04 be 15. This might be 20. This might be
+57:07 
+
+57:07 90. Each one has a category. I didn't
+57:09 
+
+57:09 establish you one in a trunking. Most
+57:10 
+
+57:10 likely in the trunking is going to be
+57:12 
+
+57:12 lower, slightly lower. And then
+57:13 
+
+57:13 underground will be slightly lower. All
+57:15 
+
+57:15 right. Is going to be first your
+57:17 
+
+57:17 critical critical point number one is
+57:19 
+
+57:19 your capacity. This guy here. That's
+57:23 
+
+57:23 your first thing here. All right. You
+57:25 
+
+57:25 don't want to say here my first thing is
+57:27 
+
+57:27 I'm going to go open. All right. And
+57:29 
+
+57:29 then I work with capacity. But I first I
+57:31 
+
+57:31 need to see where do I lie with my my
+57:33 
+
+57:33 capacity.
+57:35 
+
+57:35 150 amps is what I'm looking for. That's
+57:37 
+
+57:37 my critical my capacity. And then I'm
+57:40 
+
+57:40 going to say, hey, listen, what time
+57:41 
+
+57:41 what type of method I'm going to be
+57:43 
+
+57:43 using for mounting my my cable? Is it
+57:46 
+
+57:46 going to be open true or underground?
+57:48 
+
+57:48 Because not all places that you're going
+57:49 
+
+57:49 to able to run it on the open, you know,
+57:52 
+
+57:52 cable trays. Some places you have to go
+57:53 
+
+57:53 underground. And then my capacity can
+57:56 
+
+57:56 change also after this. So it's a
+57:58 
+
+57:58 combination. But my first thing first, I
+57:59 
+
+57:59 need to establish what is my capacity?
+58:03 
+
+58:03 What's I'm working with? And then I go
+58:04 
+
+58:04 through my category where am I putting
+58:06 
+
+58:06 it and see where that current drop. So
+58:08 
+
+58:08 lay here for I was going on the ground
+58:10 
+
+58:10 and it is 90 amps for example. This I'm
+58:12 
+
+58:12 just use theoretical value here. All
+58:14 
+
+58:14 right. But if I'm going to put it on the
+58:16 
+
+58:16 ground is 90 amps at a 50 mm square
+58:19 
+
+58:19 cable. So right away I have a problem
+58:21 
+
+58:21 here because my capacity is under my
+58:23 
+
+58:23 capacity. It's not going to work for me.
+58:25 
+
+58:25 So I have to go one size up. I'm using
+58:28 
+
+58:28 the theoretical values. 60 mm square
+58:30 
+
+58:30 here. That's my cross-sectional area. I
+58:33 
+
+58:33 think I'm below the board here. All
+58:35 
+
+58:35 right. But if I Let me clear this up
+58:38 
+
+58:38 here. See, I can deal all this clutter
+58:41 
+
+58:41 here. I'm going to come above here. So,
+58:44 
+
+58:44 I'm going with now as I go one more
+58:45 
+
+58:45 category 60 mm square and going here now
+58:49 
+
+58:49 at
+58:50 
+
+58:50 uh 90 amps and the capacity if I'm going
+58:54 
+
+58:54 underground will be 150 amps here.
+58:58 
+
+58:58 So right away
+59:00 
+
+59:00 I have a combination of two things that
+59:02 
+
+59:02 I have to consider here. My capacity now
+59:06 
+
+59:06 I have within my capacity here. All
+59:08 
+
+59:08 right because I'm going underground
+59:10 
+
+59:10 I got some flexibility because 108 is my
+59:13 
+
+59:13 maximum 150 amps if I'm going to go
+59:15 
+
+59:15 underground.
+59:17 
+
+59:17 All right. So I'm underground with my
+59:19 
+
+59:19 capacity here. I could not go
+59:22 
+
+59:22 underground with a capacity here of 90.
+59:25 
+
+59:25 If you understand it's a combination of
+59:27 
+
+59:27 but the capacity is your key critical
+59:29 
+
+59:29 parameters you're going to be starting
+59:30 
+
+59:30 with. All right. Of course they go hand
+59:34 
+
+59:34 in hand but the difference is huge here.
+59:36 
+
+59:36 It's not usually that big in terms of
+59:38 
+
+59:38 the variation in the current on the
+59:40 
+
+59:40 mountain um system.
+59:43 
+
+59:43 Um am I clear Lyanna Cummings?
+59:48 
+
+59:48 >> Yes sir. You're clear.
+59:50 
+
+59:50 >> Clyde Robinson Robertson.
+59:53 
+
+59:53 >> Good to go sir. Appreciate it. Good. All
+59:56 
+
+59:56 right. So, so now that I've established
+59:59 
+
+59:59 that we're very important to be
+59:60 
+
+59:60 determined and the rule of thumb here
+60:02 
+
+60:02 again said you know in installation I I
+60:05 
+
+60:05 didn't get to finish that that thought
+60:06 
+
+60:06 there when you're doing thinking about
+60:09 
+
+60:09 expansion on your bus bar for example
+60:11 
+
+60:11 you know and you you rate your your your
+60:13 
+
+60:13 bus bar for 5,000 amps my my
+60:17 
+
+60:17 cross-sectional area of all the copper
+60:18 
+
+60:18 bars the three-phase of copper bars. All
+60:21 
+
+60:21 right. My present capacity when I
+60:23 
+
+60:23 designing was 4,000 amps. But then five
+60:26 
+
+60:26 years down the line, I realized that I
+60:28 
+
+60:28 have capital expenditure where I have to
+60:30 
+
+60:30 add new machines and expand the
+60:32 
+
+60:32 operation. Those machines will come up
+60:33 
+
+60:33 to 6,000 amps. Right? You cannot go and
+60:37 
+
+60:37 just replace this bus bar and put a new
+60:39 
+
+60:39 one. In your initial estimation, you
+60:42 
+
+60:42 make sure that you cater for some form
+60:44 
+
+60:44 of expansion there. All right? and your
+60:47 
+
+60:47 cable sizing your when you're going to
+60:48 
+
+60:48 go from your bus bar to your breakers
+60:50 
+
+60:50 you know when you're doing this main
+60:52 
+
+60:52 cables you cater for expansion that
+60:54 
+
+60:54 doesn't necessarily mean 1.2 times right
+60:56 
+
+60:56 in this case here is there's there's it
+60:59 
+
+60:59 depends on your application your your
+61:02 
+
+61:02 application in terms of your company
+61:06 
+
+61:06 expansion in your manufacturing
+61:08 
+
+61:08 operation
+61:10 
+
+61:10 that determines your load
+61:12 
+
+61:12 right now 1.5 or 1.2 two and 1.3. In
+61:15 
+
+61:15 this case, I'm fixed. I'm not going to
+61:18 
+
+61:18 go up and add a panel or two more. So,
+61:20 
+
+61:20 I'm going to use a safe bet to get above
+61:22 
+
+61:22 that. Then, I could use a 1.2 times that
+61:24 
+
+61:24 even 1.5. All right. The subjective
+61:27 
+
+61:27 based on your experience
+61:29 
+
+61:29 times the capacity, the maximum capacity
+61:31 
+
+61:31 you're working with. All right. This
+61:34 
+
+61:34 here
+61:35 
+
+61:35 clear
+61:37 
+
+61:37 any questions, clarification. Elisha
+61:40 
+
+61:40 Clark.
+61:42 
+
+61:42 >> No, sir. Father
+61:44 
+
+61:44 >> Tusant Blair
+61:47 
+
+61:47 >> sir
+61:49 
+
+61:49 >> Darren not
+61:52 
+
+61:52 >> there sir.
+61:54 
+
+61:54 >> Great. So let let me clear this out. We
+61:56 
+
+61:56 need to continue. I'm establishing my
+61:58 
+
+61:58 circuit as I go. I'm taking our time
+61:60 
+
+61:60 here because very important to we plan
+62:01 
+
+62:01 this properly. All right. I've
+62:04 
+
+62:04 established that I need the proper
+62:06 
+
+62:06 proper cable and you know I'm coming
+62:09 
+
+62:09 down now with CV1. And I'm just
+62:11 
+
+62:11 redesigning CB1 circuit breaker one,
+62:14 
+
+62:14 circuit breaker two, and this is my
+62:16 
+
+62:16 panels here, right? Just to be sure that
+62:18 
+
+62:18 we're clear here. DC, all my DC here. I
+62:22 
+
+62:22 have here I'm going to I know you guys
+62:24 
+
+62:24 are very smart with this here. I'm not
+62:26 
+
+62:26 going to put a live and neutral anymore.
+62:28 
+
+62:28 I'm coming to here positive and
+62:30 
+
+62:30 negative. And I'm rated my my cable
+62:32 
+
+62:32 here. I could come with single core at
+62:34 
+
+62:34 this point here. I don't know need
+62:36 
+
+62:36 multi-core cable. Two single core cable
+62:38 
+
+62:38 can work. And I rated my cable. such
+62:41 
+
+62:41 that I can handle on string one and
+62:45 
+
+62:45 string two.
+62:47 
+
+62:47 All right, I can handle a 98.6 amps at
+62:50 
+
+62:50 like 100 108 was it 108.5 I think arms
+62:55 
+
+62:55 here. So my cable here probably is
+62:58 
+
+62:58 greater than 10 mm square if you run a
+63:01 
+
+63:01 quick check online.
+63:04 
+
+63:04 Let me give you some good values here.
+63:14 
+
+63:14 I don't have my cable chart. That's in
+63:16 
+
+63:16 my cable section. 64 amps. So, I need 20
+63:20 
+
+63:20 30
+63:23 
+
+63:23 mm square minimum.
+63:29 
+
+63:29 Yeah. Great. So I'm going to work with
+63:32 
+
+63:32 30
+63:35 
+
+63:35 mm square cable
+63:39 
+
+63:39 at each conductor. I have one conductor
+63:41 
+
+63:41 here is 30 mm square. I have another one
+63:44 
+
+63:44 here 30 mm square. Similarly here and
+63:48 
+
+63:48 similarly here. All right. And this can
+63:50 
+
+63:50 safely carry 115 amps. So I'm I'm a
+63:53 
+
+63:53 little bit I'm a little bit conservative
+63:55 
+
+63:55 here. So I can go a little bit I can
+63:56 
+
+63:56 probably put 35 here. make it a little
+63:59 
+
+63:59 bit bigger. I'll put this here about 130
+64:03 
+
+64:03 130 amps. So, I'm fine with that. So,
+64:06 
+
+64:06 I've now established I need my cable to
+64:07 
+
+64:07 come down from the roof. Now, this
+64:09 
+
+64:09 cable, as I mentioned, I I have 200 my
+64:12 
+
+64:12 size of my project is 200 kilowatt. And
+64:14 
+
+64:14 each 100 kilowatt requires an isolator.
+64:18 
+
+64:18 That's a rule. All right. Anything 100
+64:21 
+
+64:21 kilowatt and above, I need an isolator.
+64:25 
+
+64:25 So, my first isolation point is here.
+64:28 
+
+64:28 All right, I'm coming down here and I
+64:30 
+
+64:30 have isolator.
+64:33 
+
+64:33 All right, before I reach my
+64:37 
+
+64:37 inverter,
+64:39 
+
+64:39 I call this inverter number one because
+64:42 
+
+64:42 I'm splitting my 200 kW. I'm choosing
+64:45 
+
+64:45 two 100 KOW inverter and my first
+64:48 
+
+64:48 electrical isolator. Remember this an
+64:51 
+
+64:51 isolator and a circuit breaker in name.
+64:54 
+
+64:54 It has is different. This is the one you
+64:56 
+
+64:56 hold a handle. You manually pull that
+64:58 
+
+64:58 down and isolate this section of the
+64:60 
+
+64:60 circuit from your inverter. Similarly
+65:03 
+
+65:03 here, because I'm 100 kilowatt on this
+65:06 
+
+65:06 string here,
+65:08 
+
+65:08 and this is 100 kilowatt on this string
+65:10 
+
+65:10 here, I put an isolator here. All right,
+65:15 
+
+65:15 that's how I'm designing. All right,
+65:19 
+
+65:19 some restrictions, some rules, some
+65:21 
+
+65:21 countries will say, hey, listen, you
+65:22 
+
+65:22 don't need an isolator. You can go
+65:24 
+
+65:24 straight into your inverter. Fine. All
+65:26 
+
+65:26 right. But for our project and our
+65:28 
+
+65:28 rules, we're going to be using isolator.
+65:30 
+
+65:30 So here I go into a inverter. Now
+65:36 
+
+65:36 I'm using a single requirement here in
+65:38 
+
+65:38 Guyana.
+65:39 
+
+65:39 >> What's that?
+65:40 
+
+65:40 >> Can you say what's the requirement here
+65:41 
+
+65:41 in Guyana? Is that
+65:42 
+
+65:42 >> There's no requirement for that
+65:43 
+
+65:43 isolation for 100 kilowatt. All right.
+65:46 
+
+65:46 I'm just going to use positive and
+65:47 
+
+65:47 negative. I'll be starting with two
+65:49 
+
+65:49 wires. I might as well continue with two
+65:51 
+
+65:51 positive and negative. All right.
+65:53 
+
+65:53 inverter number two.
+65:55 
+
+65:55 So I have now this is my DC input DC
+65:58 
+
+65:58 input here my DC input to my inverter
+66:04 
+
+66:04 and we we establish that
+66:07 
+
+66:07 the voltage on each string that I can
+66:09 
+
+66:09 deal with here I can actually handle
+66:10 
+
+66:10 here an input voltage of 1,000 volts. So
+66:14 
+
+66:14 I remember my inverter DC side can have
+66:18 
+
+66:18 a range of 38 in this type of inverter
+66:20 
+
+66:20 that I'm working with. It's a SMA
+66:23 
+
+66:23 inverter. SMA is a brand. I'm just using
+66:26 
+
+66:26 a random brand. A random good brand. All
+66:30 
+
+66:30 right. 80 to
+66:33 
+
+66:33 1,000 volts. That's my range. So, I max
+66:36 
+
+66:36 out my input. I'm say, "Hey, listen. I'm
+66:39 
+
+66:39 going at 1,000 on the maximum side.
+66:40 
+
+66:40 That's fine. He can't handle it. They
+66:42 
+
+66:42 designed for that. This voltage at this
+66:44 
+
+66:44 point is a,000 volts and it's DC. Yeah.
+66:48 
+
+66:48 Uh volts. So the DC current at this
+66:50 
+
+66:50 point here, all right,
+66:54 
+
+66:54 up to this point is DC direct current up
+66:57 
+
+66:57 to this point. Now my inverter, I'm
+66:59 
+
+66:59 working with industrial type inverter.
+67:02 
+
+67:02 So I'm taking a single a a DC input. I'm
+67:05 
+
+67:05 inverting that and I'm sending that out
+67:08 
+
+67:08 as three-phase output. That's what this
+67:10 
+
+67:10 guy is designed for.
+67:13 
+
+67:13 They're designed to take your input DC
+67:16 
+
+67:16 and move it to either singlephase output
+67:20 
+
+67:20 AC. All right? Or threephase output AC.
+67:25 
+
+67:25 So here at this point coming out of my
+67:28 
+
+67:28 inverter, I have three phases here. All
+67:31 
+
+67:31 right. And I and I have a red. I'm going
+67:34 
+
+67:34 to start to label my face here. I'm a
+67:36 
+
+67:36 red just to keeping my convention.
+67:37 
+
+67:37 Yellow and my blue. Red. Yellow. Blue.
+67:41 
+
+67:41 And at this output of my inverter, I
+67:43 
+
+67:43 have alternating current here. At this
+67:45 
+
+67:45 point here, you know, my sine wave at
+67:48 
+
+67:48 this point above that I had DC something
+67:51 
+
+67:51 fixed current. Yeah. So now I have my
+67:55 
+
+67:55 current out of my inverter. I need to
+67:57 
+
+67:57 start to protect my circuit.
+67:60 
+
+68:00 And you need to protect your circuit.
+68:02 
+
+68:02 This isolator here is your isolating. If
+68:04 
+
+68:04 you want to do maintenance on above
+68:05 
+
+68:05 here, you isolate that. If there's a
+68:08 
+
+68:08 problem along this cable, this isolator
+68:10 
+
+68:10 will not shut the circuit down. It's not
+68:12 
+
+68:12 automatic.
+68:14 
+
+68:14 This is a handle that you will pull
+68:16 
+
+68:16 down. You isolate the circuit. You need
+68:19 
+
+68:19 now to put start protecting thinking
+68:21 
+
+68:21 about how you going to start protecting
+68:22 
+
+68:22 your circuit. Whenever you're doing
+68:24 
+
+68:24 design, you just don't put a wire from a
+68:27 
+
+68:27 bus bar panel and send it direct to a
+68:29 
+
+68:29 machine. All right? And thinking that is
+68:32 
+
+68:32 fine. my bus bar here. I pick up three
+68:34 
+
+68:34 phase here, bring it all the way down um
+68:37 
+
+68:37 straight onto my machine here. All
+68:38 
+
+68:38 right, machine A and just press start
+68:41 
+
+68:41 and you're good to go.
+68:44 
+
+68:44 All right, you don't want to do that
+68:45 
+
+68:45 thing you have to make sure to have
+68:47 
+
+68:47 isolate at one point here. You must have
+68:49 
+
+68:49 isolator here along the wires
+68:53 
+
+68:53 and this isolate well isolation in this
+68:56 
+
+68:56 case and this isolation going to be in
+68:58 
+
+68:58 the form of a circuit breaker which is
+68:60 
+
+68:60 going to be automatic and it can be a
+69:02 
+
+69:02 circuit breaker there.
+69:04 
+
+69:04 You need to also protect the cable
+69:09 
+
+69:09 and then your machine also going to be
+69:10 
+
+69:10 isolated from the bar if there's a
+69:12 
+
+69:12 problem or you need to do maintenance.
+69:15 
+
+69:15 All right, I know you're not going to do
+69:17 
+
+69:17 that, but I just want to be sure that I
+69:18 
+
+69:18 get sure that I pass that on. You just
+69:21 
+
+69:21 run random wires. I've seen some really
+69:23 
+
+69:23 poor installation. All right, just
+69:24 
+
+69:24 random piece of wire. Just pull it along
+69:26 
+
+69:26 the ground and just sling it up in the
+69:28 
+
+69:28 air. You don't do that. You do proper
+69:30 
+
+69:30 neat installation. You tidy up your
+69:32 
+
+69:32 installation. You think about how you're
+69:33 
+
+69:33 going to do it and and and make sure
+69:36 
+
+69:36 that you have pride in what you do. Not
+69:38 
+
+69:38 sloppy work and not electrical standard
+69:41 
+
+69:41 that is involved. Any piece of cable you
+69:43 
+
+69:43 pick up, you just join it and just swing
+69:44 
+
+69:44 it along and go. All right. You guys
+69:46 
+
+69:46 need to improve the standard in the
+69:48 
+
+69:48 country. All right. Neat work. All
+69:51 
+
+69:51 right. Electrical principles that's
+69:54 
+
+69:54 involved. You think through it. You
+69:56 
+
+69:56 design it and you follow your design.
+69:58 
+
+69:58 Not saying that you're not going to make
+69:59 
+
+69:59 changes. Sometimes you have to make
+70:01 
+
+70:01 changes. Sometimes, you know, you may
+70:03 
+
+70:03 miss something. You're not always
+70:04 
+
+70:04 perfect, but you you think about it
+70:05 
+
+70:05 first. But without thinking and just
+70:07 
+
+70:07 just go pick up a piece of cable and
+70:09 
+
+70:09 string it along the wall. That's not
+70:11 
+
+70:11 good. All right. So, at this point, I
+70:14 
+
+70:14 need protection. I'm I'm saying this
+70:16 
+
+70:16 here. When you design, you need some
+70:18 
+
+70:18 protection here from here going down.
+70:20 
+
+70:20 And not just protection. I need to
+70:22 
+
+70:22 combine this. The current is coming from
+70:25 
+
+70:25 inverter one. I need to combine the
+70:27 
+
+70:27 current is coming from inverter two. All
+70:29 
+
+70:29 right. And here I can start to move
+70:32 
+
+70:32 this. I'm just going to put a little
+70:34 
+
+70:34 bend here on my wiring because I'm going
+70:36 
+
+70:36 to be under the board if I don't do
+70:38 
+
+70:38 that. All right.
+70:40 
+
+70:40 So at this point here, I need to combine
+70:44 
+
+70:44 all right the power that's coming from
+70:45 
+
+70:45 my inverter into one circuit breaker.
+70:50 
+
+70:50 All right. And at this circuit breaker,
+70:52 
+
+70:52 I'm going to call this uh a combiner.
+70:54 
+
+70:54 I'm just going to label it a combiner
+70:56 
+
+70:56 panel.
+70:59 
+
+70:59 If you go and you ask the electrical guy
+71:01 
+
+71:01 say, "Hey, listen. I want to buy a
+71:03 
+
+71:03 combiner panel." I'm going to ask you if
+71:05 
+
+71:05 you want to go cut rice or something,
+71:07 
+
+71:07 you know, because to him, you may not
+71:08 
+
+71:08 know what a combiner is. So what in this
+71:10 
+
+71:10 term the combiner you're not going to
+71:13 
+
+71:13 find a term like this here combiner in
+71:15 
+
+71:15 an electrical store this all is telling
+71:18 
+
+71:18 you that I need to combine my power for
+71:20 
+
+71:20 my inverter one I may want to combine
+71:23 
+
+71:23 the power from inverter two you may want
+71:25 
+
+71:25 to run and separate if you want to but
+71:26 
+
+71:26 in in industrial application when
+71:29 
+
+71:29 involves your utility company you want
+71:32 
+
+71:32 to combine these power because it's one
+71:35 
+
+71:35 production meter that you will want to
+71:37 
+
+71:37 install and not two all All right.
+71:41 
+
+71:41 Now, you need a two-way a three-way
+71:43 
+
+71:43 panel.
+71:44 
+
+71:44 All right. Three-way mediums that you
+71:46 
+
+71:46 need to get two input breakers. You want
+71:47 
+
+71:47 to also get a spare one somewhere and
+71:49 
+
+71:49 then an isolator on it. You come into a
+71:52 
+
+71:52 a circuit breaker here. And this circuit
+71:54 
+
+71:54 breaker here, which is your combiner.
+71:57 
+
+71:57 All right. You have in this case, I just
+71:59 
+
+71:59 put two breakers here. Two ways. I'll
+72:02 
+
+72:02 put a a CB here and a CB here. And I def
+72:07 
+
+72:07 did not left any any room here for my
+72:09 
+
+72:09 main isolator.
+72:11 
+
+72:11 All right. So what happens is that this
+72:13 
+
+72:13 here going to wire in into this panel.
+72:15 
+
+72:15 Circuit breaker one.
+72:18 
+
+72:18 This one here comes in here.
+72:22 
+
+72:22 Circuit breaker two. And this is my main
+72:26 
+
+72:26 switch here where I can switch it off.
+72:29 
+
+72:29 All right. What happens inside of here
+72:32 
+
+72:32 is that these circuit breakers are
+72:34 
+
+72:34 connected across three three bars copper
+72:37 
+
+72:37 bars here. All right. So what happens is
+72:39 
+
+72:39 when you bring them in here basically
+72:41 
+
+72:41 CB1 and CB2 the current start to get
+72:43 
+
+72:43 onto a common your common three-phase
+72:46 
+
+72:46 bar here. Yeah.
+72:49 
+
+72:49 Basically you're combining these current
+72:50 
+
+72:50 but you can separate them if you want to
+72:52 
+
+72:52 just the circuit breaker going to
+72:54 
+
+72:54 protect this set to the circuit. This
+72:55 
+
+72:55 circuit breaker is going to protect the
+72:57 
+
+72:57 set of the circuit. All right. But at
+72:59 
+
+72:59 the same time when you're on and you
+73:01 
+
+73:01 close the breaker, power is going to
+73:02 
+
+73:02 come into this common bar here. And this
+73:04 
+
+73:04 is going to be your output here. So now
+73:07 
+
+73:07 you started to get a little bit clutter.
+73:08 
+
+73:08 So I'm going to move everything off
+73:10 
+
+73:10 here. And I'm going to start up at the
+73:13 
+
+73:13 point where I have my combiner panel.
+73:16 
+
+73:16 So I'm going to draw back this panel
+73:18 
+
+73:18 here where combining my thing. I have a
+73:22 
+
+73:22 CB circuit breaker one for
+73:26 
+
+73:26 one of the inverter and I have circuit
+73:29 
+
+73:29 breaker two for the second one and I
+73:30 
+
+73:30 have my main isolator here where you can
+73:32 
+
+73:32 isolate the entire panel. All right. And
+73:35 
+
+73:35 this guy here remember this coming in
+73:37 
+
+73:37 here. This was coming in from inverter
+73:40 
+
+73:40 INV1
+73:42 
+
+73:42 invverter
+73:44 
+
+73:44 2 threephase. I'm just using a single
+73:47 
+
+73:47 line there but it's threephase power
+73:48 
+
+73:48 coming in. I had three phase coming out.
+73:51 
+
+73:51 All right. And with three phase coming
+73:55 
+
+73:55 out, there's a couple things here that
+73:56 
+
+73:56 that's very important for an
+73:58 
+
+73:58 application. When you're doing
+73:60 
+
+73:60 industrial type application, you need to
+74:01 
+
+74:01 know. All right? You need to know
+74:04 
+
+74:04 because you're supplying. And this is I
+74:06 
+
+74:06 should have mentioned earlier we call a
+74:07 
+
+74:07 grid tide system.
+74:11 
+
+74:11 and grit tide meaning that your inverter
+74:14 
+
+74:14 system your photovoltaic system not
+74:18 
+
+74:18 inverter sorry your photo photovoltaic
+74:20 
+
+74:20 system that's your PV system is tied to
+74:23 
+
+74:23 the grid all right tight to the grid
+74:26 
+
+74:26 mean that
+74:28 
+
+74:28 if you're not using that power you can
+74:31 
+
+74:31 sell it to the grid
+74:33 
+
+74:33 and when you're using it consume it in
+74:35 
+
+74:35 the plant it's all and well all right so
+74:38 
+
+74:38 what happens if you can go grid tide you
+74:40 
+
+74:40 need to know what your production
+74:44 
+
+74:44 all right of energy has your energy
+74:48 
+
+74:48 and we're dealing with a different a new
+74:50 
+
+74:50 term here energy production and this
+74:53 
+
+74:53 energy here is in kilowatt hour that's
+74:57 
+
+74:57 what you measure unit for energy
+74:58 
+
+74:58 kilowatt hour you need to know if you're
+75:02 
+
+75:02 going to sell power what's your what's
+75:05 
+
+75:05 how much power you're cons you're
+75:06 
+
+75:06 generating from your system all right so
+75:09 
+
+75:09 at this point here. All right. You're
+75:12 
+
+75:12 out of your your main combiner. You
+75:15 
+
+75:15 combine all two inverter to power. All
+75:18 
+
+75:18 right. You need to send this power here
+75:21 
+
+75:21 to your your this is your company now.
+75:23 
+
+75:23 All right. This is your company. This is
+75:25 
+
+75:25 your bus bar here. And I have here I
+75:29 
+
+75:29 have my let me draw it on the other side
+75:32 
+
+75:32 for simp simply make it simple for me.
+75:35 
+
+75:35 This is my high voltage high voltage
+75:39 
+
+75:39 transformer. I'm assuming that
+75:44 
+
+75:44 I'm assuming that
+75:50 
+
+75:50 your company is taking power from the
+75:51 
+
+75:51 utility. Let me see if this marker is
+75:53 
+
+75:53 going to work for me. Yeah, high voltage
+75:57 
+
+75:57 transformer.
+76:02 
+
+76:02 at the high voltage transformer. Of
+76:04 
+
+76:04 course,
+76:05 
+
+76:05 you take power from utility. All right,
+76:08 
+
+76:08 I'm gonna just clean up some space here.
+76:11 
+
+76:11 All right, this is my utility here.
+76:14 
+
+76:14 My transformer. It's not going to help
+76:17 
+
+76:17 me. All right,
+76:21 
+
+76:21 so I have
+76:24 
+
+76:24 my transformer here.
+76:27 
+
+76:27 And being being GPL, I'll put it more
+76:30 
+
+76:30 like this here. This is the fellow
+76:32 
+
+76:32 holding up this pole here. This is my
+76:35 
+
+76:35 transformer here. All right. And I'm
+76:38 
+
+76:38 sending here
+76:40 
+
+76:40 to this high voltage transformer
+76:42 
+
+76:42 11,000
+76:44 
+
+76:44 volts here. All right. Output from this
+76:47 
+
+76:47 here is
+76:52 
+
+76:52 415 volts on this three-phase
+76:56 
+
+76:56 50 Hz
+76:58 
+
+76:58 system.
+77:00 
+
+77:00 So I take in my primary side and then I
+77:04 
+
+77:04 sending to my bus bar on my secondary
+77:06 
+
+77:06 side.
+77:08 
+
+77:08 I I need at this point now to connect my
+77:10 
+
+77:10 inverters.
+77:12 
+
+77:12 All right. I need to connect my
+77:14 
+
+77:14 inverters there which is for my combiner
+77:16 
+
+77:16 panel. I need to do it into my plant
+77:19 
+
+77:19 because here is my load here. Plant load
+77:22 
+
+77:22 load center here consuming power your
+77:24 
+
+77:24 machines and everything here. All right.
+77:27 
+
+77:27 So
+77:30 
+
+77:30 I have to
+77:32 
+
+77:32 measure
+77:34 
+
+77:34 how much energy the system is producing.
+77:37 
+
+77:37 So what happens here now is that the
+77:40 
+
+77:40 utility company because you're grid tied
+77:42 
+
+77:42 have an in a vested interest
+77:46 
+
+77:46 to ensure
+77:49 
+
+77:49 that whatever goes out to the grid right
+77:52 
+
+77:52 and whatever comes in that they know and
+77:55 
+
+77:55 they know how much you're producing at
+77:56 
+
+77:56 this point here. So at this point here I
+78:00 
+
+78:00 may want to put in here at this point
+78:03 
+
+78:03 what we call current
+78:07 
+
+78:07 transformers.
+78:10 
+
+78:10 And these current transformers are
+78:12 
+
+78:12 connected
+78:14 
+
+78:14 to a energy meter like your meter on the
+78:17 
+
+78:17 on your home different design industrial
+78:19 
+
+78:19 type energy meter. And this is my energy
+78:22 
+
+78:22 meter here. All right. Energy. I just
+78:25 
+
+78:25 draw a circle to represent it. And this
+78:28 
+
+78:28 guy here is going to tell you your
+78:30 
+
+78:30 energy produced, which is I'm going to
+78:31 
+
+78:31 put kilowatt because it's going to be a
+78:33 
+
+78:33 high value. 200 kilowatt system kilowatt
+78:35 
+
+78:35 hour unit for energy watt hour. But
+78:38 
+
+78:38 because I'm in the thousands, I'm going
+78:40 
+
+78:40 to use the word K in front there and
+78:42 
+
+78:42 call it kilowatt hour. So my energy
+78:45 
+
+78:45 meter
+78:47 
+
+78:47 has to know for somehow I have to make
+78:49 
+
+78:49 the connection. And to make that
+78:51 
+
+78:51 connection, I'm going to come out of
+78:53 
+
+78:53 here. This is just a box. I'm enclosing
+78:56 
+
+78:56 this in a box here. Inside of this box
+78:58 
+
+78:58 are my current transformers.
+79:02 
+
+79:02 So what happens here? You have current
+79:04 
+
+79:04 transformers here, current transformers
+79:07 
+
+79:07 here, current transformers here. All
+79:11 
+
+79:11 three phases are going through current
+79:13 
+
+79:13 transformers
+79:14 
+
+79:14 >> and I'm taking them out.
+79:18 
+
+79:18 The reason for current transformers
+79:22 
+
+79:22 right at this point I can have as much
+79:24 
+
+79:24 as 108 amps per phase. Here I'm in a
+79:30 
+
+79:30 three-phase system here. I cannot apply
+79:37 
+
+79:37 108 amps
+79:39 
+
+79:39 to my energy meter.
+79:43 
+
+79:43 The cause here in the G whatever the
+79:45 
+
+79:45 principle of electronic component say is
+79:47 
+
+79:47 going to fry them. It's not going to
+79:49 
+
+79:49 work.
+79:50 
+
+79:50 The reason for current transformers is
+79:53 
+
+79:53 to take a proportional
+79:56 
+
+79:56 value and break it down based on a
+79:59 
+
+79:59 ratio.
+80:01 
+
+80:01 All right? So my energy meter can read
+80:04 
+
+80:04 that that breakdown value a smaller
+80:07 
+
+80:07 current value. I cannot send 108 amps to
+80:11 
+
+80:11 my meter. What I'm sending is the value
+80:15 
+
+80:15 from my current transformers
+80:18 
+
+80:18 on a three-phase to my meter. And these
+80:22 
+
+80:22 current transformers are rated
+80:25 
+
+80:25 say 100 to 5,
+80:29 
+
+80:29 120 to 5.
+80:32 
+
+80:32 There's a rating and based on that
+80:34 
+
+80:34 rating when you divide them out, you
+80:37 
+
+80:37 have a multiplier.
+80:39 
+
+80:39 All right? And let's say for example I
+80:41 
+
+80:41 have a multiplier
+80:43 
+
+80:43 value
+80:45 
+
+80:45 of in this case 600.
+80:52 
+
+80:52 All right. If I have a multiplier value
+80:55 
+
+80:55 of 600
+80:58 
+
+80:58 it means that the current transformer
+81:01 
+
+81:01 here that is breaking down this current
+81:03 
+
+81:03 all right has a high value to a fixed
+81:05 
+
+81:05 value works out when you divide them to
+81:08 
+
+81:08 600.
+81:11 
+
+81:11 So if I'm using a ratio and I'm not
+81:14 
+
+81:14 going to get into current transformers
+81:16 
+
+81:16 but it's you to work on how current
+81:19 
+
+81:19 transformers work. It's just basically a
+81:21 
+
+81:21 coil a wire. All right. And let me show
+81:23 
+
+81:23 you before maybe you you get a
+81:26 
+
+81:26 understanding of what I'm talking about.
+81:28 
+
+81:28 I did take a picture of an exact one
+81:30 
+
+81:30 here. See this here? These are current
+81:34 
+
+81:34 transformers. So now the the DC and the
+81:37 
+
+81:37 AC values are passing through these
+81:39 
+
+81:39 current transformers here. All right,
+81:41 
+
+81:41 these are current transformers
+81:44 
+
+81:44 and they have as I mentioned
+81:47 
+
+81:47 rating in this case I'm not working out
+81:49 
+
+81:49 the rating but you could tell me what
+81:51 
+
+81:51 that proportion what this value is going
+81:53 
+
+81:53 to be if if I have always going to have
+81:56 
+
+81:56 a five there and when I when I divide it
+81:59 
+
+81:59 out I end up with a with a with a value
+82:01 
+
+82:01 of 600. what this value here is supposed
+82:04 
+
+82:04 to be for me to get 600 here. Yeah,
+82:10 
+
+82:10 I will leave that to you to guys to come
+82:11 
+
+82:11 up with that value at some point in
+82:13 
+
+82:13 time. But I have a multiplier. But the
+82:15 
+
+82:15 point I'm making here, this is my
+82:17 
+
+82:17 multiplier. Very important when you're
+82:19 
+
+82:19 calculating energy.
+82:21 
+
+82:21 And the wires are passing through here
+82:23 
+
+82:23 and it's enclosed in a box. The reason
+82:26 
+
+82:26 why it's enclosed in a box is because
+82:28 
+
+82:28 the utility company has vested interest
+82:30 
+
+82:30 at this point.
+82:32 
+
+82:32 to know what your energy that you're
+82:33 
+
+82:33 producing
+82:35 
+
+82:35 for their calculations because they may
+82:37 
+
+82:37 have to pay you as a company based on
+82:39 
+
+82:39 excess energy that they're sending to
+82:41 
+
+82:41 the grid. But the payment doesn't only
+82:42 
+
+82:42 start here. It is also a meter on this
+82:44 
+
+82:44 here also that does does the
+82:49 
+
+82:49 the in and out current. We get to that
+82:51 
+
+82:51 shortly. I'm not going to go ahead
+82:53 
+
+82:53 myself.
+82:55 
+
+82:55 So my multiplier here is 600.
+82:58 
+
+82:58 All right. And I have my my my
+83:01 
+
+83:01 transformer as a connect and utility
+83:03 
+
+83:03 company want to seal this box here.
+83:06 
+
+83:06 All right. They want to seal this box
+83:08 
+
+83:08 here because they do not want you to
+83:10 
+
+83:10 interfere with
+83:13 
+
+83:13 their ratio or transformer ratio that
+83:16 
+
+83:16 they have and they don't want you to
+83:18 
+
+83:18 give you basically connect up here
+83:20 
+
+83:20 something that is greater than 600. So
+83:22 
+
+83:22 you change one day when like them well
+83:25 
+
+83:25 GPL the guys them going home you come
+83:28 
+
+83:28 and take out their to isolate the
+83:30 
+
+83:30 system, replace their current
+83:31 
+
+83:31 transformer and give one that has a
+83:32 
+
+83:32 multiplier 900 to the meter. You know,
+83:36 
+
+83:36 these things are possible. I won't rule
+83:38 
+
+83:38 them out. They take a thief wire in a on
+83:40 
+
+83:40 a harbor bridge. They could do anything.
+83:42 
+
+83:42 All right. So, they want to lock this
+83:44 
+
+83:44 box here and put a seal on it. When they
+83:47 
+
+83:47 install these current transformers here
+83:50 
+
+83:50 and they give you what that multiplier
+83:52 
+
+83:52 value is, they seal this here. You
+83:54 
+
+83:54 should never break that seal. They're
+83:56 
+
+83:56 protecting their interest here that this
+83:58 
+
+83:58 production meter belongs to them utility
+84:01 
+
+84:01 company. This is a production meter. So
+84:04 
+
+84:04 now that we established that we have a
+84:05 
+
+84:05 multiplier, we have three current
+84:07 
+
+84:07 transformers. I need to move this power
+84:10 
+
+84:10 out from here. All right. And I need to
+84:12 
+
+84:12 move it onto my grid here. So at this
+84:15 
+
+84:15 point here, when I come out, you know, I
+84:18 
+
+84:18 have to come out from here. I'm just
+84:19 
+
+84:19 going to instead of bending this wire
+84:21 
+
+84:21 down. There's always so much clutter
+84:22 
+
+84:22 here.
+84:26 
+
+84:26 I need to bring an isolator here.
+84:28 
+
+84:28 Everything into an isolator. Isolator.
+84:31 
+
+84:31 Remember, I'm here. I'm not a circuit
+84:34 
+
+84:34 breaker. I'm an isolator here. But you
+84:36 
+
+84:36 can put in a circuit breaker if you want
+84:37 
+
+84:37 to. But isolator is more common. You
+84:39 
+
+84:39 have control over this here. All right.
+84:41 
+
+84:41 You at this point want to isolate this
+84:43 
+
+84:43 power here before you connect to your
+84:46 
+
+84:46 your util your company here. You want to
+84:49 
+
+84:49 have control over that. I want to
+84:52 
+
+84:52 isolate my entire PV system for my
+84:55 
+
+84:55 utility power that supplies my operation
+84:59 
+
+84:59 and I have two points of connecting this
+85:02 
+
+85:02 P because this three wires here four
+85:04 
+
+85:04 actually four wires I not bring in a
+85:05 
+
+85:05 neutral there's also a neutral that is
+85:07 
+
+85:07 coming all right and there's a earth of
+85:10 
+
+85:10 course you have to earth all these here
+85:12 
+
+85:12 you you know earth is very very
+85:13 
+
+85:13 important we have a special uh class
+85:16 
+
+85:16 session within by itself um right So I
+85:21 
+
+85:21 need to move this this three-phase power
+85:23 
+
+85:23 here so that I can consume it in my
+85:26 
+
+85:26 operation.
+85:28 
+
+85:28 And at this point here I need I have two
+85:31 
+
+85:31 options here. I could connect it to my
+85:34 
+
+85:34 bus bar here
+85:37 
+
+85:37 or I could connect it to my transformer
+85:39 
+
+85:39 here.
+85:41 
+
+85:41 And if I'm coming out with 415 volts
+85:44 
+
+85:44 here, three phase,
+85:46 
+
+85:46 I will put it on my primary side of my
+85:48 
+
+85:48 transformer.
+85:50 
+
+85:50 Or would I connect it to my secondary
+85:52 
+
+85:52 side of my transformer? Mr. Merchant,
+85:55 
+
+85:55 Adwell Merchant, where would I make this
+85:58 
+
+85:58 connection here?
+86:02 
+
+86:02 Primary side of the transformer,
+86:04 
+
+86:04 secondary side of the transformer on my
+86:06 
+
+86:06 bus bar.
+86:11 
+
+86:11 Jaden sync on the primary side.
+86:15 
+
+86:15 >> Primary side. All right. So, I have a
+86:17 
+
+86:17 primary site here.
+86:20 
+
+86:20 Jayen sing where do I make this
+86:23 
+
+86:23 connection here on my PV system
+86:30 
+
+86:30 Henry
+86:37 
+
+86:37 >> Thomas
+86:39 
+
+86:39 >> secondary
+86:41 
+
+86:41 >> secondary
+86:43 
+
+86:43 what
+86:48 
+
+86:48 I don't
+86:50 
+
+86:50 Not sure.
+86:51 
+
+86:51 >> Not sure.
+86:53 
+
+86:53 That's not a good place to put it. Tot
+86:59 
+
+86:59 bar primary side, secondary side of
+87:02 
+
+87:02 transformer.
+87:03 
+
+87:03 Think. I want you guys to think this.
+87:05 
+
+87:05 It's not no trick question.
+87:08 
+
+87:08 Merchant.
+87:09 
+
+87:09 Sir, please um repeat the question.
+87:12 
+
+87:12 >> What?
+87:13 
+
+87:13 Please repeat the question. Do you want
+87:15 
+
+87:15 um primary or secondary site?
+87:19 
+
+87:19 Clyde Robinson.
+87:21 
+
+87:21 Robertson, where do I make my
+87:23 
+
+87:23 connection?
+87:25 
+
+87:25 >> Sorry, sir. I'm in the same boat to
+87:26 
+
+87:26 Darren. I I stepped away from my system
+87:29 
+
+87:29 for a couple minutes. I'm sorry.
+87:31 
+
+87:31 >> Elisha Clark
+87:36 
+
+87:36 Sadbar.
+87:39 
+
+87:39 >> Bus Bar. Right. I have another answer
+87:42 
+
+87:42 here. Boss bar
+87:45 
+
+87:45 Duncan
+87:51 
+
+87:51 remember you're designing the system you
+87:53 
+
+87:53 know remember you're the designer all
+87:55 
+
+87:55 right
+87:57 
+
+87:57 where where should I put this power here
+87:59 
+
+87:59 or where can I not should I have options
+88:02 
+
+88:02 I have options
+88:05 
+
+88:05 where can I put it
+88:09 
+
+88:09 Christina Singh
+88:12 
+
+88:12 think about it,
+88:17 
+
+88:17 Felix.
+88:21 
+
+88:21 >> So, is it secondary to
+88:23 
+
+88:23 >> secondary? All right. So, let's look at
+88:24 
+
+88:24 the answers then. I have bus bar not
+88:26 
+
+88:26 sure primary. Well, definitely that's we
+88:29 
+
+88:29 can't connect it or not sure. All right.
+88:31 
+
+88:31 So, let's see where else we can connect
+88:32 
+
+88:32 it.
+88:34 
+
+88:34 Now, on your high voltage side of the
+88:36 
+
+88:36 transformer, I want you to think about
+88:37 
+
+88:37 this, right? I remember I'm at 11,000
+88:40 
+
+88:40 volts here. Yeah. And coming out of this
+88:43 
+
+88:43 isolator, I have 415 volts here. Right?
+88:47 
+
+88:47 It's not wise basically to bring this
+88:49 
+
+88:49 current and put it here. Because if you
+88:51 
+
+88:51 look back at the drawing, I'm going to
+88:53 
+
+88:53 show you here. I think I specifically
+88:54 
+
+88:54 bring this drawing out here when we
+88:56 
+
+88:56 discussed the last time for this
+88:57 
+
+88:57 session. Here you see this this here. Um
+89:01 
+
+89:01 this is your primary side of the high
+89:04 
+
+89:04 voltage transformer. There's no room
+89:06 
+
+89:06 here. They have all these isolating
+89:09 
+
+89:09 isolator here to protect that high
+89:11 
+
+89:11 voltage basically, you know, no arcing
+89:14 
+
+89:14 and these things. So you there's no room
+89:16 
+
+89:16 for connection here. That's 11,000
+89:18 
+
+89:18 volts. This is the primary side, right,
+89:20 
+
+89:20 of the transformer, which is a high
+89:22 
+
+89:22 voltage side of the transformer. But if
+89:24 
+
+89:24 I go to the secondary side of my
+89:26 
+
+89:26 transformer, I have some room here. And
+89:30 
+
+89:30 if I go to my bus bar, I have room here
+89:33 
+
+89:33 on my bus bar. All right, my transformer
+89:37 
+
+89:37 secondary. This is my primary side here
+89:39 
+
+89:39 of my transformer. My low voltage side
+89:42 
+
+89:42 is my secondary side of my secondary
+89:45 
+
+89:45 side of my transformer.
+89:48 
+
+89:48 And on my bus bar, basically what
+89:50 
+
+89:50 happens is my secondary the wires coming
+89:53 
+
+89:53 up from my transformer basically
+89:54 
+
+89:54 supplies the three bars here. So I can I
+89:58 
+
+89:58 have options. I can move this tree and
+90:00 
+
+90:00 connect them basically to the bus bar. I
+90:03 
+
+90:03 could do that based on the how close the
+90:06 
+
+90:06 bus bar how convenient it is where the
+90:08 
+
+90:08 cable is running and you can put the
+90:10 
+
+90:10 logs down and connect them here onto the
+90:13 
+
+90:13 bar the three-phase you have to get it
+90:14 
+
+90:14 rotation correct if this was a yellow
+90:16 
+
+90:16 red this was yellow and this was a blue
+90:19 
+
+90:19 all right and this was red this was
+90:20 
+
+90:20 yellow blue you don't work with a toin
+90:23 
+
+90:23 cost and say listen let's put yellow
+90:25 
+
+90:25 here and put blue here and put red here
+90:27 
+
+90:27 you have to follow your se phase
+90:29 
+
+90:29 sequence very very important that you
+90:32 
+
+90:32 maintain in phase sequence. Don't mix
+90:35 
+
+90:35 your phase up. All right. So I I can do
+90:38 
+
+90:38 that. I can make this connection here.
+90:41 
+
+90:41 All right. And I can come directly to
+90:43 
+
+90:43 bus bar. I can do that. All right. I can
+90:46 
+
+90:46 put proper logs here and secure these
+90:48 
+
+90:48 wires here. I can supply power direct to
+90:50 
+
+90:50 the bar and the load can pick that up.
+90:52 
+
+90:52 All right. I can but I can also
+90:56 
+
+90:56 make this connection. All right.
+91:06 
+
+91:06 to the secondary side of my transformer.
+91:09 
+
+91:09 I can also do this here.
+91:12 
+
+91:12 I connect this to the secondary side of
+91:14 
+
+91:14 my transformer. Here I have that option.
+91:17 
+
+91:17 And that's the next picture I want to
+91:19 
+
+91:19 show you here on the picture on your
+91:21 
+
+91:21 left. Are you guys are seeing this
+91:23 
+
+91:23 picture where it's on cables here?
+91:28 
+
+91:28 >> Yeah, I'm where my mouse is. All right.
+91:30 
+
+91:30 Now,
+91:31 
+
+91:31 >> I want you to I'm going to identify a
+91:33 
+
+91:33 couple cables here for you. See this
+91:34 
+
+91:34 cable here with a new color coding? This
+91:36 
+
+91:36 is the new color code. It's no longer
+91:38 
+
+91:38 blue anymore. The new color coding in
+91:40 
+
+91:40 this case is a is a silver. You see
+91:43 
+
+91:43 there's an orange here. That's a new
+91:45 
+
+91:45 color code here. All right. This was a
+91:48 
+
+91:48 yellow before. This is blue before.
+91:49 
+
+91:49 There's a orange wire.
+91:52 
+
+91:52 All right. And here we have I'm going to
+91:55 
+
+91:55 jump jump ahead. And I think I got here
+91:57 
+
+91:57 a silver where my neutral and I have a
+92:01 
+
+92:01 brown here
+92:04 
+
+92:04 where my red used to be. Now these
+92:06 
+
+92:06 specific wires they're connected
+92:07 
+
+92:07 actually on this. This is the secondary
+92:09 
+
+92:09 side of the transformer. All right here
+92:12 
+
+92:12 output of the transformer. This is
+92:13 
+
+92:13 what's coming out. These are taking the
+92:15 
+
+92:15 current to the bar the bus bar. Moving
+92:17 
+
+92:17 the current to the bus bar. These wires
+92:19 
+
+92:19 here are coming in and they're
+92:20 
+
+92:20 connecting here to the bar. I could
+92:23 
+
+92:23 connect as I mentioned these three
+92:25 
+
+92:25 wires. I could connect them to my red,
+92:28 
+
+92:28 my yellow and my blue. All right, with
+92:31 
+
+92:31 proper lugs and isol um the way it is
+92:33 
+
+92:33 right now. Or I could do as it is in
+92:37 
+
+92:37 this case. You see this here? This
+92:38 
+
+92:38 actual wire. There are two of them. One
+92:40 
+
+92:40 on this side of the the the face here
+92:42 
+
+92:42 and one on the opposite side. This is
+92:44 
+
+92:44 actually a PV system wire coming down
+92:47 
+
+92:47 here. This one is a PV system and this
+92:49 
+
+92:49 is a PV system and this actually PV
+92:52 
+
+92:52 system making that connection on this
+92:55 
+
+92:55 side of the transformer here. You can
+92:56 
+
+92:56 see this is a new bolt here. The other
+92:58 
+
+92:58 ones are rusted. All right.
+93:02 
+
+93:02 So they what they did in this this case
+93:04 
+
+93:04 here this power come directly to the
+93:07 
+
+93:07 secondary side of the transformer and
+93:10 
+
+93:10 then the power could go and supply of
+93:13 
+
+93:13 course to the load your motor your plant
+93:15 
+
+93:15 operation machines and what happens here
+93:18 
+
+93:18 at this point here is that any excess
+93:22 
+
+93:22 power say for example this plant here
+93:24 
+
+93:24 works Monday to Friday on a on a Monday
+93:27 
+
+93:27 to Friday they consume 700 kilowatt on a
+93:30 
+
+93:30 weekend it's come down to about 90
+93:32 
+
+93:32 kowatt.
+93:34 
+
+93:34 All right. So what happens on a weekend
+93:36 
+
+93:36 is that you are producing here 200
+93:39 
+
+93:39 kilowatt.
+93:41 
+
+93:41 All right. There's a power. So right now
+93:44 
+
+93:44 I have 110 on a weekend I have 110
+93:49 
+
+93:49 kilowatt that is free. So this 110 goes
+93:52 
+
+93:52 back here through this primary side of
+93:54 
+
+93:54 the transformer through that transform
+93:56 
+
+93:56 back into the grid. Now at this point
+93:59 
+
+93:59 here the 110 kilowatt that's excess in
+94:02 
+
+94:02 this case I'm using theoretical values
+94:03 
+
+94:03 here again and again I'm cluttering the
+94:06 
+
+94:06 board. All right.
+94:11 
+
+94:11 You need to know
+94:13 
+
+94:13 you need to know current that's coming
+94:16 
+
+94:16 in and you need to know current that's
+94:18 
+
+94:18 going out if you're going to work with a
+94:19 
+
+94:19 full to voltage system. And that you
+94:21 
+
+94:21 need to know the utility company to know
+94:24 
+
+94:24 as I did here with a production I call
+94:26 
+
+94:26 this a production meter.
+94:32 
+
+94:32 Similarly here
+94:34 
+
+94:34 they have transformers connected um
+94:38 
+
+94:38 current transformers connected with
+94:41 
+
+94:41 multiplying factors here. All right onto
+94:45 
+
+94:45 these these wires here that going back
+94:47 
+
+94:47 to the grid. So you have here another
+94:51 
+
+94:51 meter here
+94:55 
+
+94:55 and this is a birectional meter by
+95:03 
+
+95:03 directional meaning that current comes
+95:05 
+
+95:05 in when it need the load need more than
+95:07 
+
+95:07 what it can supply and when it weakened
+95:10 
+
+95:10 you can send out and this meter here
+95:13 
+
+95:13 also have a multiplying factor let's say
+95:15 
+
+95:15 this factor here is another 600 I can it
+95:19 
+
+95:19 can be based on the transformer the
+95:20 
+
+95:20 current transformer that's been
+95:21 
+
+95:21 installed on these wires to feed this
+95:24 
+
+95:24 meter all right this is my birectional
+95:26 
+
+95:26 meter here
+95:30 
+
+95:30 M2 this is M1.
+95:34 
+
+95:34 All right.
+95:36 
+
+95:36 And this goes back to the transformer
+95:38 
+
+95:38 and excess goes back to the grid. So
+95:41 
+
+95:41 here also you need to know again
+95:45 
+
+95:45 anything above
+95:47 
+
+95:47 your load that it requires load during
+95:49 
+
+95:49 the days 300 kilowatt. Well it was 700
+95:52 
+
+95:52 kilowatt. Sorry I'm just going to stick
+95:53 
+
+95:53 with that value. during the week. It
+95:56 
+
+95:56 means that it consuming everything that
+95:57 
+
+95:57 your your PV system is is uh supplying.
+96:02 
+
+96:02 It's going to consume the full 200
+96:04 
+
+96:04 because that's on the bus bar side. You
+96:06 
+
+96:06 going consume the full 200 kilowatt the
+96:09 
+
+96:09 load and then you're going to take an
+96:11 
+
+96:11 additional 500 kilowatt power. All
+96:14 
+
+96:14 right, from the grid. This is from the
+96:16 
+
+96:16 grid
+96:18 
+
+96:18 and this 200 is coming from their PV and
+96:22 
+
+96:22 this is your total here power
+96:27 
+
+96:27 all right
+96:29 
+
+96:29 so your total power is 700 200 comes
+96:32 
+
+96:32 from there and that's during Monday to
+96:33 
+
+96:33 Friday
+96:35 
+
+96:35 then the scenario changes on a weekend
+96:38 
+
+96:38 all right where your load basically
+96:41 
+
+96:41 changes so only consuming 90 kilowatt
+96:44 
+
+96:44 your PV system is supplying 200 going to
+96:47 
+
+96:47 instead of going to the grid uh sorry
+96:50 
+
+96:50 this I should change the direction this
+96:51 
+
+96:51 is coming in going out now is 110
+96:56 
+
+96:56 kilowatt
+96:58 
+
+96:58 all right that's on a weekend
+97:01 
+
+97:01 this is the other scenario is week day
+97:05 
+
+97:05 and that goes out this me is by
+97:07 
+
+97:07 directional you see what goes out energy
+97:09 
+
+97:09 going out and what energy comes in the
+97:11 
+
+97:11 value that you reads here you have to
+97:14 
+
+97:14 multiply that Why is it called the
+97:15 
+
+97:15 multiplying factor? So for example, you
+97:18 
+
+97:18 need to know what's coming in, what is
+97:21 
+
+97:21 going out and what's your KVA, which is
+97:22 
+
+97:22 your demand charge. And these meters,
+97:24 
+
+97:24 they have all the functions.
+97:27 
+
+97:27 Power coming in.
+97:31 
+
+97:31 All right. On the meter side,
+97:36 
+
+97:36 you have power in
+97:40 
+
+97:40 power out
+97:42 
+
+97:42 or energy in and energy out. And you
+97:44 
+
+97:44 have your demand
+97:47 
+
+97:47 here in KVA. We talk about the power
+97:50 
+
+97:50 factor in KVA.
+97:52 
+
+97:52 Usually you will see in this itron type
+97:56 
+
+97:56 energy meter some numbers flashing from
+97:60 
+
+97:60 those meters. You see like a one
+98:01 
+
+98:01 flashing on one set and there's a three
+98:04 
+
+98:04 digit sec you know two and then you will
+98:06 
+
+98:06 see a three. All right. Typically when
+98:09 
+
+98:09 you see a one flashing and then a number
+98:11 
+
+98:11 will appear.
+98:14 
+
+98:14 The first number that appear is what is
+98:16 
+
+98:16 coming in. All right. Then the second
+98:20 
+
+98:20 going to be a flash there a two will
+98:22 
+
+98:22 show and then a number follows. That is
+98:24 
+
+98:24 what is coming out. So this is a one,
+98:26 
+
+98:26 this is a two. That's power going out
+98:30 
+
+98:30 and it basically is a totalized value.
+98:32 
+
+98:32 It's a cumulative value. Similarly when
+98:34 
+
+98:34 the flashing tree
+98:37 
+
+98:37 the next value comes up is your KVA
+98:39 
+
+98:39 value typically in that order and
+98:41 
+
+98:41 unnecessary in all conditions in every
+98:43 
+
+98:43 country and every situation every meter
+98:45 
+
+98:45 that what it is. I was just using the
+98:48 
+
+98:48 itron type electronic
+98:50 
+
+98:50 um energy meter.
+98:53 
+
+98:53 So you know your demand is accumulative
+98:55 
+
+98:55 value. Same thing power out and power
+98:58 
+
+98:58 in. So for example if I look on my meter
+99:02 
+
+99:02 and I see number one here and I read the
+99:04 
+
+99:04 number and that number was 20.
+99:09 
+
+99:09 I'm reading 20.
+99:12 
+
+99:12 So Mr. Yaris Shimar Yaris
+99:16 
+
+99:16 what does that 20 mean?
+99:27 
+
+99:27 Josiah
+99:31 
+
+99:31 water 20 what equates to 20 I'm seeing
+99:34 
+
+99:34 20 here number one was flashing and I
+99:37 
+
+99:37 see 20
+99:40 
+
+99:40 leon pad
+99:44 
+
+99:44 say something
+99:47 
+
+99:47 Christopher Iel
+99:56 
+
+99:56 It's not a trick question, you know.
+99:60 
+
+99:60 Madonna Alstein.
+100:07 
+
+100:07 Seion Smith.
+100:11 
+
+100:11 What is that number telling me?
+100:17 
+
+100:17 Aziz
+100:21 
+
+100:21 was that? Yeah. Kilow.
+100:25 
+
+100:25 Yeah, it is dealing with kilowatt hour.
+100:27 
+
+100:27 That is correct. We on the right part.
+100:29 
+
+100:29 We are dealing with energy here. It's
+100:32 
+
+100:32 kilowatt hour.
+100:34 
+
+100:34 But I would like to push a little bit
+100:36 
+
+100:36 harder here. Now it's kilowatt hour. But
+100:38 
+
+100:38 what kilowatt hour? The answer is on the
+100:40 
+
+100:40 board, you know.
+100:44 
+
+100:44 Anyone
+100:48 
+
+100:48 want to help or answer that question? A
+100:51 
+
+100:51 simple answer.
+100:53 
+
+100:53 >> Yes.
+100:55 
+
+100:55 >> Three three numbers you're seeing and
+100:57 
+
+100:57 the u the first one is the one and
+100:58 
+
+100:58 behind it is 20.
+100:60 
+
+100:60 >> Yes, that's correct. After the one flash
+101:01 
+
+101:01 and and flash out the next number comes
+101:03 
+
+101:03 up is 20.
+101:05 
+
+101:05 >> What telling me
+101:07 
+
+101:07 >> we we receiving 20
+101:10 
+
+101:10 whether it's KV or kilowatt whatever.
+101:12 
+
+101:12 No, no, no, no.
+101:14 
+
+101:14 >> Hold on.
+101:17 
+
+101:17 >> Hold on, hold on. You mention a term
+101:20 
+
+101:20 there that you need to correct and
+101:22 
+
+101:22 correct that immediately. You say KVA or
+101:25 
+
+101:25 KVA or kilowatt or whatever.
+101:29 
+
+101:29 Now, you you got to get past these terms
+101:32 
+
+101:32 here, whether it be KVA, kilowatt or
+101:35 
+
+101:35 whatever.
+101:36 
+
+101:36 >> What's that?
+101:37 
+
+101:37 >> You still need to get better than that.
+101:39 
+
+101:39 You still need to better than that.
+101:41 
+
+101:41 >> All right. I'm dealing with an energy
+101:43 
+
+101:43 meter. Remember remember here
+101:46 
+
+101:46 >> I'm dealing with an energy meter and I'm
+101:48 
+
+101:48 I'm when I'm dealing with energy.
+101:51 
+
+101:51 >> My unit for energy is not KVA kilowatt
+101:55 
+
+101:55 or whatever. What is it?
+101:58 
+
+101:58 >> Kilowatt hours.
+101:59 
+
+101:59 >> Kilowatt hour. Good. So we need to know
+102:02 
+
+102:02 start to get precise in our answer. Yes.
+102:05 
+
+102:05 >> I I want my kilowatt hour. So now
+102:08 
+
+102:08 continue. I'm reading kilowatt hour
+102:11 
+
+102:11 coming in one course for so um I'm
+102:14 
+
+102:14 thinking what the one indicate that we
+102:16 
+
+102:16 receiving power and then the 20 is how
+102:18 
+
+102:18 much you receive yet
+102:20 
+
+102:20 >> right but I need more than that I give
+102:22 
+
+102:22 you an additional information on the
+102:23 
+
+102:23 board I want you to push that a little
+102:25 
+
+102:25 bit further I give you additional
+102:29 
+
+102:29 >> is the 20 the energy being consumed
+102:34 
+
+102:34 >> yes beautiful energy is power cons
+102:37 
+
+102:37 energy consume 20 is just a unit. All
+102:41 
+
+102:41 right. But 20 20 20 what? 20 I need to
+102:45 
+
+102:45 go kilowatt hour. You know what is my
+102:47 
+
+102:47 multiplier on my meter? What is my
+102:50 
+
+102:50 multiplier?
+102:52 
+
+102:52 >> 600. So when you answer me, you answer
+102:55 
+
+102:55 in the point that I am at 20 * 600
+103:00 
+
+103:00 kilowatt hour power in consume
+103:05 
+
+103:05 not KVA kilowatt or whatever.
+103:08 
+
+103:08 >> Okay, I understand.
+103:10 
+
+103:10 >> Yeah, good. So you need to say that 20 *
+103:13 
+
+103:13 0 is 20. 20 * 0 is 20. 26 is 120.
+103:17 
+
+103:17 >> That's 12,000 kilowatt hour. Is that
+103:19 
+
+103:19 correct?
+103:21 
+
+103:21 So yes,
+103:22 
+
+103:22 >> all right. So when I'm seeing 20 here,
+103:25 
+
+103:25 if I'm going to interpret that number
+103:29 
+
+103:29 correctly, you guys were close, but I
+103:31 
+
+103:31 want you to get past this here. You got
+103:34 
+
+103:34 to be precise now.
+103:36 
+
+103:36 Not kilowatt, KVA, kilowatt or whatever.
+103:40 
+
+103:40 All right. There's no unit called
+103:42 
+
+103:42 whatever.
+103:43 
+
+103:43 I'm I'm drilling into you here,
+103:45 
+
+103:45 Macintosh. All right. So you got to say
+103:49 
+
+103:49 that I am 600 multiply by 20 kilowatt
+103:53 
+
+103:53 hour consumed.
+103:57 
+
+103:57 This is what the power coming in.
+104:01 
+
+104:01 Now that we are getting smarter, my
+104:03 
+
+104:03 number two value was flashing and I see
+104:06 
+
+104:06 a value of five here. How do I interpret
+104:09 
+
+104:09 that?
+104:12 
+
+104:12 Tell me what that means and what what is
+104:13 
+
+104:13 what what how can I interpret that value
+104:16 
+
+104:16 as being what
+104:19 
+
+104:19 >> it be
+104:22 
+
+104:22 uh
+104:26 
+
+104:26 >> anyone that question goes to the entire
+104:28 
+
+104:28 class
+104:29 
+
+104:29 >> output
+104:30 
+
+104:30 we're we're now showing how much we how
+104:33 
+
+104:33 much uh forward we send we sent out
+104:35 
+
+104:35 which going to be 5 by 600
+104:38 
+
+104:38 which is going to be
+104:41 
+
+104:41 um 3,00
+104:45 
+
+104:45 kilowatt hours settle
+104:48 
+
+104:48 is that correct?
+104:50 
+
+104:50 >> Yeah. Right. But but you mentioned power
+104:53 
+
+104:53 but I want but you know to be exact you
+104:55 
+
+104:55 know my energy that in terms of you're
+104:57 
+
+104:57 going to multiply but say I start to hit
+104:58 
+
+104:58 the multiply here I have to start using
+105:01 
+
+105:01 the word energy here. All right. Because
+105:03 
+
+105:03 in the meter, you know, you're going to
+105:06 
+
+105:06 be 600 * 5 is 5. 6 is 30. That's 3,000.
+105:10 
+
+105:10 And then I'm dealing with energy.
+105:11 
+
+105:11 Kilowatt hour. 3,000.
+105:14 
+
+105:14 A kilowatt hour.
+105:18 
+
+105:18 Well, it's actually going to be W hours
+105:20 
+
+105:20 here because you already six 600
+105:23 
+
+105:23 multip,000
+105:25 
+
+105:25 W hours. All right. So, that's your
+105:28 
+
+105:28 energy that you're sending out. If I'm
+105:31 
+
+105:31 running on a tree, I I see number three
+105:33 
+
+105:33 flash and I see a value of
+105:36 
+
+105:36 160.
+105:40 
+
+105:40 This one here, I I don't want to ask
+105:42 
+
+105:42 that because I need to mention this.
+105:44 
+
+105:44 This your number three is your KVA. Your
+105:47 
+
+105:47 KVA in this case is not the multiplier.
+105:49 
+
+105:49 There's not the multiplier doesn't apply
+105:50 
+
+105:50 to that. This tells you that your
+105:52 
+
+105:52 maximum KVA demand from the grid was
+105:56 
+
+105:56 160.
+105:58 
+
+105:58 This would increment if if three or four
+106:01 
+
+106:01 five six big machines simultaneously
+106:03 
+
+106:03 start in the plant. The high of highest
+106:06 
+
+106:06 KVA value will be linked here and then
+106:09 
+
+106:09 we go up to 180. At the end of the month
+106:11 
+
+106:11 the utility company will take this value
+106:13 
+
+106:13 here 180 KVA and put a demand charge to
+106:18 
+
+106:18 it and that's why the company pay for a
+106:20 
+
+106:20 low power factor.
+106:23 
+
+106:23 All right. Any any other question before
+106:26 
+
+106:26 we close here?
+106:28 
+
+106:28 >> Um sir, one other question. I I could be
+106:31 
+
+106:31 wrong, but when you said um the 600, I
+106:35 
+
+106:35 was thinking if if you don't have to
+106:37 
+
+106:37 divide it by five.
+106:39 
+
+106:39 >> No.
+106:39 
+
+106:39 >> And if we're still talking about the
+106:41 
+
+106:41 tree phase and then
+106:46 
+
+106:46 Okay. 600 / 5 would be 120 and then 120
+106:50 
+
+106:50 * 3.
+106:52 
+
+106:52 >> No, no, no. your multiplier h the
+106:56 
+
+106:56 multiplier ask the utility give company
+106:58 
+
+106:58 gives you the multiplier and they tell
+106:60 
+
+106:60 you that your multiplier is 600
+107:04 
+
+107:04 all right if they tell you that your
+107:05 
+
+107:05 multiplier is 600 you take 600 and you
+107:09 
+
+107:09 multiply by whatever those values are
+107:11 
+
+107:11 for one and two and that's what's going
+107:14 
+
+107:14 to go out and that's what's coming in
+107:17 
+
+107:17 your energy going out and energy coming
+107:18 
+
+107:18 in whatever that value multiply by 600
+107:21 
+
+107:21 you already done whatever calculation
+107:23 
+
+107:23 You're supposed to do three-phase
+107:25 
+
+107:25 singlephase. That's your multiplier from
+107:27 
+
+107:27 your your trans current transformer.
+107:31 
+
+107:31 That's your division already done there.
+107:33 
+
+107:33 But there's a three uh 30,000 to five.
+107:36 
+
+107:36 That gives you your 600. All right. Your
+107:39 
+
+107:39 This is going to be your multiplier.
+107:41 
+
+107:41 Meaning that for every digit you see
+107:43 
+
+107:43 there's 600
+107:45 
+
+107:45 kilowatt hour that passes.
+107:51 
+
+107:51 There's nothing more that you need to
+107:52 
+
+107:52 worry about whether it's three-phase or
+107:54 
+
+107:54 whether there's any other division. This
+107:56 
+
+107:56 is a straight multiplier.
+107:59 
+
+107:59 They didn't say add, they didn't say
+108:00 
+
+108:00 divide, they say a multiplier based on
+108:04 
+
+108:04 the current transformer size that was
+108:06 
+
+108:06 installed on your system.
+108:09 
+
+108:09 Yeah. Clear?
+108:13 
+
+108:13 >> Yes, sir. Thank you.
+108:14 
+
+108:14 >> All right.
+108:17 
+
+108:17 Any other question?
+108:20 
+
+108:20 Yes sir. Um the KVA that would be um
+108:23 
+
+108:23 shown on the meter that would be a fixed
+108:26 
+
+108:26 um output right fixed output. No what is
+108:33 
+
+108:33 a fixed cost associated with this as I
+108:35 
+
+108:35 mentioned earlier changes this value
+108:38 
+
+108:38 here for say example you stand up in
+108:40 
+
+108:40 front the meter on a Monday morning and
+108:43 
+
+108:43 you see every couple seconds 150
+108:46 
+
+108:46 flashing here. All right. And then by by
+108:50 
+
+108:50 11:00 you go back and you see here 160.
+108:56 
+
+108:56 What happens? It increments to the
+108:58 
+
+108:58 highest value based on your load demand
+109:02 
+
+109:02 or your KVA demand. The demand that is
+109:04 
+
+109:04 coming from the grid. That's your your
+109:05 
+
+109:05 your
+109:07 
+
+109:07 KVR KVR demand your reactive current
+109:11 
+
+109:11 demand. You know your IV cost pie and
+109:14 
+
+109:14 your IV sign. All right. Right? You have
+109:17 
+
+109:17 a you have two components here of your
+109:18 
+
+109:18 if you go back and we go way way back to
+109:21 
+
+109:21 where we were in power factor. All
+109:23 
+
+109:23 right.
+109:25 
+
+109:25 Your angle displacement determines your
+109:27 
+
+109:27 power factor and that's determined by
+109:28 
+
+109:28 the load. And then your load basically
+109:32 
+
+109:32 going to be compressor one, compressor
+109:33 
+
+109:33 two, compressor three, motor one to 100.
+109:37 
+
+109:37 And let's say motor one to 100 and
+109:39 
+
+109:39 compressor number two start the same
+109:41 
+
+109:41 time. The demand charge is coming. This
+109:44 
+
+109:44 value is going to increment when all
+109:46 
+
+109:46 these starts the same time the higher
+109:48 
+
+109:48 demand that this would increment. demand
+109:50 
+
+109:50 180 it stays there
+109:53 
+
+109:53 and then 100 motor C1 C2 C3 start the
+109:56 
+
+109:56 next day this will go to 190 and you
+109:58 
+
+109:58 will stay to the highest value if
+109:60 
+
+109:60 there's a combination of something else
+110:01 
+
+110:01 starting with and everything
+110:04 
+
+110:04 it will increment if not it remains to
+110:06 
+
+110:06 the highest value and this what it
+110:07 
+
+110:07 penalize you on that value but there's a
+110:10 
+
+110:10 fixed charge associated with that that
+110:15 
+
+110:15 by KVA
+110:17 
+
+110:17 KVA
+110:19 
+
+110:19 dollar by KVA
+110:22 
+
+110:22 per KVA sorry per
+110:26 
+
+110:26 >> and take this here and they multiply by
+110:28 
+
+110:28 that dollar value and that's a company
+110:31 
+
+110:31 what you have to pay the utility company
+110:35 
+
+110:35 >> and the increments sir it change it the
+110:37 
+
+110:37 increment that is um fixed as in per
+110:39 
+
+110:39 hour
+110:40 
+
+110:40 >> no or
+110:41 
+
+110:41 >> this this here is in this will increase
+110:45 
+
+110:45 based on how many your load As I mention
+110:48 
+
+110:48 again,
+110:50 
+
+110:50 >> if for example for five or 20 days, you
+110:54 
+
+110:54 know, you didn't start up all the motors
+110:56 
+
+110:56 at the same time, the compressor at the
+110:57 
+
+110:57 same time, and it was like 110 1 day,
+110:60 
+
+110:60 115 one day, but the highest value log
+111:02 
+
+111:02 was 190 and one day was 90 KVA, there's
+111:06 
+
+111:06 nothing that's going to happen here for
+111:07 
+
+111:07 that 10 days. But on day 11, in day 11
+111:12 
+
+111:12 it happens that you have to start
+111:14 
+
+111:14 everything one time and then the
+111:16 
+
+111:16 increment and by starting everything the
+111:17 
+
+111:17 demand greater than the 190 went to 191,
+111:20 
+
+111:20 you will log the 191. The highest value
+111:23 
+
+111:23 has been logged
+111:26 
+
+111:26 >> for 29.
+111:27 
+
+111:27 >> Highest value would remain for how long?
+111:29 
+
+111:29 >> It will remain there right for 29 days
+111:32 
+
+111:32 of the month. Nothing start up in sequ
+111:35 
+
+111:35 everything starts in sequence. It
+111:36 
+
+111:36 remains at 191. the last day of the
+111:38 
+
+111:38 month you decided that you're going to
+111:40 
+
+111:40 start everything at one time and the
+111:42 
+
+111:42 mult and everything demand 195 it goes
+111:44 
+
+111:44 to 195 stays here and this is not an
+111:47 
+
+111:47 easy charge this is a huge charge the
+111:49 
+
+111:49 company
+111:54 
+
+111:54 >> very nice man that's good to know lovely
+111:59 
+
+111:59 plant operators got huge responsibility
+112:02 
+
+112:02 >> yeah
+112:04 
+
+112:04 that's why you put sequence control on
+112:06 
+
+112:06 your big load load load centers sequence
+112:09 
+
+112:09 control in your compressors, you know,
+112:11 
+
+112:11 your your big motors them. You put them
+112:13 
+
+112:13 on soft starters. You put them on
+112:15 
+
+112:15 variable frequency drives so that you
+112:17 
+
+112:17 can control that starting current and
+112:19 
+
+112:19 the demand for your KVA your your demand
+112:22 
+
+112:22 what you call your your um VAS volts
+112:27 
+
+112:27 reactive that section of the current
+112:28 
+
+112:28 that requires for the magnetic field
+112:31 
+
+112:31 right from you know to create the
+112:32 
+
+112:32 magnetic field that creates the power
+112:34 
+
+112:34 factor the displacement of the current
+112:35 
+
+112:35 of voltage you want to control that and
+112:38 
+
+112:38 to control that you control this this
+112:40 
+
+112:40 how fast or slow your motor start up and
+112:42 
+
+112:42 you do that bas based on your starters.
+112:44 
+
+112:44 soft starters, frequency drives, start
+112:47 
+
+112:47 deltas, you know, you have sequence
+112:49 
+
+112:49 control that starting one, then the
+112:51 
+
+112:51 second one, then the third one, bring
+112:53 
+
+112:53 them in in sequences. Don't push the
+112:55 
+
+112:55 starting current and high demand charge
+112:58 
+
+112:58 will come in here and this value
+112:59 
+
+112:59 increments. Yeah. Any other question?
+113:06 
+
+113:06 Yes. Let's suppose you have a plant and
+113:08 
+
+113:08 um let's say let's say in its inception
+113:11 
+
+113:11 you didn't have all of these control
+113:12 
+
+113:12 mechanisms
+113:14 
+
+113:14 you just so happen to have your max load
+113:18 
+
+113:18 at 195 let's use the figure that you use
+113:20 
+
+113:20 195 right
+113:22 
+
+113:22 >> um when you put these limiters in
+113:25 
+
+113:25 >> but listen
+113:28 
+
+113:28 to reset
+113:28 
+
+113:28 >> hold on here Robertson just remember
+113:30 
+
+113:30 >> remember every month right
+113:32 
+
+113:32 >> every month they reset this value the
+113:34 
+
+113:34 utility company resets this value. All
+113:36 
+
+113:36 right, just make a note of that. So
+113:38 
+
+113:38 remember, it doesn't remain there for
+113:40 
+
+113:40 the year. If it was uh if it was 195,
+113:43 
+
+113:43 all right, in in September, which is
+113:46 
+
+113:46 this month was 195. When the guy come to
+113:48 
+
+113:48 take that value, he clears that. All
+113:50 
+
+113:50 right, it goes back to zero and then it
+113:53 
+
+113:53 goes for the next month because the bill
+113:55 
+
+113:55 is every month is a monthly bill. So
+113:56 
+
+113:56 continue. I just want to be clear, he
+113:58 
+
+113:58 doesn't stay there for the entire year,
+113:60 
+
+113:60 but he's by monthly reset that to zero.
+114:02 
+
+114:02 Yeah, continue.
+114:04 
+
+114:04 >> No, no, no. You answered my question.
+114:05 
+
+114:05 Thank you.
+114:06 
+
+114:06 >> Oh,
+114:06 
+
+114:06 >> thank you.
+114:08 
+
+114:08 >> Any other question?
+114:15 
+
+114:15 >> No, everybody's fine. All right. So, we
+114:18 
+
+114:18 close up photov voltage system. Uh we go
+114:21 
+
+114:21 on to some transmission in our next
+114:23 
+
+114:23 session. You have an assignment, a group
+114:26 
+
+114:26 assignment. There's a few person who's
+114:27 
+
+114:27 indicated they're not in a group that
+114:29 
+
+114:29 they need to be in a group. You would
+114:30 
+
+114:30 expect to start you see your assignment
+114:32 
+
+114:32 posted by group. to design a
+114:34 
+
+114:34 photovoltaic system and you'll have to
+114:37 
+
+114:37 present that as a group as a a
+114:38 
+
+114:38 PowerPoint presentation and then you
+114:40 
+
+114:40 submit a PDF copy for your marking.
+114:42 
+
+114:42 You'll be marked on your presentation
+114:44 
+
+114:44 your marked on your uh submission. All
+114:47 
+
+114:47 right. And it's a group project. Each
+114:49 
+
+114:49 group will have a different size of
+114:50 
+
+114:50 system to design and it carries a good
+114:54 
+
+114:54 portion of your marks towards your
+114:55 
+
+114:55 coursework. At least 10 marks towards
+114:57 
+
+114:57 your coursework. All right. So that you
+114:59 
+
+114:59 look out for that over the weekend.
+115:00 
+
+115:00 Hopefully you can get that in there. You
+115:02 
+
+115:02 got two weeks to finish that. So that's
+115:04 
+
+115:04 it for today guys and we move on in the
+115:06 
+
+115:06 next session. We're going to finish we
+115:07 
+
+115:07 already power generation. We're going to
+115:09 
+
+115:09 move on. So a little bit on transi
+115:10 
+
+115:10 transmission and then we move on further
+115:13 
+
+115:13 into the course. All right. No other
+115:15 
+
+115:15 question we closer

@@ -1,0 +1,7819 @@
+00:00 with today. Move on to transmission and
+00:03 
+
+00:03 distribution. When we cover that, not
+00:05 
+
+00:05 necessary, we're not going to
+00:06 
+
+00:06 necessarily be doing in this order. Then
+00:08 
+
+00:08 we have measurement and testing. Um, for
+00:10 
+
+00:10 some of you who have industrial
+00:12 
+
+00:12 experience, and I'm sure some of you
+00:13 
+
+00:13 does, will have some understanding of
+00:16 
+
+00:16 multimeters, frequency meters, watt
+00:18 
+
+00:18 meters and meters, voltmeters. So, it
+00:21 
+
+00:21 should be easy section for you. Um, we
+00:24 
+
+00:24 have protection system that deals with
+00:25 
+
+00:25 orin and bonding. There's a more
+00:27 
+
+00:27 theoretical here. I will show some
+00:29 
+
+00:29 examples that we have on on some systems
+00:31 
+
+00:31 that were that grounded and bonding were
+00:33 
+
+00:33 completed on some of the requirements
+00:37 
+
+00:37 industrial electrical systems. All
+00:40 
+
+00:40 right, very important. Again, I guess
+00:41 
+
+00:41 most of you guys when you finish you
+00:43 
+
+00:43 will be in the industry or already in
+00:45 
+
+00:45 industry. So we're talking about motors,
+00:48 
+
+00:48 contacttors, relays, timers, motor
+00:50 
+
+00:50 starters, industrial instrumentation.
+00:52 
+
+00:52 So motors is very important if you're
+00:54 
+
+00:54 going to work in industry. A few
+00:55 
+
+00:55 industry manufacturing plant that do not
+00:58 
+
+00:58 have motors. There are hundreds some as
+01:01 
+
+01:01 thousands. All right. And if there's a
+01:03 
+
+01:03 motor, there will be contactors. And if
+01:05 
+
+01:05 there are contacttors, there will be
+01:06 
+
+01:06 relays, timers, and motor starters. Very
+01:09 
+
+01:09 important. Very interesting topic here.
+01:12 
+
+01:12 Industrial instrumentation. We're
+01:14 
+
+01:14 talking about sensors and transducers.
+01:15 
+
+01:15 We'll be doing this in theory and also
+01:19 
+
+01:19 in your lab. You have an opportunity to
+01:22 
+
+01:22 use photoelectric sensor, proximity
+01:24 
+
+01:24 sensors
+01:26 
+
+01:26 in your lab to create closed loop
+01:29 
+
+01:29 system. All right. And of course in
+01:31 
+
+01:31 theory you go to these sensors with
+01:33 
+
+01:33 light, metal, plastic, temperature and
+01:34 
+
+01:34 pressure, movement and speed that some
+01:37 
+
+01:37 of these will only can be done in
+01:38 
+
+01:38 theory. And how these instrument work in
+01:40 
+
+01:40 PLC and scatter systems. Very important
+01:43 
+
+01:43 section. Again there are few industries
+01:45 
+
+01:45 now that do not have PLC and scattera
+01:49 
+
+01:49 system and for some who do not know your
+01:52 
+
+01:52 PLC is programmable logic controller
+01:54 
+
+01:54 your scatter supervisory control and
+01:57 
+
+01:57 acquisition or data and data acquisition
+01:59 
+
+01:59 systems again this is now what
+02:02 
+
+02:02 industrial system and the standard in
+02:04 
+
+02:04 industrial system PLC scatter you will
+02:08 
+
+02:08 have an opportunity in your lab to work
+02:09 
+
+02:09 with PLC system all right so you you
+02:13 
+
+02:13 will program, you will test, you will
+02:15 
+
+02:15 interface with sensor, interface with
+02:17 
+
+02:17 motor and interface with a frequency
+02:19 
+
+02:19 drive. All right, good.
+02:22 
+
+02:22 So [snorts]
+02:25 
+
+02:25 there will be lab work. So the course
+02:27 
+
+02:27 basically is
+02:30 
+
+02:30 50 course 50% course work, one final
+02:33 
+
+02:33 written exam 50%.
+02:35 
+
+02:35 All right, one in course test, two take
+02:37 
+
+02:37 home assignment, two laboratory
+02:38 
+
+02:38 exercise, but this definitely be a
+02:40 
+
+02:40 change here. All right. So your
+02:42 
+
+02:42 coursework will remain 50. Your final
+02:45 
+
+02:45 exam will remain 50. All right. But your
+02:48 
+
+02:48 assignment and your labs is going to be
+02:50 
+
+02:50 different here. All right. There'll be
+02:52 
+
+02:52 at least
+02:53 
+
+02:53 uh six labs that you will have to do. I
+02:56 
+
+02:56 will split you guys in groups because
+02:58 
+
+02:58 based on the number of student I think
+02:60 
+
+03:00 we got 29 online presently and your
+03:03 
+
+03:03 class list is listing 54.
+03:07 
+
+03:07 So which is correct? Um,
+03:10 
+
+03:10 who is the class rep here? Hammed, how
+03:13 
+
+03:13 many in your class you should know by
+03:14 
+
+03:14 now? You're in your second year, fourth
+03:15 
+
+03:15 term, fourth semester, second year.
+03:19 
+
+03:19 Sorry. So, I don't currently have like a
+03:22 
+
+03:22 fixed [snorts] number because I don't
+03:23 
+
+03:23 know who dropped out or Yeah, but it's
+03:25 
+
+03:25 supposed to be some 60 and below. Yeah,
+03:28 
+
+03:28 within within that 50 70 to 60.
+03:32 
+
+03:32 >> All right. So, according to your
+03:34 
+
+03:34 registration, I have 54 in the class
+03:36 
+
+03:36 list. So there'll be groups. I have to
+03:39 
+
+03:39 split you in groups for the lab because
+03:41 
+
+03:41 a congested lab you don't learn much. So
+03:45 
+
+03:45 I said by by Friday you know your group
+03:48 
+
+03:48 your groups basically and in your group
+03:50 
+
+03:50 you will have again we just establish
+03:53 
+
+03:53 what their coursework is going to be
+03:54 
+
+03:54 [snorts] um at least six labs. All
+03:57 
+
+03:57 right. And in your six labs, you have uh
+04:00 
+
+04:00 two PLC lab, one variable frequency lab,
+04:04 
+
+04:04 you have a insulation resistance test.
+04:07 
+
+04:07 As part of your lab, you have an
+04:08 
+
+04:08 opportunity to test components
+04:11 
+
+04:11 using your multimeter and a megga meter,
+04:15 
+
+04:15 motors, contacttors, coils. All right.
+04:19 
+
+04:19 And there'd be an interface uh with the
+04:22 
+
+04:22 frequency drive, your motor, and your
+04:24 
+
+04:24 PLC. So total you got about six labs to
+04:28 
+
+04:28 complete. Uh that's in person. Those
+04:30 
+
+04:30 labs are going to be in person and
+04:32 
+
+04:32 you're going to be in groups. I expected
+04:34 
+
+04:34 that that those labs going to be coming
+04:36 
+
+04:36 out to the end of the course in January.
+04:39 
+
+04:39 Um in terms of assignment, you have your
+04:41 
+
+04:41 first one is due on Friday. I would
+04:43 
+
+04:43 change that date and that's going to be
+04:46 
+
+04:46 your one written assignment. You will
+04:49 
+
+04:49 have one practical uh assignment to do
+04:53 
+
+04:53 where you will have to do with
+04:54 
+
+04:54 electrical circuits as I mentioned in
+04:55 
+
+04:55 when we're reviewing the course outline
+04:58 
+
+04:58 and you have a group project which is a
+05:02 
+
+05:02 PV photo voltage project. It's going to
+05:05 
+
+05:05 be a group presentation,
+05:07 
+
+05:07 one practical
+05:08 
+
+05:08 building circuit, one group project
+05:13 
+
+05:13 and you have about six labs,
+05:16 
+
+05:16 one quiz. So your labs are in person,
+05:19 
+
+05:19 your quiz is going to be in person, your
+05:21 
+
+05:21 your final test is going to be in
+05:23 
+
+05:23 person, and your final exam is in
+05:25 
+
+05:25 person. The only thing that you're going
+05:26 
+
+05:26 to be presenting online will be your
+05:30 
+
+05:30 you'll be building your your electrical
+05:32 
+
+05:32 circuit. All right? When we do domestic
+05:35 
+
+05:35 wiring and you will build that will be
+05:37 
+
+05:37 practical work and you will present that
+05:40 
+
+05:40 as a write up a PowerPoint presentation,
+05:42 
+
+05:42 you guys will present that. Then you
+05:45 
+
+05:45 will have a photovoltaic project that is
+05:47 
+
+05:47 a theory no building no practical work
+05:50 
+
+05:50 there and there will be a group
+05:52 
+
+05:52 presentation
+05:54 
+
+05:54 that will make up your coursework. All
+05:56 
+
+05:56 right so let me repeat your quiz is in
+05:58 
+
+05:58 person your final test is in person your
+06:00 
+
+06:00 labs are in person. All right, the
+06:04 
+
+06:04 circuit you guys will have to build that
+06:06 
+
+06:06 in person. Your final exam is in person
+06:10 
+
+06:10 and there's going to be
+06:12 
+
+06:12 two presentation that you will do.
+06:14 
+
+06:14 You'll present your circuit that you
+06:15 
+
+06:15 build and you'll present the PV
+06:18 
+
+06:18 assignment and your final exam of course
+06:20 
+
+06:20 50% which you're going to be supervised
+06:23 
+
+06:23 in person by the exam division. Any
+06:25 
+
+06:25 question?
+06:28 
+
+06:28 >> Sir uh question. So for the groups right
+06:32 
+
+06:32 are we already have groups uh for a
+06:35 
+
+06:35 course already right so can we like
+06:38 
+
+06:38 still be in that group and work along
+06:40 
+
+06:40 with it or do you have a different
+06:42 
+
+06:42 requirement where you choose the group
+06:45 
+
+06:45 first or something
+06:46 
+
+06:46 >> as I mentioned earlier I will send the
+06:48 
+
+06:48 group assignment the group names you
+06:50 
+
+06:50 will get that she will get that by
+06:53 
+
+06:53 Friday your group which group you're
+06:55 
+
+06:55 going to be in I need to determine how
+06:57 
+
+06:57 many persons finally is in the class I'm
+06:58 
+
+06:58 seeing 35 persons online present ely all
+07:01 
+
+07:01 right so when we reach to that stage I
+07:03 
+
+07:03 will be setting the groups
+07:06 
+
+07:06 it's clear
+07:07 
+
+07:07 >> okay no problem
+07:08 
+
+07:08 >> any other question
+07:19 
+
+07:19 no
+07:22 
+
+07:22 all right so if there are no other
+07:24 
+
+07:24 questions we'll start to this session I
+07:25 
+
+07:25 just want to turn my camera on for a few
+07:27 
+
+07:27 minutes normally again I would use a
+07:29 
+
+07:29 whiteboard.
+07:31 
+
+07:31 Let me establish how we're going to be
+07:33 
+
+07:33 working this course as as I said
+07:34 
+
+07:34 lectures going to be and we I use as as
+07:37 
+
+07:37 much as possible a whiteboard for
+07:40 
+
+07:40 basically to enhance the explanation of
+07:42 
+
+07:42 what we're going to be doing and I do
+07:46 
+
+07:46 not want to be interrupted while I'm
+07:48 
+
+07:48 talking. You ask as many questions as
+07:50 
+
+07:50 you want when I'm finished. All right?
+07:53 
+
+07:53 And it's an interactive session. So you
+07:56 
+
+07:56 got to be prepared for this. I'll be
+07:57 
+
+07:57 calling randomly on persons in the class
+08:01 
+
+08:01 to ask questions. All right? So, don't
+08:03 
+
+08:03 be afraid and I understand that you do
+08:05 
+
+08:05 not you may not know or you may know or
+08:06 
+
+08:06 you may want to make an attempt to
+08:08 
+
+08:08 doesn't mean that you you know they make
+08:10 
+
+08:10 an embarrassment or try to embarrass
+08:11 
+
+08:11 you. That's not the the question here.
+08:13 
+
+08:13 But it's just to get you you know alert
+08:17 
+
+08:17 and active in what we're doing because
+08:18 
+
+08:18 in in online sessions sometimes you can
+08:21 
+
+08:21 tend to wander off and be on your
+08:22 
+
+08:22 [snorts] phone. I don't know. You don't
+08:24 
+
+08:24 have your camera on. So, I'll probably
+08:25 
+
+08:25 ask you just to maybe just switch your
+08:27 
+
+08:27 camera on if you can for a few minutes
+08:28 
+
+08:28 so we can have a quick glance of who we
+08:30 
+
+08:30 dealing with. All right.
+08:33 
+
+08:33 And we can [snorts] take it from there
+08:35 
+
+08:35 and start our session. So, that's me
+08:37 
+
+08:37 there. All right.
+08:40 
+
+08:40 I'm start gangaram. I'll be doing this
+08:42 
+
+08:42 course. Normally, I will lecture with my
+08:44 
+
+08:44 camera off and a camera onto a
+08:47 
+
+08:47 whiteboard.
+08:49 
+
+08:49 All right. So, we're clear. I'll be
+08:52 
+
+08:52 actively calling on persons in the class
+08:55 
+
+08:55 throughout our course to answer question
+08:57 
+
+08:57 and by doing that you guys would have an
+08:60 
+
+08:60 opportunity also based on the level of
+09:01 
+
+09:01 the question to gain class marks.
+09:04 
+
+09:04 Clear?
+09:10 
+
+09:10 Clear?
+09:11 
+
+09:11 >> Yes, sir. I got you.
+09:13 
+
+09:13 >> Yes, sir.
+09:13 
+
+09:13 >> Great.
+09:15 
+
+09:15 All right. So, I see nobody's keen on
+09:19 
+
+09:19 turning on the camera. That's fine. So
+09:21 
+
+09:21 we will start today's session and we
+09:23 
+
+09:23 will start with power systems.
+09:27 
+
+09:27 Let's let me project this on screen.
+09:32 
+
+09:32 Uh
+09:34 
+
+09:34 one pointer here and this must be very
+09:37 
+
+09:37 very very important point. I usually do
+09:41 
+
+09:41 not wait on student to join the class.
+09:44 
+
+09:44 So at 5:00 we start. All right. So, make
+09:49 
+
+09:49 sure that you get on you're on time for
+09:52 
+
+09:52 classes.
+09:54 
+
+09:54 Any questions on that?
+09:59 
+
+09:59 >> Sir, good afternoon. Um, we I noticed
+10:02 
+
+10:02 that you start at 5, but we have a
+10:05 
+
+10:05 tutorial that should be ending at 510.
+10:08 
+
+10:08 That's for 2123.
+10:12 
+
+10:12 Could we make an adjustment you sir?
+10:19 
+
+10:19 Uh you're talking about your this entire
+10:23 
+
+10:23 class has a tutorial from from when it's
+10:27 
+
+10:27 from 410 to 510 uh 1 hour. That's for
+10:32 
+
+10:32 the we have a course just before your
+10:35 
+
+10:35 course um 2123.
+10:38 
+
+10:38 >> And this is this is everyone in this
+10:40 
+
+10:40 class. You're speaking for everyone in
+10:42 
+
+10:42 this class. Yes.
+10:43 
+
+10:43 >> Sorry. This is for everyone in the
+10:45 
+
+10:45 class.
+10:46 
+
+10:46 >> All right. So meaning that 5:00 is not
+10:48 
+
+10:48 realistic then. So we can set for 510 uh
+10:50 
+
+10:50 5:15. Give you guys 5 minutes to get
+10:52 
+
+10:52 ready. So we go at 5:15.
+10:57 
+
+10:57 >> Yes, sir.
+10:58 
+
+10:58 >> Good.
+10:58 
+
+10:58 >> Yes, sir.
+10:60 
+
+10:60 >> All right. So we work with 5:15 and
+11:02 
+
+11:02 we're talking about Tuesday and because
+11:05 
+
+11:05 there was a request to move the class on
+11:07 
+
+11:07 Thursday 5 to Friday at 5. Is that also
+11:11 
+
+11:11 a consensus among you guys in the class
+11:13 
+
+11:13 that to move from Thursday 5 to Friday
+11:15 
+
+11:15 5?
+11:17 
+
+11:17 Yes, because we we have a um we have a
+11:21 
+
+11:21 class um that's with miss an from in the
+11:23 
+
+11:23 morning she have one session in the
+11:26 
+
+11:26 afternoon she have not but she didn't
+11:27 
+
+11:27 send the announcement out as yet but she
+11:29 
+
+11:29 did arrange already and it will be in
+11:31 
+
+11:31 person so for people to travel home and
+11:34 
+
+11:34 stuff and get in time for class it would
+11:36 
+
+11:36 be um somewhat difficult so that's why I
+11:38 
+
+11:38 requested we don't have anything in the
+11:40 
+
+11:40 afternoon on Friday her name is trim on
+11:43 
+
+11:43 in the morning so
+11:45 
+
+11:45 You're speaking on behalf of the class.
+11:47 
+
+11:47 Is that okay with the rest of the class?
+11:49 
+
+11:49 That's fine.
+11:51 
+
+11:51 >> Yes sir.
+11:54 
+
+11:54 >> And for the guys that are living out of
+11:56 
+
+11:56 the area, Suraj Bevon, Judeshar, Draj,
+12:02 
+
+12:02 I'm calling some names here. I yourself,
+12:04 
+
+12:04 Rizar, Courtney, Javier,
+12:09 
+
+12:09 you guys have means of getting hope.
+12:17 
+
+12:17 getting on class on time, I would
+12:18 
+
+12:18 assume, right?
+12:22 
+
+12:22 Darren not.
+12:25 
+
+12:25 >> Yes, sir.
+12:25 
+
+12:25 >> No issues.
+12:27 
+
+12:27 >> No issues.
+12:29 
+
+12:29 >> No, sir.
+12:31 
+
+12:31 >> No issues.
+12:32 
+
+12:32 >> All right. Nice. All right. So, it'll be
+12:35 
+
+12:35 Friday 5 to 5 to 7 and on Tuesday 5:15
+12:38 
+
+12:38 to 7:15. So, I'm going to take that 15
+12:41 
+
+12:41 minutes back on the 7:00 hour. Okay,
+12:44 
+
+12:44 that's fair.
+12:45 
+
+12:45 >> On Friday, sir,
+12:47 
+
+12:47 >> Friday is 5 to 7
+12:50 
+
+12:50 and on Tuesday is 5:15 to 7:15.
+12:56 
+
+12:56 >> No problem, sir.
+12:58 
+
+12:58 >> Does face to face on Friday?
+13:02 
+
+13:02 >> Friday all classes will be online
+13:05 
+
+13:05 excepting your
+13:08 
+
+13:08 your
+13:10 
+
+13:10 labs. Let me repeat your labs, your fi
+13:12 
+
+13:12 your quiz, your final exam, your final
+13:15 
+
+13:15 test, and your final exam.
+13:19 
+
+13:19 Yep.
+13:21 
+
+13:21 >> Okay, sir.
+13:50 
+
+13:50 All right. So,
+13:53 
+
+13:53 starting with generators,
+13:55 
+
+13:55 you guys could start. You can see my
+13:57 
+
+13:57 screen. Yes.
+13:60 
+
+13:60 >> Yes, sir.
+14:01 
+
+14:01 >> Yes. Yes, sir.
+14:02 
+
+14:02 >> Good.
+14:04 
+
+14:04 All right. And you can see my
+14:06 
+
+14:06 whiteboard.
+14:10 
+
+14:10 Yes.
+14:12 
+
+14:12 Yes sir.
+14:13 
+
+14:13 >> Great. All right. So we reason why I
+14:17 
+
+14:17 want to start with generator because
+14:18 
+
+14:18 it's one of the basic foundation of
+14:20 
+
+14:20 electrical engineer in terms of
+14:22 
+
+14:22 electricity generation.
+14:24 
+
+14:24 All right. So electricity generation
+14:26 
+
+14:26 that's very very important because
+14:30 
+
+14:30 foundation foundational knowledge is
+14:32 
+
+14:32 hinged around that uh current voltage.
+14:37 
+
+14:37 All right. And you don't have an any
+14:40 
+
+14:40 plant that basically can run [snorts]
+14:43 
+
+14:43 electrical system without electricity.
+14:45 
+
+14:45 It doesn't make sense, right? So we
+14:48 
+
+14:48 starting with generator and in generator
+14:52 
+
+14:52 operation, let me just take off this
+14:54 
+
+14:54 blur here. Hold a second for me.
+14:58 
+
+14:58 Right. In generator operation,
+15:02 
+
+15:02 we talking about generators here. G E N
+15:04 
+
+15:04 E R A T O R. Generator. All right, I'm
+15:08 
+
+15:08 gonna add two pieces here on the
+15:10 
+
+15:10 generator. I'm just put a block here and
+15:14 
+
+15:14 a block here.
+15:16 
+
+15:16 All right, and I'm call one a prime
+15:20 
+
+15:20 mover
+15:22 
+
+15:22 and one I'm going to call here an
+15:23 
+
+15:23 alternator.
+15:27 
+
+15:27 All right. And my first question is
+15:31 
+
+15:31 in a generator.
+15:33 
+
+15:33 All right. There's a link here. I'll put
+15:35 
+
+15:35 a link here. I'll put a shaft. Right? A
+15:37 
+
+15:37 rotating shaft here. All right. And this
+15:40 
+
+15:40 is your prime mover.
+15:42 
+
+15:42 And my first question on a generator, if
+15:44 
+
+15:44 I call a generator, a generating system,
+15:47 
+
+15:47 power generating system. If I change
+15:49 
+
+15:49 this here and I move this here from
+15:51 
+
+15:51 generator to power generation.
+15:58 
+
+15:58 All right.
+16:01 
+
+16:01 And my question is why I cannot call
+16:03 
+
+16:03 this here an internal
+16:07 
+
+16:07 combustion engine instead.
+16:14 
+
+16:14 But they said I'm using the word prime
+16:16 
+
+16:16 mover
+16:18 
+
+16:18 and why cannot call it internal
+16:20 
+
+16:20 combustion engine because when we
+16:21 
+
+16:21 talking about generator or electricity
+16:23 
+
+16:23 generation
+16:25 
+
+16:25 in in in power systems our mind goes to
+16:29 
+
+16:29 first thing an internal combustion
+16:32 
+
+16:32 engine but in this case I'm labeling it
+16:34 
+
+16:34 as a prime mover why and not against an
+16:36 
+
+16:36 internal combustion engine.
+16:39 
+
+16:39 Any reason?
+16:44 
+
+16:44 >> So um because the you can get that
+16:48 
+
+16:48 mechanical movement from other forms of
+16:51 
+
+16:51 uh for example you could use um wind
+16:55 
+
+16:55 solar uh sorry wind you could use um a
+16:58 
+
+16:58 steam a steam generator different
+17:01 
+
+17:01 different things to get that mechanical
+17:04 
+
+17:04 movement to the alterator instead of
+17:07 
+
+17:07 combustion engine.
+17:08 
+
+17:08 >> That's that's what I'm looking for.
+17:09 
+
+17:09 Thank you, Trevor. Trevor Mintosh. All
+17:12 
+
+17:12 right. That's right. So, that's what I
+17:14 
+
+17:14 want to establish. So, we talking about
+17:15 
+
+17:15 power generation.
+17:17 
+
+17:17 All right. Not necessary internal
+17:19 
+
+17:19 combustion engine only a prime mover.
+17:23 
+
+17:23 What you need is in in in [snorts]
+17:25 
+
+17:25 power generation, you need basically the
+17:27 
+
+17:27 alternator. We get into detail on this
+17:30 
+
+17:30 today. You need some rotational movement
+17:33 
+
+17:33 here. All right. On the alternator. And
+17:35 
+
+17:35 that rotational movement not necessarily
+17:37 
+
+17:37 could coming from a internal and
+17:40 
+
+17:40 internal combustion engine. You could
+17:42 
+
+17:42 have a steam turbine. I'll just list a
+17:45 
+
+17:45 few here. A steam turbine. All right.
+17:49 
+
+17:49 You can have a wind turbine.
+17:53 
+
+17:53 Gas. Now you're going to have the gas
+17:55 
+
+17:55 shore project going. All right.
+18:02 
+
+18:02 So you can have this rotational movement
+18:05 
+
+18:05 by using a steam turbine that's not
+18:07 
+
+18:07 internal combustion engine. It uses
+18:08 
+
+18:08 steam on the turbines that create that
+18:11 
+
+18:11 rotational force here to turn the shaft.
+18:14 
+
+18:14 Same similarity with wind. Similarly
+18:16 
+
+18:16 gas. All right. [snorts] And we can go
+18:18 
+
+18:18 down to thermal uh wave. A few other
+18:21 
+
+18:21 that can be listed. What I want to
+18:23 
+
+18:23 establish is your mechanical movement
+18:28 
+
+18:28 not necessarily come from an internal
+18:30 
+
+18:30 combustion engine but it can come from
+18:32 
+
+18:32 other sources. That's the reason why I
+18:33 
+
+18:33 call it a prime mover work. All right,
+18:35 
+
+18:35 that move the shaft with the alternator.
+18:38 
+
+18:38 So now I'm going to take this off and
+18:41 
+
+18:41 I'm going to move the alternator and
+18:43 
+
+18:43 make this a lot a little bigger here
+18:46 
+
+18:46 for
+18:47 
+
+18:47 our explanation going forward. All
+18:49 
+
+18:49 right. So
+18:52 
+
+18:52 in our alternator, I can break this down
+18:55 
+
+18:55 now into some different sections of
+18:60 
+
+19:00 se sections of the generator or
+19:02 
+
+19:02 generator system. All right. And I can
+19:05 
+
+19:05 put inside of this alternator here. I
+19:08 
+
+19:08 can add a section in here. And I can
+19:12 
+
+19:12 call this here.
+19:16 
+
+19:16 All right. My rotor.
+19:19 
+
+19:19 Right. This is my shaft here that's
+19:21 
+
+19:21 connected or coupled to the prime mover.
+19:24 
+
+19:24 So my prime prime mover is here. All
+19:28 
+
+19:28 right.
+19:30 
+
+19:30 Still have rotational movement. I have a
+19:32 
+
+19:32 rotor. This part rotor means it is a
+19:35 
+
+19:35 rotating part on the generator. And here
+19:39 
+
+19:39 is my stator.
+19:42 
+
+19:42 All right. That's my stationary part of
+19:44 
+
+19:44 my generator.
+19:47 
+
+19:47 So I have a rotor and I have a stator.
+19:50 
+
+19:50 That doesn't mean that I can produce
+19:53 
+
+19:53 electricity as it is. All right. The
+19:57 
+
+19:57 stationary
+19:58 
+
+19:58 rotor is not moving.
+20:01 
+
+20:01 Stationary is my stator always. This
+20:03 
+
+20:03 this in in practical terms this is a guy
+20:06 
+
+20:06 that moves. All right. And rotate within
+20:09 
+
+20:09 the generator
+20:12 
+
+20:12 or within the alternator. Sorry. So how
+20:15 
+
+20:15 do we produce electricity? How do
+20:16 
+
+20:16 basically do we have electricity from
+20:19 
+
+20:19 this system? All right. So let's assume
+20:22 
+
+20:22 that we are working with and in general
+20:24 
+
+20:24 terms we're going to be working with
+20:25 
+
+20:25 three-phase
+20:27 
+
+20:27 415 volts 50 Hz [snorts] system. All
+20:32 
+
+20:32 right. So let's say this generate this
+20:35 
+
+20:35 generator here is rated for I use a
+20:38 
+
+20:38 small figure here uh one megawatt. All
+20:42 
+
+20:42 right, 1 megawatt, which is 1,00
+20:45 
+
+20:45 kilowatt. That's my rating. And my
+20:48 
+
+20:48 current, that's my kilowatt rating or my
+20:50 
+
+20:50 megawatt in this case, sorry. And my
+20:52 
+
+20:52 current rating, let's say this could
+20:54 
+
+20:54 deliver
+20:55 
+
+20:55 uh 1,800
+20:58 
+
+20:58 amps.
+21:01 
+
+21:01 All right, that's my rating. And it's a
+21:03 
+
+21:03 50 Hz system. It's threephase 450 415
+21:07 
+
+21:07 volts.
+21:09 
+
+21:09 So I need this is my rating. You go
+21:11 
+
+21:11 purchase a generator from from a
+21:13 
+
+21:13 supplier and that generator is rated
+21:16 
+
+21:16 here. But the question now, how how can
+21:18 
+
+21:18 we
+21:20 
+
+21:20 generate 1,800 amps from this system
+21:23 
+
+21:23 here? All right.
+21:26 
+
+21:26 How can we start to do that? Anyone
+21:30 
+
+21:30 want to try
+21:32 
+
+21:32 quick?
+21:37 
+
+21:37 No.
+21:39 
+
+21:39 No volunteers. first day, first 15
+21:41 
+
+21:41 minutes of the class. No, that's fine.
+21:44 
+
+21:44 All right. So, now that comes down to
+21:47 
+
+21:47 the reason why you you have an
+21:50 
+
+21:50 assignment
+21:52 
+
+21:52 that list what we call and I'm add
+21:56 
+
+21:56 all right something called excitation.
+22:05 
+
+22:05 All right. Something they call
+22:07 
+
+22:07 excitation.
+22:08 
+
+22:08 So, first before you can even generate
+22:10 
+
+22:10 one of this 1,800 amps,
+22:14 
+
+22:14 you must have
+22:16 
+
+22:16 some form of excitation.
+22:20 
+
+22:20 And what is excitation? And how do we
+22:23 
+
+22:23 produce electricity?
+22:25 
+
+22:25 All right. So, back in the day when you
+22:27 
+
+22:27 was you guys probably in fifth form or
+22:29 
+
+22:29 or the technical institute, you will
+22:32 
+
+22:32 learn about Faraday's law. All right.
+22:36 
+
+22:36 You'll learn about magnetic induction or
+22:39 
+
+22:39 in the induction principle.
+22:42 
+
+22:42 All right. So for you to get
+22:43 
+
+22:43 electricity, you must have the a
+22:46 
+
+22:46 magnetic induction. You must create
+22:48 
+
+22:48 first a magnetic field.
+22:51 
+
+22:51 All right? And we're going to make this
+22:52 
+
+22:52 very simple because if by now you have
+22:54 
+
+22:54 completed your assignment, you can
+22:57 
+
+22:57 realize that excitation can get
+22:59 
+
+22:59 sometimes a little bit complicated.
+23:01 
+
+23:01 Depends on which book you read or which
+23:03 
+
+23:03 website you go to. You're going to have
+23:05 
+
+23:05 what we call AC. We're going to have DC,
+23:08 
+
+23:08 we're going to have static. All right.
+23:10 
+
+23:10 Excitation system. But if you understand
+23:13 
+
+23:13 one gener one
+23:16 
+
+23:16 basic principle
+23:20 
+
+23:20 or the basic principle of electricity
+23:23 
+
+23:23 generation then
+23:26 
+
+23:26 to understand this here it's not going
+23:28 
+
+23:28 to be difficult.
+23:30 
+
+23:30 All right.
+23:32 
+
+23:32 So the theory of
+23:35 
+
+23:35 this system here is you not must have
+23:42 
+
+23:42 the induction
+23:44 
+
+23:44 principle in operation.
+23:48 
+
+23:48 And for you to have the induction
+23:52 
+
+23:52 principle in operation, you must have to
+23:56 
+
+23:56 have a magnetic field. All right.
+23:60 
+
+24:00 Created. All right. Electromagnetic
+24:03 
+
+24:03 field created.
+24:05 
+
+24:05 So the first thing you must have is an
+24:08 
+
+24:08 you must have you must have this ML
+24:11 
+
+24:11 spews just use magnetic
+24:15 
+
+24:15 field.
+24:18 
+
+24:18 All right. You must have that
+24:20 
+
+24:20 and with that magnetic field then you
+24:23 
+
+24:23 can have some induction based on the
+24:25 
+
+24:25 principle Friday's law again
+24:28 
+
+24:28 force law
+24:31 
+
+24:31 your conductor
+24:34 
+
+24:34 in contact with or crosses the magnetic
+24:36 
+
+24:36 field you have
+24:39 
+
+24:39 induced current.
+24:42 
+
+24:42 So let's work backward. Now,
+24:44 
+
+24:44 for you to get the magnetic field, you
+24:47 
+
+24:47 must have to have
+24:51 
+
+24:51 some form of
+24:54 
+
+24:54 excitation.
+24:57 
+
+24:57 All right, remember on your prime mover,
+24:60 
+
+24:60 all that prime mover is doing is turning
+25:02 
+
+25:02 the shaft on the generator. All that you
+25:06 
+
+25:06 want him to do is to turn the shaft on
+25:08 
+
+25:08 the sorry on the alternator
+25:10 
+
+25:10 on the rotor that is connected
+25:12 
+
+25:12 physically connected. So the alternator
+25:13 
+
+25:13 is basically the housing that is not
+25:15 
+
+25:15 directly connected here. Of course
+25:17 
+
+25:17 there's a bearing you know you have some
+25:19 
+
+25:19 bearings here you know and the actual uh
+25:23 
+
+25:23 generator that you can see on your
+25:24 
+
+25:24 screen there you know is an example of a
+25:26 
+
+25:26 generator. So this is the guy that is
+25:28 
+
+25:28 turning the rotor.
+25:31 
+
+25:31 So for you to get a magnetic field, you
+25:34 
+
+25:34 must have to have excitation.
+25:38 
+
+25:38 All right? And I put here,
+25:41 
+
+25:41 you must have to have some current.
+25:46 
+
+25:46 In this case, I'll call it excitation
+25:49 
+
+25:49 current.
+25:51 
+
+25:51 I'll just use the I for short. All
+25:54 
+
+25:54 right. So I'm working backward here. And
+25:57 
+
+25:57 if I go one more step back, if you can
+25:59 
+
+25:59 go further back, for for me to get this
+26:02 
+
+26:02 excitation current, I must apply
+26:06 
+
+26:06 one of these here method
+26:10 
+
+26:10 to get that current or the excitation
+26:13 
+
+26:13 current. All right, it's already there.
+26:16 
+
+26:16 All right, so I'm you have to have the e
+26:19 
+
+26:19 put the excitation.
+26:23 
+
+26:23 All right. So on the rotor of generator
+26:27 
+
+26:27 if you not already know that on the
+26:31 
+
+26:31 rotor.
+26:33 
+
+26:33 All right. You have coil here.
+26:37 
+
+26:37 I'm just going to represent a copper
+26:38 
+
+26:38 coil here.
+26:40 
+
+26:40 Copper coil here.
+26:43 
+
+26:43 All right. On this is a stationary part
+26:47 
+
+26:47 of your generator.
+26:49 
+
+26:49 All right.
+26:51 
+
+26:51 You have some fix. I'm just going to do
+26:54 
+
+26:54 it as best as I can so you can
+26:55 
+
+26:55 understand this red line. This will
+26:57 
+
+26:57 represent your I'm using copper CU
+27:00 
+
+27:00 copper coil here. CU coil. It's called a
+27:06 
+
+27:06 wire. All right. So, these are all wound
+27:09 
+
+27:09 here
+27:11 
+
+27:11 in a specific pattern. They're not
+27:14 
+
+27:14 random or by guess.
+27:17 
+
+27:17 All right. on the stator and on the
+27:21 
+
+27:21 rotor. Remember, this is a turning part
+27:23 
+
+27:23 here. This continuously turning. All
+27:25 
+
+27:25 right? If the prime mover is moving, but
+27:28 
+
+27:28 you're not going to get electricity if
+27:30 
+
+27:30 the shaft or this copper coil
+27:34 
+
+27:34 do not produce electric a magnetic field
+27:36 
+
+27:36 or you have some form of current flowing
+27:39 
+
+27:39 through these coils here and that
+27:41 
+
+27:41 current could come from your excitation
+27:43 
+
+27:43 system.
+27:45 
+
+27:45 So, let me establish a few things here.
+27:48 
+
+27:48 All right, this is your rotor and this
+27:51 
+
+27:51 is a coil in your rotor. All right. You
+27:54 
+
+27:54 must have to have a magnetic field
+27:59 
+
+27:59 and that magnetic field based on these
+28:01 
+
+28:01 principle that Faraday's law you know
+28:03 
+
+28:03 his laws he said that hey listen I need
+28:06 
+
+28:06 to have
+28:08 
+
+28:08 as long that
+28:10 
+
+28:10 my
+28:12 
+
+28:12 magnetic field cuts a [snorts] conductor
+28:16 
+
+28:16 I can have induced current. But then the
+28:19 
+
+28:19 second law, I'm looking for 1,800 amps
+28:22 
+
+28:22 now, but just not cutting the magnetic
+28:26 
+
+28:26 field. All right, not just cutting the
+28:28 
+
+28:28 conductor, but the rate of change of
+28:31 
+
+28:31 which this or the speed at which this
+28:33 
+
+28:33 field cut those conductors. You have an
+28:36 
+
+28:36 increase or decrease in induced current.
+28:39 
+
+28:39 All right. So I have here I'm just going
+28:42 
+
+28:42 to make it very simple. Just going to uh
+28:45 
+
+28:45 put some lines here. Let's say just for
+28:49 
+
+28:49 demonstration here, let's assume that
+28:50 
+
+28:50 these lines here,
+28:53 
+
+28:53 it's going to be my magnetic field here.
+28:55 
+
+28:55 All right, can get a little bit
+28:57 
+
+28:57 cluttered at time, but if you follow,
+28:58 
+
+28:58 we're going to be we're going to be
+28:60 
+
+28:60 good. All right, so these are my
+29:04 
+
+29:04 magnetic field here, magnetic field
+29:07 
+
+29:07 here. And for you to get those magnetic
+29:09 
+
+29:09 field produces around this on this coil
+29:12 
+
+29:12 here to produce a magnetic field. All
+29:14 
+
+29:14 right, you must have this current and
+29:17 
+
+29:17 this current must be applied
+29:20 
+
+29:20 to this coil here. All right, so we have
+29:23 
+
+29:23 coil wound on the rotor. This rotor is
+29:25 
+
+29:25 turning. So if this rotor is turning,
+29:27 
+
+29:27 you got to remember one thing here. This
+29:30 
+
+29:30 wire here. All right. You cannot just
+29:32 
+
+29:32 bring the wire out
+29:34 
+
+29:34 into the power generation room and
+29:37 
+
+29:37 connect it to some power source. Think
+29:39 
+
+29:39 about it.
+29:41 
+
+29:41 You just can't wire this out from the
+29:43 
+
+29:43 rotor and bring it out of power source
+29:46 
+
+29:46 to apply current to this coil. You
+29:49 
+
+29:49 cannot. The reason why
+29:56 
+
+29:56 anyone why why we can't do that? Just
+29:58 
+
+29:58 bring this wire out here and just put it
+29:60 
+
+30:00 to a maybe apply. Just bring the wire
+30:03 
+
+30:03 and put a a battery here. DC volts here.
+30:06 
+
+30:06 DC direct current. Sorry. Battery. Can I
+30:08 
+
+30:08 do that?
+30:10 
+
+30:10 >> No, sir. Because it's alternating
+30:11 
+
+30:11 voltage.
+30:13 
+
+30:13 >> No, not alternating voltage.
+30:17 
+
+30:17 Try it again, Nathan. Nathan Ch.
+30:21 
+
+30:21 Why? Why? I just can't just wire this
+30:22 
+
+30:22 out onto the battery. I have a battery
+30:24 
+
+30:24 here that could supply current to the
+30:26 
+
+30:26 coil on my rotor. Why? Why I can't do
+30:29 
+
+30:29 that?
+30:32 
+
+30:32 >> It's that part is rotating, sir.
+30:36 
+
+30:36 >> It is rotating. Ah, that's the word I'm
+30:38 
+
+30:38 looking for, Darren.
+30:40 
+
+30:40 >> All right. I cannot do that because it
+30:42 
+
+30:42 is rotating the first rotation. It will
+30:44 
+
+30:44 it will cut this wire here. Right. You
+30:46 
+
+30:46 don't think so?
+30:48 
+
+30:48 All right. So, you cannot do that. So
+30:50 
+
+30:50 you got to bear that in mind that you
+30:52 
+
+30:52 cannot just wire this out into the room.
+30:56 
+
+30:56 This is a rotating shaft. The first
+30:58 
+
+30:58 revolution that this rotor to make that
+31:00 
+
+31:00 wire is going to, you know, you're going
+31:02 
+
+31:02 to cut that wire and that's going to be
+31:04 
+
+31:04 the end of that.
+31:06 
+
+31:06 So
+31:08 
+
+31:08 we have to now find a way
+31:12 
+
+31:12 for us to get this magnetic field. how I
+31:15 
+
+31:15 can get the current
+31:17 
+
+31:17 into this copper wire that is wounded on
+31:21 
+
+31:21 my rotor. And I have to find a way to
+31:25 
+
+31:25 get that current there. All right? And
+31:28 
+
+31:28 that current I'm calling it the
+31:29 
+
+31:29 excitation current. And that excitation
+31:33 
+
+31:33 current can come from different methods
+31:36 
+
+31:36 of generating it. you have AC DC static
+31:43 
+
+31:43 excitation.
+31:45 
+
+31:45 So that's one and I need to determine
+31:50 
+
+31:50 because and I want you not to be
+31:51 
+
+31:51 confused on this point. So I'm going to
+31:53 
+
+31:53 point it out very early. We're talking
+31:55 
+
+31:55 about AC excitation and we're talking
+31:58 
+
+31:58 about DC excitation. AC alternating
+32:01 
+
+32:01 current DC all right direct current.
+32:06 
+
+32:06 So
+32:08 
+
+32:08 on this coil here on the rotor.
+32:12 
+
+32:12 All right. And you need to understand
+32:15 
+
+32:15 the difference. On this coil on the
+32:17 
+
+32:17 rotor, you must have what type of
+32:21 
+
+32:21 current
+32:23 
+
+32:23 AC or DC? Who can guess that for me or
+32:26 
+
+32:26 who knows?
+32:32 
+
+32:32 Or is it DC?
+32:34 
+
+32:34 Anybody
+32:37 
+
+32:37 agree with him?
+32:39 
+
+32:39 >> Because you need a stable um voltage.
+32:43 
+
+32:43 >> Stable voltage. Why
+32:45 
+
+32:45 >> with a direct current?
+32:49 
+
+32:49 >> Stable voltage with direct current. So
+32:50 
+
+32:50 we talk about current and voltage here.
+32:53 
+
+32:53 >> Yeah. Yeah. Well, the stable voltage.
+32:55 
+
+32:55 Well, yeah, that that was
+32:56 
+
+32:56 >> stable voltage or stable current. Which
+32:58 
+
+32:58 one?
+32:60 
+
+32:60 >> I'm asking whether it's alternating
+33:01 
+
+33:01 current or direct current. Which one?
+33:03 
+
+33:03 You said direct current. So you need you
+33:05 
+
+33:05 need stable direct current. That's a
+33:09 
+
+33:09 yes.
+33:10 
+
+33:10 >> Yeah. Yeah. All right.
+33:12 
+
+33:12 >> Anybody agree with him?
+33:14 
+
+33:14 >> I agree with him, sir.
+33:16 
+
+33:16 >> Darren agree with him. Anybody else?
+33:22 
+
+33:22 All right. Don't be afraid. That's how
+33:23 
+
+33:23 you going to be from now on. When
+33:25 
+
+33:25 there's no volunteer, you normally call
+33:27 
+
+33:27 them persons. All right. So don't don't
+33:28 
+
+33:28 don't be afraid. All right. So we're
+33:31 
+
+33:31 talking about stable.
+33:33 
+
+33:33 So stability
+33:36 
+
+33:36 and we're talking about I will draw a
+33:38 
+
+33:38 quick graph here and we call this DC
+33:42 
+
+33:42 direct current. I will draw another
+33:44 
+
+33:44 graph here and we call this AC
+33:48 
+
+33:48 alternating current and the difference
+33:50 
+
+33:50 between the two. All right. And there is
+33:53 
+
+33:53 a point here that we need stable DC but
+33:59 
+
+33:59 we need here actually we need direct
+34:02 
+
+34:02 current here
+34:04 
+
+34:04 but we need to establish whether the
+34:06 
+
+34:06 word stable as we continue is really
+34:10 
+
+34:10 going to be applying to what the
+34:13 
+
+34:13 generator is designed for.
+34:16 
+
+34:16 We we don't want unstable but we want
+34:19 
+
+34:19 control.
+34:22 
+
+34:22 So let's go again. So to answer the
+34:25 
+
+34:25 question at this this current that is
+34:27 
+
+34:27 coming to this copper coil I'm going to
+34:29 
+
+34:29 use direct current. I'm establishing
+34:31 
+
+34:31 that I need direct current there. All
+34:34 
+
+34:34 right whether be stable or not we will
+34:37 
+
+34:37 discuss that as we go. And to get that
+34:39 
+
+34:39 direct current all right I'm going to
+34:41 
+
+34:41 put some arrow here. Direct current DC
+34:46 
+
+34:46 and this is going to be a trick question
+34:47 
+
+34:47 to the class. So my DC current will be
+34:52 
+
+34:52 positive.
+35:04 
+
+35:04 Sorry. Live
+35:07 
+
+35:07 and neutral.
+35:10 
+
+35:10 This is my DC here.
+35:13 
+
+35:13 All right.
+35:18 
+
+35:18 Yes sir.
+35:19 
+
+35:19 >> Yes. [snorts]
+35:21 
+
+35:21 >> Uh sir I I from what I know right is
+35:24 
+
+35:24 that the DC um with the excitation it
+35:28 
+
+35:28 can be used to
+35:28 
+
+35:28 >> No no no listen to your question. Don't
+35:30 
+
+35:30 don't don't go beyond what I'm asking.
+35:32 
+
+35:32 >> I'm asking here for my Okay. I have live
+35:35 
+
+35:35 and neutral. I have a live here and I
+35:37 
+
+35:37 have a neutral. I'm dealing with DC
+35:39 
+
+35:39 direct current. Is that correct? You
+35:41 
+
+35:41 said yes or
+35:41 
+
+35:41 >> it should be positive or a negative.
+35:44 
+
+35:44 >> Right. That's what I'm looking for. Now
+35:46 
+
+35:46 this is very careful. I've seen too many
+35:48 
+
+35:48 engineers basically making this mistake
+35:51 
+
+35:51 and this is for the rest of the class.
+35:54 
+
+35:54 All right, remember when you're dealing
+35:55 
+
+35:55 with DC, you're only dealing with
+35:57 
+
+35:57 positive and you're dealing with
+35:59 
+
+35:59 negative alternating current. All right,
+36:02 
+
+36:02 and you have your live and you have
+36:03 
+
+36:03 neutral. All right, you cannot mix the
+36:07 
+
+36:07 two of them up. Very important, right?
+36:09 
+
+36:09 From the very beginning of this course
+36:10 
+
+36:10 to be established that. So I have here
+36:13 
+
+36:13 not live and neutral. I have a positive
+36:17 
+
+36:17 and I have a negative here and that's my
+36:20 
+
+36:20 excitation current that is required to
+36:22 
+
+36:22 go into the coil on the alternator.
+36:27 
+
+36:27 All right, rotor of the alternator. All
+36:29 
+
+36:29 right. So I need to get this current
+36:31 
+
+36:31 from somewhere and that somewhere can
+36:34 
+
+36:34 come from and that's why I need to
+36:35 
+
+36:35 establish this early because when we
+36:38 
+
+36:38 have excitation system under the
+36:40 
+
+36:40 category by now again I said you should
+36:42 
+
+36:42 know under the category called AC
+36:45 
+
+36:45 excitation and DC excitation and static
+36:49 
+
+36:49 excitation.
+36:51 
+
+36:51 The key to understand this difference
+36:54 
+
+36:54 here and know that as long as I have
+36:58 
+
+36:58 current on my alternator coil, this
+37:01 
+
+37:01 current here must be direct current
+37:06 
+
+37:06 and it cannot be alternating current.
+37:09 
+
+37:09 But the excitation system is labeled as
+37:12 
+
+37:12 AC excitation.
+37:15 
+
+37:15 So we will establish now what I mean by
+37:18 
+
+37:18 what is meant by AC excitation by doing
+37:21 
+
+37:21 one example of an excitation system that
+37:25 
+
+37:25 will produce all right and we use the AC
+37:28 
+
+37:28 excitation system to produce direct
+37:30 
+
+37:30 current to the alternator coil.
+37:34 
+
+37:34 So I establish very early excitation
+37:37 
+
+37:37 system categorizes on the ACDC static
+37:40 
+
+37:40 but some books will give you shunt and
+37:43 
+
+37:43 and compound excitation. I will just
+37:45 
+
+37:45 keep these three categories for now and
+37:47 
+
+37:47 you can do the write up on the others in
+37:49 
+
+37:49 a based on your research in your
+37:53 
+
+37:53 presentation in your submission.
+37:56 
+
+37:56 So now we need to get to the point where
+37:59 
+
+37:59 I have to have direct current on the
+38:02 
+
+38:02 coil of my al alternator because with
+38:04 
+
+38:04 the direct current I could produce a
+38:06 
+
+38:06 magnetic field.
+38:08 
+
+38:08 All right. And as I' as long as my my
+38:11 
+
+38:11 prime mover
+38:13 
+
+38:13 and in this case I'm going to use an
+38:15 
+
+38:15 internal combustion engine. All right,
+38:18 
+
+38:18 my internal combustion engine. As long
+38:20 
+
+38:20 that prime mover is functional, there's
+38:23 
+
+38:23 no issue with my internal combustion
+38:26 
+
+38:26 engine I will have the rotational
+38:28 
+
+38:28 movement that is required here.
+38:32 
+
+38:32 All right. So
+38:36 
+
+38:36 at this point I will say that for now
+38:38 
+
+38:38 until I erase this here I have
+38:40 
+
+38:40 excitation current here. All right we'll
+38:44 
+
+38:44 get back to the excitation system that
+38:47 
+
+38:47 produces the direct current to this
+38:50 
+
+38:50 rotor
+38:51 
+
+38:51 coil. So I have
+38:55 
+
+38:55 excitation current here and I have a
+38:56 
+
+38:56 magnetic field that is created on this
+39:00 
+
+39:00 around this coil on the rotor. I have
+39:03 
+
+39:03 magnetic field that is created around
+39:06 
+
+39:06 this coil. So now my engine starts up. I
+39:11 
+
+39:11 have the excitation current and I have
+39:14 
+
+39:14 the magnetic field created here.
+39:19 
+
+39:19 And when I have this magnetic field
+39:20 
+
+39:20 created based on the theory induction
+39:23 
+
+39:23 theory Faraday's laws first second and
+39:27 
+
+39:27 then lens's law I have current induced
+39:32 
+
+39:32 into [snorts] my stator because these
+39:34 
+
+39:34 copper coils here are stationary
+39:38 
+
+39:38 this coil is excited. All right, excited
+39:43 
+
+39:43 and it creates a magnetic field and this
+39:45 
+
+39:45 magnetic field because of the the engine
+39:47 
+
+39:47 is running I have my shaft turning at
+39:50 
+
+39:50 say a,000 common figures like a,000
+39:55 
+
+39:55 RPM for mediumsiz generator revs per
+39:58 
+
+39:58 minute running [snorts] at 1,000 revs
+40:00 
+
+40:00 per minute. So this magnetic field is
+40:03 
+
+40:03 constantly cutting
+40:06 
+
+40:06 or crossing this stationary coil on my
+40:11 
+
+40:11 stator.
+40:13 
+
+40:13 So at this point here and I will just
+40:15 
+
+40:15 find some space and I will draw three
+40:20 
+
+40:20 and four four lines here. I just put it
+40:22 
+
+40:22 on top here. I have some space here.
+40:26 
+
+40:26 And we're dealing with three phases
+40:29 
+
+40:29 system. three-phase system. All right.
+40:33 
+
+40:33 The winding in here is is not as this
+40:36 
+
+40:36 clutter that I have here. Structured
+40:38 
+
+40:38 winding based on the type of generator.
+40:41 
+
+40:41 So I have I'm going to just list here as
+40:44 
+
+40:44 line one, line two,
+40:48 
+
+40:48 line three, and I just call this my
+40:50 
+
+40:50 neutral here.
+40:53 
+
+40:53 So as this rotor turns, the magnetic
+40:57 
+
+40:57 field cuts the stator. I have induced
+40:60 
+
+41:00 current in the stator. I have current
+41:03 
+
+41:03 now flowing out of line one, line two
+41:07 
+
+41:07 and line three. I have current. I have
+41:10 
+
+41:10 induced current. And this current is now
+41:13 
+
+41:13 started to flow into L1, L2 and L3. All
+41:16 
+
+41:16 right. And this is my generator panel
+41:19 
+
+41:19 here.
+41:22 
+
+41:22 And I and I will just leave it there and
+41:24 
+
+41:24 come back to now the control system that
+41:27 
+
+41:27 we talking about. We're talking about
+41:28 
+
+41:28 the word stable here. So, let's get back
+41:30 
+
+41:30 out. Take the word stable out. That's
+41:33 
+
+41:33 what's coming from Hammed. All right.
+41:36 
+
+41:36 And we're talking about now we need to
+41:37 
+
+41:37 the capacity is 1,800 amps.
+41:42 
+
+41:42 So, let's look and see what it's meant.
+41:44 
+
+41:44 Do we need to have stable fixed current
+41:47 
+
+41:47 here on this DC coil or do we need to
+41:51 
+
+41:51 have variable
+41:53 
+
+41:53 DC current but variable in terms of the
+41:56 
+
+41:56 magnitude
+41:59 
+
+41:59 and let me rephrase that the amount of
+42:02 
+
+42:02 current that we apply here. All right.
+42:07 
+
+42:07 So, as you're turning at 1,000 RPM, go
+42:11 
+
+42:11 back here. You have excitation current
+42:14 
+
+42:14 into the the rotor coils. Magnetic field
+42:17 
+
+42:17 created. It's cutting because it's
+42:19 
+
+42:19 moving at 1,000 RPM. You're cutting
+42:21 
+
+42:21 these copper coils here. I have induced
+42:24 
+
+42:24 current. And I have current in L1, L2,
+42:27 
+
+42:27 and L3. All right. And this is here is
+42:31 
+
+42:31 you have it's a little bit higher. The
+42:33 
+
+42:33 board is just above where I wanted that
+42:35 
+
+42:35 to be. All right. So the current now L1,
+42:38 
+
+42:38 L2 and L3 is consumed by let's say your
+42:43 
+
+42:43 load center which is let's say we have
+42:44 
+
+42:44 motors connected to it for example and
+42:47 
+
+42:47 the motors in the plant is turning all
+42:49 
+
+42:49 right and it consuming that current
+42:54 
+
+42:54 but then at this point where we are
+42:57 
+
+42:57 running
+42:59 
+
+42:59 and one motor is on and then for example
+43:02 
+
+43:02 in the morning I'm just jumping ahead
+43:04 
+
+43:04 where
+43:06 
+
+43:06 technicians or operators come into the
+43:08 
+
+43:08 operation and they want to start up
+43:10 
+
+43:10 things like compressors, air
+43:12 
+
+43:12 compressors, ammonia compressors that is
+43:15 
+
+43:15 a huge compressor that is really
+43:16 
+
+43:16 consuming a lot of
+43:20 
+
+43:20 require a lot of current for them to
+43:22 
+
+43:22 run. you find that
+43:26 
+
+43:26 you need to generate if say for one
+43:29 
+
+43:29 motor you're producing say your your
+43:31 
+
+43:31 generator was delivering 100 amps
+43:36 
+
+43:36 but then again you started to turn on
+43:38 
+
+43:38 compressors
+43:40 
+
+43:40 motors and you're starting up your
+43:42 
+
+43:42 operation this rapidly increases to say
+43:45 
+
+43:45 1 1400 amps requirement
+43:49 
+
+43:49 all right you cannot let's say at this
+43:52 
+
+43:52 point I
+43:53 
+
+43:53 applying
+43:55 
+
+43:55 10 amps as an example.
+43:58 
+
+43:58 10 amps of excitation current to the
+44:01 
+
+44:01 coil of my of the rotor rotor coil.
+44:06 
+
+44:06 All right, that's my was my excitation
+44:09 
+
+44:09 current 10 amps. But then that 10 amps
+44:13 
+
+44:13 was sufficient to produce 100 amps
+44:18 
+
+44:18 induced current on my stator to run that
+44:21 
+
+44:21 motor. But now the operation need 1,400
+44:26 
+
+44:26 amps.
+44:28 
+
+44:28 So this here cannot remain
+44:32 
+
+44:32 at 10 amps. So that be the word that was
+44:37 
+
+44:37 used earlier stable that we questioned
+44:40 
+
+44:40 the word stable or stability. There will
+44:43 
+
+44:43 be changes
+44:45 
+
+44:45 in your excitation current
+44:48 
+
+44:48 and that change is determined by the
+44:51 
+
+44:51 load demand
+44:53 
+
+44:53 in your plant. So now when the load
+44:56 
+
+44:56 demand you're starting up in motor
+44:58 
+
+44:58 compressors in the operation there's
+45:00 
+
+45:00 more demand out of the stator for
+45:03 
+
+45:03 current and as that demand for current
+45:07 
+
+45:07 increases
+45:08 
+
+45:08 your excitation current to this coil on
+45:13 
+
+45:13 your rotor increases. It can no longer
+45:16 
+
+45:16 be 10 amps.
+45:18 
+
+45:18 All right. Based on the size, this can
+45:20 
+
+45:20 it can be 100 amps here that may be
+45:23 
+
+45:23 required depends on again size of your
+45:26 
+
+45:26 generator and which application you're
+45:29 
+
+45:29 using it whether it be utility system or
+45:33 
+
+45:33 plant mediumsiz generator. This can go
+45:35 
+
+45:35 to thousands of amps excitation current
+45:38 
+
+45:38 can go into the thousands of amps
+45:40 
+
+45:40 excitation.
+45:43 
+
+45:43 But you must understand that
+45:46 
+
+45:46 your excitation current
+45:49 
+
+45:49 will change
+45:51 
+
+45:51 based on your load demand
+45:56 
+
+45:56 and that is control.
+45:58 
+
+45:58 All right. So we just not somewhere you
+46:01 
+
+46:01 know where does this 100 amp or how does
+46:03 
+
+46:03 a system the generator know or knows
+46:07 
+
+46:07 when to deliver more current and when to
+46:13 
+
+46:13 increase from 10 to 100 amps. How does
+46:16 
+
+46:16 it know that there are sensors in your
+46:19 
+
+46:19 system? All right. So there are feedback
+46:23 
+
+46:23 sensors. You have feedback
+46:26 
+
+46:26 current transformers. I introduce if you
+46:29 
+
+46:29 happen to know that things like current
+46:31 
+
+46:31 transformers, potential transformers
+46:34 
+
+46:34 on your STA main coil um lines, your
+46:38 
+
+46:38 line one, L, L1, L2, L3 with a
+46:41 
+
+46:41 three-phase system. And those are fed
+46:44 
+
+46:44 back into what we call, let me see if I
+46:47 
+
+46:47 have some space here,
+46:49 
+
+46:49 A VR.
+46:53 
+
+46:53 All right. And this here is what we call
+46:55 
+
+46:55 your automatic voltage regulator.
+46:60 
+
+47:00 This guy sole purpose here is to create
+47:04 
+
+47:04 a closed loop
+47:07 
+
+47:07 to control
+47:09 
+
+47:09 this demand that this alternator is
+47:13 
+
+47:13 requiring
+47:15 
+
+47:15 to deliver the extra current or to
+47:17 
+
+47:17 reduce the current. He's doing that.
+47:19 
+
+47:19 It's automatic voltage regulator. And if
+47:23 
+
+47:23 I draw a line, I can say and put a
+47:26 
+
+47:26 little box here to make this look nice
+47:28 
+
+47:28 here.
+47:33 
+
+47:33 All right. And I draw a loop here,
+47:36 
+
+47:36 a feedback loop here. And I draw a line
+47:39 
+
+47:39 that link here. Just bear with me as we
+47:41 
+
+47:41 make this drawing a little bit more
+47:42 
+
+47:42 clutter, but that's how it is. So AVR
+47:45 
+
+47:45 gets a feedback
+47:48 
+
+47:48 with current transformers. So he knows
+47:50 
+
+47:50 that when there's an increase on the
+47:52 
+
+47:52 line or decrease on the line in terms of
+47:55 
+
+47:55 from the load center increase or
+47:57 
+
+47:57 decrease in demand and this AVR
+47:59 
+
+47:59 automatically
+48:01 
+
+48:01 increase or decrease
+48:04 
+
+48:04 this excitation current that is fed to
+48:08 
+
+48:08 the coil of this rotor. So why when it
+48:11 
+
+48:11 does that say this you move from 10 amps
+48:14 
+
+48:14 from 10 it goes to 100. So if I move
+48:18 
+
+48:18 from 10 amps to 100 amps, would this
+48:21 
+
+48:21 magnetic field that was with 10 amps be
+48:25 
+
+48:25 stronger or weaker
+48:28 
+
+48:28 with 100 amps?
+48:32 
+
+48:32 >> Should be stronger, sir.
+48:33 
+
+48:33 >> Right. That's obvious. Yes. So that's
+48:36 
+
+48:36 correct. So it is obvious. If I increase
+48:38 
+
+48:38 my current, I will have a magnetic field
+48:41 
+
+48:41 here that is created. The magnetic field
+48:44 
+
+48:44 strength.
+48:47 
+
+48:47 you have a stronger magnetic field
+48:49 
+
+48:49 producing here. All right?
+48:52 
+
+48:52 meaning that the and I'm going to
+48:55 
+
+48:55 introduce here the term my electrootive
+48:60 
+
+48:60 force that I'm now creating
+49:04 
+
+49:04 between my induced the induced current
+49:07 
+
+49:07 here the electromotive force that I'm
+49:10 
+
+49:10 creating here because of the stronger
+49:13 
+
+49:13 electromagnetic force um magnetic field
+49:16 
+
+49:16 that electromotive force becomes
+49:19 
+
+49:19 stronger
+49:23 
+
+49:23 All right. So, let me repeat this here.
+49:27 
+
+49:27 My demand in my plant has moved from a
+49:31 
+
+49:31 100 amps when I had one motor running
+49:34 
+
+49:34 and everybody's pressing startup plant
+49:36 
+
+49:36 is operating. My demand gone to,400 amps
+49:40 
+
+49:40 mean I'm requiring from my generator
+49:42 
+
+49:42 1,400 amps.
+49:46 
+
+49:46 So when I require 1400 amps, my
+49:49 
+
+49:49 excitation current can no longer stay at
+49:52 
+
+49:52 10 amps. I have to move to 100 amps. And
+49:56 
+
+49:56 to move to 100 amps, I have a device on
+49:59 
+
+49:59 my generator.
+50:01 
+
+50:01 My entire generator comes with a
+50:03 
+
+50:03 generator called an automatic voltage
+50:05 
+
+50:05 regulator.
+50:08 
+
+50:08 This is a guy that is responsible for
+50:11 
+
+50:11 controlling the current, the direct
+50:13 
+
+50:13 current DC direct current
+50:17 
+
+50:17 to the rotor coil, the field coil
+50:21 
+
+50:21 to increase the magnetic strength. When
+50:24 
+
+50:24 this magnetic field strength is
+50:26 
+
+50:26 increased, [snorts]
+50:28 
+
+50:28 all right, my flux linkages is increased
+50:32 
+
+50:32 and my electromotive forces increased.
+50:36 
+
+50:36 And in that way and then we get on to
+50:38 
+
+50:38 some more details. I can increase the
+50:40 
+
+50:40 current that is coming out of my STA
+50:42 
+
+50:42 here and supply the additional load. So
+50:46 
+
+50:46 that's my AVR does that. But the
+50:48 
+
+50:48 question is
+50:50 
+
+50:50 where does the AVR gets its power from?
+50:54 
+
+50:54 The automatic voltage regulator.
+50:57 
+
+50:57 All right. He has to get his power from
+50:58 
+
+50:58 somewhere to produce. And that's where
+51:01 
+
+51:01 we come now to our again our excitation
+51:05 
+
+51:05 system
+51:06 
+
+51:06 that generator
+51:08 
+
+51:08 incorporates.
+51:11 
+
+51:11 What type of excitation system? But
+51:14 
+
+51:14 first you remember you could only have
+51:16 
+
+51:16 direct current that is going to your
+51:19 
+
+51:19 alternator field coil your rotor sorry
+51:21 
+
+51:21 your your alternator your your rotor
+51:23 
+
+51:23 coils here. only direct current but I
+51:27 
+
+51:27 could use different method of producing
+51:31 
+
+51:31 that direct current different excitation
+51:33 
+
+51:33 method to my AVR to control the DC
+51:38 
+
+51:38 current that is flowing here through
+51:40 
+
+51:40 here all right and that has to be
+51:42 
+
+51:42 constantly controlling that because
+51:45 
+
+51:45 throughout the day [snorts] all right
+51:47 
+
+51:47 load increases and load decreases and
+51:51 
+
+51:51 when I mention the word load for those
+51:54 
+
+51:54 that don't understand those these terms.
+51:56 
+
+51:56 Your load is your consumption center.
+51:59 
+
+51:59 Basically, these are equipment that
+52:02 
+
+52:02 consume power.
+52:05 
+
+52:05 That's your load like motors, lights,
+52:08 
+
+52:08 fans, computers, you know,
+52:12 
+
+52:12 the works. [snorts]
+52:14 
+
+52:14 These are the guys that consume power.
+52:16 
+
+52:16 You refer to them as your load.
+52:19 
+
+52:19 All right. So now I need to produce or
+52:23 
+
+52:23 they need to create that excitation
+52:25 
+
+52:25 current so my automatic voltage
+52:27 
+
+52:27 regulator can regulate that current
+52:30 
+
+52:30 based on the demand on my plant.
+52:35 
+
+52:35 I want to move one step further. I'm
+52:38 
+
+52:38 going to clean this board out. Any
+52:39 
+
+52:39 question at this point?
+52:47 
+
+52:47 >> No sir. [clears throat]
+52:51 
+
+52:51 Fair so far, sir. Ernesto Felix, how
+52:55 
+
+52:55 about [snorts] you?
+52:58 
+
+52:58 >> You okay?
+53:01 
+
+53:01 Brandon.
+53:02 
+
+53:02 >> Okay,
+53:03 
+
+53:03 >> Brandon.
+53:05 
+
+53:05 Das
+53:10 
+
+53:10 Sadik.
+53:11 
+
+53:11 >> Yes, sir. Okay,
+53:13 
+
+53:13 >> Sadi. Sadiki Duncan, how about you?
+53:18 
+
+53:18 Uh, impart I'm driving at the moment.
+53:20 
+
+53:20 >> Oh, you're driving.
+53:22 
+
+53:22 >> Yes, sir. I'm running.
+53:23 
+
+53:23 >> Okay. So, you can't see what's happening
+53:25 
+
+53:25 on the board. You can only hear me. All
+53:26 
+
+53:26 right. So, what I'm going to do now, I'm
+53:28 
+
+53:28 going to clean this up. It's a little
+53:29 
+
+53:29 bit clutter here. All right. And we're
+53:31 
+
+53:31 going to move to a little bit more
+53:33 
+
+53:33 detail
+53:35 
+
+53:35 explanation as to what's happening here.
+53:37 
+
+53:37 Spirit.
+53:38 
+
+53:38 >> All right. A quick one while you're
+53:39 
+
+53:39 doing that, sir. Would I be correct in
+53:41 
+
+53:41 saying that excitation only refers to
+53:43 
+
+53:43 input?
+53:45 
+
+53:45 Excitation current only refers to input
+53:47 
+
+53:47 current.
+53:48 
+
+53:48 >> Input current. What do you mean? Input
+53:50 
+
+53:50 current. Input to what? The field coil.
+53:53 
+
+53:53 >> That's correct.
+53:58 
+
+53:58 >> Yeah. If you want to give it a name and
+53:60 
+
+54:00 call it input current, as long as you
+54:01 
+
+54:01 understand what is input current to you,
+54:04 
+
+54:04 >> that is fine by me. But you must
+54:06 
+
+54:06 understand what he meant by input
+54:07 
+
+54:07 current. If that is that's fine by you.
+54:08 
+
+54:08 It's not really categorized, you know,
+54:10 
+
+54:10 as input current. If you want
+54:15 
+
+54:15 ation system and you want a quality
+54:16 
+
+54:16 input current that is fine. Right after
+54:18 
+
+54:18 that, thank you.
+54:19 
+
+54:19 >> So, let me So, what I'm going to do now,
+54:21 
+
+54:21 I'm just going to draw the alternator by
+54:23 
+
+54:23 itself. I know we had a lot of clutter
+54:25 
+
+54:25 just now. All right. I'm going to put
+54:28 
+
+54:28 back here my rotor.
+54:32 
+
+54:32 All right. Just to draw it. This is my
+54:35 
+
+54:35 rotor. It's not touching and it never
+54:36 
+
+54:36 touch. I want to explain a little bit
+54:38 
+
+54:38 here. My rotor R O T O R. This is my
+54:42 
+
+54:42 stator here.
+54:44 
+
+54:44 This is the guy that is turning. This
+54:46 
+
+54:46 guy's fixed. All right. All my coils
+54:49 
+
+54:49 here
+54:52 
+
+54:52 fixed
+54:54 
+
+54:54 onto the I have some pictures. You
+54:56 
+
+54:56 You'll see that. And then I have coils
+54:58 
+
+54:58 here.
+54:60 
+
+54:60 Couple wires
+55:02 
+
+55:02 cause a couple wires. All right. I don't
+55:04 
+
+55:04 want to get back to where it was before
+55:06 
+
+55:06 with the clutter. So, let's start at
+55:07 
+
+55:07 this point. So I mentioned
+55:11 
+
+55:11 here I bring this two wire out. Let me
+55:13 
+
+55:13 see if I can get a different color here
+55:14 
+
+55:14 for for demonstration.
+55:17 
+
+55:17 All right. These two wires that are
+55:18 
+
+55:18 coming out here. All right.
+55:22 
+
+55:22 These two wires, my live and my neutral,
+55:26 
+
+55:26 right? Elisha Clark
+55:32 
+
+55:32 Shaan Buen.
+55:36 
+
+55:36 Yeah. my life. Am I a neutral? Positive.
+55:41 
+
+55:41 >> Your name is Shakan or Elisha?
+55:45 
+
+55:45 >> I thought it was open question. My bad.
+55:47 
+
+55:47 >> I thought that was your name. All right.
+55:50 
+
+55:50 So, Madonna Alstein live and neutral is
+55:53 
+
+55:53 correct.
+55:58 
+
+55:58 Seion Smith.
+56:01 
+
+56:01 Come on. You guys need to respond or we
+56:02 
+
+56:02 need to move on. I need for you to
+56:04 
+
+56:04 understand this principle before we move
+56:05 
+
+56:05 on. This is foundation knowledge here.
+56:07 
+
+56:07 All right. Don't be afraid to answer.
+56:10 
+
+56:10 Anoir
+56:11 
+
+56:11 Aziz
+56:20 
+
+56:20 Clyde Robinson. Robertson.
+56:24 
+
+56:24 Am I correct in labeling the way I'm
+56:25 
+
+56:25 labeling right now?
+56:26 
+
+56:26 >> Oh, um, my mic was off. That was
+56:28 
+
+56:28 correct. Yes, sir.
+56:28 
+
+56:28 >> You're correct. Okay, I'm correct. Clyde
+56:30 
+
+56:30 Clyde Robertson.
+56:33 
+
+56:33 >> Yes, sir. Great.
+56:34 
+
+56:34 >> I'm correct. Draj gans
+56:41 
+
+56:41 >> uh think it's supposed to be positive
+56:44 
+
+56:44 and negative.
+56:46 
+
+56:46 >> All right. So I have here. All right.
+56:49 
+
+56:49 Don't don't be worried about life
+56:51 
+
+56:51 neutral. If you guys had know
+56:52 
+
+56:52 everything, you would not have been in
+56:53 
+
+56:53 this class. So don't worry about it.
+56:54 
+
+56:54 Just don't be afraid to answer. That's
+56:56 
+
+56:56 all I'm saying. All right. I'm saying
+56:58 
+
+56:58 one is saying positive negative. Brandon
+57:04 
+
+57:04 >> supposed to or negative.
+57:05 
+
+57:05 >> Nathan quick the group
+57:08 
+
+57:08 >> positive or negative.
+57:10 
+
+57:10 >> Dron Josiah
+57:12 
+
+57:12 Don Don
+57:14 
+
+57:14 >> positive or negative sir.
+57:16 
+
+57:16 >> Sana Patil
+57:19 
+
+57:19 Sanjanna. Sorry.
+57:21 
+
+57:21 >> Negative.
+57:21 
+
+57:21 >> Positive or negative? Elisha Clark go
+57:23 
+
+57:23 back to you.
+57:26 
+
+57:26 Elisa. Elisha. No. All right.
+57:30 
+
+57:30 So we got to remember as we mentioned on
+57:33 
+
+57:33 your rotor coil here right this this
+57:35 
+
+57:35 coil here we have to have direct current
+57:39 
+
+57:39 all right DC current all right I'm it's
+57:42 
+
+57:42 worth repeating this from the beginning
+57:43 
+
+57:43 after this I'm not going to repeat it
+57:44 
+
+57:44 you know all right so for you you must
+57:48 
+
+57:48 have DC current on your alternator um
+57:50 
+
+57:50 your rotor coils all right and always at
+57:53 
+
+57:53 DC when you're dealing with direct
+57:55 
+
+57:55 current all right when you're dealing
+57:57 
+
+57:57 with direct current you're dealing with
+57:60 
+
+57:60 positive and negative. You're dealing
+58:01 
+
+58:01 with AC, alternating current. You're
+58:03 
+
+58:03 working with life and you're working
+58:05 
+
+58:05 with neutral. All right? So, always
+58:08 
+
+58:08 remember that. I've seen too many
+58:10 
+
+58:10 mistakes over the years with with these
+58:12 
+
+58:12 terms. All right? So, I have a positive
+58:14 
+
+58:14 here and I have a negative here. This is
+58:16 
+
+58:16 my excitation
+58:19 
+
+58:19 current I positive and negative because
+58:22 
+
+58:22 it's a DC direct current. Direct current
+58:26 
+
+58:26 positive negative alternating current
+58:29 
+
+58:29 live and neutral. All right. So I'm
+58:32 
+
+58:32 going in my direction here.
+58:35 
+
+58:35 So
+58:38 
+
+58:38 I mentioned that I moved my excitation
+58:40 
+
+58:40 current previously from 10 amps to 100
+58:44 
+
+58:44 amps here
+58:46 
+
+58:46 because of the demand
+58:49 
+
+58:49 that is from my stator here in my load
+58:51 
+
+58:51 center L1 L2 L3 and my neutral end
+58:55 
+
+58:55 because of that demand in the on the
+58:58 
+
+58:58 load is demanding more current
+59:00 
+
+59:00 I have moved my excitation current from
+59:02 
+
+59:02 10 amps to 100 amps. So I have a
+59:04 
+
+59:04 stronger
+59:07 
+
+59:07 magnetic field produced around this coil
+59:10 
+
+59:10 here and this is turning at 1,000 RPM.
+59:15 
+
+59:15 So what happen in an induced
+59:17 
+
+59:17 induce current into the coils of the
+59:20 
+
+59:20 stator.
+59:22 
+
+59:22 So the principle here is that electrons
+59:27 
+
+59:27 all right
+59:29 
+
+59:29 the concept is that when you talk about
+59:31 
+
+59:31 induced current
+59:35 
+
+59:35 all right induced current sometimes
+59:37 
+
+59:37 there is this
+59:39 
+
+59:39 thinking that electrons move from here
+59:44 
+
+59:44 to here
+59:46 
+
+59:46 into the state of coils. Is that
+59:48 
+
+59:48 correct?
+59:52 
+
+59:52 No sir,
+59:54 
+
+59:54 the magnetic field causes the electrons
+59:56 
+
+59:56 in the static coil to move.
+60:01 
+
+60:01 All right.
+60:02 
+
+60:02 So let's take that out of our if it is
+60:05 
+
+60:05 ever part of our you know thinking that
+60:08 
+
+60:08 induced current meaning the electrons
+60:10 
+
+60:10 move from the rotor coil into the sta
+60:15 
+
+60:15 coil that's not the case. All right. So
+60:18 
+
+60:18 we can establish here what happens is in
+60:21 
+
+60:21 my copper wire CU in my copper wire. All
+60:26 
+
+60:26 right, of course we have and this is
+60:30 
+
+60:30 basic here. We're going back to basic
+60:33 
+
+60:33 make made up of atoms like yourself,
+60:36 
+
+60:36 myself, this white board here and my
+60:39 
+
+60:39 copper wire. All right, we have atoms
+60:42 
+
+60:42 that make up this copper wire. Of
+60:44 
+
+60:44 course, on this atom here, of course, I
+60:47 
+
+60:47 have my nucleus. Let's say my nucleus in
+60:50 
+
+60:50 the middle here. I have my protons, I
+60:52 
+
+60:52 believe, here are my neutrons. All
+60:54 
+
+60:54 right. And then on the out on the shells
+60:57 
+
+60:57 of this this guy here or this atom, I
+61:00 
+
+61:00 have my electrons here. All right, I
+61:03 
+
+61:03 think I got eight on the second ring.
+61:07 
+
+61:07 1 2 3 4 5 6 7. going to add another one
+61:10 
+
+61:10 and then the rings based on the on C. I
+61:13 
+
+61:13 can't remember what the automic number
+61:14 
+
+61:14 is that will determine the number of
+61:17 
+
+61:17 electrons on those shells. All right, I
+61:20 
+
+61:20 know we we started with a two then they
+61:22 
+
+61:22 go to some eights and then believe some
+61:23 
+
+61:23 16s and then some some few electrons on
+61:26 
+
+61:26 the outer shell.
+61:28 
+
+61:28 Now the last shell, the last ring,
+61:31 
+
+61:31 sorry. All right, if I could use that
+61:33 
+
+61:33 term, I have some electrons there and
+61:36 
+
+61:36 those are further away from my nucleus.
+61:40 
+
+61:40 [snorts] All right, this is my nucleus
+61:42 
+
+61:42 here and my proton has what kind of
+61:45 
+
+61:45 charge? Positive or negative?
+61:48 
+
+61:48 >> Positive.
+61:49 
+
+61:49 >> Positive.
+61:50 
+
+61:50 >> All right, my protons positive. My
+61:52 
+
+61:52 electrons is
+61:55 
+
+61:55 >> negative.
+61:56 
+
+61:56 >> Negative.
+61:56 
+
+61:56 >> Negative.
+61:57 
+
+61:57 >> Negative.
+61:57 
+
+61:57 >> Nice. So my electrons here, this is a
+61:60 
+
+61:60 negative. So, as I'm my ring, the rings
+62:03 
+
+62:03 that are closer
+62:06 
+
+62:06 to the nucleus will attract because this
+62:09 
+
+62:09 is a positive and a negative. They will
+62:11 
+
+62:11 attract. Yes or no?
+62:14 
+
+62:14 >> Yes.
+62:15 
+
+62:15 >> Right. They will attract. They will hold
+62:16 
+
+62:16 these electrons. These electrons be
+62:18 
+
+62:18 stronger in these shells that are closer
+62:22 
+
+62:22 to the nucleus. But as I go farther
+62:24 
+
+62:24 away, all right, I go further away from
+62:27 
+
+62:27 this atom. All right. This attractive
+62:31 
+
+62:31 force on the outer ring or on the veence
+62:34 
+
+62:34 or we call the veence electrons. Those
+62:35 
+
+62:35 electron in the outer ring, they're not
+62:38 
+
+62:38 so strongly
+62:41 
+
+62:41 attached
+62:43 
+
+62:43 to this nucleus. All right? And the
+62:45 
+
+62:45 proton is not hold that. It's not
+62:46 
+
+62:46 holding it together in place. So in
+62:50 
+
+62:50 theory, what happens here? I'm going to
+62:52 
+
+62:52 take this out.
+62:55 
+
+62:55 And let's say I have
+62:57 
+
+62:57 several
+63:01 
+
+63:01 copper, copper, copper, copper, copper,
+63:05 
+
+63:05 copper. All right, these are the atoms
+63:07 
+
+63:07 here. All right, we get down to the very
+63:09 
+
+63:09 basic of this here. You must remember
+63:10 
+
+63:10 this here. Foundation knowledge. All
+63:12 
+
+63:12 right.
+63:14 
+
+63:14 And I'm not going to draw back the
+63:16 
+
+63:16 shells here, but on the outer shell,
+63:18 
+
+63:18 these veence electrons there in in a
+63:21 
+
+63:21 normal copper wire, if I hold up a piece
+63:23 
+
+63:23 of copper wire, all right, are
+63:26 
+
+63:26 constantly flowing in randomly within
+63:30 
+
+63:30 the wire and it's exchanging between
+63:34 
+
+63:34 these here the outer shell. These loose
+63:36 
+
+63:36 electrons are constantly randomly moving
+63:40 
+
+63:40 in any direction. All right, that's on
+63:44 
+
+63:44 the outer shell. Those veence electrons
+63:46 
+
+63:46 are constantly moving randomly.
+63:49 
+
+63:49 Now I have here an excitation current
+63:54 
+
+63:54 applied to this copper coil. This is CU.
+63:56 
+
+63:56 My copper coil, same coils with all
+63:58 
+
+63:58 these atoms here. And applying that
+64:01 
+
+64:01 current here
+64:03 
+
+64:03 to this copper coil. All right. And
+64:05 
+
+64:05 remember the word
+64:08 
+
+64:08 the word is excitation.
+64:11 
+
+64:11 That's where these terms are coming
+64:12 
+
+64:12 from. All right. I'm applying that
+64:15 
+
+64:15 current to this copper coil here. And
+64:17 
+
+64:17 this copper coil now created
+64:20 
+
+64:20 this magnetic field here. All right. And
+64:24 
+
+64:24 this magnetic field is constant because
+64:26 
+
+64:26 my rotor is turning at 1,000 RPM.
+64:31 
+
+64:31 All right. is cutting the stator.
+64:34 
+
+64:34 So what happens this this this
+64:37 
+
+64:37 magnetic field the flux linkages when it
+64:41 
+
+64:41 cuts across this conductor as stationary
+64:45 
+
+64:45 it creates an electromotive force.
+64:47 
+
+64:47 [snorts]
+64:49 
+
+64:49 This electromotive force started to
+64:51 
+
+64:51 align and these are copper wire here
+64:54 
+
+64:54 also. All right. Copper these electrons
+64:57 
+
+64:57 that is randomly moving is no longer
+65:00 
+
+65:00 randomly moving but it will just move in
+65:03 
+
+65:03 one direction
+65:05 
+
+65:05 or a reverse direction. It's either one
+65:09 
+
+65:09 direction. All right, which is let me
+65:11 
+
+65:11 draw it here. It's either there or here.
+65:15 
+
+65:15 All right.
+65:17 
+
+65:17 One direction this way and then it
+65:19 
+
+65:19 reverses
+65:20 
+
+65:20 because of this excitation
+65:23 
+
+65:23 that is produc that is created by the
+65:27 
+
+65:27 the excit the magnetic field is created
+65:28 
+
+65:28 by the excitation current. All right.
+65:32 
+
+65:32 And induced
+65:34 
+
+65:34 current creates an electromotive force
+65:36 
+
+65:36 and this electrons that is in this guy
+65:39 
+
+65:39 here start to align themselves and start
+65:42 
+
+65:42 to move. So the ones on the outer shell
+65:44 
+
+65:44 start to move in one direction up or it
+65:48 
+
+65:48 comes back down and up or down. But the
+65:51 
+
+65:51 return and I should put the return here
+65:54 
+
+65:54 on this neutral here. All right. Let's
+65:56 
+
+65:56 put this like that here.
+66:00 
+
+66:00 All right.
+66:02 
+
+66:02 So we establish that with this
+66:05 
+
+66:05 excitation current applied to the rotor
+66:07 
+
+66:07 field the rotor coil here create this
+66:10 
+
+66:10 magnetic field as the magnetic field
+66:12 
+
+66:12 strength increases it forces more the
+66:16 
+
+66:16 difference here is this here from 10
+66:19 
+
+66:19 arms to 100 ohms it forces more of the
+66:23 
+
+66:23 copper the electrons in the copper atoms
+66:26 
+
+66:26 here to move in one direction and
+66:28 
+
+66:28 reverses in the other direction because
+66:30 
+
+66:30 it's a stronger force
+66:32 
+
+66:32 That's a force that we refer to as our
+66:36 
+
+66:36 electromotive
+66:38 
+
+66:38 force and in this case
+66:41 
+
+66:41 our voltage
+66:44 
+
+66:44 all right which is jewles per kilum
+66:47 
+
+66:47 which is the work done all right
+66:51 
+
+66:51 is basically responsible for that effect
+66:56 
+
+66:56 of forcing the electrons higher the
+66:58 
+
+66:58 voltage more force that is created. Of
+67:02 
+
+67:02 course with increase of the magnetic
+67:04 
+
+67:04 field strength that's created that
+67:06 
+
+67:06 electromotive force and it pushes these
+67:08 
+
+67:08 electrons in one direction align them
+67:11 
+
+67:11 they're no longer random all right
+67:15 
+
+67:15 up or down and that is created the up
+67:19 
+
+67:19 and down movement in terms of the
+67:21 
+
+67:21 current because as long the electron is
+67:24 
+
+67:24 passing through these copper wires here.
+67:27 
+
+67:27 All right, you must remember this here.
+67:29 
+
+67:29 As long as the electrons are passing
+67:32 
+
+67:32 this copper wire, you start to produce
+67:34 
+
+67:34 current I.
+67:36 
+
+67:36 All right, your current
+67:41 
+
+67:41 and your current
+67:43 
+
+67:43 remember this here is the flow of
+67:45 
+
+67:45 electrons in a given time.
+67:50 
+
+67:50 So if I have a stronger magnetic field,
+67:54 
+
+67:54 more induced current, more flux
+67:57 
+
+67:57 linkages, more electro, a stronger
+67:60 
+
+67:60 electromotive force, then I'm pushing
+68:03 
+
+68:03 more of these free electrons on the
+68:05 
+
+68:05 outer shell of the copper atoms and
+68:07 
+
+68:07 these and there millions of millions and
+68:08 
+
+68:08 millions of them on this copper wire.
+68:10 
+
+68:10 They're forcing them in one direction
+68:13 
+
+68:13 and I will just and they move in a
+68:15 
+
+68:15 different direction. I'll get to that in
+68:16 
+
+68:16 a minute. All right. So in a given time
+68:19 
+
+68:19 the the number of electrons that move
+68:22 
+
+68:22 past say let's say you this point here
+68:24 
+
+68:24 to this point here in that given time
+68:26 
+
+68:26 that's where you you start to say this
+68:28 
+
+68:28 is my current reading. So your current
+68:32 
+
+68:32 basically is a flow of electrons and
+68:35 
+
+68:35 this flow is created by this excitation
+68:38 
+
+68:38 current here that creates a magnetic
+68:39 
+
+68:39 field. Stronger the excitation current,
+68:42 
+
+68:42 stronger the magnetic field, stronger
+68:44 
+
+68:44 the magnetic field. Stronger is the
+68:46 
+
+68:46 electromotive force. Stronger the
+68:48 
+
+68:48 [snorts] electromotive force forces more
+68:51 
+
+68:51 of these free electrons around the
+68:52 
+
+68:52 cotton copper atom to be released and
+68:56 
+
+68:56 move along this wire.
+68:59 
+
+68:59 So one amp when they talk about current
+69:02 
+
+69:02 the unit for measurement of current is
+69:04 
+
+69:04 amp. So 1
+69:07 
+
+69:07 1 m is equivalent to all right 6.24 2 4
+69:14 
+
+69:14 * 10 to the 18
+69:18 
+
+69:18 electrons that's e electrons here one
+69:23 
+
+69:23 amp all right
+69:26 
+
+69:26 you refer to as one amp is the amount of
+69:29 
+
+69:29 electrons that flow through a certain
+69:32 
+
+69:32 point in a given time all right and
+69:36 
+
+69:36 which is basically one kum and one kum
+69:38 
+
+69:38 is 6.24 24 * * 18 electron. So think
+69:41 
+
+69:41 about it. We're into the billions and
+69:43 
+
+69:43 billions of electron just for one amp.
+69:46 
+
+69:46 So meaning that the electrons that
+69:48 
+
+69:48 passes here, you know, you need to have
+69:50 
+
+69:50 a lot of free electrons to move and to
+69:54 
+
+69:54 release those free electron these
+69:56 
+
+69:56 electrons on the outer shell of the
+69:57 
+
+69:57 copper atom. You need a strong force to
+69:60 
+
+69:60 push them. And the more force you get
+70:02 
+
+70:02 which is the electromotive force all
+70:04 
+
+70:04 right that you produce through this
+70:07 
+
+70:07 magnetic field increase the magnetic
+70:09 
+
+70:09 field all right you have more current
+70:12 
+
+70:12 produced so if I move from 1 amp and I
+70:14 
+
+70:14 move to uh I required earlier I need I
+70:18 
+
+70:18 required 1,400 amps
+70:21 
+
+70:21 when I start up in the morning so this
+70:24 
+
+70:24 will basically mean that it's 1,400
+70:26 
+
+70:26 * 6.24 24 * 10^ 18 electrons to flow
+70:32 
+
+70:32 past this point in a given time.
+70:36 
+
+70:36 That's current flow.
+70:40 
+
+70:40 Question.
+70:51 
+
+70:51 >> No sir. Following your support. [music]
+70:55 
+
+70:55 Blair, any question from you?
+70:59 
+
+70:59 >> No sir. So far it's clear.
+71:01 
+
+71:01 >> Yeah. T the T theory theory.
+71:08 
+
+71:08 Any question from you?
+71:13 
+
+71:13 >> All right. Your name after that theory
+71:15 
+
+71:15 Henry Henry that guy from France.
+71:20 
+
+71:20 >> No sir. All right. Good. So we're clear
+71:23 
+
+71:23 up to this point. All right. So, we
+71:24 
+
+71:24 establish a few things here. How we
+71:26 
+
+71:26 actually produce a current. All right.
+71:29 
+
+71:29 And we at the point where we need to get
+71:30 
+
+71:30 the excitation current. We're going to
+71:32 
+
+71:32 go back to this here. Now, this
+71:35 
+
+71:35 excitation current is the key guy
+71:37 
+
+71:37 because we have different system or
+71:41 
+
+71:41 recall methods of creating or producing
+71:45 
+
+71:45 this excitation current.
+71:48 
+
+71:48 All right. So I could clear this out and
+71:50 
+
+71:50 we move on
+71:53 
+
+71:53 smartly. Any question in the interim as
+71:56 
+
+71:56 we clear this out?
+72:01 
+
+72:01 No, you good.
+72:19 
+
+72:19 All right. So,
+72:24 
+
+72:24 we're going to I'm going to expand a
+72:26 
+
+72:26 little bit now and we deal with this
+72:28 
+
+72:28 excitation current. This is the the
+72:31 
+
+72:31 mystery guy here. Where [clears throat]
+72:33 
+
+72:33 does this exitation current come from?
+72:41 
+
+72:41 All right. So, I'm going to put back a
+72:42 
+
+72:42 block diagram here.
+72:45 
+
+72:45 All right. So, I'm I need to bring back
+72:46 
+
+72:46 the prime mover into play. So, I'm just
+72:48 
+
+72:48 going to a small block here for the
+72:50 
+
+72:50 prime mover single line. All right.
+72:57 
+
+72:57 I'm just going to make it a single
+72:58 
+
+72:58 block. And I have here my rotor, my
+73:03 
+
+73:03 stator. This is my shaft here.
+73:06 
+
+73:06 This is my P here. And in typical system
+73:10 
+
+73:10 and now we need to determine and
+73:13 
+
+73:13 remember earlier we categorize
+73:15 
+
+73:15 excitation [snorts and clears throat]
+73:17 
+
+73:17 system under a few categories here we
+73:19 
+
+73:19 have AC we have DC and we can say static
+73:25 
+
+73:25 all right some books will
+73:28 
+
+73:28 will call it rotating you know static
+73:32 
+
+73:32 some say shant some say compound
+73:34 
+
+73:34 excitation
+73:36 
+
+73:36 we categorize them under AC, DC and
+73:39 
+
+73:39 static
+73:41 
+
+73:41 under the understanding that
+73:45 
+
+73:45 on my rotor again my field coil here has
+73:50 
+
+73:50 to have positive and negative which is
+73:55 
+
+73:55 DC direct current.
+73:58 
+
+73:58 Whatever method of exitation I'm using
+74:02 
+
+74:02 at the end of the day when the generator
+74:06 
+
+74:06 start you must have DC or direct current
+74:10 
+
+74:10 on the coils of the rotor.
+74:13 
+
+74:13 All right, you do not want AC. All
+74:17 
+
+74:17 right, which is the reason why you do
+74:20 
+
+74:20 not want AC current here, which we
+74:21 
+
+74:21 haven't touched yet, is because when
+74:23 
+
+74:23 that current falls to this zero point
+74:26 
+
+74:26 here and gets onto the negative half
+74:29 
+
+74:29 cycle,
+74:31 
+
+74:31 your magnetic field that is created
+74:34 
+
+74:34 around this rotor coil here,
+74:37 
+
+74:37 all right, will collapse basically
+74:40 
+
+74:40 [snorts] because when it reaches this
+74:41 
+
+74:41 point, it collapses.
+74:43 
+
+74:43 There's no magnetic field. There's no
+74:46 
+
+74:46 induced current into the STA coil. All
+74:50 
+
+74:50 right. And then you have,
+74:53 
+
+74:53 you know, your bulb at home on, off, on,
+74:58 
+
+74:58 off. Nice Christmas light. You really
+75:00 
+
+75:00 don't want that. And then you also have
+75:02 
+
+75:02 a effect where you have collapsing.
+75:05 
+
+75:05 A collapsing magnetic field
+75:08 
+
+75:08 could cause another effect of induced
+75:10 
+
+75:10 current. You can induce a current into
+75:13 
+
+75:13 you know the the rotor. you have to
+75:15 
+
+75:15 reverse current flow, right? You don't
+75:18 
+
+75:18 want these things to happen. Even though
+75:20 
+
+75:20 you have to remember and I really didn't
+75:22 
+
+75:22 want to get into a little more detail on
+75:24 
+
+75:24 when they create, you know, these laws
+75:27 
+
+75:27 of lens laws and these things when they
+75:29 
+
+75:29 guys study this principle. All right.
+75:31 
+
+75:31 They're saying that you in in in
+75:34 
+
+75:34 electrical in in in induction the
+75:36 
+
+75:36 induction principle the current is in
+75:39 
+
+75:39 juice [snorts] in this coil. All right.
+75:43 
+
+75:43 he creates his own electro magnetic
+75:46 
+
+75:46 field that opposes the the basically
+75:49 
+
+75:49 main field that creates it. That's
+75:52 
+
+75:52 basically the theory. But if you're
+75:54 
+
+75:54 thinking now that when you use an
+75:56 
+
+75:56 alternating current on the field coil,
+75:59 
+
+75:59 right? And this field start to collapse,
+76:02 
+
+76:02 right? You have a lot of induced current
+76:04 
+
+76:04 back into the coil of the rotor and you
+76:08 
+
+76:08 can have problems downstream. All right?
+76:10 
+
+76:10 And we could call we have you can have
+76:12 
+
+76:12 several problems in in generators. You
+76:14 
+
+76:14 can have reverse varss
+76:17 
+
+76:17 and we can also you know reverse current
+76:19 
+
+76:19 flow. You don't want to motoriz your
+76:22 
+
+76:22 generator. All these things could
+76:23 
+
+76:23 happen. So it's very very important that
+76:26 
+
+76:26 and understand the difference where you
+76:28 
+
+76:28 don't want this field to collapse. But
+76:30 
+
+76:30 at the same time you don't want stable
+76:32 
+
+76:32 the word that was used earlier stable
+76:33 
+
+76:33 current. You want control current to the
+76:37 
+
+76:37 excitation control excitation
+76:41 
+
+76:41 to the rotor coils. All right. So this
+76:44 
+
+76:44 here at this point is a no. But then we
+76:47 
+
+76:47 going to get on to this principle here.
+76:49 
+
+76:49 So the idea is that we must have DC
+76:52 
+
+76:52 current to the coil and how we get that
+76:54 
+
+76:54 there comes down to the principle of
+76:58 
+
+76:58 creating these excitation current. All
+77:00 
+
+77:00 right. So when we use DC and let's start
+77:05 
+
+77:05 with AC I'm just going to randomly pick
+77:08 
+
+77:08 one here the word AC
+77:12 
+
+77:12 excitation system
+77:15 
+
+77:15 but we know that our current the current
+77:17 
+
+77:17 that comes here has to be DC. So
+77:19 
+
+77:19 whatever this is at the end of the day
+77:22 
+
+77:22 on my coil here I must have DC.
+77:26 
+
+77:26 So, how this storm come in? AC,
+77:28 
+
+77:28 alternating current excitation system.
+77:31 
+
+77:31 And I I brought out deliberately a piece
+77:34 
+
+77:34 out here on the alternator. All right.
+77:39 
+
+77:39 On this alternator here, you can have so
+77:41 
+
+77:41 you'll see here on some al mediumiz
+77:44 
+
+77:44 generators,
+77:45 
+
+77:45 uh even some large size generator, an
+77:48 
+
+77:48 additional part at the back there coup
+77:50 
+
+77:50 onto this shaft here, the rotor shaft.
+77:54 
+
+77:54 All right.
+77:55 
+
+77:55 You'll find here at this point here is
+77:58 
+
+77:58 where our excitation system is.
+78:05 
+
+78:05 All right.
+78:07 
+
+78:07 And this the excitation system varies.
+78:12 
+
+78:12 All right. It varies depends on the
+78:15 
+
+78:15 manufacturer
+78:16 
+
+78:16 of the generator.
+78:18 
+
+78:18 The use of the generator utility
+78:20 
+
+78:20 generator need large excitation current
+78:23 
+
+78:23 because we're in the megaww. All right.
+78:25 
+
+78:25 All right, in terms of sizing of
+78:26 
+
+78:26 generator and the output current can be
+78:28 
+
+78:28 in the thousands of amps. All right, so
+78:31 
+
+78:31 you just don't just get a small
+78:33 
+
+78:33 excitation currently going into the
+78:34 
+
+78:34 thousands of amps here. And these amps
+78:37 
+
+78:37 has to be fed from somewhere
+78:40 
+
+78:40 to get to this coil here. Okay, this is
+78:42 
+
+78:42 a principle. Without a magnetic field,
+78:45 
+
+78:45 we cannot have induced current. So we
+78:48 
+
+78:48 have to have the magnetic field. So we
+78:50 
+
+78:50 have to have excitation current. And
+78:52 
+
+78:52 where it is coming from is what we are
+78:54 
+
+78:54 now determining. If I use one example of
+78:56 
+
+78:56 a AC excitation system
+78:59 
+
+78:59 on this section of the generator here
+79:01 
+
+79:01 and I think I have a picture somewhere.
+79:03 
+
+79:03 Let me see if I it's on this here.
+79:05 
+
+79:05 Actually, if you look here on this
+79:07 
+
+79:07 picture here on your screen, I'm on you
+79:10 
+
+79:10 see my mouse on screen right now
+79:15 
+
+79:15 on your computer. Yes. No. Yes, sir.
+79:17 
+
+79:17 >> Right. You see this oval shaped part at
+79:20 
+
+79:20 the at the back here? Yes.
+79:25 
+
+79:25 Yes.
+79:28 
+
+79:28 >> All right. This guy here. Yeah.
+79:32 
+
+79:32 All right. This is a about this about
+79:34 
+
+79:34 550 kilowatt generator. That's your
+79:36 
+
+79:36 excitation system there. And that's what
+79:39 
+
+79:39 I'm going to try to represent here in
+79:41 
+
+79:41 this generator in and I'm going to use
+79:43 
+
+79:43 now
+79:45 
+
+79:45 in AC excitation. We have different
+79:49 
+
+79:49 methods. Again I can break this down
+79:51 
+
+79:51 into what we call
+79:55 
+
+79:55 and by your research by now the reason
+79:57 
+
+79:57 why I give you that research to do you
+79:59 
+
+79:59 have like brush
+80:01 
+
+80:01 and we have brushless
+80:06 
+
+80:06 system.
+80:08 
+
+80:08 All right is that correct? [snorts]
+80:13 
+
+80:13 Anybody know what's a brush brush
+80:15 
+
+80:15 system?
+80:18 
+
+80:18 Um the brush system uses
+80:23 
+
+80:23 I think it's a
+80:26 
+
+80:26 like carbon contacts
+80:28 
+
+80:28 to to uh copy the circuit
+80:32 
+
+80:32 transfer the
+80:34 
+
+80:34 >> right right so we can we can get a
+80:36 
+
+80:36 little bit complicated as we go but the
+80:39 
+
+80:39 basic fact will always remain at this
+80:42 
+
+80:42 point here that's why I'm trying to
+80:43 
+
+80:43 drill into you guys here when you're
+80:45 
+
+80:45 troubleshooting one day you might be in
+80:47 
+
+80:47 a plant that you may be responsible
+80:49 
+
+80:49 maybe as a plant engineer, electrical
+80:51 
+
+80:51 engineer for generators, standby
+80:54 
+
+80:54 generators, especially in Guyana that
+80:56 
+
+80:56 with these problems that's happening
+80:57 
+
+80:57 right now in industry with power power
+80:59 
+
+80:59 failures. All right,
+81:02 
+
+81:02 your AC can be broken down into brush or
+81:06 
+
+81:06 brushless system.
+81:10 
+
+81:10 All right,
+81:12 
+
+81:12 and I'm dealing with one here. And if I
+81:15 
+
+81:15 use a brush, what is a brush as I think
+81:17 
+
+81:17 was Mintosh just mentioned is carbon.
+81:21 
+
+81:21 It's a carbon brush. Basically a brush
+81:22 
+
+81:22 system basically have I'm just going to
+81:25 
+
+81:25 represent here quickly. All right. A
+81:28 
+
+81:28 brush on one side, a brush on one side
+81:31 
+
+81:31 and on the brush I will have what we
+81:33 
+
+81:33 call slip rings.
+81:37 
+
+81:37 All right? And if I'm using
+81:41 
+
+81:41 and listen carefully, if I'm using a
+81:45 
+
+81:45 brush
+81:47 
+
+81:47 a brush brushes,
+81:52 
+
+81:52 a brush AC excitation system
+81:58 
+
+81:58 for my rotor coils. How many slip rings
+82:02 
+
+82:02 do you think I need
+82:05 
+
+82:05 if I'm going to use brushes? brush
+82:09 
+
+82:09 for AC excitation system. How many slip
+82:13 
+
+82:13 rings do I need? And what is a slip
+82:16 
+
+82:16 ring? Is basically something that goes
+82:18 
+
+82:18 around the shaft.
+82:25 
+
+82:25 All right. Of the rotor, this rotor
+82:26 
+
+82:26 shaft here S.
+82:31 
+
+82:31 And the brushes sit on this slip ring.
+82:33 
+
+82:33 And this slip ring here is copper. It's
+82:35 
+
+82:35 a conductor. Brushes are here. I asked
+82:39 
+
+82:39 this question again. I'll pick someone
+82:41 
+
+82:41 out in the class and ask this question.
+82:43 
+
+82:43 Anoir, I just see your name there.
+82:46 
+
+82:46 Anoir, how many slippering would I need
+82:48 
+
+82:48 if I'm using alternating current
+82:52 
+
+82:52 excitation system, but I'm using brush
+82:56 
+
+82:56 method?
+82:57 
+
+82:57 >> I think two.
+82:59 
+
+82:59 >> Why? Uh cuz you need two half rotations
+83:02 
+
+83:02 per picture for converted.
+83:06 
+
+83:06 >> Two half rotation.
+83:10 
+
+83:10 Two half rotation. You could explain a
+83:13 
+
+83:13 little bit more what you mean. Two
+83:18 
+
+83:18 continue.
+83:18 
+
+83:18 >> Uh you know it been a while since uh we
+83:22 
+
+83:22 >> let me ask let me ask someone to help
+83:24 
+
+83:24 someone chip in and help Anoir here. How
+83:26 
+
+83:26 many slipperings do we need?
+83:29 
+
+83:29 Sorry. These two, one with positive and
+83:32 
+
+83:32 one with negative.
+83:34 
+
+83:34 >> Kean Keelan Cummings, you were helping
+83:36 
+
+83:36 him. Go ahead.
+83:37 
+
+83:37 >> Is that um single phase or three-phase?
+83:40 
+
+83:40 >> Three-phase. We're dealing as I
+83:41 
+
+83:41 established earlier, we are strictly
+83:44 
+
+83:44 dealing with three-phase. All right.
+83:46 
+
+83:46 Three-phase unless otherwise
+83:50 
+
+83:50 we're dealing with threephase 415 volts
+83:53 
+
+83:53 50 Hz system. All right. Go ahead. Let
+83:56 
+
+83:56 me hear you. Yeah, we would need six,
+84:01 
+
+84:01 two for each phase.
+84:04 
+
+84:04 >> I'm talking about excitation here,
+84:05 
+
+84:05 right? Just remember excitation.
+84:09 
+
+84:09 I'm using alternating current. I'm using
+84:11 
+
+84:11 the brush system. And the question is,
+84:13 
+
+84:13 how many slip rings would I need to
+84:16 
+
+84:16 supply that excitation current to my
+84:18 
+
+84:18 rotor coil?
+84:21 
+
+84:21 Think about it. Next one. Drojans,
+84:25 
+
+84:25 what's your what's your thought?
+84:29 
+
+84:29 I think you check.
+84:31 
+
+84:31 >> All right. So, yes, let me just push
+84:33 
+
+84:33 this too far. All right. So, I will
+84:35 
+
+84:35 basically need All right. I would need
+84:37 
+
+84:37 two because remember
+84:40 
+
+84:40 I have to have and I establish this
+84:43 
+
+84:43 here. I just put one at the top and one
+84:44 
+
+84:44 at the bottom just to
+84:48 
+
+84:48 representation. But one has to have a
+84:50 
+
+84:50 positive wire and one has to have a
+84:52 
+
+84:52 negative wire connected to the brush.
+84:55 
+
+84:55 All right. This is my wire here is
+84:57 
+
+84:57 feeding the negative and my positive
+84:59 
+
+84:59 here is a wire to the brush. My positive
+85:02 
+
+85:02 here. All right. And this slipper one
+85:04 
+
+85:04 will carry that. The other one will
+85:06 
+
+85:06 carry that. And inside of here, the
+85:10 
+
+85:10 shaft itself. All right. And I just draw
+85:12 
+
+85:12 a single line here as a shaft. I will
+85:14 
+
+85:14 now have to change that. All right.
+85:18 
+
+85:18 Inside here go around the shaft. You
+85:20 
+
+85:20 have a contact here that's created
+85:22 
+
+85:22 because the shaft internal.
+85:25 
+
+85:25 All right, a hollow. Let's use a hollow
+85:27 
+
+85:27 out here. This is fixed to the shaft.
+85:29 
+
+85:29 These rings are fixed to the shaft. All
+85:31 
+
+85:31 right, and I'm applying through the
+85:33 
+
+85:33 brush to the slipper because remember
+85:36 
+
+85:36 this ring is turning is built onto the
+85:38 
+
+85:38 shaft. So the ring the is a copper ring
+85:40 
+
+85:40 turning with the shaft and the brush is
+85:43 
+
+85:43 apply is a spring tension on the brush
+85:45 
+
+85:45 and the brush is carbon is a conduct of
+85:47 
+
+85:47 electricity [snorts] is is placed on the
+85:51 
+
+85:51 ring and current now is flowing in this
+85:54 
+
+85:54 direction onto this ring and inside of
+85:56 
+
+85:56 here I have my these coils here. I'm
+85:59 
+
+85:59 just going to take this out here. This
+86:01 
+
+86:01 is my coil here. Let me change the
+86:04 
+
+86:04 color.
+86:09 
+
+86:09 This is I take this out. This is the
+86:12 
+
+86:12 other coil here. All right. That's how
+86:14 
+
+86:14 the current gets to the coil of the
+86:16 
+
+86:16 rotor. This is the other one here. It's
+86:19 
+
+86:19 coming out. It's not connected there.
+86:21 
+
+86:21 Sorry. Coming here. Connected there.
+86:24 
+
+86:24 This is my shaft here. You following the
+86:26 
+
+86:26 drawing?
+86:29 
+
+86:29 Yeah. So my excitation current is coming
+86:35 
+
+86:35 here with a brush system. My positive
+86:38 
+
+86:38 and my negative is coming here. This is
+86:40 
+
+86:40 my brush. Carbon brushes
+86:43 
+
+86:43 seating on top of the slip ring is a
+86:45 
+
+86:45 copper ring.
+86:47 
+
+86:47 This ring is fixed on the on the shaft
+86:50 
+
+86:50 basically connected to the shaft of the
+86:53 
+
+86:53 rotor.
+86:54 
+
+86:54 inside of this ro is where these wires
+86:56 
+
+86:56 are connected and go and fed to the coil
+86:59 
+
+86:59 because remember this is your rotating
+87:00 
+
+87:00 part here. The brush has to have some
+87:03 
+
+87:03 form of contact to transfer the current
+87:05 
+
+87:05 onto the ring and the ring. We have the
+87:08 
+
+87:08 wire connected here internally to the
+87:10 
+
+87:10 rotor. So that we have the wire and
+87:12 
+
+87:12 everything turning the ring the brush is
+87:14 
+
+87:14 fixed and stationary
+87:17 
+
+87:17 and as the ring move is moving over the
+87:20 
+
+87:20 brush and the current is transferred
+87:22 
+
+87:22 through the brush onto the copper ring
+87:24 
+
+87:24 and inside here the wire is connected
+87:25 
+
+87:25 where is fed that excitation current to
+87:28 
+
+87:28 the rotor coil. All right that's when
+87:31 
+
+87:31 we're using a brush system
+87:34 
+
+87:34 we have to have slippering.
+87:37 
+
+87:37 All right to transfer that current. All
+87:39 
+
+87:39 right. And in this case now
+87:42 
+
+87:42 where this at this point I have DC here
+87:46 
+
+87:46 DC current. All right. [snorts]
+87:49 
+
+87:49 So an
+87:51 
+
+87:51 alternating current
+87:54 
+
+87:54 follow me carefully excitation system I
+87:58 
+
+87:58 have to have some form of moving a
+88:00 
+
+88:00 current from AC
+88:02 
+
+88:02 to DC before I get to this point here.
+88:05 
+
+88:05 At this point, I'm applying excitation
+88:07 
+
+88:07 current and it can only be DC. So, how
+88:12 
+
+88:12 do I move from AC to DC? I have to have
+88:15 
+
+88:15 what?
+88:17 
+
+88:17 Go back to your first year here.
+88:18 
+
+88:18 Physics.
+88:20 
+
+88:20 >> Yes, Trevor.
+88:22 
+
+88:22 >> I must have some, right? I must have
+88:24 
+
+88:24 some form of rectification. All right.
+88:28 
+
+88:28 Uh, and rectification and just bear with
+88:32 
+
+88:32 me one minute. statistics.
+89:33 
+
+89:33 >> [music]
+89:39 
+
+89:39 >> Sorry about that guys. All right. So
+89:42 
+
+89:42 where we were right. So we have to have
+89:44 
+
+89:44 what we call rectification here. We're
+89:46 
+
+89:46 going back to some some basic physics
+89:49 
+
+89:49 here. Rect c i re rectification.
+89:54 
+
+89:54 All right.
+89:56 
+
+89:56 So if I'm going to move from AC to DC, I
+89:59 
+
+89:59 need to have some form of rectification.
+90:00 
+
+90:00 And the rectification come in the form
+90:02 
+
+90:02 of you can use and these days they have
+90:04 
+
+90:04 moved away. We have move from the
+90:06 
+
+90:06 usually we start the older days but they
+90:09 
+
+90:09 still do have you can't see it on top
+90:11 
+
+90:11 there [clears throat] do diodes
+90:14 
+
+90:14 does that now we have gone to typically
+90:18 
+
+90:18 tyristers.
+90:21 
+
+90:21 All right. And
+90:25 
+
+90:25 ever use tyrrosissas, this carry a lot
+90:28 
+
+90:28 more higher current because again based
+90:31 
+
+90:31 on the demand
+90:34 
+
+90:34 on the load side, you need to increase
+90:36 
+
+90:36 the current that is flowing to the coil
+90:37 
+
+90:37 here. You just can't use any diodes or
+90:40 
+
+90:40 any terasa. That's why they're not
+90:41 
+
+90:41 moving. And the tyristers for these
+90:43 
+
+90:43 things here, they carry a higher current
+90:46 
+
+90:46 rating. All right? And you must have
+90:49 
+
+90:49 because we're dealing with if you go to
+90:51 
+
+90:51 AC and not singlephase AC, I have
+90:55 
+
+90:55 threephase
+90:56 
+
+90:56 AC here, I must have rectification that
+91:01 
+
+91:01 can handle three phases. All right?
+91:05 
+
+91:05 So I must rectify
+91:08 
+
+91:08 three-phase
+91:10 
+
+91:10 into a single DC output. And to do that
+91:16 
+
+91:16 you require
+91:18 
+
+91:18 and I don't get into detail I did show a
+91:20 
+
+91:20 picture of this here six of these here.
+91:23 
+
+91:23 All right with the arrangement of the
+91:26 
+
+91:26 anodes and the cathodes in the specific
+91:27 
+
+91:27 orientation so they can rectify the AC
+91:32 
+
+91:32 and that AC will be moving to DC for my
+91:37 
+
+91:37 alternator or my rotor
+91:41 
+
+91:41 field coil. All right.
+91:44 
+
+91:44 Now, where does this AC come from?
+91:47 
+
+91:47 Because we're using AC rectification.
+91:50 
+
+91:50 Your AC can come from different sources.
+91:52 
+
+91:52 I could take the AC even out of the
+91:54 
+
+91:54 generator stator output
+91:57 
+
+91:57 or I can use a different source of AC
+92:00 
+
+92:00 and all I need after that is tyristas to
+92:03 
+
+92:03 convert it. I can use the AC for my
+92:06 
+
+92:06 excitation system.
+92:11 
+
+92:11 do some conversion here and then get to
+92:14 
+
+92:14 DC.
+92:15 
+
+92:15 So let me clear this out and at this
+92:17 
+
+92:17 point I'm going to move off from brush
+92:21 
+
+92:21 system using slippering is not always
+92:24 
+
+92:24 the most efficient way of excitation
+92:26 
+
+92:26 because the system as generator evolve
+92:28 
+
+92:28 and technology
+92:30 
+
+92:30 get better engineers improve on
+92:33 
+
+92:33 technology
+92:34 
+
+92:34 they move now to brushless
+92:38 
+
+92:38 system but we're still on the AC
+92:40 
+
+92:40 excitation so I'm going to clear this
+92:44 
+
+92:44 out and we're going
+92:46 
+
+92:46 draw again. Sorry that this board get
+92:48 
+
+92:48 clutter all the time, but that's the
+92:50 
+
+92:50 reality of explaining this here.
+92:60 
+
+92:60 So, let's go back to my drawing.
+93:07 
+
+93:07 This is my prime mover here.
+93:12 
+
+93:12 It's my alternator with my rotor here in
+93:15 
+
+93:15 one point R. My stator here and I'm
+93:18 
+
+93:18 going to extend a piece out.
+93:22 
+
+93:22 All right. This is S T A T O R
+93:25 
+
+93:25 stationary winding. This is my rotor.
+93:27 
+
+93:27 This is the rotor. This is the guy
+93:29 
+
+93:29 that's turning. But I have some winding
+93:30 
+
+93:30 on it.
+93:32 
+
+93:32 And this is my prime mover here. Now at
+93:35 
+
+93:35 this point here all right I say modern
+93:39 
+
+93:39 generators now uses a brushless system
+93:42 
+
+93:42 we have [snorts] especially we could
+93:44 
+
+93:44 talk about brushless bar less is
+93:46 
+
+93:46 brushless
+93:49 
+
+93:49 all right
+93:51 
+
+93:51 and depends on the size of the generator
+93:53 
+
+93:53 all right
+93:55 
+
+93:55 with brushless system they start to
+93:57 
+
+93:57 incorporate what we call PMG
+94:01 
+
+94:01 anybody know what PMG stands
+94:08 
+
+94:08 All right. Those are permanent permanent
+94:11 
+
+94:11 magnet generators.
+94:14 
+
+94:14 So the smart Alec in engineering over
+94:17 
+
+94:17 the years decided hey listen so why I
+94:19 
+
+94:19 don't use to create that magnetic field
+94:21 
+
+94:21 from the beginning as I need here I need
+94:24 
+
+94:24 excitation ex excitation current here.
+94:28 
+
+94:28 All right to go to my point here
+94:30 
+
+94:30 positive negative.
+94:33 
+
+94:33 So if I use a permanent magnet generator
+94:37 
+
+94:37 then right away that magnet will have
+94:39 
+
+94:39 its own you know if you use a magnet in
+94:41 
+
+94:41 the magnet you have it own magnetic
+94:44 
+
+94:44 field you know I'm just draw a quick
+94:46 
+
+94:46 representation here this is my magnet
+94:48 
+
+94:48 here
+94:49 
+
+94:49 you have your own magnetic field here
+94:53 
+
+94:53 all right so again thinking that's where
+94:57 
+
+94:57 thinking engineers come into play and
+94:59 
+
+94:59 improve on technology
+95:01 
+
+95:01 and if I can cooperate create this
+95:03 
+
+95:03 permanent magnet. I already have a
+95:05 
+
+95:05 magnetic field
+95:08 
+
+95:08 that is permanently created.
+95:11 
+
+95:11 All I need to do now is how do I capture
+95:13 
+
+95:13 the current?
+95:16 
+
+95:16 If I put some conductors that is
+95:18 
+
+95:18 crossing this field here and capture
+95:20 
+
+95:20 this induced current and control it and
+95:24 
+
+95:24 send it back into my excitation system
+95:28 
+
+95:28 sorry to my rotor coils here.
+95:33 
+
+95:33 So to do that you require a few things
+95:35 
+
+95:35 here what we call some pilot exciters.
+95:40 
+
+95:40 So, at the back of your generator, I
+95:41 
+
+95:41 think I have a picture that you guys
+95:43 
+
+95:43 could see if I scroll down here.
+95:50 
+
+95:50 So, you can follow me. Hi.
+95:53 
+
+95:53 Right about
+95:59 
+
+95:59 right there. Oh, right there. All right.
+96:02 
+
+96:02 So, you going that's notes for you guys
+96:04 
+
+96:04 to I'm not going to read again. As I
+96:06 
+
+96:06 mentioned to you, I don't read notes out
+96:07 
+
+96:07 except one section of this course where
+96:09 
+
+96:09 I have some writing on it on the power
+96:12 
+
+96:12 generation slide. That's for you to
+96:13 
+
+96:13 read.
+96:15 
+
+96:15 So on this shaft here, I I have my
+96:22 
+
+96:22 PM, my permanent magnet. And this magnet
+96:25 
+
+96:25 is connected to this shaft. It's
+96:27 
+
+96:27 physically connected to the shaft. So
+96:29 
+
+96:29 the key here, if you started to think
+96:31 
+
+96:31 now and start to put pieces into place,
+96:35 
+
+96:35 I have magnetic field created here
+96:38 
+
+96:38 permanently.
+96:41 
+
+96:41 All I need to do now is to fix around
+96:44 
+
+96:44 this. And if I I want to extract this
+96:45 
+
+96:45 here to make it a little bit simple. If
+96:47 
+
+96:47 I have my permanent magnet here,
+96:57 
+
+96:57 PM and if I add above this guy here, I'm
+97:01 
+
+97:01 just looking at at a cross-sectional
+97:03 
+
+97:03 view here.
+97:05 
+
+97:05 All right. I add here coils of wire.
+97:10 
+
+97:10 Coils of copper wire.
+97:15 
+
+97:15 Wind of course is not just randomly wind
+97:17 
+
+97:17 these things. All right. They're winding
+97:18 
+
+97:18 the in the ratio that is required to
+97:21 
+
+97:21 produce the current that is required.
+97:23 
+
+97:23 And remember this guy is turning. This
+97:25 
+
+97:25 failure here is turning. All right.
+97:28 
+
+97:28 Because the prime mover is moving. It's
+97:30 
+
+97:30 turning. So the magnet is turning with
+97:33 
+
+97:33 the shaft
+97:35 
+
+97:35 and this guy has his permanent magnetic
+97:37 
+
+97:37 field here.
+97:41 
+
+97:41 Yeah. So what happens is that as this
+97:44 
+
+97:44 magnet turns into this coil here we have
+97:48 
+
+97:48 induced current in this coil. So we call
+97:51 
+
+97:51 this a stator here. Excitation stator
+97:54 
+
+97:54 the pilot stator.
+97:57 
+
+97:57 Current is deduced into the stator coil.
+97:59 
+
+97:59 Is that correct?
+98:01 
+
+98:01 Yes or no?
+98:05 
+
+98:05 >> Correct sir.
+98:06 
+
+98:06 >> All right. So I have some current here
+98:08 
+
+98:08 into this coil here. I have I
+98:12 
+
+98:12 All right. We have some current here.
+98:14 
+
+98:14 Now this current can be fed to
+98:19 
+
+98:19 my AR
+98:22 
+
+98:22 and that's where my automatic voltage
+98:24 
+
+98:24 regulator remember before it was a
+98:26 
+
+98:26 mystery as to where does the automatic
+98:29 
+
+98:29 voltage regulator has this current from
+98:32 
+
+98:32 and this is one example of the brushless
+98:34 
+
+98:34 system. So now at this point remember
+98:36 
+
+98:36 this is stationary at up here I'm
+98:39 
+
+98:39 refering up here this is stationary. So
+98:41 
+
+98:41 this here can have wires coming out.
+98:43 
+
+98:43 Okay, this is not rotating. This is
+98:45 
+
+98:45 stationary
+98:48 
+
+98:48 stator. Exciter stator exciter
+98:52 
+
+98:52 stator.
+98:54 
+
+98:54 So I have constant current induced in
+98:57 
+
+98:57 this stator here feeding my AVR. And my
+99:01 
+
+99:01 AVR is taking this current now and
+99:04 
+
+99:04 feeding it back. And I need to add
+99:06 
+
+99:06 another section of this shaft here. If
+99:08 
+
+99:08 you bear with me a little bit, I going
+99:10 
+
+99:10 to extend the shaft out a little bit.
+99:16 
+
+99:16 Mark is feeling me. Let me see if I can
+99:19 
+
+99:19 get this with us here.
+99:22 
+
+99:22 Extend this out a little bit. This is
+99:23 
+
+99:23 still the shaft. This is rotating
+99:25 
+
+99:25 physically connected to the permanent
+99:27 
+
+99:27 magnet here. Physically connected to the
+99:29 
+
+99:29 rotor. Physically connected to my prime
+99:31 
+
+99:31 mover. and everything is turning in one
+99:34 
+
+99:34 same number of revolutions as the
+99:37 
+
+99:37 specification for the generator. All
+99:40 
+
+99:40 right.
+99:42 
+
+99:42 Now here I have added now
+99:47 
+
+99:47 I'm going take this out here. I'm just
+99:49 
+
+99:49 going to reverse this a little bit here.
+99:51 
+
+99:51 I'm adding something here. I'mma call it
+99:54 
+
+99:54 a rotor and I add a state here.
+99:58 
+
+99:58 Good. And [snorts] this is my excitation
+100:01 
+
+100:01 system here. Now this is my rotor
+100:03 
+
+100:03 exciter.
+100:04 
+
+100:04 Call it a rotor exciter. And this again
+100:07 
+
+100:07 I'm going call this a stator here.
+100:10 
+
+100:10 Same thing. So what the AVR does, it
+100:13 
+
+100:13 takes this here current.
+100:16 
+
+100:16 All right. And it sends that current
+100:19 
+
+100:19 into the I'm going to pull this line
+100:21 
+
+100:21 down here.
+100:24 
+
+100:24 Bam. Straight here.
+100:32 
+
+100:32 It sends a guy here to the state. These
+100:34 
+
+100:34 are coils of copper wires here, right?
+100:37 
+
+100:37 Coils of copper wires. It's also a
+100:38 
+
+100:38 black. This is copper wires here. Wires,
+100:42 
+
+100:42 wound wires. All right. On these guys
+100:44 
+
+100:44 here. So remember this guy, the rotor
+100:47 
+
+100:47 gear mean rotor means it's rotating.
+100:49 
+
+100:49 Stater means it's stationary. So my AVR
+100:52 
+
+100:52 is taking it from here, moving it.
+100:54 
+
+100:54 You're controlling it. Send it to the
+100:56 
+
+100:56 stator. The stator creates this because
+100:59 
+
+100:59 there's a copper wire here. It creates
+101:01 
+
+101:01 its own magnetic field. This creates it
+101:03 
+
+101:03 own magnetic field and it's turning and
+101:05 
+
+101:05 it's cutting the conductors or the
+101:07 
+
+101:07 copper wires on the rotor exciter.
+101:10 
+
+101:10 And when I cut those wires, I have
+101:12 
+
+101:12 induced current. Induced current is
+101:15 
+
+101:15 proportional to all right my my d dot
+101:19 
+
+101:19 this guy here based on the rate of time.
+101:22 
+
+101:22 All right. My change in my flux over
+101:25 
+
+101:25 time creates a greater electromotive
+101:28 
+
+101:28 force which is my voltage pushing force
+101:31 
+
+101:31 that forces electrons. All right. Out of
+101:34 
+
+101:34 this rotor here, copper coil in this
+101:36 
+
+101:36 rotor and this here now going to be AC
+101:40 
+
+101:40 and this is threephase current is
+101:43 
+
+101:43 producing and this rotor excited here
+101:45 
+
+101:45 with the induced current. Threephase
+101:49 
+
+101:49 current is produced but I'm using and
+101:52 
+
+101:52 this is where the term comes in and
+101:54 
+
+101:54 remember we said we're dealing with AC
+101:56 
+
+101:56 excitation. You guys are seeing on top
+101:58 
+
+101:58 there now
+102:00 
+
+102:00 AC excitation. And these where these
+102:03 
+
+102:03 storms are coming from and then I have
+102:05 
+
+102:05 under AC excitation I have brush
+102:09 
+
+102:09 and I have brushless system
+102:12 
+
+102:12 and I'm dealing with brushless system
+102:15 
+
+102:15 where I'm not sending the current to the
+102:18 
+
+102:18 rotor coil through rings slip rings and
+102:22 
+
+102:22 brushes the engineers come up with these
+102:24 
+
+102:24 genius ideas now how to do that without
+102:27 
+
+102:27 adding brushes and if you work with
+102:29 
+
+102:29 generators you'll understand that
+102:32 
+
+102:32 brushes requires a lot of maintenance
+102:34 
+
+102:34 especially on the brush that wears and
+102:36 
+
+102:36 there's slippering that deep cleaning
+102:38 
+
+102:38 and polishing all the time because
+102:39 
+
+102:39 graphite the brushes are made of
+102:41 
+
+102:41 graphite a conductor of electricity and
+102:43 
+
+102:43 a graphite is a soft material and it
+102:45 
+
+102:45 wears over time so a lot of maintenance
+102:49 
+
+102:49 required so they're moving away from
+102:51 
+
+102:51 these guys here all the design was like
+102:53 
+
+102:53 that oh sorry I crossed the wrong one
+102:55 
+
+102:55 out they're moving away from this guy
+102:58 
+
+102:58 here into brushless system and that's
+102:60 
+
+102:60 what get us so The word
+103:03 
+
+103:03 uh AC excitation come from the fact that
+103:05 
+
+103:05 my rotor in my rotor coil I have AC
+103:09 
+
+103:09 current three-phase current producing
+103:12 
+
+103:12 from in this coil from the induced
+103:15 
+
+103:15 current from the stator magnetic field
+103:19 
+
+103:19 that is created because of the AVR send
+103:21 
+
+103:21 current here.
+103:23 
+
+103:23 So what happens this AC? Because we
+103:25 
+
+103:25 already determined by a fact and right
+103:27 
+
+103:27 now I keep repeating here. I must have
+103:30 
+
+103:30 positive and I must have negative here.
+103:32 
+
+103:32 All right. On my windings on this this
+103:35 
+
+103:35 guy here, the windings here on my rotor.
+103:38 
+
+103:38 Let me make this a little bit bigger.
+103:40 
+
+103:40 This always get cluttered. All right.
+103:43 
+
+103:43 Let me go again.
+103:46 
+
+103:46 My R. All right. Rot is connected here.
+103:50 
+
+103:50 It's connected here.
+103:52 
+
+103:52 This coils a wire here cause a wire
+103:55 
+
+103:55 here. All right.
+103:58 
+
+103:58 I must have with the end point of the
+103:60 
+
+103:60 wire here. I must have a positive feed
+104:01 
+
+104:01 in it and I must have a negative feed in
+104:03 
+
+104:03 it. So what happens here? I have AC. I
+104:06 
+
+104:06 must have what to move from AC to DC
+104:08 
+
+104:08 again. What do I need to have? Some form
+104:12 
+
+104:12 of
+104:14 
+
+104:14 >> rectification.
+104:15 
+
+104:15 >> Rectification. And I go back to again I
+104:18 
+
+104:18 need because I'm dealing with
+104:19 
+
+104:19 three-phase AC. I must have three-phase
+104:25 
+
+104:25 rectification
+104:27 
+
+104:27 and I'm using here I'm dealing with high
+104:30 
+
+104:30 current excitation current. I'm using
+104:32 
+
+104:32 tyristers [snorts] against diodes.
+104:38 
+
+104:38 All right. And I'm need I'm needing six
+104:40 
+
+104:40 of them to give me full wave
+104:43 
+
+104:43 rectification. Three-phase full wave
+104:44 
+
+104:44 rectification to get from AC to DC.
+104:50 
+
+104:50 Yeah. the alternating current, the
+104:51 
+
+104:51 direct current. So the smart guys
+104:54 
+
+104:54 designed on my shaft here of the
+104:57 
+
+104:57 generator here they have physically
+105:02 
+
+105:02 connected
+105:04 
+
+105:04 onto the shaft my rectification system
+105:09 
+
+105:09 and you'll find sometimes and I show an
+105:11 
+
+105:11 example and they have them in place. So,
+105:12 
+
+105:12 I'm going to just come back here to draw
+105:14 
+
+105:14 the how this rectification happens
+105:17 
+
+105:17 because remember this guy's turning all
+105:19 
+
+105:19 the time and you're not using brushes.
+105:21 
+
+105:21 You're using a brushless system to
+105:24 
+
+105:24 create the excitation current.
+105:27 
+
+105:27 All right?
+105:28 
+
+105:28 So, I'm going to just say it here. Now,
+105:30 
+
+105:30 if I draw a semicircle here and I draw
+105:34 
+
+105:34 another semicircle here,
+105:37 
+
+105:37 I have three Tyrista on this stack.
+105:39 
+
+105:39 Three Tyrista on this stack here. All
+105:42 
+
+105:42 right. And they're physically mounted
+105:44 
+
+105:44 here on the shaft.
+105:46 
+
+105:46 This shaft here. So, it is rotating
+105:50 
+
+105:50 with the shaft. There's no external wire
+105:54 
+
+105:54 needed here. All right. And these
+105:58 
+
+105:58 the wire that is coming out from the
+106:00 
+
+106:00 rotor, the three phases here. And if I
+106:02 
+
+106:02 take this piece of block here and I put
+106:05 
+
+106:05 I could put it here. All right. I have
+106:08 
+
+106:08 my three phases coming out. All right.
+106:12 
+
+106:12 on my rotor coil L1 rotor exciter sorry
+106:17 
+
+106:17 rotor exciter L2 L3 this L1 L2 L3 is fed
+106:23 
+
+106:23 here into this tyrista stack here three
+106:27 
+
+106:27 to be on on a plate that is mounted on
+106:30 
+
+106:30 the generator shaft because it couple
+106:32 
+
+106:32 around the shaft three tyristles on one
+106:34 
+
+106:34 side and the wires are physically
+106:36 
+
+106:36 connected
+106:38 
+
+106:38 all Right.
+106:42 
+
+106:42 And based on the drawing and I show an
+106:44 
+
+106:44 example because I can't do justice to
+106:46 
+
+106:46 this rectification unless I show you how
+106:48 
+
+106:48 that is mounted.
+106:53 
+
+106:53 Hi Right here.
+106:56 
+
+106:56 All right. There's an example there. All
+106:58 
+
+106:58 right. The connection.
+107:00 
+
+107:00 So that's the same. You can see the
+107:01 
+
+107:01 tyrista. They are screwed on onto these
+107:04 
+
+107:04 plates and the wires here go directly to
+107:06 
+
+107:06 the tyrista from these from the rotor
+107:08 
+
+107:08 coil. It's connected directly here. So
+107:10 
+
+107:10 the the the rectification system is
+107:13 
+
+107:13 directly coupled on to the shaft and
+107:16 
+
+107:16 it's turning with the shaft. So as the
+107:18 
+
+107:18 current is produced in the rotor exciter
+107:20 
+
+107:20 goes directly to the thyristus here
+107:22 
+
+107:22 rectified here and comes out
+107:26 
+
+107:26 through this shaft is a hollow shaft and
+107:28 
+
+107:28 that's why it reinforces the direction
+107:30 
+
+107:30 here.
+107:31 
+
+107:31 All right. Uh, this is getting real
+107:34 
+
+107:34 complicated here. Let me draw this
+107:35 
+
+107:35 again.
+107:37 
+
+107:37 All right. Bear with me. Yeah. So, this
+107:40 
+
+107:40 board is small. All right. So, I have my
+107:43 
+
+107:43 rotor here. My plates here and the wires
+107:46 
+
+107:46 that brings out the DC
+107:49 
+
+107:49 comes here
+107:51 
+
+107:51 directly inside the shaft and it's
+107:53 
+
+107:53 connected to this coil here. So
+107:56 
+
+107:56 everything is rotating with the rotor
+107:58 
+
+107:58 because the prime mover is moving. So
+108:01 
+
+108:01 rectification system is connected
+108:03 
+
+108:03 directly fixed directly to the shaft
+108:05 
+
+108:05 with the D with a in this case tyristus
+108:08 
+
+108:08 pullway wave rectification three-phase
+108:11 
+
+108:11 move from AC to DC. So I endame I need
+108:15 
+
+108:15 to have DC here direct current. So when
+108:18 
+
+108:18 they're talking about
+108:20 
+
+108:20 AC
+108:22 
+
+108:22 excitation, I'm just going to draw it
+108:24 
+
+108:24 here. AC excitation system. Basically
+108:28 
+
+108:28 what they're referring to that I
+108:29 
+
+108:29 produced an excitation current that was
+108:33 
+
+108:33 AC but it's rectified through a
+108:36 
+
+108:36 brushless system
+108:39 
+
+108:39 and fed that rectified current as direct
+108:42 
+
+108:42 current to the coil on my rotor to
+108:45 
+
+108:45 create the magnetic field and that
+108:47 
+
+108:47 magnetic field cuts a stator and the
+108:49 
+
+108:49 stator induce current again and current
+108:52 
+
+108:52 flows out of my generator to my load
+108:54 
+
+108:54 center
+108:56 
+
+108:56 and this current. The strength of the
+108:58 
+
+108:58 magnetic field is controlled by my
+109:02 
+
+109:02 automatic voltage regulator. Increases
+109:05 
+
+109:05 and decreases the strength of the
+109:06 
+
+109:06 magnetic field on the STA. And if the
+109:08 
+
+109:08 strength of the field increases, more
+109:10 
+
+109:10 electromotive force is created because
+109:13 
+
+109:13 of the of the cutting of the field on
+109:16 
+
+109:16 the conductor or the wire that's on the
+109:19 
+
+109:19 rotor. More current is induced. more
+109:22 
+
+109:22 current flows through the rectification
+109:24 
+
+109:24 system and it's an increase in DC
+109:26 
+
+109:26 current that is flowing to the coil
+109:28 
+
+109:28 increase in the magnetic field strength
+109:30 
+
+109:30 more induced current in the STA coil and
+109:33 
+
+109:33 more current output
+109:36 
+
+109:36 it make sense
+109:43 
+
+109:43 Josiah you following
+109:50 
+
+109:50 Don Josiah Yeah. Are you following?
+109:58 
+
+109:58 Yes. No.
+110:04 
+
+110:04 Don't frighten to say yes or no. You
+110:05 
+
+110:05 know, we can repeat everything that you
+110:07 
+
+110:07 just said. It's just going to spending a
+110:09 
+
+110:09 longer time in class today. Any question
+110:11 
+
+110:11 so far
+110:15 
+
+110:15 class? Anybody following? Ernesto Felix.
+110:21 
+
+110:21 >> Yes, sir. All good in my end.
+110:23 
+
+110:23 >> Brandon Das.
+110:25 
+
+110:25 >> Yes, sir. Father.
+110:27 
+
+110:27 >> Leon Pad.
+110:31 
+
+110:31 >> Yes, sir. Yes, sir.
+110:33 
+
+110:33 >> Lyanna Cummings.
+110:39 
+
+110:39 Lyanna Cummings. You're following
+110:47 
+
+110:47 Sir, um I have a quick one. The
+110:50 
+
+110:50 >> Go ahead. Why is I'm drawing?
+110:52 
+
+110:52 >> You mentioned that the the DC
+110:56 
+
+110:56 from the brushless um excit
+111:00 
+
+111:00 um is supplied
+111:02 
+
+111:02 through the shaft. Um what what type of
+111:05 
+
+111:05 connection
+111:08 
+
+111:08 um do you use to get that current to the
+111:11 
+
+111:11 um to the rotor in the generator?
+111:15 
+
+111:15 >> All right.
+111:15 
+
+111:15 >> Because I'm thinking um I I I I know in
+111:18 
+
+111:18 the brush with with the brush system it
+111:20 
+
+111:20 would it would go in through the um
+111:22 
+
+111:22 carbon brushes. So I'm wondering if we
+111:24 
+
+111:24 eliminate all these brushes um with this
+111:27 
+
+111:27 brushless system how we how we making
+111:29 
+
+111:29 the connection
+111:31 
+
+111:31 >> since uh
+111:33 
+
+111:33 actually cancel
+111:36 
+
+111:36 I realized
+111:39 
+
+111:39 everything is fixed
+111:41 
+
+111:41 directly
+111:41 
+
+111:41 >> right right you were sleeping on part of
+111:44 
+
+111:44 the session there Trevon all right but
+111:46 
+
+111:46 eventually wake up and gather it up
+111:47 
+
+111:47 don't worry
+111:48 
+
+111:48 >> there's a reason why I expanded this
+111:50 
+
+111:50 here
+111:51 
+
+111:51 >> just to get you guys back on an
+111:52 
+
+111:52 explanation Here there's a reason why I
+111:54 
+
+111:54 expanded this alo a final conclusion on
+111:58 
+
+111:58 this here I have here
+112:02 
+
+112:02 all right I'm going to label them again
+112:05 
+
+112:05 because this was a bit clutter just now
+112:06 
+
+112:06 just to follow this is my sta here
+112:10 
+
+112:10 this is my permanent magnet here PM
+112:12 
+
+112:12 permanent magnet this is my sta here
+112:16 
+
+112:16 this is my rotor here
+112:19 
+
+112:19 rotor here and I'm just going to put a
+112:22 
+
+112:22 little dotted line here that small
+112:25 
+
+112:25 section here and this is separate. This
+112:28 
+
+112:28 is my excitation system. All right.
+112:34 
+
+112:34 This is my excitation system. On this
+112:36 
+
+112:36 side of I have my alternator
+112:39 
+
+112:39 uh with my rotor here. All right.
+112:48 
+
+112:48 So, I'm just going to make this smaller
+112:49 
+
+112:49 here. And I need to have two wires to
+112:52 
+
+112:52 the field coil here. Positive and a
+112:53 
+
+112:53 negative. So this going to bring it out
+112:55 
+
+112:55 a little bit better. So this is my
+112:57 
+
+112:57 excitation system quickly. Again,
+113:01 
+
+113:01 permanent magnet has a magnetic field.
+113:03 
+
+113:03 Permanent magnetic field. And this guy
+113:06 
+
+113:06 are turning. Let me explain. This is in
+113:09 
+
+113:09 red. What I have in red here. All right.
+113:17 
+
+113:17 Let me circle this out here. This
+113:19 
+
+113:19 section here,
+113:23 
+
+113:23 this red section is rotating. All right,
+113:28 
+
+113:28 that's moving with the shaft
+113:31 
+
+113:31 physically connected. This is my stator
+113:34 
+
+113:34 here. Again, another stator here.
+113:36 
+
+113:36 Another stator here. And I have here my
+113:40 
+
+113:40 rectification. This is all under the red
+113:43 
+
+113:43 is moving. It's fixed to the rotor. All
+113:45 
+
+113:45 right.
+113:47 
+
+113:47 induce current from the permanent magnet
+113:49 
+
+113:49 into the STA. I have my AVR connected.
+113:53 
+
+113:53 All right, AVR that controls the the
+113:56 
+
+113:56 current that I send back now to the this
+113:58 
+
+113:58 is a direction of flow here to the STA
+113:60 
+
+113:60 on my excitation system. Creates a
+114:02 
+
+114:02 magnetic field here because this is
+114:04 
+
+114:04 stationary. The rotor is turning. I have
+114:06 
+
+114:06 cos of wire here, coils a wire here. And
+114:10 
+
+114:10 similarly, I have cos a wire here, coils
+114:12 
+
+114:12 a wire here. So, so remember the the
+114:16 
+
+114:16 magnetic field has to cross a conductor.
+114:18 
+
+114:18 Fleming's rule. All right, not far as I
+114:21 
+
+114:21 keep saying Fleming. What's I saying?
+114:23 
+
+114:23 Fleming is supposed to be far.
+114:25 
+
+114:25 Fleming has some input. But it's farce
+114:28 
+
+114:28 and second law. One is the rate of of
+114:30 
+
+114:30 cutting the field. The second law, the
+114:32 
+
+114:32 rate of um of of induction, the rate of
+114:36 
+
+114:36 which it cuts the the the the
+114:41 
+
+114:41 flux cuts the conductor. All right.
+114:45 
+
+114:45 And this is my number of turns with a
+114:47 
+
+114:47 negative meaning that it changes
+114:48 
+
+114:48 direction. So this far's second law is
+114:51 
+
+114:51 the rate of the field cutting the
+114:54 
+
+114:54 conductor. And then of course induced
+114:56 
+
+114:56 current coming from the first law parad.
+114:59 
+
+114:59 All right. Current is induced in this
+115:01 
+
+115:01 rotor. All right. And this current is
+115:04 
+
+115:04 three-phase at this point. AC
+115:07 
+
+115:07 three-phase
+115:09 
+
+115:09 AC. And they have the rectifier here.
+115:12 
+
+115:12 rectifier
+115:15 
+
+115:15 fix. You have my diodes here. Let's put
+115:19 
+
+115:19 three on top and three at the bottom
+115:20 
+
+115:20 just to make it a little simple. Six six
+115:23 
+
+115:23 dot diode six tyristas.
+115:27 
+
+115:27 All right. And I have converted that AC
+115:31 
+
+115:31 into DC and the AC comes from the word
+115:33 
+
+115:33 where we talking about AC excitation.
+115:38 
+
+115:38 Go back there. We have the brush and the
+115:41 
+
+115:41 brushless
+115:43 
+
+115:43 and we're dealing with the brushless
+115:45 
+
+115:45 system. So this rectifier is fixed to
+115:48 
+
+115:48 the shaft and the wires are connected.
+115:51 
+
+115:51 If you notice they are screwed on
+115:52 
+
+115:52 directly to the shaft and in the back we
+115:55 
+
+115:55 have two wires that comes out with the
+115:57 
+
+115:57 DC.
+115:58 
+
+115:58 All right. Usually you don't go to the
+116:01 
+
+116:01 back. You get a hole here. Something you
+116:03 
+
+116:03 can find it passes through directly on
+116:04 
+
+116:04 the shaft here.
+116:07 
+
+116:07 All right. The wire comes out here. I'll
+116:10 
+
+116:10 open it a little bit bigger so you guys
+116:12 
+
+116:12 can understand this here. Always get
+116:14 
+
+116:14 cluttered here.
+116:16 
+
+116:16 All right. This is a shaft here
+116:19 
+
+116:19 completely. And this basically the wires
+116:22 
+
+116:22 come out here into the shaft. There's a
+116:25 
+
+116:25 hollow section in the shaft. All right.
+116:27 
+
+116:27 Remember this is turning this physically
+116:29 
+
+116:29 there. The rectification is physically
+116:31 
+
+116:31 connected. And this here is my coming
+116:34 
+
+116:34 off from my rectification.
+116:35 
+
+116:35 All right. and it's feeding that
+116:37 
+
+116:37 positive
+116:39 
+
+116:39 DC negative here to my rotor coil and
+116:43 
+
+116:43 that's how it works brushless the
+116:46 
+
+116:46 transfer current excitation current is
+116:48 
+
+116:48 through the rectifier
+116:50 
+
+116:50 where the wire is turning the wires and
+116:53 
+
+116:53 the permanent magnet and the rotor of
+116:56 
+
+116:56 the excitation system and the rectifier
+116:58 
+
+116:58 is all turning on the shaft at 1,000 RPM
+117:02 
+
+117:02 and it's constantly
+117:05 
+
+117:05 strength of the magnetic feel on the
+117:06 
+
+117:06 stat for the exitation system is
+117:08 
+
+117:08 controlled by your AVR automatic voltage
+117:10 
+
+117:10 regulator.
+117:13 
+
+117:13 All right,
+117:14 
+
+117:14 it's 7:00. We start at 5, we finish at
+117:17 
+
+117:17 7. Any question?
+117:26 
+
+117:26 Are we clear?
+117:30 
+
+117:30 This is foundation knowledge that every
+117:32 
+
+117:32 electrical engineer must know.
+117:43 
+
+117:43 Troy Phillips, any question?
+117:48 
+
+117:48 >> No sir. Clear.
+117:52 
+
+117:52 >> Darren.
+117:56 
+
+117:56 Clear sir.
+117:57 
+
+117:57 >> Chideshwar.
+118:03 
+
+118:03 Seion. Seion Smith.
+118:07 
+
+118:07 Any question? All right. So, I'm
+118:09 
+
+118:09 assuming everybody's fine with us here
+118:11 
+
+118:11 on T on Friday. The class is going to be
+118:13 
+
+118:13 Friday at 5 to 7. All right. Your
+118:16 
+
+118:16 homework, I will make an adjustment for
+118:17 
+
+118:17 your assignment. It is due at midnight
+118:20 
+
+118:20 on Friday. All right. I do not accept
+118:23 
+
+118:23 anything beyond that. So, don't even
+118:25 
+
+118:25 attempt to submit anything by any
+118:28 
+
+118:28 WhatsApp or any email. You'll be zero.
+118:31 
+
+118:31 Just remember that you have a deadline
+118:33 
+
+118:33 that as engineer you must be able to
+118:34 
+
+118:34 have some form of you know control over
+118:37 
+
+118:37 your time and the discipline. Very very
+118:39 
+
+118:39 important when you get out into the
+118:41 
+
+118:41 field to have that level of discipline
+118:42 
+
+118:42 to finish on time. All right. What is
+118:45 
+
+118:45 required?
+118:46 
+
+118:46 All right. Um
+118:53 
+
+118:53 >> um if we s earlier you said uh it's it
+118:56 
+
+118:56 was supposed to be a written assignment.
+118:59 
+
+118:59 Can it can it be typed as well?
+119:00 
+
+119:00 >> Type typewritten is accepted.
+119:04 
+
+119:04 >> No AI content. Don't don't forget I have
+119:07 
+
+119:07 a me I have systems in place to run your
+119:10 
+
+119:10 assignment through an AI content
+119:13 
+
+119:13 checker.
+119:15 
+
+119:15 Don't forget that. All right. It's not
+119:18 
+
+119:18 to make it hard for you. That's where
+119:19 
+
+119:19 the technology is going.
+119:21 
+
+119:21 >> But it's just to make sure that you just
+119:23 
+
+119:23 don't copy and paste and you understand
+119:25 
+
+119:25 what you are putting down in your
+119:26 
+
+119:26 assignment. All right. That's what is
+119:28 
+
+119:28 important. What's your question, Hammed?
+119:31 
+
+119:31 >> Yeah. So, if you grab uh information
+119:33 
+
+119:33 from websites, right, and you put the
+119:36 
+
+119:36 references, is that okay?
+119:38 
+
+119:38 >> Yes. That's how it's supposed to be
+119:40 
+
+119:40 done. You must have your references. You
+119:42 
+
+119:42 must have your opening page, your page,
+119:44 
+
+119:44 your content page, any introduction that
+119:47 
+
+119:47 you have, and then your content and your
+119:49 
+
+119:49 references must be there. Right.
+119:54 
+
+119:54 >> Yes, sir.
+119:55 
+
+119:55 >> Sir, a lot of things, sir. Um earlier I
+119:57 
+
+119:57 like to uh uh retract my statement. Um
+119:60 
+
+120:00 you asked me if uh if my name was
+120:03 
+
+120:03 referenced from TR the greatest French
+120:04 
+
+120:04 football player of all time. Yes it is.
+120:06 
+
+120:06 Yes it is sir.
+120:07 
+
+120:07 >> But yeah yeah
+120:09 
+
+120:09 >> yeah. Okay. Thank you sir.
+120:11 
+
+120:11 >> Good. No problem.
+120:13 
+
+120:13 >> All right. So we start again on Thursday
+120:17 
+
+120:17 at 5:00. See you guys on Thursday. Uh
+120:20 
+
+120:20 Friday. Sorry. Friday. Friday at 5.
+120:26 
+
+120:26 Good. That's it for this evening.
+120:29 
+
+120:29 >> Unless there's any question. Good.
+120:31 
+
+120:31 That's it.

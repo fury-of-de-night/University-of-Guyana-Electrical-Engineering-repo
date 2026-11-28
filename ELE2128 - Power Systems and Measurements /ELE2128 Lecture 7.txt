@@ -1,0 +1,7615 @@
+00:01 Good afternoon class. We start today's
+00:05 
+
+00:05 session.
+00:07 
+
+00:07 Today I want to move on to to something
+00:09 
+
+00:09 uh a topic that is new and to to realize
+00:14 
+
+00:14 I need to set a foundation or or maybe
+00:17 
+
+00:17 persons in this class
+00:20 
+
+00:20 who have not have experience in working
+00:22 
+
+00:22 with electrical drawings.
+00:25 
+
+00:25 But a quick recap before we get to that
+00:27 
+
+00:27 point of what we said what we what they
+00:30 
+
+00:30 label as a hard wire system. This is the
+00:33 
+
+00:33 interpretation of electrical drawings.
+00:36 
+
+00:36 This is going through the your
+00:37 
+
+00:37 assignment.
+00:39 
+
+00:39 There's a a number of drawings that you
+00:40 
+
+00:40 guys would have attached there. And the
+00:42 
+
+00:42 idea is that not just to attach a
+00:44 
+
+00:44 drawing which is fine. You got the
+00:45 
+
+00:45 drawings you put them down there
+00:46 
+
+00:46 diagrams with starter circuits is to
+00:49 
+
+00:49 interpret and understand these drawings.
+00:52 
+
+00:52 As electrical engineers through your
+00:53 
+
+00:53 career, you always have to find yourself
+00:55 
+
+00:55 going back to electrical drawings and
+00:57 
+
+00:57 you need to understand how to interpret
+00:58 
+
+00:58 or read them. So before I get to that
+01:01 
+
+01:01 point, I would a quick recap on on a PV
+01:03 
+
+01:03 system. By now, you guys would review
+01:05 
+
+01:05 your project and understand what you
+01:07 
+
+01:07 need to do. I just want to point out
+01:08 
+
+01:08 something that I did not point out in
+01:10 
+
+01:10 your design. All right, your cable
+01:13 
+
+01:13 sizing is very important. Just a point,
+01:14 
+
+01:14 just a quick pointer here in your panel.
+01:18 
+
+01:18 This is your panel on the roof [snorts]
+01:19 
+
+01:19 down to your inverter. I'm just going to
+01:21 
+
+01:21 draw a quick single line drawing. Your
+01:23 
+
+01:23 cable size here is very important. All
+01:25 
+
+01:25 right, you need to note that from your
+01:27 
+
+01:27 inverter
+01:29 
+
+01:29 with your two inverters.
+01:31 
+
+01:31 All right, when you combine these here,
+01:34 
+
+01:34 remember this cable size here is for a
+01:36 
+
+01:36 single inverter. When you combine them
+01:38 
+
+01:38 into your what you call a combiner panel
+01:40 
+
+01:40 or two-way panel or three-way panel, all
+01:43 
+
+01:43 right, and you're coming out of here
+01:44 
+
+01:44 with with with a single cable. Remember
+01:47 
+
+01:47 you could be a combination of those key
+01:49 
+
+01:49 two cable sizes. This current tape must
+01:51 
+
+01:51 be able to carry the the combination of
+01:53 
+
+01:53 these two cable sizes here. You need to
+01:55 
+
+01:55 bear that in mind. So there's a
+01:56 
+
+01:56 different cable size here. Cable size
+01:58 
+
+01:58 here depends on the size of your
+01:60 
+
+01:60 project. You need to take that into
+02:01 
+
+02:01 consideration. And when you combine
+02:03 
+
+02:03 these two current I'll be looking for
+02:04 
+
+02:04 these here. The sizing of these cables
+02:06 
+
+02:06 here. All right. This before you go to
+02:09 
+
+02:09 your isolator and then you go to your
+02:10 
+
+02:10 bus bar or your transformer termination.
+02:14 
+
+02:14 you know these combination of these
+02:16 
+
+02:16 sizes this cable here and this here I
+02:18 
+
+02:18 expect that to be similar because the
+02:19 
+
+02:19 same current is going to go to the
+02:20 
+
+02:20 isolators go to the transformer or the
+02:22 
+
+02:22 bus bar but the the cable here on this
+02:26 
+
+02:26 DC current here it's going to be
+02:28 
+
+02:28 different if you're using single core
+02:29 
+
+02:29 cable here is three at this point it
+02:32 
+
+02:32 will be threephase and neutral you're if
+02:35 
+
+02:35 you're using se a number of inverters
+02:38 
+
+02:38 you need to work a cable size based on
+02:39 
+
+02:39 the current rating or the output to the
+02:41 
+
+02:41 inverter based on your design. There's
+02:44 
+
+02:44 multiple of these here. You have
+02:45 
+
+02:45 multiple cables coming in here. Multiple
+02:48 
+
+02:48 ways panel. You need to combine and you
+02:51 
+
+02:51 understand that the current on these
+02:52 
+
+02:52 whatever these inverters are supplying.
+02:55 
+
+02:55 All right. If there are separator four
+02:56 
+
+02:56 inverters, whatever that current rating
+02:59 
+
+02:59 here, this cable that's coming out here
+03:01 
+
+03:01 that's combining all this current here
+03:03 
+
+03:03 must match that or above at least a 1.2
+03:06 
+
+03:06 times. And and of course out of here
+03:08 
+
+03:08 going to be similar current. There's no
+03:10 
+
+03:10 change in the current at this point
+03:11 
+
+03:11 here. You must make a note of that. All
+03:13 
+
+03:13 right. When you're doing your design,
+03:15 
+
+03:15 your cable sizing is very very
+03:16 
+
+03:16 important. Any question?
+03:21 
+
+03:21 No, no question.
+03:24 
+
+03:24 >> No question. Clear.
+03:26 
+
+03:26 >> All right. The other thing is that on
+03:27 
+
+03:27 your assignment as I said there are a
+03:29 
+
+03:29 lot of there are some person who did not
+03:31 
+
+03:31 supply in your um submission drawings
+03:36 
+
+03:36 you of course your mark if you have a
+03:38 
+
+03:38 [snorts] a your your
+03:41 
+
+03:41 um discussion points on starters
+03:45 
+
+03:45 static uh and DC excitation system with
+03:48 
+
+03:48 drawings of course that will aid the
+03:49 
+
+03:49 marking uh there's one person that did
+03:52 
+
+03:52 not that did half of an assignment
+03:54 
+
+03:54 that's Macintosh you did half of an
+03:56 
+
+03:56 assignment. You submit half of an
+03:58 
+
+03:58 assignment. All right. So, get Mark.
+04:02 
+
+04:02 >> I completed the assignment. I don't know
+04:03 
+
+04:03 if I made a mistake. Could you send me
+04:05 
+
+04:05 back the document so I could see if I
+04:06 
+
+04:06 made
+04:07 
+
+04:07 >> No, you need to check. I'm not sending
+04:08 
+
+04:08 you back nothing. You need to check what
+04:09 
+
+04:09 you submit.
+04:10 
+
+04:10 >> I I could download, but can I download
+04:12 
+
+04:12 it back from Moto,
+04:14 
+
+04:14 >> right? I don't know. You need to check.
+04:15 
+
+04:15 But you only submitted your excitation
+04:17 
+
+04:17 system. There's nothing on status.
+04:19 
+
+04:19 >> All right. So, let me go through now
+04:21 
+
+04:21 electrical we call hardwire systems. All
+04:24 
+
+04:24 right. is electrical drawings. So
+04:26 
+
+04:26 basically the topic we're going to be
+04:27 
+
+04:27 dealing with today is electrical
+04:30 
+
+04:30 electrical drawing interpretation.
+04:34 
+
+04:34 All right. I refer to them in the topic
+04:35 
+
+04:35 as hard wire systems where you start you
+04:39 
+
+04:39 know their physical wires from point to
+04:41 
+
+04:41 point and that is represented all right
+04:44 
+
+04:44 on in a diagram
+04:47 
+
+04:47 format. So it aids troubleshooting for
+04:51 
+
+04:51 engineers, technicians, operate well not
+04:53 
+
+04:53 operator to select level depends on the
+04:56 
+
+04:56 the skill level of the operator and as
+04:59 
+
+04:59 as I mentioned earlier as electrical
+05:01 
+
+05:01 engineers would be you must be able to
+05:04 
+
+05:04 interpret and you open it you're working
+05:06 
+
+05:06 on a plant you're working any u
+05:08 
+
+05:08 industrial opa operation whether it be
+05:11 
+
+05:11 oil and gas food and food and beverage
+05:14 
+
+05:14 food manufacturing
+05:16 
+
+05:16 there are and there will
+05:19 
+
+05:19 electrical drawings associated with the
+05:21 
+
+05:21 machinery in that system. And if there
+05:24 
+
+05:24 is an issue on a machine, all right, the
+05:28 
+
+05:28 first thing you do, all right, is not to
+05:30 
+
+05:30 go and open the electrical panel, all
+05:33 
+
+05:33 right, and start to fiddle with the
+05:35 
+
+05:35 wires. All right,
+05:38 
+
+05:38 you get hold of your operator, have a
+05:41 
+
+05:41 question or two with him. What's the
+05:42 
+
+05:42 source of the problem? What's the issue?
+05:44 
+
+05:44 If you can't recognize it and you look
+05:46 
+
+05:46 first for your electrical drawing,
+05:51 
+
+05:51 you don't go and open a panel and try to
+05:52 
+
+05:52 impress everybody. You know, I'm a guy
+05:56 
+
+05:56 who graduated with distinction. I can do
+05:58 
+
+05:58 anything and start to touch wires and
+06:00 
+
+06:00 tug at wires. You're going to get
+06:02 
+
+06:02 shocked as equal as anybody else would
+06:04 
+
+06:04 get shock in the electrical panel. If
+06:06 
+
+06:06 you don't if you don't know what you're
+06:07 
+
+06:07 doing and to troubleshoot a problem
+06:10 
+
+06:10 depends on the nature of the problem.
+06:12 
+
+06:12 You can be under tremendous pressure as
+06:14 
+
+06:14 electrical engineers to be at some point
+06:15 
+
+06:15 in time in your career when a plant is
+06:18 
+
+06:18 done. All right, the machine is done and
+06:22 
+
+06:22 production need your equipment and
+06:25 
+
+06:25 there's you're surrounded by important
+06:28 
+
+06:28 people and you are the ones who need to
+06:31 
+
+06:31 resolve that issue and if you don't know
+06:34 
+
+06:34 where to start and how to go about doing
+06:36 
+
+06:36 your your troubleshooting, you can be in
+06:38 
+
+06:38 a you find yourself in a very difficult
+06:40 
+
+06:40 position. I'm hoping by the end of this
+06:42 
+
+06:42 session and that's you guys need to pay
+06:44 
+
+06:44 keen attention for who do those of who
+06:46 
+
+06:46 do not have any knowledge of
+06:48 
+
+06:48 interpretation of electrical drawings at
+06:51 
+
+06:51 the end of the session make sure that
+06:54 
+
+06:54 you ask the relevant questions and
+06:56 
+
+06:56 you're clear absolutely clear all right
+06:60 
+
+06:60 this are foundation knowledge for
+07:01 
+
+07:01 electrical engineers of how to interpret
+07:04 
+
+07:04 electrical drawings am I clear to the
+07:06 
+
+07:06 class
+07:08 
+
+07:08 >> yes sir
+07:09 
+
+07:09 >> right is there anyone in this class
+07:13 
+
+07:13 who do not know or know or cannot
+07:16 
+
+07:16 interpret or never seen electrical
+07:18 
+
+07:18 drawings or know to interpret electrical
+07:20 
+
+07:20 drawings. Can you just put a thumbs up
+07:22 
+
+07:22 on your screen so I can see the person's
+07:23 
+
+07:23 them? [snorts]
+07:25 
+
+07:25 Don't be afraid. Well, we never you
+07:28 
+
+07:28 cannot interpret electrical drawing. So,
+07:30 
+
+07:30 Blair Blair is one that's fine. Anyone
+07:33 
+
+07:33 else? Everybody else is good at
+07:34 
+
+07:34 electrical drawings.
+07:37 
+
+07:37 Rizar Peters
+07:40 
+
+07:40 three persons.
+07:40 
+
+07:40 >> Yes, sir. I'm good. I'm good.
+07:43 
+
+07:43 >> No, no, no. I'm the question is not who
+07:46 
+
+07:46 know or can interpret electrical
+07:48 
+
+07:48 drawings who do not cannot or never had
+07:52 
+
+07:52 an opportunity to. There may be people
+07:54 
+
+07:54 here who have never had an opportunity
+07:55 
+
+07:55 to work in industrial environment, never
+07:57 
+
+07:57 seen an electrical drawing. These are
+07:59 
+
+07:59 the persons I want to see in the class.
+08:01 
+
+08:01 Just raise your hand. Joshua, Draj,
+08:04 
+
+08:04 Tusant, Christina,
+08:06 
+
+08:06 Jude,
+08:08 
+
+08:08 everybody else is is okay. I'm assuming
+08:11 
+
+08:11 that
+08:13 
+
+08:13 Sajana
+08:15 
+
+08:15 um
+08:17 
+
+08:17 five persons only five persons in the
+08:19 
+
+08:19 class who cannot interpret electrical
+08:20 
+
+08:20 drawings.
+08:24 
+
+08:24 Troy.
+08:27 
+
+08:27 All right. I will make a note of the
+08:28 
+
+08:28 name so that I can able to get a
+08:30 
+
+08:30 feedback at the end of the session.
+08:31 
+
+08:31 Don't don't be worried. This session is
+08:33 
+
+08:33 for you guys. All right. Very important.
+08:37 
+
+08:37 Let me get a name here. Frank Joshua
+08:42 
+
+08:42 Tusant
+08:45 
+
+08:45 Dj.
+08:49 
+
+08:49 Um I think it was Christina one also.
+08:53 
+
+08:53 Yes, Christina was there earlier. Sana.
+08:58 
+
+08:58 [sighs]
+08:60 
+
+08:60 All right.
+09:02 
+
+09:02 Uh Joshua. Five persons.
+09:06 
+
+09:06 Five persons. I'm calling some names
+09:08 
+
+09:08 here. Joshua,
+09:10 
+
+09:10 Frank, Tusant, Draj, Christina, Sajana.
+09:15 
+
+09:15 Is there anyone else in the class who
+09:17 
+
+09:17 cannot or never seen an electrical
+09:19 
+
+09:19 drawing and I never never had an
+09:21 
+
+09:21 opportunity to interpret? Leon Leon
+09:24 
+
+09:24 Pasad
+09:27 
+
+09:27 um Jude
+09:31 
+
+09:31 anyone else that's it everybody else is
+09:33 
+
+09:33 good Sadiki Mad Madonna
+09:44 
+
+09:44 theory.
+09:48 
+
+09:48 All right.
+09:50 
+
+09:50 Darren not.
+09:57 
+
+09:57 All right. So I can safely assume that I
+09:60 
+
+09:60 have three entry 6 entry 9 10 11. I have
+10:03 
+
+10:03 30 persons in class. The 19 persons have
+10:06 
+
+10:06 seen electrical drawing and can
+10:09 
+
+10:09 interpret electrical drawings. Can I
+10:11 
+
+10:11 safely say that right now? Cummings
+10:16 
+
+10:16 Montel.
+10:17 
+
+10:17 >> Jit.
+10:19 
+
+10:19 >> Yes, sir.
+10:23 
+
+10:23 >> Yes, sir.
+10:24 
+
+10:24 >> Nathan.
+10:27 
+
+10:27 >> Yes, sir.
+10:30 
+
+10:30 Merchant.
+10:33 
+
+10:33 >> Yes, sir.
+10:34 
+
+10:34 >> Nicholas
+10:39 
+
+10:39 Elisa Clark.
+10:45 
+
+10:45 Cummings
+10:50 
+
+10:50 Macintosh.
+10:53 
+
+10:53 >> Yes, sir.
+10:54 
+
+10:54 >> Good. All right. So, let's go. All
+10:58 
+
+10:58 right. So, the I going to I'm I'm I'm
+11:01 
+
+11:01 I'm emphasizing this point. Ensure that
+11:05 
+
+11:05 at the end of the session, all right,
+11:07 
+
+11:07 you guys are absolutely clear. All
+11:09 
+
+11:09 right. We we will do some several
+11:13 
+
+11:13 drawings on on the screen and go through
+11:16 
+
+11:16 the circuitry so that you can understand
+11:18 
+
+11:18 them. Again, as I repeat to you guys,
+11:22 
+
+11:22 every electrical engineer must there's
+11:24 
+
+11:24 there's there is no exception to this
+11:27 
+
+11:27 here. Must be able to interpret
+11:29 
+
+11:29 electrical drawings. All right? Because
+11:31 
+
+11:31 you're going to work in a plant
+11:32 
+
+11:32 anywhere, any machine, there are
+11:34 
+
+11:34 electrical drawings associated with
+11:36 
+
+11:36 those machines. So, you must be able to
+11:38 
+
+11:38 understand them. those machines. So we
+11:40 
+
+11:40 start with a few basic things on board.
+11:42 
+
+11:42 All right. And at the end of the
+11:44 
+
+11:44 session, Joshua, Frank, Tusant, Draj,
+11:46 
+
+11:46 Christina, Sanna, Leon, Jude,
+11:50 
+
+11:50 uh, Tori, Darren, not you guys. I will
+11:53 
+
+11:53 just get a feedback from you. Remember,
+11:54 
+
+11:54 this is not to point out anybody in
+11:56 
+
+11:56 class. I want that end of the session
+11:58 
+
+11:58 that you guys are up to scratch on
+11:60 
+
+11:60 what's happening. All right. So, there's
+12:03 
+
+12:03 a couple couple things that I need to
+12:04 
+
+12:04 put on board before we start as we deal
+12:06 
+
+12:06 with electrical drawings. We you know in
+12:08 
+
+12:08 electrical drawings commonly you'll find
+12:10 
+
+12:10 things like relays. All right. In in
+12:13 
+
+12:13 circuits you'll find things like relays.
+12:16 
+
+12:16 We go through that a little bit in in
+12:17 
+
+12:17 some detail. Relays.
+12:20 
+
+12:20 All right. You'll find things like
+12:21 
+
+12:21 circuit breakers. We did some of this
+12:23 
+
+12:23 here. Circuit breakers represented.
+12:27 
+
+12:27 All right. And the keys. The key guys
+12:29 
+
+12:29 here going to be like you going to have
+12:30 
+
+12:30 also you have sensors of course but the
+12:33 
+
+12:33 electrical drawing you're just going to
+12:35 
+
+12:35 do a few maybe one or two of that
+12:37 
+
+12:37 sensors. All right
+12:40 
+
+12:40 sensors
+12:43 
+
+12:43 and we have key guy here contactor.
+12:49 
+
+12:49 All right we have contacttor and then in
+12:50 
+
+12:50 addition to that in your circuit you can
+12:52 
+
+12:52 have things like variable frequency
+12:54 
+
+12:54 drive. All right, variable frequency
+12:56 
+
+12:56 drives will would add there. Depends on
+12:58 
+
+12:58 what type of machine or what you're
+12:59 
+
+12:59 dealing with. You'll have switches. All
+13:02 
+
+13:02 right.
+13:03 
+
+13:03 Things like you have switch
+13:07 
+
+13:07 a switch. You have things like a power
+13:08 
+
+13:08 supply.
+13:12 
+
+13:12 All right. There's a basic you have
+13:15 
+
+13:15 depends again on how complex your
+13:17 
+
+13:17 machine is. All right. And you're
+13:19 
+
+13:19 dealing with you can have more of these
+13:21 
+
+13:21 here represented. have a programmable
+13:23 
+
+13:23 logic controller. And this guy is also
+13:26 
+
+13:26 key because in in this is a general
+13:29 
+
+13:29 general
+13:30 
+
+13:30 uh what we say um the upper level
+13:35 
+
+13:35 basically we just call a programmable
+13:37 
+
+13:37 logic controller. But this can be broken
+13:39 
+
+13:39 down into several different sections
+13:42 
+
+13:42 here. All right, that can be represented
+13:44 
+
+13:44 on the electrical drawing. And there are
+13:46 
+
+13:46 very few machines now, all right, that
+13:48 
+
+13:48 are out there that do not have or do not
+13:51 
+
+13:51 consist of a pro programmable logic
+13:54 
+
+13:54 controller. All right, very few. They
+13:57 
+
+13:57 all come now with most of them are
+13:58 
+
+13:58 coming with PLC's or call scatter
+13:60 
+
+13:60 systems and you must be able to identify
+14:03 
+
+14:03 these these systems and and trace them.
+14:05 
+
+14:05 These are very simple. you know, the
+14:07 
+
+14:07 circuit can get very complicated when
+14:09 
+
+14:09 you're dealing with things like
+14:12 
+
+14:12 uh relays, all right, and contacttors.
+14:15 
+
+14:15 And you need to start to interpret from
+14:17 
+
+14:17 relays and contacttors to start to
+14:19 
+
+14:19 troubleshoot and follow that drawing. A
+14:21 
+
+14:21 drawing can have a machine, one machine
+14:24 
+
+14:24 based on the complexity can have 200 300
+14:28 
+
+14:28 pages of electrical drawings. One simple
+14:31 
+
+14:31 or one complicated machine can go to up
+14:33 
+
+14:33 to 300 pages, all right, of electrical
+14:35 
+
+14:35 drawings. different sections of the
+14:37 
+
+14:37 machine and some of those
+14:42 
+
+14:42 trace to follow circuit can go into
+14:46 
+
+14:46 multiple of pages. All right, and you
+14:49 
+
+14:49 need to trace from page to page. All
+14:51 
+
+14:51 right,
+14:52 
+
+14:52 how does the circuit operate or that
+14:55 
+
+14:55 section of that circuit, how does it
+14:56 
+
+14:56 operate? All right, so just a few things
+14:59 
+
+14:59 I'm listing here. I'm not going to make
+15:00 
+
+15:00 it very complicated at the beginning.
+15:02 
+
+15:02 We're going to start to incorporate a
+15:03 
+
+15:03 few of these as we get go along. We
+15:05 
+
+15:05 started a very basic. All right. We
+15:07 
+
+15:07 started with relays.
+15:09 
+
+15:09 All right. And if you can understand
+15:11 
+
+15:11 relays, then contacttors
+15:14 
+
+15:14 can be very simple. Your contact is
+15:16 
+
+15:16 going to be very simple. And these are
+15:17 
+
+15:17 the ones that make your circuit
+15:18 
+
+15:18 sometimes very complicated. Your relays
+15:20 
+
+15:20 and your contacttors. All right.
+15:25 
+
+15:25 And if you understand relays and you
+15:27 
+
+15:27 understand contacttors, I think we
+15:29 
+
+15:29 finish the beginning of this section
+15:30 
+
+15:30 electrical drawing. I think we're on a
+15:32 
+
+15:32 fair way
+15:34 
+
+15:34 you know into the into this section to
+15:36 
+
+15:36 understanding electrical drawing there
+15:38 
+
+15:38 cuz onto these here are key terms all
+15:41 
+
+15:41 right and pointers that you need to
+15:43 
+
+15:43 inter understand. And if you understand
+15:45 
+
+15:45 these here the rest of these here is
+15:47 
+
+15:47 basic all right following the drawings
+15:49 
+
+15:49 in multiple pages hundreds of pages
+15:51 
+
+15:51 becomes very very simple. So pay
+15:53 
+
+15:53 attention, ask your questions when you
+15:56 
+
+15:56 have a break in in in our session today.
+15:58 
+
+15:58 Don't be afraid to ask your question and
+16:00 
+
+16:00 don't be afraid if I ask a question and
+16:02 
+
+16:02 I ask if you understand. Don't say yes
+16:04 
+
+16:04 if you don't know, please. All right, we
+16:07 
+
+16:07 clear with that.
+16:11 
+
+16:11 >> Clear?
+16:12 
+
+16:12 Everybody on the same page here? Yes.
+16:14 
+
+16:14 Good.
+16:24 
+
+16:24 All right. So, let's start with relays.
+16:26 
+
+16:26 I want to start with relay. I'm starting
+16:28 
+
+16:28 from the very basic here. All right.
+16:31 
+
+16:31 Relays
+16:33 
+
+16:33 only dealing with relays and circuit.
+16:36 
+
+16:36 And just a point in case there's a
+16:38 
+
+16:38 there's a minor Wi-Fi issue I'm I'm
+16:41 
+
+16:41 dealing with right now that going to get
+16:42 
+
+16:42 corrected by tomorrow. If you see for
+16:44 
+
+16:44 any reason your screen frozen. All
+16:46 
+
+16:46 right, just highlight that to me so I
+16:48 
+
+16:48 can correct that.
+16:53 
+
+16:53 Might happen maybe once or twice. I
+16:55 
+
+16:55 don't know yet. So in relays,
+16:59 
+
+16:59 there's a few things that we need to we
+17:00 
+
+17:00 need to I need to point out here.
+17:02 
+
+17:02 Relays. I'm starting with relays.
+17:05 
+
+17:05 All right.
+17:07 
+
+17:07 A relay basically is a simple electrical
+17:10 
+
+17:10 gadget. We call electrical component.
+17:13 
+
+17:13 All right. That has what we call a coil.
+17:17 
+
+17:17 A relay has a coil
+17:20 
+
+17:20 and you have contacts.
+17:24 
+
+17:24 Contacts.
+17:26 
+
+17:26 Key point here. All right. Coil and
+17:31 
+
+17:31 contact. If you're going to understand
+17:34 
+
+17:34 what we're going to say here between
+17:36 
+
+17:36 coil and contact or contacts because a
+17:39 
+
+17:39 relay can have more than one contacts.
+17:42 
+
+17:42 All right. We on fairway in
+17:44 
+
+17:44 understanding contacttors after we
+17:46 
+
+17:46 finish relays and start to work on some
+17:48 
+
+17:48 drawings. So we have a coil on a relay
+17:52 
+
+17:52 we have a coil in electrical circuit in
+17:55 
+
+17:55 machinery. All right let's say I draw a
+17:57 
+
+17:57 block. I just a simple illustration. I
+17:59 
+
+17:59 like to do a illustration here. This is
+18:02 
+
+18:02 a machine. All right. I could say even I
+18:05 
+
+18:05 can even say this is a robot here. I
+18:06 
+
+18:06 draw a robot. All right. And I have se
+18:10 
+
+18:10 several sections of this robot. You
+18:11 
+
+18:11 don't need to repeat this drawing, but
+18:13 
+
+18:13 I'm just going to do an illustration
+18:14 
+
+18:14 here. All right, I have section one,
+18:17 
+
+18:17 section two, section three, and section
+18:19 
+
+18:19 four of this robot, you know, and each
+18:22 
+
+18:22 section is responsible for something
+18:24 
+
+18:24 else. And they're all interconnected,
+18:25 
+
+18:25 meaning section four cannot run unless
+18:27 
+
+18:27 section one is working. Two cannot one
+18:29 
+
+18:29 or three is running. Basically, they're
+18:32 
+
+18:32 all interlock. All right.
+18:35 
+
+18:35 What happens is sometimes that say
+18:36 
+
+18:36 section four is the arm of the robot.
+18:39 
+
+18:39 Let's say this is the arm of the robot.
+18:42 
+
+18:42 All right. For the arm to operate. All
+18:46 
+
+18:46 right. You may require a signal that's
+18:48 
+
+18:48 coming from I'm just sectionalizing
+18:50 
+
+18:50 this. Make it simple to understand when
+18:52 
+
+18:52 it going to define you know how these
+18:54 
+
+18:54 circuits come into play. For the arm of
+18:56 
+
+18:56 the robot to move all right and pick up
+18:59 
+
+18:59 a box or something. It requires an input
+19:02 
+
+19:02 from some other of the sections here in
+19:04 
+
+19:04 this robot electrical panel. All right.
+19:08 
+
+19:08 And that may come from maybe he requires
+19:10 
+
+19:10 a signal from section two. For example,
+19:13 
+
+19:13 you need a signal this section here that
+19:16 
+
+19:16 signal before this arm here could move.
+19:19 
+
+19:19 And this signal that's coming from
+19:20 
+
+19:20 section two can be in form of a sensor.
+19:23 
+
+19:23 Maybe a sensor needed to be activated
+19:25 
+
+19:25 before the arm could move. There are
+19:28 
+
+19:28 certain safety conditions that they are
+19:30 
+
+19:30 built with also. I'm dealing with
+19:32 
+
+19:32 strictly operation here.
+19:35 
+
+19:35 And for section two to operate, he
+19:36 
+
+19:36 requires a signal or power sometimes for
+19:39 
+
+19:39 section one. So I getting the point
+19:41 
+
+19:41 here. So for the arm to operate, he may
+19:44 
+
+19:44 require something for section two to
+19:46 
+
+19:46 work. All right? And you need to
+19:49 
+
+19:49 exchange
+19:50 
+
+19:50 signals and signals all right could be
+19:55 
+
+19:55 could be digital signal
+19:57 
+
+19:57 in the form of com communication
+19:59 
+
+19:59 protocols which we get down to in a
+20:01 
+
+20:01 little more details in the industrial we
+20:03 
+
+20:03 into the industrial section here. If I
+20:04 
+
+20:04 just pull this forward to set some
+20:06 
+
+20:06 foundation knowledge here, you're going
+20:08 
+
+20:08 to have signals in form of digital
+20:10 
+
+20:10 communication
+20:12 
+
+20:12 and digital communication now has
+20:14 
+
+20:14 evolved very rapidly and we have
+20:16 
+
+20:16 different forms of the uh protocols that
+20:19 
+
+20:19 are governing digital communication like
+20:22 
+
+20:22 Ethernet, canvas, profus, you know,
+20:26 
+
+20:26 RS485,
+20:29 
+
+20:29 ether cat is a new one that came out. We
+20:32 
+
+20:32 have ether cat. So those are digital
+20:35 
+
+20:35 communication that exchange signals
+20:36 
+
+20:36 between different sections of a machine.
+20:39 
+
+20:39 But also you need need to also exchange
+20:42 
+
+20:42 electrical signals in the form of like a
+20:45 
+
+20:45 DC current you know from one section to
+20:48 
+
+20:48 the next DC or AC current you know or or
+20:52 
+
+20:52 a you need to provide a pathway for
+20:54 
+
+20:54 current to flow from here to here a
+20:56 
+
+20:56 pathway for current to flow from here to
+20:58 
+
+20:58 here. Right? So this is hardware
+21:01 
+
+21:01 electrical current either it be the form
+21:02 
+
+21:02 of a DC current or it going to be form
+21:04 
+
+21:04 of a AC current or AC or direct current
+21:07 
+
+21:07 sorry or AC I'm just repeating that or
+21:09 
+
+21:09 alternating current. So you need you
+21:11 
+
+21:11 need to provide a pathway for current or
+21:14 
+
+21:14 signals to be exchanged and the signals
+21:16 
+
+21:16 could be either DC AC or digital
+21:18 
+
+21:18 signals.
+21:20 
+
+21:20 So for for these things to happen and
+21:22 
+
+21:22 sometimes you can share that signal
+21:24 
+
+21:24 between section two can share the signal
+21:26 
+
+21:26 between section three and four and also
+21:29 
+
+21:29 section one. So there's all these
+21:31 
+
+21:31 interconnecting pieces here that need to
+21:34 
+
+21:34 in you know have information to
+21:37 
+
+21:37 determine based on the nature of the
+21:40 
+
+21:40 operation what's the next step in the
+21:42 
+
+21:42 logic.
+21:44 
+
+21:44 All right. Meaning the logic state of
+21:47 
+
+21:47 the machine when you're doing a PLC
+21:49 
+
+21:49 there certain logic state that need to
+21:51 
+
+21:51 be activated before or or or be active
+21:55 
+
+21:55 before a certain condition can happen or
+21:58 
+
+21:58 or take place. So basically you need to
+21:60 
+
+22:00 exchange signal. That's my point here.
+22:02 
+
+22:02 That's all I want to be to to pass on to
+22:04 
+
+22:04 you guys to exchange signal. So to
+22:06 
+
+22:06 exchange signal we bring you know and
+22:10 
+
+22:10 the signal or let's say direct current
+22:12 
+
+22:12 or a alternating current all right and
+22:14 
+
+22:14 close some loops we make use of contacts
+22:19 
+
+22:19 I'll use here contacts all right and
+22:22 
+
+22:22 these are electrical I'll let you know
+22:24 
+
+22:24 that these are electrical
+22:28 
+
+22:28 contacts all right and a contact is
+22:31 
+
+22:31 basically something here I can draw a a
+22:34 
+
+22:34 piece of copper wire here. A piece of
+22:38 
+
+22:38 wire here. I'm going to draw another
+22:39 
+
+22:39 piece here. All right. And put it this
+22:42 
+
+22:42 extended. This is this is like a piece
+22:45 
+
+22:45 of copper strip. Copper C u copper
+22:48 
+
+22:48 strip. All right. A flat strip here. And
+22:51 
+
+22:51 and between here is a open space. All
+22:55 
+
+22:55 right. So when we talk about in
+22:57 
+
+22:57 contacts,
+22:59 
+
+22:59 all right, this here will represent here
+23:02 
+
+23:02 a contact point here. All right. This is
+23:05 
+
+23:05 a conductor of electricity either be AC
+23:08 
+
+23:08 or DC. All right. And in this case, how
+23:12 
+
+23:12 this is represented here the contacts
+23:14 
+
+23:14 are not made. Meaning that if I have a
+23:17 
+
+23:17 direct current source at this point,
+23:20 
+
+23:20 direct current source at this point and
+23:23 
+
+23:23 I call it live. Yes.
+23:26 
+
+23:26 Right.
+23:27 
+
+23:27 >> So positive and negative.
+23:29 
+
+23:29 >> Okay. Great. Great. Positive. That's
+23:31 
+
+23:31 right. I have direct current. I have
+23:34 
+
+23:34 positive here. All right. I put my
+23:36 
+
+23:36 multimeter which is what we're going to
+23:38 
+
+23:38 go on to. I need to cover
+23:39 
+
+23:39 instrumentation.
+23:42 
+
+23:42 And I I put a DC current here. And I try
+23:45 
+
+23:45 to measure this point. Of course,
+23:47 
+
+23:47 because it contact all right, this is a
+23:50 
+
+23:50 contact point. It is open. Of course,
+23:54 
+
+23:54 there's no current that's going to flow.
+23:56 
+
+23:56 All right. So, in the state of where the
+23:59 
+
+23:59 system is deenergized, these are some
+24:02 
+
+24:02 key points. Now all right I have
+24:03 
+
+24:03 established contact. This is a contact.
+24:05 
+
+24:05 The contact here is open.
+24:09 
+
+24:09 If I represent another copper strip all
+24:12 
+
+24:12 right a wire. A copper strip. Sorry. Cut
+24:15 
+
+24:15 a strip here. Not wire strip here. I put
+24:17 
+
+24:17 a piece of a copper here. Make a piece
+24:20 
+
+24:20 there. And I make another piece at the
+24:23 
+
+24:23 bottom here. And I come out here. All
+24:25 
+
+24:25 right.
+24:27 
+
+24:27 In this case here
+24:32 
+
+24:32 the two contact point this is a contact
+24:34 
+
+24:34 point here
+24:36 
+
+24:36 the contacts are closed. All right
+24:40 
+
+24:40 meaning that if I apply current at this
+24:42 
+
+24:42 point here this current will flow at
+24:44 
+
+24:44 this point in this case here if I put
+24:46 
+
+24:46 current here there's no current flowing
+24:48 
+
+24:48 because the contact is open here the
+24:51 
+
+24:51 contact is closed
+24:53 
+
+24:53 and you're going to get current flowing
+24:55 
+
+24:55 in that direction. All right. So this
+24:57 
+
+24:57 point now is no longer open. All right.
+25:01 
+
+25:01 A contact open.
+25:03 
+
+25:03 All right. This is going to be a contact
+25:05 
+
+25:05 that is closed here. All right.
+25:09 
+
+25:09 So close.
+25:13 
+
+25:13 All right. So we call this here a closed
+25:16 
+
+25:16 contact.
+25:18 
+
+25:18 This is an open contact. All right. So
+25:21 
+
+25:21 we refer to terms like contacts. All
+25:24 
+
+25:24 right. We're talking about a point where
+25:26 
+
+25:26 you know two pieces of metal can is open
+25:30 
+
+25:30 and it can based on electrical current
+25:33 
+
+25:33 and electromagnetism
+25:35 
+
+25:35 can be closed but in this case he can be
+25:37 
+
+25:37 represented as open and I represent here
+25:40 
+
+25:40 as closed that also can be open because
+25:42 
+
+25:42 of electromagnetic uh electromagnetic
+25:45 
+
+25:45 principle which we we we talk about in a
+25:47 
+
+25:47 few minutes. So we talk about contacts a
+25:50 
+
+25:50 relay has contacts and a relay has a
+25:52 
+
+25:52 coil. All right. So, and we need to
+25:56 
+
+25:56 exchange signals. So, what happens is
+25:57 
+
+25:57 that in building machines, all right,
+26:01 
+
+26:01 that requires signal exchanges between
+26:05 
+
+26:05 different points of the circuit, you
+26:10 
+
+26:10 use relays as an example. You can use
+26:13 
+
+26:13 relays
+26:15 
+
+26:15 to provide a pathway for that current
+26:20 
+
+26:20 to flow to different points of your
+26:23 
+
+26:23 circuit. And the current will flow
+26:25 
+
+26:25 through your contacts. All right? And
+26:29 
+
+26:29 those contacts can be open and they can
+26:31 
+
+26:31 be closed. So your open
+26:34 
+
+26:34 and your closed contact.
+26:37 
+
+26:37 Now you need to control these these open
+26:40 
+
+26:40 and co close contract contacts. You need
+26:43 
+
+26:43 to control them. Controlling meaning
+26:45 
+
+26:45 that
+26:46 
+
+26:46 you need to control when it is open and
+26:50 
+
+26:50 you need to control when it is closed or
+26:53 
+
+26:53 when you want the contact to open or
+26:56 
+
+26:56 when you want the contact to close or
+26:58 
+
+26:58 when want this contact to open or when
+27:00 
+
+27:00 you want this contact to close. You have
+27:02 
+
+27:02 to control the these contacts here
+27:06 
+
+27:06 because in electrical circuits on
+27:08 
+
+27:08 machines
+27:09 
+
+27:09 machines don't work randomly. You pass
+27:12 
+
+27:12 by say hello machine start work even
+27:15 
+
+27:15 though now you could even do that. All
+27:17 
+
+27:17 right. And things start to work by
+27:19 
+
+27:19 itself. No, they're all interconnected
+27:23 
+
+27:23 in a proper design. All right. and
+27:26 
+
+27:26 certain current need to flow to certain
+27:30 
+
+27:30 points of the machine for certain
+27:31 
+
+27:31 actions to happen. So you need to
+27:34 
+
+27:34 control that.
+27:37 
+
+27:37 How you control that is based on the
+27:40 
+
+27:40 design of the machine. All right. But in
+27:43 
+
+27:43 let's say for example of a relay we
+27:45 
+
+27:45 dealt with contacts just now. in a relay
+27:49 
+
+27:49 using the principle of electromagnetic
+27:52 
+
+27:52 electro electromagnetism.
+27:55 
+
+27:55 If I can control all right, if I can
+27:58 
+
+27:58 control this guy here, my coil,
+28:01 
+
+28:01 if I can control the current that I can
+28:05 
+
+28:05 send to the coil of a relay, then I can
+28:08 
+
+28:08 control when my contact is closed, when
+28:11 
+
+28:11 I want them to close. All right. When I
+28:14 
+
+28:14 want this to close or I want when I can
+28:16 
+
+28:16 control when I want this contact to open
+28:20 
+
+28:20 based on the design of a relay. All
+28:23 
+
+28:23 right.
+28:25 
+
+28:25 So, let's talk about coil. Now, we're
+28:28 
+
+28:28 going to move a along a little bit away
+28:29 
+
+28:29 from contacts. We got to get back to
+28:30 
+
+28:30 this and we talk about coil.
+28:33 
+
+28:33 All right. So your coil
+28:36 
+
+28:36 is basically
+28:38 
+
+28:38 in in if you done some projects in your
+28:41 
+
+28:41 secondary school you'll have to I mean
+28:45 
+
+28:45 I'm not sure if the still does but
+28:46 
+
+28:46 sometime they ask you to build an
+28:48 
+
+28:48 electric bell as a project. Sometimes
+28:50 
+
+28:50 you you know student will have to do
+28:51 
+
+28:51 that in class to build an electric bell.
+28:55 
+
+28:55 So you basically what you have done is
+28:57 
+
+28:57 you form you create an electromagnet.
+29:00 
+
+29:00 All right an electromagnet. So what
+29:03 
+
+29:03 happens basically in a relay that has a
+29:05 
+
+29:05 coil and it has contact the coil
+29:08 
+
+29:08 basically it's a coil of basically wires
+29:13 
+
+29:13 you create an electromagnet you w this
+29:15 
+
+29:15 wires I will show you some examples of
+29:17 
+
+29:17 relays in the next session and and as we
+29:20 
+
+29:20 progress you w this wires of course
+29:23 
+
+29:23 around iron core and you send current
+29:26 
+
+29:26 through the wire and then you make that
+29:28 
+
+29:28 wire an electromagnet.
+29:32 
+
+29:32 All right. So,
+29:35 
+
+29:35 basically a coil is it's just a a coil
+29:38 
+
+29:38 of copper wire. That's all it is. A coil
+29:41 
+
+29:41 of copper wire around and iron core. And
+29:44 
+
+29:44 you control by designing it such that
+29:48 
+
+29:48 you could control
+29:50 
+
+29:50 by sending current to the coil.
+29:54 
+
+29:54 You can create the electromagnet. And by
+29:56 
+
+29:56 design by some design how they design
+29:59 
+
+29:59 the relay you can attract or you can
+30:03 
+
+30:03 release a metallic part
+30:07 
+
+30:07 on that circuit. So let's say I have a
+30:11 
+
+30:11 coil here on a core a magnetic core and
+30:15 
+
+30:15 I put current here. I can use you can
+30:18 
+
+30:18 have current in the form of direct
+30:21 
+
+30:21 current or alternating current. Either
+30:24 
+
+30:24 one of them can work. There are
+30:26 
+
+30:26 different manufacturers that use relays
+30:27 
+
+30:27 that use AC or DC. And if I apply
+30:32 
+
+30:32 current to the coil, all right, I create
+30:35 
+
+30:35 a magnet. So what happens? This becomes
+30:36 
+
+30:36 an electromagnet here. And it attract
+30:38 
+
+30:38 this metallic portion here. When I
+30:41 
+
+30:41 current I have say 24volt DC very common
+30:45 
+
+30:45 direct current. 24vt DC for industrial
+30:48 
+
+30:48 relays
+30:50 
+
+30:50 very common. Also you have AC also but
+30:52 
+
+30:52 24volt DC is more common. If I apply
+30:55 
+
+30:55 24volt DC to the coil of course it'll be
+30:57 
+
+30:57 a positive and a negative end of the
+30:59 
+
+30:59 wire. I'm just drawing an illustration
+31:01 
+
+31:01 here. This becomes an electromagnet
+31:04 
+
+31:04 attracts this metallic part here. And
+31:08 
+
+31:08 when you do that you move basically say
+31:11 
+
+31:11 you move from that point to say and get
+31:14 
+
+31:14 it closer here. And let's say for
+31:16 
+
+31:16 example you have a piece of copper
+31:20 
+
+31:20 strip. I'm just going an example now.
+31:22 
+
+31:22 Connected here.
+31:25 
+
+31:25 So before you apply the current and
+31:26 
+
+31:26 before it moved, you had a contact here.
+31:30 
+
+31:30 All right.
+31:33 
+
+31:33 That was I use a closed one for example.
+31:35 
+
+31:35 That may be a better example. All right.
+31:38 
+
+31:38 Contact that was basically connected
+31:41 
+
+31:41 here.
+31:43 
+
+31:43 When I apply this current to the coil,
+31:47 
+
+31:47 it attract this metallic object and it
+31:50 
+
+31:50 pulls it forward. By pulling it forward,
+31:53 
+
+31:53 I separated here the contact and I break
+31:56 
+
+31:56 that circuitry.
+31:58 
+
+31:58 So you now move it to a point where you
+32:00 
+
+32:00 have an open contact. By applying a
+32:03 
+
+32:03 voltage, I create an electromagnet. I
+32:06 
+
+32:06 move this metallic object by using the
+32:08 
+
+32:08 principle that electromagnetic principle
+32:11 
+
+32:11 and I pull that. that I separated out
+32:13 
+
+32:13 this contact here. If I release this 24
+32:17 
+
+32:17 volt, that spring tension is there. It
+32:20 
+
+32:20 moves back to this position here and I
+32:23 
+
+32:23 remake this contact here.
+32:26 
+
+32:26 All right. And basically for conttors
+32:30 
+
+32:30 and relays, and I'm just going to extend
+32:32 
+
+32:32 it to contacttors so you can start to
+32:34 
+
+32:34 get into the groove. Your relay is all
+32:37 
+
+32:37 you're doing is exactly what I just
+32:40 
+
+32:40 said.
+32:41 
+
+32:41 All you're doing and the circuit can get
+32:43 
+
+32:43 very complicated by just adding
+32:46 
+
+32:46 multiples of these here which we're
+32:48 
+
+32:48 going to get into. Um applying a voltage
+32:51 
+
+32:51 a current sorry to a coil. Well of
+32:53 
+
+32:53 course there going to be some voltage
+32:54 
+
+32:54 applied there 24 volts and with you know
+32:57 
+
+32:57 with direct current
+33:00 
+
+33:00 applying that to a coil energize this
+33:03 
+
+33:03 coil on a a magnetic iron core. It
+33:07 
+
+33:07 attract this metallic object. It opens
+33:09 
+
+33:09 and close this contact here. And it can
+33:12 
+
+33:12 also be that one contact was when it
+33:15 
+
+33:15 pulls forward. This one was closed. I
+33:18 
+
+33:18 can have something here with another
+33:20 
+
+33:20 contact here. So, and I have a contact
+33:23 
+
+33:23 here at this point here. All right. This
+33:25 
+
+33:25 one is closed. This one is open. So,
+33:27 
+
+33:27 when I attract this piece here, I open
+33:31 
+
+33:31 because I'm moving this distance from
+33:32 
+
+33:32 here to here. I open this here. But by
+33:36 
+
+33:36 moving to this point, this contact comes
+33:38 
+
+33:38 closer here and it closes here. So I
+33:40 
+
+33:40 have a closed loop here. So you could
+33:44 
+
+33:44 open and you can close these contact
+33:47 
+
+33:47 points
+33:48 
+
+33:48 by applying
+33:52 
+
+33:52 current to the coil
+33:54 
+
+33:54 of a relay. And that's basically the
+33:57 
+
+33:57 foundation. And if you can understand
+33:59 
+
+33:59 that then electrical drawings can be
+34:02 
+
+34:02 very very can a lot be they can become a
+34:06 
+
+34:06 lot simpler to understand as we move
+34:09 
+
+34:09 forward. All right. So in relays
+34:15 
+
+34:15 in relays all I have here
+34:19 
+
+34:19 in relays is I have contacts I have
+34:23 
+
+34:23 contacts on the relay contacts because I
+34:25 
+
+34:25 could be open and it could be closed.
+34:28 
+
+34:28 All right.
+34:32 
+
+34:32 I have a coil and I have a contact
+34:36 
+
+34:36 or relays and I can have multiple
+34:38 
+
+34:38 contacts.
+34:40 
+
+34:40 Now
+34:42 
+
+34:42 I can mention the term that we had an
+34:44 
+
+34:44 open contact just now and we had a
+34:46 
+
+34:46 closed contact
+34:49 
+
+34:49 with the relay and there key points here
+34:52 
+
+34:52 key points you need to note with the
+34:55 
+
+34:55 relay
+34:56 
+
+34:56 deenergize
+35:03 
+
+35:03 mean there's no current to the coil of
+35:04 
+
+35:04 the relay. All right. You can have what
+35:07 
+
+35:07 we call with the with the relay
+35:10 
+
+35:10 deenergize
+35:12 
+
+35:12 those open contacts. We can call those
+35:14 
+
+35:14 contacts normally
+35:19 
+
+35:19 open.
+35:21 
+
+35:21 All right? And we can have also contacts
+35:23 
+
+35:23 that are normally
+35:26 
+
+35:26 closed
+35:27 
+
+35:27 when the system deenergize.
+35:31 
+
+35:31 When you're looking at an electrical
+35:34 
+
+35:34 drawing
+35:36 
+
+35:36 in any manual,
+35:39 
+
+35:39 you're looking at that electrical
+35:41 
+
+35:41 drawing with a system deenergized. This
+35:45 
+
+35:45 is point number
+35:48 
+
+35:48 one here. I want to establish.
+35:51 
+
+35:51 You're looking at a drawing in any
+35:53 
+
+35:53 electrical manual. You're looking at
+35:55 
+
+35:55 that drawing in the state where the
+35:58 
+
+35:58 relays and the contactors and the
+35:60 
+
+35:60 switches are in a deenergized state. You
+36:03 
+
+36:03 have not applied power to it or you have
+36:05 
+
+36:05 not closed a switch. There's power
+36:07 
+
+36:07 present.
+36:08 
+
+36:08 All right? Positive, negative or live
+36:10 
+
+36:10 and neutral
+36:13 
+
+36:13 whether it be AC or DC when you're
+36:16 
+
+36:16 looking at that circuit with the system
+36:18 
+
+36:18 deenergized. So you must understand that
+36:22 
+
+36:22 when the system is deenergized, you
+36:25 
+
+36:25 usually call the contacts that are open,
+36:27 
+
+36:27 you call them normally open contact.
+36:30 
+
+36:30 Contacts that are closed, you call them
+36:32 
+
+36:32 normally closed contact
+36:35 
+
+36:35 and we start on that foundation. You can
+36:38 
+
+36:38 have multiple normally open contact, can
+36:42 
+
+36:42 have multiple normally closed contacts
+36:46 
+
+36:46 on one relay.
+36:49 
+
+36:49 There's only one coil. One coil. There's
+36:52 
+
+36:52 not multiple coil. There's one coil per
+36:56 
+
+36:56 relay. One coil. But you can have
+37:00 
+
+37:00 multiple
+37:03 
+
+37:03 contacts.
+37:06 
+
+37:06 Meaning that I can have three open,
+37:09 
+
+37:09 three close, two open, one closed.
+37:11 
+
+37:11 Depends on the on the make of the relay
+37:14 
+
+37:14 and the design of the relay. You can
+37:17 
+
+37:17 have a number of these here open and
+37:20 
+
+37:20 number closed. It's bas based on the
+37:22 
+
+37:22 manufacturer, the design of that relay
+37:24 
+
+37:24 and for what function is designed for.
+37:27 
+
+37:27 All right? You can have multiple
+37:28 
+
+37:28 contacts and those multiple contacts can
+37:31 
+
+37:31 either be open or closed. All right? Or
+37:35 
+
+37:35 both. Open and close. And there's only
+37:38 
+
+37:38 one coil associated with that relay.
+37:43 
+
+37:43 Am I clear up to this point? Any
+37:46 
+
+37:46 question
+37:49 
+
+37:49 sir?
+37:52 
+
+37:52 >> Any question Joshua
+37:57 
+
+37:57 >> Frank?
+37:58 
+
+37:58 >> No sir.
+37:59 
+
+37:59 >> Tusant
+38:00 
+
+38:00 >> no question sir. Clear sir.
+38:03 
+
+38:03 >> Draj.
+38:07 
+
+38:07 >> Clear sir.
+38:08 
+
+38:08 >> Christina
+38:11 
+
+38:11 >> clear sir.
+38:13 
+
+38:13 >> Sajana.
+38:15 
+
+38:15 Clear sir.
+38:16 
+
+38:16 >> Leon Pad.
+38:19 
+
+38:19 >> Yeah. Clear so far, sir.
+38:21 
+
+38:21 >> Jude,
+38:24 
+
+38:24 >> clear so far, sir. Darren,
+38:27 
+
+38:27 >> clear so far, sir.
+38:28 
+
+38:28 >> Good. So, let's move on. That's the
+38:31 
+
+38:31 basics there. All right. Very, very
+38:33 
+
+38:33 basic. And if you understand that,
+38:36 
+
+38:36 we going to merry way along. We're going
+38:38 
+
+38:38 to move now because it's going to get a
+38:40 
+
+38:40 lot more simpler. As much as that is
+38:42 
+
+38:42 simple, it's going to be a lot more
+38:44 
+
+38:44 simpler as we go. All right.
+38:49 
+
+38:49 So, we're saying that
+38:51 
+
+38:51 we can control
+38:55 
+
+38:55 when we apply voltage to the coil of a
+38:58 
+
+38:58 relay. And when we if we could control
+39:02 
+
+39:02 when we apply voltage to coil of the
+39:04 
+
+39:04 relay, we can control
+39:07 
+
+39:07 the contact opening and closing. And
+39:10 
+
+39:10 then we could design the circuit around
+39:12 
+
+39:12 that. All right. And I'm going to move
+39:15 
+
+39:15 one screen down basically to represent
+39:19 
+
+39:19 the relay
+39:21 
+
+39:21 that I I was trying to draw on board.
+39:24 
+
+39:24 And basically this is common industrial
+39:26 
+
+39:26 type relay. They're very small relays
+39:27 
+
+39:27 that is in electrical panels. There are
+39:30 
+
+39:30 few panels that you will not find a
+39:31 
+
+39:31 relay inside. You know designs always
+39:33 
+
+39:33 change by the way. All right. So this is
+39:36 
+
+39:36 the coil here. All right. This is a
+39:39 
+
+39:39 arateur. This is the point the part that
+39:41 
+
+39:41 get attracted when the the current goes
+39:43 
+
+39:43 to this um
+39:48 
+
+39:48 you apply current to the coil here it
+39:50 
+
+39:50 pulls this piece down here and these
+39:52 
+
+39:52 copper strips here all right is
+39:55 
+
+39:55 physically connected to this move this
+39:57 
+
+39:57 moving part what you call the armature
+39:59 
+
+39:59 and these are representing the different
+40:01 
+
+40:01 contacts here this contact could open or
+40:03 
+
+40:03 close as moving contacts fixed contacts
+40:06 
+
+40:06 all right and then we have the basically
+40:09 
+
+40:09 the coil we have power going to this
+40:11 
+
+40:11 coil here. So up to that point
+40:16 
+
+40:16 we're going to hold there and we're
+40:17 
+
+40:17 going to put our first drawing on board
+40:20 
+
+40:20 and try to understand how this circuit
+40:23 
+
+40:23 operate. But before we get to that
+40:25 
+
+40:25 drawing how that circuit operate there
+40:27 
+
+40:27 are certain symbols that you need to
+40:31 
+
+40:31 remember SYM
+40:33 
+
+40:33 symbols. All right, I'll just use symbol
+40:37 
+
+40:37 for now because I'm just dealing with a
+40:38 
+
+40:38 relay in electrical drawing.
+40:43 
+
+40:43 All right, your relay is can be
+40:46 
+
+40:46 represented by you have a circle.
+40:49 
+
+40:49 All right, your relay and you represent
+40:51 
+
+40:51 the coil.
+40:53 
+
+40:53 the relay coil
+40:55 
+
+40:55 by a circle and you can also represent
+40:58 
+
+40:58 it there's some electrical joint that
+40:60 
+
+40:60 represent it as
+41:02 
+
+41:02 a rectangle.
+41:04 
+
+41:04 Yeah. So a relay very important to
+41:07 
+
+41:07 understand that your relay coil you can
+41:10 
+
+41:10 with the electrical drawing when you see
+41:12 
+
+41:12 a circle like that. All right,
+41:16 
+
+41:16 that's the coil of the relay. See this
+41:18 
+
+41:18 rectangle here? You can also some
+41:20 
+
+41:20 drawing put the rectangle that represent
+41:22 
+
+41:22 the coil of the relay. It's very
+41:24 
+
+41:24 important because
+41:26 
+
+41:26 in the drawing remember if I can control
+41:30 
+
+41:30 the current that is flowing to the coil
+41:33 
+
+41:33 then I can control when the contacts are
+41:35 
+
+41:35 open or when I want to open the contact
+41:39 
+
+41:39 or contacts or when I want to close the
+41:42 
+
+41:42 contact or contacts. So if I control the
+41:45 
+
+41:45 voltage of this here, then I can control
+41:49 
+
+41:49 the opening and the closing of certain
+41:50 
+
+41:50 circuitry in my electrical drawing for
+41:53 
+
+41:53 my machine. All right. So this is how
+41:56 
+
+41:56 you're going to represent them in
+41:57 
+
+41:57 electrical drawing. All right. You can
+41:58 
+
+41:58 see different drawings different some of
+42:00 
+
+42:00 them have some shaded some points have
+42:02 
+
+42:02 some shaded here. But generally this we
+42:05 
+
+42:05 going to adopt this here for now this
+42:07 
+
+42:07 rectangle here. All right. And adopt the
+42:10 
+
+42:10 circle as the coil relay coil.
+42:14 
+
+42:14 Good clear.
+42:17 
+
+42:17 >> Yes sir.
+42:18 
+
+42:18 >> No having said that
+42:22 
+
+42:22 if I put basically
+42:25 
+
+42:25 a source electrical source
+42:28 
+
+42:28 and I added a this is something I
+42:30 
+
+42:30 represent here also. This is like a
+42:32 
+
+42:32 switch here
+42:39 
+
+42:39 and I put a circle here. All right. And
+42:42 
+
+42:42 I close
+42:49 
+
+42:49 this off of the circuit
+42:59 
+
+42:59 very basic here if I apply a source and
+43:03 
+
+43:03 let's say positive negative and apply 24
+43:06 
+
+43:06 volt
+43:08 
+
+43:08 DC here.
+43:10 
+
+43:10 All right, that's DC. 24 volt with DC
+43:14 
+
+43:14 current.
+43:17 
+
+43:17 There are a couple things here that I
+43:18 
+
+43:18 need to first interpret on this drawing.
+43:22 
+
+43:22 I need to interpret on this drawing.
+43:24 
+
+43:24 Basically, what that is, what is that
+43:28 
+
+43:28 and what is that?
+43:30 
+
+43:30 All right.
+43:32 
+
+43:32 So, these are symbols you will recognize
+43:34 
+
+43:34 in the electrical drawing. You will see
+43:35 
+
+43:35 these things here.
+43:37 
+
+43:37 So this here when you say something that
+43:38 
+
+43:38 like you know a open with a contact that
+43:41 
+
+43:41 need to go down like that you're mostly
+43:43 
+
+43:43 most likely that will be a switch
+43:48 
+
+43:48 for that circuit
+43:50 
+
+43:50 and I just mentioned that the circular
+43:53 
+
+43:53 portion of that circuit
+43:56 
+
+43:56 I have a circle here but I have an X in
+43:58 
+
+43:58 there but in the circular part of the
+44:00 
+
+44:00 circuit this is my relay. a
+44:06 
+
+44:06 >> coil. Relay coil.
+44:08 
+
+44:08 >> Right. This is my relay
+44:11 
+
+44:11 coil. All right.
+44:14 
+
+44:14 This here I got a X on it. So that's
+44:17 
+
+44:17 what I want to differentiate that.
+44:18 
+
+44:18 Unless if it has to be a clear circle.
+44:22 
+
+44:22 All right. Meaning well some drawings
+44:26 
+
+44:26 will maybe have some shading inside but
+44:27 
+
+44:27 meaning that there's no X's inside there
+44:30 
+
+44:30 which can represent a lamp.
+44:33 
+
+44:33 in your circuit circle by itself. All
+44:36 
+
+44:36 right, either solid or like that is your
+44:40 
+
+44:40 relay coil. If I had also put instead of
+44:45 
+
+44:45 that circle and I would have mentioned
+44:46 
+
+44:46 I' put a triangle here uh sorry triangle
+44:49 
+
+44:49 rectangle this would also be my relay
+44:53 
+
+44:53 coil represented in this circuit.
+44:58 
+
+44:58 And my key point again when I'm looking
+45:01 
+
+45:01 at and you must remember this is I'm
+45:03 
+
+45:03 going to establish now another key point
+45:06 
+
+45:06 here. Key point number one when you're
+45:08 
+
+45:08 looking at a drawing you're looking at a
+45:10 
+
+45:10 drawing with your relays your
+45:13 
+
+45:13 contacttors in a deenergized
+45:17 
+
+45:17 state.
+45:18 
+
+45:18 key and critical to understanding
+45:21 
+
+45:21 electrical drawing.
+45:23 
+
+45:23 I'm in a deenergized
+45:27 
+
+45:27 meaning that I have not e r energized
+45:30 
+
+45:30 state. I have not applied power.
+45:34 
+
+45:34 Power is present there is represented
+45:38 
+
+45:38 but it's not to the coil of my relays or
+45:41 
+
+45:41 contacttor. I'm at a deenergized state.
+45:44 
+
+45:44 Number two point now I'm going to make
+45:47 
+
+45:47 your interpretation of your symbols
+45:54 
+
+45:54 symbols is key and critical
+45:58 
+
+45:58 meaning that your symbol label
+46:04 
+
+46:04 all right you have to look at the
+46:05 
+
+46:05 labeling of your symbol it's key and
+46:10 
+
+46:10 critical and follow those labels
+46:13 
+
+46:13 meaning that your coil
+46:18 
+
+46:18 will have
+46:21 
+
+46:21 the same label. A coil,
+46:25 
+
+46:25 no, let me let me rephrase this. This
+46:27 
+
+46:27 can be misleading. A coil
+46:30 
+
+46:30 will have
+46:35 
+
+46:35 associated
+46:42 
+
+46:42 contacts.
+46:45 
+
+46:45 Coil will have associated contacts only
+46:51 
+
+46:51 if
+46:52 
+
+46:52 the symbol
+46:56 
+
+46:56 is
+46:58 
+
+46:58 the same.
+47:00 
+
+47:00 Key
+47:02 
+
+47:02 points here.
+47:06 
+
+47:06 What that is telling us here is that if
+47:09 
+
+47:09 I represent here
+47:12 
+
+47:12 on my drawing,
+47:14 
+
+47:14 all right, I represent a open contact
+47:17 
+
+47:17 here on my drawing. Let me put a contact
+47:21 
+
+47:21 like I just put a open contact here. All
+47:23 
+
+47:23 right, this is a open but I represent
+47:26 
+
+47:26 this as a switch. But you're going to
+47:28 
+
+47:28 get kind of misleading
+47:32 
+
+47:32 here. Let leave this here and put this
+47:34 
+
+47:34 as a switch like this here. All right. I
+47:38 
+
+47:38 have a open contact here with this
+47:41 
+
+47:41 second point is telling you in your
+47:43 
+
+47:43 electrical drawing very important
+47:47 
+
+47:47 as important as that
+47:50 
+
+47:50 is I have a label here and I call this
+47:53 
+
+47:53 label here
+47:57 
+
+47:57 K for example
+47:60 
+
+47:60 and I call that coil. I represent a coil
+48:04 
+
+48:04 and I label it and I with a letter K.
+48:10 
+
+48:10 Then I have a contact here and I label
+48:14 
+
+48:14 this contact with a letter M.
+48:20 
+
+48:20 Remember all relays as coil and
+48:24 
+
+48:24 contacts.
+48:26 
+
+48:26 In this interpretation of my electrical
+48:29 
+
+48:29 drawing,
+48:31 
+
+48:31 this contact here
+48:34 
+
+48:34 is not
+48:37 
+
+48:37 associated with this relay that's in the
+48:42 
+
+48:42 circuit.
+48:44 
+
+48:44 It is not because the coil will have
+48:49 
+
+48:49 associated contacts only if the symbol
+48:52 
+
+48:52 is the same.
+48:54 
+
+48:54 If I had the drawing would have a symbol
+48:57 
+
+48:57 here K with it next to it
+49:04 
+
+49:04 that would tell you that this contact
+49:08 
+
+49:08 is associated with this relay here which
+49:12 
+
+49:12 is a coil of this relay. But when you
+49:14 
+
+49:14 refer to as a coil you mean that's a
+49:16 
+
+49:16 relay. Basically
+49:19 
+
+49:19 it means that this contact is associated
+49:21 
+
+49:21 with this relay. So your symbol in
+49:24 
+
+49:24 tracing your symbol is very important.
+49:28 
+
+49:28 So even if I put here on my
+49:33 
+
+49:33 contact here because these are also
+49:35 
+
+49:35 drawings that can get very complicated.
+49:38 
+
+49:38 If I put a K1 here,
+49:43 
+
+49:43 a K1,
+49:45 
+
+49:45 even though this is a K and this is a K,
+49:48 
+
+49:48 this contact is not
+49:51 
+
+49:51 associated with this relay here.
+49:55 
+
+49:55 If I had this point here a relay here
+49:60 
+
+49:60 and this relay is labeled K1
+50:04 
+
+50:04 only then would this contact be
+50:07 
+
+50:07 associated with this relay here that the
+50:11 
+
+50:11 symbol has to be the same.
+50:17 
+
+50:17 Am I clear?
+50:20 
+
+50:20 Leon Passad
+50:24 
+
+50:24 Tusan.
+50:26 
+
+50:26 >> Yes, sir.
+50:27 
+
+50:27 >> Blair.
+50:28 
+
+50:28 >> Yes, sir. Clear
+50:34 
+
+50:34 Darren
+50:39 
+
+50:39 Christina
+50:42 
+
+50:42 clear sir.
+50:43 
+
+50:43 >> Good. I'm going to clear this here. Make
+50:46 
+
+50:46 a note of that. That's very important.
+51:03 
+
+51:03 I'm going to get back to a very simple
+51:05 
+
+51:05 circuit again
+51:07 
+
+51:07 and I'm going to add
+51:13 
+
+51:13 one contact here.
+51:35 
+
+51:35 All right. And this here is meant to be
+51:38 
+
+51:38 touching.
+51:40 
+
+51:40 And we call this a K. All right. And we
+51:43 
+
+51:43 call this a L. This is not meant to be
+51:45 
+
+51:45 touching. Let me differentiate that
+51:47 
+
+51:47 carefully.
+51:53 
+
+51:53 All right. And I call this here I'll
+51:55 
+
+51:55 label this here for for the beginners.
+51:58 
+
+51:58 I'll call that a lamp. All right.
+52:02 
+
+52:02 When I'm looking at this drawing here,
+52:04 
+
+52:04 this is going to represent a very simple
+52:06 
+
+52:06 circuit.
+52:08 
+
+52:08 I'm looking at this circuit with my
+52:10 
+
+52:10 switch basically open and there's no
+52:12 
+
+52:12 power to the coil of my relay. I'm
+52:16 
+
+52:16 looking at an electrical drawing in a
+52:18 
+
+52:18 manual with the system deenergized. I
+52:21 
+
+52:21 can't help but reemphasize that point.
+52:23 
+
+52:23 All right. Your system deenergize
+52:27 
+
+52:27 mean the coils are there's no power
+52:29 
+
+52:29 flowing to the coils
+52:32 
+
+52:32 or my relays or my contacttors.
+52:37 
+
+52:37 In my drawing I have different symbols
+52:40 
+
+52:40 and I'm saying that
+52:43 
+
+52:43 contacts
+52:45 
+
+52:45 and coils for them to be associated they
+52:48 
+
+52:48 must have the same symbol.
+52:55 
+
+52:55 At this point here, I have 24 volt DC
+52:59 
+
+52:59 here. If I close this switch here,
+53:03 
+
+53:03 the operator
+53:05 
+
+53:05 goes onto the panel and he press a
+53:08 
+
+53:08 button and this is a button here that
+53:11 
+
+53:11 start your machine or start the
+53:13 
+
+53:13 circuitry to work. And I close this.
+53:16 
+
+53:16 When I close this here, only then would
+53:19 
+
+53:19 current start to flow into my circuit
+53:21 
+
+53:21 because when I looking at drawings,
+53:24 
+
+53:24 I'm looking at it deenergized state and
+53:28 
+
+53:28 I start to interpret my drawing now. So
+53:32 
+
+53:32 before I start to interpret and before
+53:33 
+
+53:33 the operator
+53:35 
+
+53:35 press this button here or close a
+53:39 
+
+53:39 contact
+53:40 
+
+53:40 the ID of my circuit in this case I'm
+53:43 
+
+53:43 calling this here lamp or bulb
+53:50 
+
+53:50 my circuit is telling me that I want
+53:52 
+
+53:52 this lamp to glow or to burn some people
+53:56 
+
+53:56 say to gl to burn or to be on. I want
+53:59 
+
+53:59 this lamp to turn on.
+54:03 
+
+54:03 In this state as as it is right now, the
+54:06 
+
+54:06 lamp will not turn on.
+54:14 
+
+54:14 And the reason why the lamp is not
+54:19 
+
+54:19 turned on or not light, the reason is
+54:22 
+
+54:22 because Razar why the lamp would not
+54:26 
+
+54:26 glow or will not burn.
+54:28 
+
+54:28 Ahmed, you said you know the electrical
+54:31 
+
+54:31 circuit. So, I'm going to come at the
+54:33 
+
+54:33 guys who said they know. A little bit of
+54:34 
+
+54:34 a question here. Why would this lamp not
+54:37 
+
+54:37 burn?
+54:40 
+
+54:40 What are the conditions?
+54:46 
+
+54:46 Troy Phillips. Why
+54:52 
+
+54:52 >> Macintosh?
+54:56 
+
+54:56 >> The question. Siradiki
+54:59 
+
+54:59 Duncan,
+55:01 
+
+55:01 >> you hear me? Sir
+55:05 
+
+55:05 repeat the question. You got to follow
+55:07 
+
+55:07 everything I say. I can't repeat these
+55:08 
+
+55:08 questions. Sadiki Duncan,
+55:11 
+
+55:11 why would the lamp not burn?
+55:14 
+
+55:14 >> You hear me, sir?
+55:19 
+
+55:19 >> Anoir as is?
+55:22 
+
+55:22 >> Um,
+55:24 
+
+55:24 your turn has passed. So the switch
+55:26 
+
+55:26 open.
+55:27 
+
+55:27 >> Sorry, Anar. Why?
+55:29 
+
+55:29 >> It's in a deenergized state cuz the
+55:31 
+
+55:31 switch open cuz it you said doesn't
+55:34 
+
+55:34 close it yet,
+55:35 
+
+55:35 >> right? You haven't closed it yet. But
+55:37 
+
+55:37 the question is what are the condition
+55:39 
+
+55:39 that this lamp will be requiring for it
+55:42 
+
+55:42 to turn on or to burn? I'm pushing the
+55:45 
+
+55:45 question a little bit. What are the
+55:46 
+
+55:46 condition that are required?
+55:50 
+
+55:50 um the PVD would need for press got
+55:52 
+
+55:52 press would close the switch and it
+55:54 
+
+55:54 would make the it would make the um uh
+55:57 
+
+55:57 current flow and then it would um cause
+56:01 
+
+56:01 the
+56:04 
+
+56:04 >> lamp.
+56:04 
+
+56:04 >> Thanks.
+56:06 
+
+56:06 >> All right, Madonna Alstein,
+56:12 
+
+56:12 what condition is required for this lamp
+56:13 
+
+56:13 to burn or to turn on?
+56:23 
+
+56:23 Montel, Tobin,
+56:30 
+
+56:30 Lyanna Cummings,
+56:36 
+
+56:36 Clyde Robertson.
+56:38 
+
+56:38 >> The circuit has to be in a closed
+56:40 
+
+56:40 position, sir.
+56:41 
+
+56:41 >> What has to be in a closed position?
+56:44 
+
+56:44 >> The circuit. The circuit has to be
+56:45 
+
+56:45 closed. So
+56:47 
+
+56:47 >> this is a circuit
+56:48 
+
+56:48 >> right? So where so where you have L l
+56:52 
+
+56:52 needs to be in the closed position and
+56:54 
+
+56:54 we also need to press the switch
+56:59 
+
+56:59 Jayen sing.
+57:05 
+
+57:05 >> Yes sir.
+57:07 
+
+57:07 >> You what condition is required? You
+57:09 
+
+57:09 agree with Clyde Robertson?
+57:14 
+
+57:14 Yes,
+57:16 
+
+57:16 >> I would I would agree, but I was just
+57:18 
+
+57:18 off for a bit. My internet was down.
+57:21 
+
+57:21 >> Okay, no problem. Troy Phillips.
+57:28 
+
+57:28 Phillips, what condition
+57:31 
+
+57:31 is required for this lamp to turn on?
+57:38 
+
+57:38 Phillips.
+57:39 
+
+57:39 No.
+57:41 
+
+57:41 Let me see who else. Jude is not
+57:44 
+
+57:44 Nicholas Casad.
+57:49 
+
+57:49 >> That switch needs to be closed.
+57:51 
+
+57:51 >> Huh?
+57:52 
+
+57:52 >> The switch needs to be closed.
+57:54 
+
+57:54 >> That's correct.
+57:55 
+
+57:55 >> Yeah. What else?
+57:55 
+
+57:55 >> Yeah. The L doesn't have to be closed
+57:57 
+
+57:57 because if you if you if you close the
+57:60 
+
+57:60 switch, the lamp will light. So the L is
+58:01 
+
+58:01 not necessary to does the circle need to
+58:03 
+
+58:03 complete for it to for the lamp to
+58:05 
+
+58:05 light.
+58:06 
+
+58:06 >> So you said L. You don't need L, right?
+58:08 
+
+58:08 You don't need
+58:09 
+
+58:09 >> I don't think you need to close L for
+58:11 
+
+58:11 the lamp to light.
+58:12 
+
+58:12 Lyanna, anybody anybody?
+58:17 
+
+58:17 >> I think it has to be closed with um
+58:20 
+
+58:20 sufficient voltage,
+58:22 
+
+58:22 >> right? You have to get sufficient
+58:23 
+
+58:23 voltage. Yes.
+58:28 
+
+58:28 What else? Assume you have sufficient
+58:30 
+
+58:30 voltage here. It's rated. The lamp is
+58:32 
+
+58:32 rated to 24 volts.
+58:34 
+
+58:34 What other condition is required for
+58:36 
+
+58:36 this lamp to burn
+58:38 
+
+58:38 or to turn on?
+58:46 
+
+58:46 All right. So, I just went through most
+58:48 
+
+58:48 of the guys who said they understand
+58:50 
+
+58:50 electrical just to get
+58:51 
+
+58:51 >> I think I was trying to um I was trying
+58:53 
+
+58:53 to respond since you called my name, but
+58:55 
+
+58:55 I don't know if my system wasn't um you
+58:58 
+
+58:58 weren't hearing me.
+59:01 
+
+59:01 >> So, I have to join on another device.
+59:03 
+
+59:03 Yeah. So, um two things, sir. Um the
+59:07 
+
+59:07 relay is a normally
+59:09 
+
+59:09 um cold circuit. So I think when you you
+59:14 
+
+59:14 would you would need to close L force.
+59:16 
+
+59:16 Um well in order for this lamp to light
+59:19 
+
+59:19 you need to close L force
+59:22 
+
+59:22 >> and not press that switch because um
+59:27 
+
+59:27 >> All right. All right. Let me let me save
+59:29 
+
+59:29 you let me save you that torture there
+59:31 
+
+59:31 Trevon.
+59:32 
+
+59:32 >> All right. So hold hold there. All
+59:34 
+
+59:34 right. Right. So Robinson is correct. Uh
+59:38 
+
+59:38 Robinson is correct. So let's go through
+59:40 
+
+59:40 and see what what are the condition
+59:41 
+
+59:41 that's very simple question very simple
+59:43 
+
+59:43 circuit. You will not get a simple
+59:44 
+
+59:44 circle like this in in an electrical
+59:46 
+
+59:46 drawing in the manual. All right. But we
+59:48 
+
+59:48 need to start from somewhere.
+59:50 
+
+59:50 All right. So let's go see what happens.
+59:52 
+
+59:52 All I asking is what condition is
+59:55 
+
+59:55 required for this lamp to turn on? What
+59:58 
+
+59:58 are the conditions that is required for
+59:60 
+
+59:60 this lamp to turn on? So let's examine
+60:02 
+
+60:02 when it going through your circuit you
+60:04 
+
+60:04 have to look at the pathway
+60:07 
+
+60:07 of the current that's flowing in the
+60:09 
+
+60:09 circuit. So you have to look at the
+60:10 
+
+60:10 pathway and the pathway for that current
+60:14 
+
+60:14 that is flowing
+60:16 
+
+60:16 you [snorts] need to have basically I'll
+60:19 
+
+60:19 just switch this here negative positive
+60:22 
+
+60:22 you need to have a closed
+60:26 
+
+60:26 loop
+60:27 
+
+60:27 here
+60:29 
+
+60:29 for this point here and I must have also
+60:32 
+
+60:32 a closed loop up to this point here
+60:34 
+
+60:34 because your key
+60:37 
+
+60:37 is the question is what is required for
+60:40 
+
+60:40 this lamp to turn on. So my pathway for
+60:44 
+
+60:44 my current is through here and on the
+60:47 
+
+60:47 negative side my return side is here.
+60:50 
+
+60:50 And if I go through here I have two open
+60:52 
+
+60:52 points in my circuit. I have a open
+60:55 
+
+60:55 point here and I have a open point here.
+61:00 
+
+61:00 So the simple condition for this lamp to
+61:03 
+
+61:03 turn on is that these two break in the
+61:06 
+
+61:06 circuit because
+61:08 
+
+61:08 if you remember the the the number hours
+61:12 
+
+61:12 we spent on electricity generation.
+61:16 
+
+61:16 You have to have a pathway for these
+61:18 
+
+61:18 electrons to flow.
+61:21 
+
+61:21 All right?
+61:23 
+
+61:23 You must have a pathway for the
+61:24 
+
+61:24 electrons to flow and return
+61:27 
+
+61:27 [clears throat]
+61:28 
+
+61:28 to the generator.
+61:31 
+
+61:31 And you cannot flow if there's a gap in
+61:35 
+
+61:35 my conductor [snorts] there and there's
+61:37 
+
+61:37 a gap in my conductor here because this
+61:39 
+
+61:39 contact is open at this point here.
+61:42 
+
+61:42 Nothing is flowing here.
+61:45 
+
+61:45 I cannot turn the lamp on.
+61:48 
+
+61:48 So I trace and I see here listen I have
+61:50 
+
+61:50 a open contact here. So this switch
+61:53 
+
+61:53 first I need to close the switch here.
+61:56 
+
+61:56 The operator has to close the switch and
+61:58 
+
+61:58 close that contact. So at least to this
+61:60 
+
+61:60 point
+62:02 
+
+62:02 I have electrons flowing through that
+62:05 
+
+62:05 contact there that is now closed. But I
+62:09 
+
+62:09 gone through gone through and I get to
+62:11 
+
+62:11 the lamp and I'm coming out now on the
+62:14 
+
+62:14 return
+62:16 
+
+62:16 and I realize that there's a blockage
+62:18 
+
+62:18 here. There's a open circuit for my
+62:21 
+
+62:21 electrons to return
+62:24 
+
+62:24 to the generator
+62:26 
+
+62:26 stator.
+62:29 
+
+62:29 So I cannot have any current passing
+62:32 
+
+62:32 here
+62:34 
+
+62:34 because of this open. So this has to be
+62:36 
+
+62:36 closed.
+62:40 
+
+62:40 That has to be closed for the pathway
+62:44 
+
+62:44 to continue along is merily along its
+62:47 
+
+62:47 way back to the source for the electrons
+62:50 
+
+62:50 to flow.
+62:52 
+
+62:52 So the two condition is you have to
+62:54 
+
+62:54 trace your circuit
+62:56 
+
+62:56 right and by tracing your circuit you
+62:59 
+
+62:59 have to look for see where are the open
+63:02 
+
+63:02 and closed contacts.
+63:05 
+
+63:05 I had an open contact here and I had an
+63:07 
+
+63:07 open contact here. I have nothing to say
+63:10 
+
+63:10 with which
+63:12 
+
+63:12 relay controls which contact but this is
+63:15 
+
+63:15 just a switch in this case here.
+63:18 
+
+63:18 This L
+63:20 
+
+63:20 that is unlabeled on this contact is not
+63:25 
+
+63:25 associated with this really and we get
+63:28 
+
+63:28 to that now because all we try to
+63:30 
+
+63:30 establish is what are the condition
+63:34 
+
+63:34 that are required for this lamp to turn
+63:38 
+
+63:38 on and the conditions are one this
+63:41 
+
+63:41 switch need to close two this contact
+63:44 
+
+63:44 need to close.
+63:46 
+
+63:46 The next point is how can we close these
+63:51 
+
+63:51 contacts here in my circuit.
+63:54 
+
+63:54 What is required or what condition or
+63:58 
+
+63:58 conditions are required for these
+64:01 
+
+64:01 contacts to close
+64:04 
+
+64:04 for this lamp to burn.
+64:08 
+
+64:08 One condition is the operator here
+64:11 
+
+64:11 he need to press and assuming this is a
+64:14 
+
+64:14 latch switch he need to press that
+64:17 
+
+64:17 switch and that will close this contact
+64:21 
+
+64:21 current will flow
+64:24 
+
+64:24 here along this pathway all right flow
+64:28 
+
+64:28 so let me take off this red line the
+64:30 
+
+64:30 electron line let me take this off and
+64:32 
+
+64:32 let's trace this again
+64:35 
+
+64:35 current will flow
+64:37 
+
+64:37 or the electron will come down here and
+64:39 
+
+64:39 it will come to the coil of relay
+64:43 
+
+64:43 labeled K. Okay, this is the coil of the
+64:47 
+
+64:47 relay labeled K. Energize this coil
+64:52 
+
+64:52 and it will continue along its pathway
+64:56 
+
+64:56 up to the lamp.
+64:58 
+
+64:58 All right,
+65:01 
+
+65:01 but I have here a contact
+65:04 
+
+65:04 as that is labeled L. But I do not have
+65:10 
+
+65:10 an L
+65:12 
+
+65:12 in my circuit that is represented on
+65:14 
+
+65:14 this board here at the moment. I have no
+65:18 
+
+65:18 relay coil associated with this contact
+65:21 
+
+65:21 L.
+65:24 
+
+65:24 I I established two things. Don't mix
+65:26 
+
+65:26 them up. I need the conditions are I
+65:28 
+
+65:28 need this contact to close and I need
+65:30 
+
+65:30 this contact to close. Now that I close
+65:32 
+
+65:32 this contact
+65:34 
+
+65:34 and I energize this relay, it doesn't
+65:38 
+
+65:38 mean that this lamp will turn on. And
+65:42 
+
+65:42 why it will not turn on
+65:47 
+
+65:47 >> is because L and K are different. The
+65:50 
+
+65:50 relay would have to be labeled L.
+65:53 
+
+65:53 >> L. Yes. Go ahead, Tan. Why?
+65:56 
+
+65:56 >> The relay would have to be labeled L.
+66:00 
+
+66:00 The what is that? The relay need to be
+66:02 
+
+66:02 labeled L.
+66:04 
+
+66:04 >> The relay coil will be labeled L.
+66:06 
+
+66:06 >> All right, but listen to this here.
+66:08 
+
+66:08 >> You need to close the contact hold one
+66:10 
+
+66:10 person. You have your turn to sand. But
+66:14 
+
+66:14 listen here. I'm not relay reabling my
+66:18 
+
+66:18 relay. All right. I'm keeping this relay
+66:21 
+
+66:21 SK,
+66:23 
+
+66:23 but in a different electrical part or a
+66:26 
+
+66:26 different electrical section of my
+66:29 
+
+66:29 drawing, I could have a switch here that
+66:33 
+
+66:33 was closed. Now, maybe on a different
+66:36 
+
+66:36 condition
+66:37 
+
+66:37 and I have a different relay coil label
+66:41 
+
+66:41 L here and a different condition,
+66:45 
+
+66:45 right? that need to be basically to uh
+66:50 
+
+66:50 need to be active for this coil
+66:54 
+
+66:54 of this relay to be energized.
+66:58 
+
+66:58 So what I'm saying is that
+67:01 
+
+67:01 I call this switch here S1
+67:04 
+
+67:04 and I call this associated contact here
+67:07 
+
+67:07 with that switch S1. All right. And
+67:11 
+
+67:11 let's say this one is closed. Now I have
+67:12 
+
+67:12 24 volt here. I'm just going to extend
+67:14 
+
+67:14 this a little bit to to just to clarify
+67:17 
+
+67:17 this key detail here. Blair
+67:22 
+
+67:22 with S1 close
+67:26 
+
+67:26 this switch here.
+67:29 
+
+67:29 That's this contact. Now with close and
+67:32 
+
+67:32 in a different section or a different
+67:34 
+
+67:34 page of my electrical drawing, I will
+67:38 
+
+67:38 energize this relay here called L. I do
+67:41 
+
+67:41 not have to
+67:43 
+
+67:43 re label my drawing
+67:46 
+
+67:46 but happen such that
+67:50 
+
+67:50 this is found on a different section of
+67:53 
+
+67:53 my electrical drawing.
+67:55 
+
+67:55 So when you're troubleshooting a problem
+67:58 
+
+67:58 and you're asking yourself why when the
+68:02 
+
+68:02 operator
+68:03 
+
+68:03 press the switch what condition first
+68:07 
+
+68:07 you ask what are the conditions remember
+68:10 
+
+68:10 your steps in troubleshooting
+68:13 
+
+68:13 what are the conditions that are
+68:16 
+
+68:16 required for my lamp to turn on my step
+68:20 
+
+68:20 one in troubleshooting conditions
+68:24 
+
+68:24 condition One, my switch need to be
+68:27 
+
+68:27 closed. Condition two, this contact here
+68:30 
+
+68:30 need to be closed. I cannot go and
+68:34 
+
+68:34 change the electrical drawing and label
+68:37 
+
+68:37 my relay L. That is how it is labeled.
+68:41 
+
+68:41 So you look in your electrical drawing
+68:44 
+
+68:44 to maybe another page or another section
+68:46 
+
+68:46 of the page. What condition will you're
+68:50 
+
+68:50 looking for the relay L the coil L and
+68:53 
+
+68:53 look at what condition
+68:56 
+
+68:56 all right that is required for that
+68:59 
+
+68:59 relay to be energized
+69:02 
+
+69:02 and when you turn to that page you
+69:04 
+
+69:04 realize hey listen
+69:06 
+
+69:06 for this contact because my symbol
+69:11 
+
+69:11 associated with this guy here you have
+69:14 
+
+69:14 to find a appropriate coil that's
+69:17 
+
+69:17 associated with the symbol L and you
+69:20 
+
+69:20 look here and this is a rectangle this
+69:22 
+
+69:22 is has to be the coil because that's L
+69:25 
+
+69:25 there that's associated with this
+69:28 
+
+69:28 contact
+69:29 
+
+69:29 so it means that the second condition
+69:32 
+
+69:32 that is required for my lamp to turn on
+69:34 
+
+69:34 is that this contact need to be closed
+69:36 
+
+69:36 so I turn the page and I find here hey
+69:38 
+
+69:38 here listen this is the coil here for
+69:40 
+
+69:40 this relay this is L this contact is
+69:44 
+
+69:44 associated with this relay here So let's
+69:47 
+
+69:47 examine this circuit here to see what
+69:49 
+
+69:49 condition is required in this circuit
+69:51 
+
+69:51 here
+69:53 
+
+69:53 for this contact L to be closed. And you
+69:56 
+
+69:56 realize that hey listen I need this
+69:58 
+
+69:58 contact to be closed. So when the guy
+69:60 
+
+70:00 the operator press the switch here S1
+70:03 
+
+70:03 it's associated with S1 you now start to
+70:06 
+
+70:06 energize the circuit before it was
+70:08 
+
+70:08 deenergized. So when you press S1 here
+70:11 
+
+70:11 then this contact here will be closed.
+70:13 
+
+70:13 That is fine.
+70:16 
+
+70:16 When that contact is closed, I required
+70:18 
+
+70:18 another condition. The operator need to
+70:21 
+
+70:21 come over and press this switch here S2
+70:27 
+
+70:27 that will complete the circuit here to
+70:30 
+
+70:30 L1 and on the negative side to the other
+70:33 
+
+70:33 side of the coil.
+70:36 
+
+70:36 So this has to be closed and when the
+70:39 
+
+70:39 operator comes over and press S2
+70:42 
+
+70:42 then the relay this relay coil is
+70:44 
+
+70:44 energized and when the relay is
+70:47 
+
+70:47 energized the normally closed contact
+70:51 
+
+70:51 will change to open.
+70:54 
+
+70:54 Now this is you have to follow here
+70:56 
+
+70:56 carefully. Your close will change to
+70:60 
+
+70:60 open
+71:01 
+
+71:01 and your open will change to close. This
+71:06 
+
+71:06 is contacts
+71:10 
+
+71:10 and this only occur
+71:14 
+
+71:14 when the relays the coil has been
+71:18 
+
+71:18 energized.
+71:20 
+
+71:20 So when the energ closes contact this
+71:22 
+
+71:22 coil L is now energized. So the relay
+71:27 
+
+71:27 this the contactctor that is assoc
+71:29 
+
+71:29 associated with that relay this contact
+71:32 
+
+71:32 now is moving from open and they're
+71:35 
+
+71:35 going to move to close and only then
+71:38 
+
+71:38 would I complete this circuit here and
+71:40 
+
+71:40 this lamp will turn on.
+71:49 
+
+71:49 >> Okay sir.
+71:51 
+
+71:51 >> Clear Blair.
+71:52 
+
+71:52 >> Yes sir. So when you're looking at and
+71:55 
+
+71:55 and you got to be careful here when
+71:57 
+
+71:57 you're interpreting drawings you will
+71:59 
+
+71:59 see contacts
+72:01 
+
+72:01 on a electrical drawing page not
+72:03 
+
+72:03 necessarily associated with relays only
+72:06 
+
+72:06 relays and contactors and PLC's and
+72:10 
+
+72:10 circuit breakers and all these things.
+72:13 
+
+72:13 Don't say, "Hey, listen. This guy's
+72:14 
+
+72:14 making a mistake here."
+72:16 
+
+72:16 You have a relay key here on this page
+72:19 
+
+72:19 and I have a contact L.
+72:22 
+
+72:22 Can't be. No. That's how it is. You have
+72:25 
+
+72:25 to look through the drawing to find
+72:29 
+
+72:29 where this contact is associated with
+72:31 
+
+72:31 which relay or which contacttors or
+72:33 
+
+72:33 whatever and then look at that section
+72:36 
+
+72:36 of the circuit to determine
+72:39 
+
+72:39 what are the conditions on that section
+72:41 
+
+72:41 of the circuit
+72:45 
+
+72:45 that need to be active for this contact
+72:48 
+
+72:48 to close.
+72:50 
+
+72:50 So you have to look and see where oh
+72:52 
+
+72:52 there's a coil L here
+72:55 
+
+72:55 this need to close this need to close
+72:57 
+
+72:57 only with this energize with this open
+73:00 
+
+73:00 contact only with this energize will
+73:03 
+
+73:03 this open contact here closes because it
+73:06 
+
+73:06 becomes a electromagnet the contact when
+73:08 
+
+73:08 it becomes a electromagnet when this
+73:10 
+
+73:10 energizing coil the contact changes
+73:12 
+
+73:12 position. If you deenergize it, it goes
+73:16 
+
+73:16 back to open.
+73:18 
+
+73:18 He flips back from open from close to
+73:21 
+
+73:21 open.
+73:23 
+
+73:23 But when you're looking at the drawing,
+73:25 
+
+73:25 you're looking at the drawing with a
+73:27 
+
+73:27 switch or the system that cause
+73:30 
+
+73:30 deenergize.
+73:34 
+
+73:34 Am I clear? Sir,
+73:36 
+
+73:36 >> I got a question.
+73:37 
+
+73:37 >> Hold a second. Hold a second. Joshua,
+73:42 
+
+73:42 are you clear? Yes, sir.
+73:44 
+
+73:44 Frank,
+73:47 
+
+73:47 >> yes sir.
+73:48 
+
+73:48 >> Droj,
+73:50 
+
+73:50 >> yes.
+73:52 
+
+73:52 >> Christina,
+73:54 
+
+73:54 >> there sir.
+73:56 
+
+73:56 >> Sajana.
+73:58 
+
+73:58 >> Yes, sir.
+73:59 
+
+73:59 >> Leon Passad.
+74:04 
+
+74:04 >> Jude.
+74:05 
+
+74:05 >> Not really.
+74:07 
+
+74:07 >> Leon Passad.
+74:10 
+
+74:10 >> Sir, I'm not really clear.
+74:11 
+
+74:11 >> Not really. Jude
+74:20 
+
+74:20 Darren,
+74:23 
+
+74:23 >> wait for me, sir.
+74:25 
+
+74:25 >> Terry
+74:30 
+
+74:30 Bunraj,
+74:33 
+
+74:33 >> hello there.
+74:36 
+
+74:36 Leon Passad,
+74:38 
+
+74:38 where where is a missing point for you,
+74:48 
+
+74:48 Pride?
+74:50 
+
+74:50 You said you're not clear. I need to
+74:51 
+
+74:51 know where where we're losing you.
+74:57 
+
+74:57 What was it that where where where we
+74:60 
+
+74:60 losing you? We're missing you from
+75:01 
+
+75:01 where? You need to understand why L1
+75:05 
+
+75:05 need to be closed. You need to
+75:06 
+
+75:06 understand. Tell me what quickly.
+75:12 
+
+75:12 >> It's okay. I I'll um I I I'll I'll
+75:15 
+
+75:15 understand, sir.
+75:17 
+
+75:17 >> No, no, that's not good enough. You
+75:20 
+
+75:20 don't understand. Before we move to the
+75:22 
+
+75:22 next step, I need you to be clear.
+75:24 
+
+75:24 Crystal clear
+75:26 
+
+75:26 before we move on.
+75:29 
+
+75:29 All right. I still got a question.
+75:32 
+
+75:32 Sorry,
+75:33 
+
+75:33 >> I still have a question. Sir,
+75:35 
+
+75:35 >> you're you're Leon Passad.
+75:37 
+
+75:37 >> No, I just remind
+75:40 
+
+75:40 >> I'm not finished with Leon Pad. Just
+75:41 
+
+75:41 wait your turn.
+75:43 
+
+75:43 >> All right.
+75:44 
+
+75:44 >> Well, I think I'm still behind with the
+75:47 
+
+75:47 conditions of the um section of the
+75:49 
+
+75:49 circuit that need to be active and
+75:53 
+
+75:53 the film
+75:55 
+
+75:55 contacts are
+75:57 
+
+75:57 >> all right.
+75:59 
+
+75:59 >> All right. Fair enough. at least you're
+76:01 
+
+76:01 brave enough to say that you don't
+76:02 
+
+76:02 understand and we we will go back
+76:04 
+
+76:04 through this here one more time because
+76:05 
+
+76:05 I'm sure that it the others also might
+76:09 
+
+76:09 may be of some help for the others. So
+76:10 
+
+76:10 let me establish a another condition
+76:13 
+
+76:13 here.
+76:14 
+
+76:14 All right.
+76:30 
+
+76:30 So I want you to follow this here. This
+76:33 
+
+76:33 this this not only for you Leon. All
+76:35 
+
+76:35 right. So if I have a [snorts] coil,
+76:39 
+
+76:39 all right, a relay coil and I call this
+76:42 
+
+76:42 coil K. And I apply current to this coil
+76:46 
+
+76:46 here, positive and negative. And there
+76:50 
+
+76:50 are contacts associated with this coil.
+76:52 
+
+76:52 I'm going to draw some contacts here. So
+76:55 
+
+76:55 I can represent this here a little bit
+76:57 
+
+76:57 that that way.
+76:58 
+
+76:58 This is a closed contact before I apply
+77:01 
+
+77:01 power.
+77:05 
+
+77:05 These two points here,
+77:08 
+
+77:08 this is open. You see there's a open
+77:10 
+
+77:10 space here. This is touching. It's
+77:11 
+
+77:11 closed. Current could pass here. Current
+77:14 
+
+77:14 cannot pass here.
+77:17 
+
+77:17 When I apply current
+77:20 
+
+77:20 to the coil of a relay,
+77:24 
+
+77:24 I means that I energize this really
+77:27 
+
+77:27 positive
+77:28 
+
+77:28 negative.
+77:30 
+
+77:30 I assume it's a DC 24 volt DC relay.
+77:38 
+
+77:38 When I apply current, I turn on a switch
+77:41 
+
+77:41 and I close the circuit and current is
+77:44 
+
+77:44 applied to the coil of a relay and all
+77:47 
+
+77:47 these contacts here. K.
+77:51 
+
+77:51 That's the symbol is key. If I had a
+77:53 
+
+77:53 contact here, a open contact here and I
+77:57 
+
+77:57 have a closed contact here.
+78:01 
+
+78:01 All right, let's make sure that you guys
+78:04 
+
+78:04 stay on the board, right? And I call
+78:07 
+
+78:07 this contact L. And this is a L here.
+78:13 
+
+78:13 When I energize this relay or send
+78:16 
+
+78:16 current to this relay coil,
+78:21 
+
+78:21 that
+78:23 
+
+78:23 coil will only affect or has an effect
+78:27 
+
+78:27 on these symbols here. K, which is this
+78:30 
+
+78:30 contact only have an effect on this
+78:32 
+
+78:32 symbol here. on this contact
+78:37 
+
+78:37 it will not does it mean that if I look
+78:40 
+
+78:40 at the drawing it has nothing to do with
+78:43 
+
+78:43 this one here that is marked L.
+78:49 
+
+78:49 All right. And this is a relay K.
+78:53 
+
+78:53 If I had a separate relay, the mark L
+78:56 
+
+78:56 and I apply current to that, only then
+78:57 
+
+78:57 will these contacts in the circuit be
+78:59 
+
+78:59 affected.
+79:01 
+
+79:01 But there's another key point here.
+79:04 
+
+79:04 When I energize the relay,
+79:07 
+
+79:07 the condition of the normally open,
+79:10 
+
+79:10 which is I'm just going to abbreviate
+79:12 
+
+79:12 it. That's why you see them in a drawing
+79:14 
+
+79:14 or normally closed
+79:16 
+
+79:16 in a deenergized state. When you look at
+79:20 
+
+79:20 a drawing, you're looking at the drawing
+79:22 
+
+79:22 in the state that it is deenergized.
+79:27 
+
+79:27 When I apply energy or current to this
+79:30 
+
+79:30 coil and energize it, the condition here
+79:33 
+
+79:33 will reverse on the contacts. If there
+79:37 
+
+79:37 was normally open when I energized it,
+79:39 
+
+79:39 the ones that associated with this
+79:41 
+
+79:41 relay, which is this one here,
+79:43 
+
+79:43 before I was I was energized, this one
+79:46 
+
+79:46 was closed. Before it was energized,
+79:48 
+
+79:48 this one was open. When I apply current
+79:52 
+
+79:52 to it, this condition here changes.
+79:56 
+
+79:56 This becomes open.
+79:60 
+
+79:60 This one here becomes closed.
+80:05 
+
+80:05 When I energize it, this becomes open.
+80:08 
+
+80:08 The condition reverses
+80:11 
+
+80:11 as long as associated with this guy
+80:13 
+
+80:13 here, K.
+80:15 
+
+80:15 And we must remember that.
+80:20 
+
+80:20 All right. So if I go back to a drawing
+80:25 
+
+80:25 that I can represent here.
+80:37 
+
+80:37 I have again same circuit negative
+80:41 
+
+80:41 positive I
+80:45 
+
+80:45 switch here
+80:48 
+
+80:48 coil
+81:00 
+
+81:00 equals L. I call a K call a switch one
+81:08 
+
+81:08 and a repeat of what I was saying just
+81:10 
+
+81:10 now.
+81:12 
+
+81:12 You first look at what are the
+81:15 
+
+81:15 condition. The idea is you want this
+81:17 
+
+81:17 lamp to turn on. That's your key goal
+81:20 
+
+81:20 here.
+81:23 
+
+81:23 You look at what are the conditions
+81:27 
+
+81:27 that are required for this lamp to turn
+81:32 
+
+81:32 on.
+81:34 
+
+81:34 Identify those conditions on the
+81:35 
+
+81:35 circuit. Condition number one, this here
+81:40 
+
+81:40 that switch need to close.
+81:43 
+
+81:43 Condition number two,
+81:45 
+
+81:45 because you're tracing your circuit,
+81:48 
+
+81:48 you're looking to see how the electrons
+81:50 
+
+81:50 is going to be flowing through. There's
+81:51 
+
+81:51 an open here. Cannot pass there.
+81:53 
+
+81:53 Condition one.
+81:55 
+
+81:55 Condition two here. The E really need to
+81:57 
+
+81:57 be energized and I need to get this
+81:60 
+
+81:60 pathway closed and then come here and I
+82:02 
+
+82:02 have a condition number two here. This
+82:05 
+
+82:05 contact
+82:07 
+
+82:07 the L the contact L this contact here
+82:10 
+
+82:10 that is open represent is open in my
+82:13 
+
+82:13 circuit need to close.
+82:16 
+
+82:16 Now that I identify the conditions,
+82:19 
+
+82:19 I need now to figure out how I can get
+82:22 
+
+82:22 these conditions
+82:25 
+
+82:25 basically
+82:28 
+
+82:28 to be active
+82:30 
+
+82:30 so that my lamp to turn on that's my
+82:33 
+
+82:33 goal lamp on so to do that I realize
+82:38 
+
+82:38 that I have to press this switch here.
+82:40 
+
+82:40 The operator come and he press this
+82:41 
+
+82:41 switch here and he press it and he close
+82:44 
+
+82:44 here. Fine.
+82:46 
+
+82:46 Current is coming to my relay coil. Coil
+82:49 
+
+82:49 is energized. But this coil is labeled K
+82:53 
+
+82:53 has nothing to do with this L here on
+82:56 
+
+82:56 that contact.
+82:59 
+
+82:59 Has absolutely nothing to do that. So
+83:01 
+
+83:01 even in this circuit that I'm looking at
+83:04 
+
+83:04 when I press this switch here and I
+83:05 
+
+83:05 close this condition.
+83:08 
+
+83:08 All right, I met this sorry I meet this
+83:10 
+
+83:10 condition
+83:12 
+
+83:12 one.
+83:14 
+
+83:14 I'm fine up to there. Current is coming
+83:17 
+
+83:17 here, but it's not passing. There's
+83:19 
+
+83:19 nothing coming through here to return
+83:21 
+
+83:21 flow of electrons to my generator.
+83:25 
+
+83:25 So, I need to now identify condition
+83:28 
+
+83:28 number two. What is it that is required
+83:30 
+
+83:30 for L to close?
+83:37 
+
+83:37 All right.
+83:40 
+
+83:40 And when I flip my page in my electrical
+83:42 
+
+83:42 drawing, I cannot change the symbol. I
+83:45 
+
+83:45 cannot say the the the manufacturer made
+83:48 
+
+83:48 a mistake because something start to get
+83:50 
+
+83:50 doubt when you're under pressure.
+83:53 
+
+83:53 You start to doubt what's happening. Not
+83:54 
+
+83:54 that they're not errors and electrical
+83:57 
+
+83:57 drawings. Nobody's perfect. All right?
+84:02 
+
+84:02 But you have to trust the drawing
+84:05 
+
+84:05 and you have to say, "Hey, listen. I
+84:06 
+
+84:06 need to find where in my electrical
+84:08 
+
+84:08 drawing
+84:10 
+
+84:10 the relay that's associated with this
+84:14 
+
+84:14 contact L. So I have to look for a coil
+84:18 
+
+84:18 that is labeled L on my electrical
+84:22 
+
+84:22 drawing pages. Flip my page
+84:26 
+
+84:26 and I found I'm just going to draw it
+84:28 
+
+84:28 inside of here. I I I can't really
+84:30 
+
+84:30 stretch all the way back there. All
+84:31 
+
+84:31 right.
+84:33 
+
+84:33 I look in my drawing. Uh, let me try
+84:35 
+
+84:35 that because it's going to confuse. And
+84:36 
+
+84:36 I find that
+84:39 
+
+84:39 the next page of my drawing has a switch
+84:41 
+
+84:41 S2
+84:44 
+
+84:44 as a relay L.
+84:47 
+
+84:47 You add a contact here S1
+84:50 
+
+84:50 down to my negative positive here.
+84:54 
+
+84:54 So I look at the condition and say, hey,
+84:56 
+
+84:56 listen, S1
+84:58 
+
+84:58 is associated with S1 here. So as long
+85:00 
+
+85:00 the operator presses this here, there's
+85:03 
+
+85:03 an auxiliary contact. Most likely this
+85:06 
+
+85:06 will be closed. That's fine. So I can
+85:08 
+
+85:08 reach this condition. As long he press
+85:10 
+
+85:10 S1 here and he close that contact, this
+85:13 
+
+85:13 contact condition would change to open
+85:15 
+
+85:15 to close.
+85:17 
+
+85:17 But what about this one here? Now this
+85:20 
+
+85:20 relay still has an open pathway here for
+85:23 
+
+85:23 current to flow. This one is closed up
+85:25 
+
+85:25 to here. But this is open here.
+85:28 
+
+85:28 So you go okay the operator need to
+85:31 
+
+85:31 close switch S2
+85:34 
+
+85:34 and only then will this relay energize
+85:36 
+
+85:36 let's leave L and when that relay is
+85:40 
+
+85:40 energized the condition of the contact
+85:44 
+
+85:44 or contacts
+85:46 
+
+85:46 associated with that relay will change
+85:50 
+
+85:50 condition.
+85:52 
+
+85:52 So yes, I need to energize and press the
+85:55 
+
+85:55 switch here. Relay is energized. Only
+85:57 
+
+85:57 then when that relay is energized will
+85:60 
+
+85:60 this condition be met and that contact
+86:02 
+
+86:02 will close.
+86:06 
+
+86:06 Vad
+86:08 
+
+86:08 you clear?
+86:11 
+
+86:11 >> Yes sir. Yes sir.
+86:14 
+
+86:14 >> Mintosh. What's your question?
+86:20 
+
+86:20 Um I was going to point out since the
+86:22 
+
+86:22 first time I attempted to answer um I
+86:25 
+
+86:25 know the contacts usually reverse um
+86:27 
+
+86:27 position once the once the coil is
+86:30 
+
+86:30 energized. So on the first drawing you
+86:32 
+
+86:32 had what I was trying to say um was that
+86:37 
+
+86:37 once
+86:39 
+
+86:39 uh the contact K gets energized because
+86:42 
+
+86:42 you had in the deenergized state the um
+86:46 
+
+86:46 sorry once the coil K gets energized you
+86:48 
+
+86:48 had the contact K as a normally closed
+86:52 
+
+86:52 so that would have still open and the L
+86:54 
+
+86:54 wouldn't light that's what I was going
+86:56 
+
+86:56 to point out but am I wrong with that
+86:58 
+
+86:58 thinking or because I think it's the
+87:01 
+
+87:01 same thing you just cover when you say
+87:02 
+
+87:02 the contacts change once the coil um
+87:05 
+
+87:05 energize.
+87:09 
+
+87:09 So this why I was looking on the u the
+87:11 
+
+87:11 circuit. It saw we would have still had
+87:13 
+
+87:13 a a short circuit either way.
+87:20 
+
+87:20 Uh I'm trying to understand what you
+87:23 
+
+87:23 what you're what you're saying there.
+87:24 
+
+87:24 Well, let's assume that you you know
+87:26 
+
+87:26 what you're saying and we can move on
+87:28 
+
+87:28 and you can probably ask another
+87:30 
+
+87:30 question later on because I haven't
+87:32 
+
+87:32 remember we had the contact K
+87:35 
+
+87:35 >> the contact K in the first drawing was
+87:38 
+
+87:38 after the lamp before L between the lamp
+87:41 
+
+87:41 and L contact L
+87:42 
+
+87:42 >> right
+87:43 
+
+87:43 >> so and that was in the deenergized state
+87:46 
+
+87:46 and normally close contact.
+87:50 
+
+87:50 So when the coil K got energized
+87:54 
+
+87:54 that normally closed contact would have
+87:56 
+
+87:56 switched to open and we would have still
+87:58 
+
+87:58 had a short circuit even though we know
+88:00 
+
+88:00 that we had to look for another
+88:02 
+
+88:02 condition to close L.
+88:04 
+
+88:04 >> You have a short circuit.
+88:06 
+
+88:06 >> Well the the circuit would have still
+88:07 
+
+88:07 been open. It would have been open
+88:09 
+
+88:09 circuit be open. There's a open circuit
+88:11 
+
+88:11 and a short circuit is different terms.
+88:14 
+
+88:14 >> Open open open circuit. So we would have
+88:16 
+
+88:16 still had an open circuit because the
+88:18 
+
+88:18 contact K would have changed. All right.
+88:20 
+
+88:20 I I can't remember. Maybe that drawing
+88:22 
+
+88:22 was in the beginning, but we can move on
+88:24 
+
+88:24 on that.
+88:26 
+
+88:26 Contacts will reverse as long K is
+88:28 
+
+88:28 energized. If there was a contact
+88:29 
+
+88:29 associated with K that was open and you
+88:32 
+
+88:32 energize K relay, that contact will then
+88:35 
+
+88:35 be closed. Right.
+88:36 
+
+88:36 >> Correct.
+88:37 
+
+88:37 >> So we can move on smartly here
+88:39 
+
+88:39 >> on that.
+88:40 
+
+88:40 >> Right. So
+88:43 
+
+88:43 let's let's repeat here so we can re
+88:46 
+
+88:46 reemphasize here cuz our circuit is
+88:49 
+
+88:49 going to get a little bit more
+88:50 
+
+88:50 complicated and I need you guys to get
+88:52 
+
+88:52 this basic before we move on. I go back
+88:54 
+
+88:54 to what we just talked about here
+88:58 
+
+88:58 and I put here key. All right,
+89:09 
+
+89:09 Nathan Chong,
+89:14 
+
+89:14 what are the conditions required for
+89:16 
+
+89:16 this lamp
+89:18 
+
+89:18 to light?
+89:22 
+
+89:22 for the switch to be closed K to be
+89:25 
+
+89:25 energized and
+89:27 
+
+89:27 the coil
+89:30 
+
+89:30 for the switch to be closed for the coil
+89:32 
+
+89:32 to be energized and for the contact to
+89:37 
+
+89:37 be closed.
+89:39 
+
+89:39 >> Then the lamp will turn on.
+89:42 
+
+89:42 >> Yes, sir.
+89:44 
+
+89:44 >> Yes.
+89:46 
+
+89:46 >> Yes, sir.
+89:47 
+
+89:47 >> All right. Great. All right. And by the
+89:50 
+
+89:50 way, I see you was the only person who
+89:52 
+
+89:52 had a handwritten submission in your
+89:54 
+
+89:54 assignment. That was a great effort. Um,
+89:58 
+
+89:58 so let's look at the simple circuit and
+90:02 
+
+90:02 see what are the condition first that is
+90:04 
+
+90:04 required for this lamp here to turn on.
+90:06 
+
+90:06 And the condition the first you look at
+90:08 
+
+90:08 the condition. All right, that's
+90:10 
+
+90:10 required.
+90:12 
+
+90:12 Condition one.
+90:14 
+
+90:14 All right,
+90:16 
+
+90:16 you need to close the switch S1 here.
+90:19 
+
+90:19 Condition
+90:20 
+
+90:20 two,
+90:22 
+
+90:22 this contact here need to close to
+90:24 
+
+90:24 complete the circuit on the return
+90:25 
+
+90:25 pathway.
+90:27 
+
+90:27 All right.
+90:29 
+
+90:29 So these are the two condition. So if I
+90:32 
+
+90:32 can meet these two conditions
+90:34 
+
+90:34 then I will turn this lamp on. I'm
+90:37 
+
+90:37 making this circuit more simple than the
+90:38 
+
+90:38 previous one. We went to more difficult
+90:40 
+
+90:40 one. So we're just coming back to just
+90:42 
+
+90:42 emphasize this point here. Now if I
+90:44 
+
+90:44 close this contact switch here, I press
+90:46 
+
+90:46 the switch here. The operator come here
+90:49 
+
+90:49 close this here. You provide a pathway
+90:51 
+
+90:51 for this coil here to be energized.
+90:54 
+
+90:54 When this coil is energized here, all
+90:57 
+
+90:57 right, this K contact will close.
+91:02 
+
+91:02 And when K contact close,
+91:07 
+
+91:07 this lamp will turn on.
+91:12 
+
+91:12 This contact is associated with this
+91:14 
+
+91:14 relay here.
+91:18 
+
+91:18 All right.
+91:19 
+
+91:19 But
+91:21 
+
+91:21 it's a little bit more complicated than
+91:23 
+
+91:23 that because if you think a little bit,
+91:25 
+
+91:25 tell me what is wrong. First, let me ask
+91:26 
+
+91:26 this class. What is wrong with that
+91:29 
+
+91:29 theory that I just mentioned there?
+91:33 
+
+91:33 >> Or I could answer.
+91:38 
+
+91:38 >> Go ahead.
+91:40 
+
+91:40 >> So um K drawing the coil K drawing power
+91:44 
+
+91:44 from the same circuit. So technically it
+91:47 
+
+91:47 wouldn't it wouldn't ever turn on cuz um
+91:50 
+
+91:50 there was no it wasn't supplied by both
+91:53 
+
+91:53 negative and positive at any point.
+91:55 
+
+91:55 >> All right. Anyone else need to add to
+91:57 
+
+91:57 what Trevon just mentioned?
+92:06 
+
+92:06 No. Anybody disagree with him?
+92:12 
+
+92:12 >> I agree with Travon sir.
+92:15 
+
+92:15 Right?
+92:16 
+
+92:16 So the point in the theory of the
+92:19 
+
+92:19 application here that's why I went to
+92:20 
+
+92:20 the L force and I come back to this
+92:22 
+
+92:22 simple point here is that remember this
+92:24 
+
+92:24 relay here will not get energized
+92:28 
+
+92:28 because there going to be open you're
+92:30 
+
+92:30 going to be open circuit at this point
+92:32 
+
+92:32 here this circuit will only close when
+92:34 
+
+92:34 this K is energized remember there's a
+92:37 
+
+92:37 open contact here so current is going to
+92:39 
+
+92:39 flow through here to this point here but
+92:42 
+
+92:42 because it is open contact here All
+92:45 
+
+92:45 right, it's not going to complete the
+92:46 
+
+92:46 loop. So this K, all right, for that to
+92:51 
+
+92:51 be energized, this contact has to come
+92:53 
+
+92:53 from somewhere else. And that's why
+92:55 
+
+92:55 initially I had a L there. A different
+92:58 
+
+92:58 circuit will close this contact so that
+93:01 
+
+93:01 it could make
+93:04 
+
+93:04 here I have a positive and I have a
+93:06 
+
+93:06 negative here. Apply across the coil. In
+93:09 
+
+93:09 theory, if I put a K here, this contact
+93:12 
+
+93:12 will never close.
+93:16 
+
+93:16 because the circuit is going to be open.
+93:20 
+
+93:20 All right? So, we have to be careful
+93:21 
+
+93:21 when we interpret the drawings. Look at
+93:24 
+
+93:24 the conditions for us. What is it that's
+93:26 
+
+93:26 required for those contacts to close?
+93:28 
+
+93:28 So, I got to move off from the board.
+93:31 
+
+93:31 And any question at this point?
+93:36 
+
+93:36 >> No sir.
+93:39 
+
+93:39 >> Blair
+93:42 
+
+93:42 Joshua.
+93:43 
+
+93:43 >> Clear sir. That was a
+93:46 
+
+93:46 >> Droj
+93:52 
+
+93:52 >> Christina
+93:58 
+
+93:58 >> Sajana
+94:03 
+
+94:03 >> Leon
+94:06 
+
+94:06 clear
+94:08 
+
+94:08 >> Jude
+94:16 
+
+94:16 Darren
+94:18 
+
+94:18 >> clear sir
+94:19 
+
+94:19 >> theory
+94:22 
+
+94:22 >> clear sir.
+94:23 
+
+94:23 >> All right so what I want to do I have a
+94:25 
+
+94:25 circuit on on my you guys can see this
+94:27 
+
+94:27 drawing on their computer screen.
+94:34 
+
+94:34 >> Yes.
+94:35 
+
+94:35 >> Yes sir.
+94:36 
+
+94:36 >> Yes sir.
+94:38 
+
+94:38 All right.
+94:40 
+
+94:40 So
+94:44 
+
+94:44 I want to ask a few questions and this
+94:46 
+
+94:46 is for the our guys who who said that
+94:52 
+
+94:52 you know at the beginning they weren't
+94:54 
+
+94:54 really familiar with electrical drawing.
+94:56 
+
+94:56 So don't feel
+94:59 
+
+94:59 too bad if you don't get it right. But I
+95:01 
+
+95:01 just want to test your knowledge before
+95:03 
+
+95:03 we move on. I'm going to ask some simple
+95:05 
+
+95:05 questions.
+95:07 
+
+95:07 If you don't know, just say you don't
+95:08 
+
+95:08 know.
+95:10 
+
+95:10 All right? But I'm sure that you guys
+95:11 
+
+95:11 going to answer it correctly.
+95:14 
+
+95:14 So, let me ask a few simple questions
+95:16 
+
+95:16 here. All right? You guys need to bear
+95:18 
+
+95:18 with me as we go through this here
+95:19 
+
+95:19 because I want you to understand this
+95:21 
+
+95:21 crystal clear before we move on. So, let
+95:24 
+
+95:24 me say Darren. Darren, not Darren.
+95:29 
+
+95:29 You ready?
+95:30 
+
+95:30 >> Yes, sir.
+95:31 
+
+95:31 >> Good.
+95:34 
+
+95:34 If I say
+95:36 
+
+95:36 I want I'm I'm going to just put some
+95:39 
+
+95:39 drawing here, right? Follow carefully on
+95:41 
+
+95:41 the on on this
+95:43 
+
+95:43 page here.
+95:46 
+
+95:46 How many relays
+95:50 
+
+95:50 are represented in this circuit? How
+95:53 
+
+95:53 many relays are represented in this
+95:56 
+
+95:56 circuit?
+96:02 
+
+96:02 water relay, sir.
+96:04 
+
+96:04 >> And what's the name? What was the label
+96:06 
+
+96:06 on that relay?
+96:13 
+
+96:13 >> Twant. How many relays on the circuit?
+96:18 
+
+96:18 >> One, sir.
+96:19 
+
+96:19 >> And the the the the label on this relay?
+96:23 
+
+96:23 >> Okay. Two.
+96:26 
+
+96:26 Christina,
+96:28 
+
+96:28 how many contacts
+96:30 
+
+96:30 are associated
+96:32 
+
+96:32 with this relay K2 in this electrical
+96:36 
+
+96:36 drawing?
+96:39 
+
+96:39 >> Two contacts, sir.
+96:42 
+
+96:42 Sajjanna Patil
+96:46 
+
+96:46 out of the two contacts that was
+96:48 
+
+96:48 identified on this circuit associated
+96:51 
+
+96:51 with relay K2
+96:54 
+
+96:54 how many are open
+96:57 
+
+96:57 how many are closed it's kind of a
+96:60 
+
+96:60 little stretch there on that question
+97:03 
+
+97:03 >> one open and one closed
+97:08 
+
+97:08 >> Draj
+97:11 
+
+97:11 excellent So far, guys, I'm feeling
+97:13 
+
+97:13 happy that you're we're learning as we
+97:15 
+
+97:15 go. Draj,
+97:18 
+
+97:18 I have a question here for you.
+97:22 
+
+97:22 Give me one condition
+97:25 
+
+97:25 that is required.
+97:28 
+
+97:28 One condition that is required for the
+97:30 
+
+97:30 lamp H9
+97:33 
+
+97:33 to be turned on.
+97:36 
+
+97:36 One condition. Dro
+97:40 
+
+97:40 >> K2 has to be closed.
+97:44 
+
+97:44 >> Which which one of the K2? This one here
+97:47 
+
+97:47 or this one here?
+97:49 
+
+97:49 >> The one that has 12 next?
+97:53 
+
+97:53 >> Yes, sir.
+97:54 
+
+97:54 >> Yes, sir.
+97:55 
+
+97:55 >> K2 has to be closed.
+98:00 
+
+98:00 >> I'm just repeating what they asked me.
+98:02 
+
+98:02 What you told me. K2 has to be closed.
+98:04 
+
+98:04 This contact here.
+98:06 
+
+98:06 Yes, sir.
+98:07 
+
+98:07 >> All right,
+98:10 
+
+98:10 Joshua, give me one more condition that
+98:14 
+
+98:14 is required for this lamp to turn on.
+98:18 
+
+98:18 >> Switch S1 needs to be closed.
+98:22 
+
+98:22 >> Excellent answers, guys. Both of you are
+98:24 
+
+98:24 correct.
+98:26 
+
+98:26 I'm missing Jude.
+98:31 
+
+98:31 Jude,
+98:33 
+
+98:33 give me one condition.
+98:36 
+
+98:36 that is required
+98:39 
+
+98:39 for
+98:44 
+
+98:44 lamp
+98:47 
+
+98:47 number this lamp H10
+98:55 
+
+98:55 one condition let me just get this frame
+98:57 
+
+98:57 this question correctly
+99:00 
+
+99:00 no let me rephrase that
+99:06 
+
+99:06 Let me rephrase that question here.
+99:10 
+
+99:10 Looking at
+99:13 
+
+99:13 as it is, would lamp H10 be glowing or
+99:19 
+
+99:19 be on? Would it be off? as it is
+99:23 
+
+99:23 presently as a circuit. As is presently
+99:34 
+
+99:34 that was for Josh, that was for Joshua.
+99:38 
+
+99:38 Thomas.
+99:44 
+
+99:44 Uh,
+99:49 
+
+99:49 >> no sir. No sir, it will be glowing.
+99:54 
+
+99:54 >> It will not be.
+99:56 
+
+99:56 >> No, it will not be glowing.
+100:02 
+
+100:02 >> Why not,
+100:04 
+
+100:04 >> sir? The only source in the um the
+100:07 
+
+100:07 circuit right now is a 24 volt DC and
+100:11 
+
+100:11 the main
+100:15 
+
+100:15 >> well it will be on sir because in
+100:17 
+
+100:17 parallel
+100:20 
+
+100:20 >> sir
+100:21 
+
+100:21 if everything is in parallel sir it will
+100:25 
+
+100:25 be on because it's connected directly to
+100:27 
+
+100:27 the um the source.
+100:30 
+
+100:30 Okay. So, so you give me two answers
+100:32 
+
+100:32 there. Settle on one. Would it be on or
+100:35 
+
+100:35 would it be off?
+100:36 
+
+100:36 >> On sir on
+100:39 
+
+100:39 >> All right. Um theory,
+100:45 
+
+100:45 what condition is required for age 10
+100:48 
+
+100:48 this lamp to turn off?
+101:04 
+
+101:04 Unra
+101:08 
+
+101:08 is
+101:08 
+
+101:08 >> uh the switch on top has to be open K2
+101:12 
+
+101:12 for it to be off.
+101:14 
+
+101:14 >> Right. But what what would what will
+101:17 
+
+101:17 cause K2? Excellent answer. But what
+101:20 
+
+101:20 would cause K2 contact to be open?
+101:25 
+
+101:25 this contact here to be open.
+101:28 
+
+101:28 What?
+101:35 
+
+101:35 Carefully look at it.
+101:38 
+
+101:38 What would what would condition would be
+101:39 
+
+101:39 required for this contact here to be
+101:41 
+
+101:41 open?
+101:52 
+
+101:52 Raj, you think you can handle that?
+101:56 
+
+101:56 want to give it a try.
+102:02 
+
+102:02 What happens? Remember this here, right?
+102:05 
+
+102:05 What happens
+102:07 
+
+102:07 when a coil is energized? Does the
+102:10 
+
+102:10 condition of the contact s reverses?
+102:14 
+
+102:14 Yes or no? Does it reverse?
+102:29 
+
+102:29 Don't be afraid. You're not answering.
+102:33 
+
+102:33 Let me go. Let me go back to someone
+102:34 
+
+102:34 else. Go to someone else here.
+102:39 
+
+102:39 You're correct in saying that I need to
+102:41 
+
+102:41 open this contact. But what will cause
+102:44 
+
+102:44 this contact to be open? Darren, what
+102:47 
+
+102:47 will cause this contact to be open? K2.
+102:51 
+
+102:51 >> Sir, we need to energize the coil which
+102:54 
+
+102:54 is K2.
+102:56 
+
+102:56 >> Excellent answer. That's what I was
+102:58 
+
+102:58 looking for.
+103:00 
+
+103:00 When I energize this coil here by
+103:04 
+
+103:04 closing switch S1, I provided a pathway
+103:07 
+
+103:07 for current to here, through here,
+103:11 
+
+103:11 through here, through here. I'm going to
+103:12 
+
+103:12 energize this guy here. All right. And
+103:15 
+
+103:15 because the neutral is already on the
+103:16 
+
+103:16 other side of the coil. All right. This
+103:19 
+
+103:19 gu is energized. When this is energized,
+103:22 
+
+103:22 the reverses this contact. This is going
+103:24 
+
+103:24 to be open and this guy here is going to
+103:27 
+
+103:27 be closed. So, this lamp is going to
+103:30 
+
+103:30 turn off and this one is going to turn
+103:33 
+
+103:33 on. All right,
+103:36 
+
+103:36 bunj.
+103:38 
+
+103:38 >> We're almost there.
+103:39 
+
+103:39 >> You're 50% there. All right. Great.
+103:42 
+
+103:42 Good, guys. You made progress.
+103:44 
+
+103:44 So, that's a simple circuit. I'm going
+103:47 
+
+103:47 to move on to a different circuit. Any
+103:49 
+
+103:49 question from the class before we move
+103:50 
+
+103:50 on to a separate circuit?
+103:53 
+
+103:53 >> No, sir.
+103:54 
+
+103:54 >> No. Good.
+103:57 
+
+103:57 All right. So, I'm going to skip contact
+103:59 
+
+103:59 and I'm going to make a big jump here.
+104:05 
+
+104:05 I have one minute. No, actually, we
+104:07 
+
+104:07 started 15 minutes. We got 15 minutes
+104:09 
+
+104:09 more.
+104:13 
+
+104:13 I'm going to make a jump here and
+104:19 
+
+104:19 I'm going to get to this circuit here.
+104:21 
+
+104:21 I'm going to ask a few questions. You
+104:23 
+
+104:23 guys are doing excellent so far.
+104:25 
+
+104:25 I'm going to ask a quick few questions
+104:27 
+
+104:27 and we go back
+104:29 
+
+104:29 see how far we can handle this here
+104:31 
+
+104:31 before we stop with the questioning.
+104:56 
+
+104:56 Give me a few seconds here.
+105:37 
+
+105:37 All right. First question.
+105:40 
+
+105:40 Who's going to volunteer to answer this
+105:42 
+
+105:42 question?
+105:44 
+
+105:44 I'm I'm going to ask this question here
+105:46 
+
+105:46 to I think Seion Smith.
+105:50 
+
+105:50 Smith.
+105:51 
+
+105:51 What condition is required
+105:55 
+
+105:55 for L1
+105:58 
+
+105:58 to be on
+106:08 
+
+106:08 Tobin Montel
+106:15 
+
+106:15 >> Shimar Yaris?
+106:18 
+
+106:18 >> Oh, Yaris. All right. But um
+106:21 
+
+106:21 P2
+106:23 
+
+106:23 >> K1 needs to be closed.
+106:27 
+
+106:27 >> And who's answering? Yarus.
+106:29 
+
+106:29 >> He needs to be switched on.
+106:36 
+
+106:36 >> Repeat that.
+106:42 
+
+106:42 All right, I'm going to move on. Shimar
+106:44 
+
+106:44 Yaris, conditions required for L1.
+106:50 
+
+106:50 Um, in order for L1 to start, P2 must be
+106:55 
+
+106:55 pressed or start button must be pressed
+106:58 
+
+106:58 and the K1
+107:02 
+
+107:02 K1 latch. Well, the K1 normally open
+107:06 
+
+107:06 will latch
+107:08 
+
+107:08 [music] since that powers the contact to
+107:11 
+
+107:11 K1 or that's attached to contact to K1.
+107:14 
+
+107:14 Sorry.
+107:20 
+
+107:20 Right. And your K1 contactor is
+107:24 
+
+107:24 represented by where where is that?
+107:26 
+
+107:26 Where is that? Here. Here. Where is
+107:29 
+
+107:29 that? Here.
+107:32 
+
+107:32 Yes. K1 contactctor is on the left side
+107:35 
+
+107:35 on um zone
+107:38 
+
+107:38 C13, I believe. It's a D13.
+107:43 
+
+107:43 >> All right. All right. Good. Now
+107:48 
+
+107:48 a few pointers here as we stretch down
+107:52 
+
+107:52 into more complicated electrical
+107:54 
+
+107:54 drawing. This is no more difficult than
+107:58 
+
+107:58 what we have done there uh previously
+108:01 
+
+108:01 except that we have I've introduced here
+108:04 
+
+108:04 what we call
+108:11 
+
+108:11 power
+108:18 
+
+108:18 circuit.
+108:21 
+
+108:21 See circuit. All right. And I introduce
+108:25 
+
+108:25 here what we call control.
+108:33 
+
+108:33 All right. So we make a big jump here.
+108:35 
+
+108:35 I've just skipped deliberately skip
+108:37 
+
+108:37 contacttors
+108:38 
+
+108:38 to get to this point. So we're going to
+108:40 
+
+108:40 open up our our thinking a little bit
+108:42 
+
+108:42 more as we get more complicated in um
+108:44 
+
+108:44 interpreting electrical drawings. I have
+108:47 
+
+108:47 what we call power circuit
+108:50 
+
+108:50 and I have what I call control circuit.
+108:54 
+
+108:54 All right.
+108:57 
+
+108:57 In the relay just startup circuit that
+108:59 
+
+108:59 we did with relays was simple pressing a
+109:01 
+
+109:01 switch energize a coil
+109:05 
+
+109:05 contacts will open and contacts will
+109:07 
+
+109:07 close lamp turn on and lamp turn off.
+109:13 
+
+109:13 In that way I have my power and I have
+109:16 
+
+109:16 my control circuit together in one
+109:19 
+
+109:19 schematic one page. Fine.
+109:24 
+
+109:24 As your circuits get more complicated,
+109:27 
+
+109:27 all right, you want to control,
+109:30 
+
+109:30 you want to control
+109:33 
+
+109:33 when power
+109:35 
+
+109:35 flows through
+109:37 
+
+109:37 your contacttors or your relays or your
+109:41 
+
+109:41 wirings onto your motors, onto your
+109:43 
+
+109:43 frequency drives, your soft starters.
+109:45 
+
+109:45 You want to control
+109:48 
+
+109:48 when you have power flowing to these
+109:52 
+
+109:52 circuits.
+109:53 
+
+109:53 So when electrical drawing you will
+109:56 
+
+109:56 separate out you will see what we call a
+109:59 
+
+109:59 control circuit
+110:02 
+
+110:02 and you will see what we call a power
+110:04 
+
+110:04 circuit in separate drawings.
+110:11 
+
+110:11 What that really means is this here.
+110:15 
+
+110:15 So we have power circuit and we have
+110:18 
+
+110:18 control circuit.
+110:20 
+
+110:20 So look at this here.
+110:23 
+
+110:23 If I have a motor here M
+110:28 
+
+110:28 motor here represented with a circle
+110:31 
+
+110:31 it's fine.
+110:33 
+
+110:33 I have a motor
+110:35 
+
+110:35 and I want power threephase power to
+110:39 
+
+110:39 flow to this motor here but this motor
+110:41 
+
+110:41 to turn basically
+110:45 
+
+110:45 but I only want this motor here to turn
+110:48 
+
+110:48 on
+110:55 
+
+110:55 under certain conditions.
+111:01 
+
+111:01 So I'm going to build a circuit
+111:05 
+
+111:05 with those condition
+111:07 
+
+111:07 that I require for this motor to turn
+111:10 
+
+111:10 on. So at this point here, I I want my
+111:14 
+
+111:14 red, my yellow, my blue faces, or my
+111:17 
+
+111:17 line one, line two, or line three,
+111:20 
+
+111:20 depends on how you look at the drawing
+111:21 
+
+111:21 that's labeled.
+111:23 
+
+111:23 All right,
+111:27 
+
+111:27 hold me one second.
+112:13 
+
+112:13 Right.
+112:15 
+
+112:15 I want to control my red, my yellow, my
+112:17 
+
+112:17 blue
+112:19 
+
+112:19 power. That's three-phase power that's
+112:22 
+
+112:22 going to my circuit. So, I want this is
+112:24 
+
+112:24 my power here. Main source power 415
+112:28 
+
+112:28 volts,
+112:29 
+
+112:29 threephase, 50 Hz.
+112:33 
+
+112:33 Let's say this a 7.5 kW motor
+112:38 
+
+112:38 15 amps
+112:40 
+
+112:40 rated.
+112:45 
+
+112:45 I will separate my circuits here. I will
+112:48 
+
+112:48 call one a power circuit. I will call
+112:50 
+
+112:50 another one a control circuit. And a few
+112:54 
+
+112:54 pointers here. The voltage that my motor
+112:57 
+
+112:57 is rated at is 415 volts
+113:02 
+
+113:02 in my control circuit. When I
+113:05 
+
+113:05 controlling power flowing to my motor,
+113:08 
+
+113:08 my control circuit voltage
+113:13 
+
+113:13 do not
+113:16 
+
+113:16 have to be 415 volts.
+113:20 
+
+113:20 Not necessary. Besid of the design of
+113:22 
+
+113:22 the circuit, my control voltage
+113:27 
+
+113:27 can either be a control voltage of 220
+113:30 
+
+113:30 volts. I can have a 110 120 volts. All
+113:34 
+
+113:34 right. I can even have 24 volts
+113:37 
+
+113:37 AC and I can have 24 volts DC.
+113:42 
+
+113:42 All right. I can also have I said you
+113:45 
+
+113:45 don't necessarily have to be 415 my
+113:48 
+
+113:48 control voltage
+113:50 
+
+113:50 and we get down to that as we get to
+113:51 
+
+113:51 contacttor next. I'm making a jump ahead
+113:53 
+
+113:53 so you can appreciate when we get back
+113:55 
+
+113:55 to contacttors why this is important. I
+113:58 
+
+113:58 can also have a 415 volt AC but I do not
+114:02 
+
+114:02 have to be my power of my motor
+114:07 
+
+114:07 do not necessarily have to be in my
+114:09 
+
+114:09 control circuit 415. I can have all
+114:11 
+
+114:11 these voltages here
+114:14 
+
+114:14 in my either all. It can't be all four
+114:17 
+
+114:17 one time. Of course, he have to be
+114:18 
+
+114:18 either this, this, this, or this guy
+114:20 
+
+114:20 here in my control circuit.
+114:24 
+
+114:24 Meaning now that my relays and my
+114:27 
+
+114:27 contacttors, which is my coils,
+114:32 
+
+114:32 my coils,
+114:34 
+
+114:34 the voltage that I'm applying
+114:37 
+
+114:37 to the coils of my relays and my
+114:39 
+
+114:39 contacttors to energize them could
+114:43 
+
+114:43 either be this guy here, this here, this
+114:45 
+
+114:45 here, this here, or this guy here.
+114:51 
+
+114:51 So my control circuit as as drawings get
+114:54 
+
+114:54 complicated in especially motor
+114:57 
+
+114:57 circuits. You have a control circuit
+114:59 
+
+114:59 separate and you have a power circuit
+115:01 
+
+115:01 separate. You want to control when
+115:04 
+
+115:04 at this point here
+115:06 
+
+115:06 when you apply power
+115:10 
+
+115:10 to the motor and as the size of the
+115:13 
+
+115:13 motor
+115:15 
+
+115:15 increases
+115:17 
+
+115:17 your circuitry gets more complicated
+115:22 
+
+115:22 the control circuit. And the reason why
+115:26 
+
+115:26 your circuitry gets more complicated is
+115:29 
+
+115:29 because as the when you did your
+115:32 
+
+115:32 assignment you will realize that you
+115:33 
+
+115:33 have motor starters that you call D
+115:38 
+
+115:38 star delta
+115:41 
+
+115:41 direct online starting star delta
+115:44 
+
+115:44 starting soft starters
+115:47 
+
+115:47 BFD start resistance start auto
+115:50 
+
+115:50 transformer start you guys didn't list
+115:52 
+
+115:52 them small though. All right.
+115:55 
+
+115:55 As the size of the motor increases,
+115:58 
+
+115:58 your starting current of course will
+116:00 
+
+116:00 increase. How you control that starting
+116:03 
+
+116:03 current gets more complicated. How you
+116:05 
+
+116:05 control that starting current gets more
+116:09 
+
+116:09 complicated as you move from DO to star
+116:12 
+
+116:12 delta motor. And that depends on the
+116:14 
+
+116:14 size of your motor.
+116:17 
+
+116:17 That's enough for here. But all I want
+116:19 
+
+116:19 to know that you have separated out and
+116:21 
+
+116:21 you need to control when this motor
+116:24 
+
+116:24 runs. You have a control circuit
+116:26 
+
+116:26 separate. You have a power circuit
+116:28 
+
+116:28 separate. And it gets more complicated
+116:30 
+
+116:30 as the motor size increases because as
+116:32 
+
+116:32 the motor size increases, you cannot no
+116:35 
+
+116:35 longer control the motor using a
+116:36 
+
+116:36 starting method called direct online.
+116:41 
+
+116:41 You have to change that starting method
+116:43 
+
+116:43 because of the high starting current. So
+116:47 
+
+116:47 let's move backward and go back to
+116:50 
+
+116:50 contacttors which we skipped
+116:52 
+
+116:52 deliberately. Any question at this point
+116:58 
+
+116:58 >> sir
+117:05 
+
+117:05 clear sir. Darren
+117:10 
+
+117:10 clear sirj
+117:17 
+
+117:17 >> clear sir
+117:20 
+
+117:20 >> all right so let's move back we move on
+117:22 
+
+117:22 from relay I think we have that's enough
+117:24 
+
+117:24 for relay in circuit I'm going to move
+117:27 
+
+117:27 back and move to
+117:30 
+
+117:30 contactors
+117:33 
+
+117:33 all right
+117:35 
+
+117:35 very common in electrical
+117:40 
+
+117:40 circuits
+117:41 
+
+117:41 or machines again like relays. There are
+117:45 
+
+117:45 few electrical cabinets
+117:48 
+
+117:48 that you will see that do not have a
+117:49 
+
+117:49 contactor in it. Of course, if there's
+117:52 
+
+117:52 no motor involved, you're not going to
+117:54 
+
+117:54 have a contacttor. Some of them that do
+117:56 
+
+117:56 not have motor will still have
+117:57 
+
+117:57 contacttors. So, these are components
+117:60 
+
+117:60 that are very common in electrical
+118:02 
+
+118:02 circuits. relays,
+118:04 
+
+118:04 contacttors, and we move on to timers
+118:07 
+
+118:07 after that. All right,
+118:11 
+
+118:11 contacttors by itself like a relay is
+118:14 
+
+118:14 the design is a little bit different.
+118:17 
+
+118:17 All right, but the principle of
+118:18 
+
+118:18 operation is the same. All right, if you
+118:22 
+
+118:22 look on your drawing, that's an example
+118:23 
+
+118:23 of a contactor. I'm going to draw a
+118:25 
+
+118:25 block diagram here
+118:29 
+
+118:29 and I'm using threephase
+118:32 
+
+118:32 All right, with a contacttor I have
+118:34 
+
+118:34 three phase here that's L. Let's stay
+118:38 
+
+118:38 with the convention red, yellow, blue
+118:42 
+
+118:42 and I have here come to my motor set a
+118:45 
+
+118:45 contactctor is sending power to a motor.
+118:48 
+
+118:48 Now in this contactor,
+118:52 
+
+118:52 the word is contacttor. Remember the
+118:54 
+
+118:54 word contacttor. What it really means is
+118:58 
+
+118:58 that internally
+118:59 
+
+118:59 at this point here
+119:02 
+
+119:02 inside the contactor.
+119:05 
+
+119:05 All right, we have contacts again like a
+119:08 
+
+119:08 relay. But if I'm using a threephase,
+119:12 
+
+119:12 I'm using three phases here. I have
+119:15 
+
+119:15 three contacts here.
+119:18 
+
+119:18 inside there are metallic contacts here.
+119:23 
+
+119:23 All right,
+119:27 
+
+119:27 it's going to be even with this here
+119:31 
+
+119:31 with a contacttor not energized
+119:34 
+
+119:34 it means that internally here these
+119:37 
+
+119:37 points here are open. These three points
+119:40 
+
+119:40 are open.
+119:43 
+
+119:43 If I energize this contactor, this
+119:46 
+
+119:46 contact here again uses electromagnetic
+119:49 
+
+119:49 principle. There's a coil around iron
+119:52 
+
+119:52 core. It's get becomes electromagnet
+119:54 
+
+119:54 when you apply power to it. And it pulls
+119:57 
+
+119:57 the spring loaded. It pulls in these
+119:59 
+
+119:59 contacts here. When it's energized, the
+120:01 
+
+120:01 contacts move in this direction here.
+120:03 
+
+120:03 I'm just giving an example here. And the
+120:05 
+
+120:05 contacts here close
+120:09 
+
+120:09 close. current flows down here to
+120:13 
+
+120:13 wherever you need that current to go.
+120:18 
+
+120:18 All right, so I'm going to wrap up here.
+120:19 
+
+120:19 I'm 1 minute past our time just to let
+120:21 
+
+120:21 you know that the contactor has a coil
+120:26 
+
+120:26 here and the coil apply that power to
+120:29 
+
+120:29 the coil of the contactor and this coil
+120:31 
+
+120:31 voltage can either be a AC or DC and I
+120:35 
+
+120:35 list a few of them it can be 120 110 220
+120:38 
+
+120:38 240
+120:40 
+
+120:40 you can be 24 volts AC that's 24 volts
+120:43 
+
+120:43 DC very common
+120:47 
+
+120:47 and this is the coil voltage and these
+120:49 
+
+120:49 are very important because your control
+120:51 
+
+120:51 circuit will have these voltages here to
+120:54 
+
+120:54 control when this contacttor is
+120:56 
+
+120:56 energized and these contacts are closed
+120:59 
+
+120:59 and deenergized. We wrap up there for
+121:01 
+
+121:01 today. Continue on on Friday. Any
+121:03 
+
+121:03 question?
+121:09 
+
+121:09 >> No. Everybody's clear.
+121:11 
+
+121:11 >> I'm sorry. Clear.
+121:13 
+
+121:13 >> Good. See you guys on Thursday. Remember
+121:16 
+
+121:16 your assignment. You have two weeks for
+121:17 
+
+121:17 assignment.
+121:22 
+
+121:22 Yes sir.
+121:25 
+
+121:25 Sir,
+121:25 
+
+121:25 >> could you upload this um this handout?
+121:29 
+
+121:29 >> Oh yeah, all presentations will be
+121:31 
+
+121:31 uploaded. Don't worry.

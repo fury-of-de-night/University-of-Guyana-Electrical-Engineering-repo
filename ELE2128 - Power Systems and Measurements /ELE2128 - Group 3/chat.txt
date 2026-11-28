@@ -1,0 +1,671 @@
+Messages and calls are end-to-end encrypted. No one outside of this chat, not even WhatsApp, can read or listen to them.
+[9/10/26, 8:30:35 PM] - Leon created the group
+[9/10/26, 8:33:05 PM] - Messages and calls are end-to-end encrypted. No one outside of this chat, not even WhatsApp, can read or listen to them. Tap to learn more.
+[9/10/26, 8:33:05 PM] - You joined via invite link
+[9/10/26, 8:35:57 PM] - +592 763 2277 joined via invite link
+[9/10/26, 9:19:26 PM] - +592 665 0289 joined via invite link
+[9/10/26, 9:32:40 PM] - +592 730 1177 joined via invite link
+[9/10/26, 9:32:47 PM] +592 730 1177: <sticker omitted>
+[9/10/26, 9:33:24 PM] +592 730 1177: What assingment u tlking sbout leon 2128
+[9/10/26, 9:34:17 PM] Leon: ELE2128
+[9/10/26, 9:40:03 PM] +592 730 1177: Ohh ok bro
+[9/10/26, 9:43:42 PM] - +592 621 6080 joined via invite link
+[9/10/26, 9:44:39 PM] - +592 621 6080 added Jitns
+[9/11/26, 1:30:35 AM] - +592 609 2167 joined via invite link
+[9/11/26, 9:39:48 AM] - +592 677 0036 joined via invite link
+[9/11/26, 9:58:13 AM] - Deron joined via invite link
+[9/11/26, 11:46:37 AM] - +592 699 4411 joined via invite link
+[10/1/26, 8:38:30 AM] - +592 699 4411 added +592 709 0161
+[10/2/26, 6:26:59 AM] +592 609 2167: Good morning
+[10/2/26, 6:27:16 AM] +592 609 2167: just a reminder we got the group assignment
+[10/2/26, 6:27:28 AM] +592 609 2167: and we have like 14 days to finish it.
+[10/2/26, 6:27:31 AM] +592 609 2167: Should we start dividing up the sections?
+[10/2/26, 6:27:54 AM] +592 609 2167: <image omitted>
+[10/2/26, 6:55:25 AM] +592 699 4411: Yes definitely. Feel free to divide it up i have no objections to doing any part. Further i volunteer to do the final formatting, editing and compilation
+[10/2/26, 7:03:35 AM] Jitns: Yea I can do the energy calculations and payback
+[10/2/26, 10:01:29 AM] Deron: I'll do the drawings
+[10/2/26, 10:12:24 AM] +592 600 6398: I can do the calculation for the cost of the system
+[10/2/26, 10:12:25 AM] +592 763 2277: I'm doing the payback hell do the first piece
+[10/2/26, 10:14:04 AM] +592 730 1177: The drawings will indicate our design
+[10/2/26, 10:14:24 AM] +592 730 1177: So firstly we need to derive the cost of our system
+[10/2/26, 10:14:34 AM] +592 730 1177: Then we shall move into the design
+[10/2/26, 10:15:17 AM] +592 730 1177: So as soon as I get the calculations...I will proceed with the cost
+[10/2/26, 10:15:44 AM] +592 730 1177: We need the calculations so I can derive how many inverters...battery...panels etc etc will be needed
+[10/2/26, 10:41:31 AM] You: Whats remaining to do?
+[10/2/26, 11:11:33 AM] Leon: I will check what's remaining and I can work one any
+[10/2/26, 11:19:55 AM] +592 730 1177: Great guys
+[10/2/26, 11:20:33 AM] +592 730 1177: Just a little example
+[10/2/26, 11:30:57 AM] +592 763 2277: I think calculation of cost should be done after design
+[10/2/26, 11:31:47 AM] +592 763 2277: Theres a block diagram unless sonder is doing it
+[10/2/26, 11:31:50 AM] +592 730 1177: Bro
+[10/2/26, 11:32:12 AM] +592 730 1177: Calculations...cost then design
+[10/2/26, 11:34:14 AM] +592 730 1177: <image omitted> This is a system I personally designed just a little insight on what we looking at
+[10/2/26, 11:34:33 AM] +592 730 1177: And note this is just for a 10kw🤣
+[10/2/26, 11:35:47 AM] Jitns: 12kwh for 650k is crazy 😭
+[10/2/26, 11:37:01 AM] +592 730 1177: And we have a 250 kw to do
+[10/2/26, 11:37:31 AM] - +592 610 3991 joined via invite link
+[10/2/26, 11:37:31 AM] +592 730 1177: 🤣
+[10/2/26, 11:37:42 AM] +592 730 1177: So is steam
+[10/2/26, 11:37:42 AM] +592 610 3991: What did I miss?
+[10/2/26, 11:37:48 AM] +592 610 3991: How things dividing up.
+[10/2/26, 11:37:57 AM] Jitns: Nothing much
+[10/2/26, 11:38:08 AM] +592 730 1177: We are now discussing
+[10/2/26, 11:38:24 AM] +592 730 1177: I was just explaining uk the way in which it needs to be done
+[10/2/26, 11:39:01 AM] +592 730 1177: Before anything we need those calculation....then we can head into the design and  overall cost
+[10/2/26, 11:39:07 AM] +592 610 3991: Can the admin release the group history, so I can go back and read.
+[10/2/26, 11:39:28 AM] +592 730 1177: <image omitted> @~Clyde Robertson
+[10/2/26, 11:40:02 AM] +592 730 1177: This is a system I personally designed so I was showing the guys so we can all get an idea
+[10/2/26, 11:40:22 AM] +592 730 1177: This is just 10kw we need 250kw
+[10/2/26, 11:41:00 AM] +592 730 1177: And diagrams
+[10/2/26, 11:41:57 AM] +592 763 2277: I see what you're talking about now
+[10/2/26, 11:42:05 AM] +592 763 2277: Do you want to divide it up among like 2 or 3 persons
+[10/2/26, 11:44:34 AM] +592 600 6398: Yeah that would be better
+[10/2/26, 11:44:37 AM] +592 600 6398: Less confusing
+[10/2/26, 11:45:49 AM] +592 730 1177: The only thing tht needs teaming up is gonna be the design and calculations and drawings to be honest
+[10/2/26, 11:46:05 AM] +592 730 1177: Once we get those covered everything else is going to fall into place
+[10/2/26, 11:46:46 AM] +592 600 6398: I'm just thinking that everyone would just like give some contribution
+[10/2/26, 11:47:25 AM] +592 730 1177: Ofc everyone will be contributing
+[10/2/26, 11:47:54 AM] +592 730 1177: So let me ask a simple question
+[10/2/26, 11:48:13 AM] +592 730 1177: Are we designing a single phase or three phase system
+[10/2/26, 11:49:10 AM] +592 763 2277: I would assume a three phase system
+[10/2/26, 11:49:36 AM] +592 730 1177: Why?
+[10/2/26, 11:51:09 AM] +592 763 2277: Because thats we did in class
+[10/2/26, 11:51:32 AM] +592 730 1177: Itz stated right in the assignment 450v
+[10/2/26, 11:52:12 AM] +592 730 1177: <image omitted>
+[10/2/26, 11:52:42 AM] +592 730 1177: 415....50 hz so hence it's 3 phase
+[10/2/26, 11:53:02 AM] +592 730 1177: However they also said we need to connect to a High power transformer
+[10/2/26, 11:53:47 AM] +592 730 1177: <image omitted>
+[10/2/26, 11:56:40 AM] +592 763 2277: Isnt that what a three phase system is meant to do
+[10/2/26, 11:57:09 AM] +592 730 1177: 🤣😂😂
+[10/2/26, 11:58:51 AM] +592 730 1177: We still need to connect to the plant's high-voltage transformer because of how the factory links to the external utility grid...
+[10/2/26, 11:59:07 AM] +592 730 1177: Once we're all on the same page
+[10/2/26, 11:59:49 AM] +592 730 1177: @Jitns u said you have calculations covered
+[10/2/26, 12:00:24 PM] +592 763 2277: <image omitted>
+[10/2/26, 12:00:27 PM] Jitns: Idk why he using 50Hz cus thts gonna be a 11kv transformer not 13.8
+[10/2/26, 12:00:31 PM] Jitns: Yea
+[10/2/26, 12:00:52 PM] +592 730 1177: Yes bro I agree I never disagreed with you🤣
+[10/2/26, 12:01:05 PM] +592 730 1177: I was just explaining the reason for such
+[10/2/26, 12:01:40 PM] +592 763 2277: <sticker omitted>
+[10/2/26, 12:01:45 PM] +592 763 2277: Omg my bad
+[10/2/26, 12:01:50 PM] +592 730 1177: Not everyone in here knows that
+[10/2/26, 12:02:00 PM] +592 730 1177: I just want everyone on the same page
+[10/2/26, 12:02:15 PM] +592 730 1177: 🤣🤣😅safe bro
+[10/2/26, 12:02:50 PM] +592 730 1177: So @~A  what you wanna do?
+[10/2/26, 12:03:10 PM] +592 730 1177: Wanna tackle the design?
+[10/2/26, 12:05:54 PM] +592 730 1177: I'll be handling cost of the system.
+[10/2/26, 12:05:59 PM] +592 600 6398: Also Darren, you said you would do the cost, would you need me to assist with that?
+[10/2/26, 12:06:06 PM] +592 763 2277: I'll do the payback of the system
+[10/2/26, 12:06:06 PM] +592 763 2277: I'm not sure if i can do the design but i can assist
+[10/2/26, 12:07:38 PM] +592 730 1177: @~Clyde Robertson I'd like for you to handle the design of the system I can assist too
+[10/2/26, 12:07:46 PM] +592 730 1177: Sure bro
+[10/2/26, 12:07:59 PM] +592 600 6398: Alright great
+[10/2/26, 12:08:04 PM] +592 730 1177: So let's type our correct names and say what we will be doing
+[10/2/26, 12:08:21 PM] +592 730 1177: So that we are gonna know what is left to do
+[10/2/26, 12:14:33 PM] +592 763 2277: Andwele Merchant payback of the system
+[10/2/26, 12:14:33 PM] +592 763 2277: Data is cutting out
+[10/2/26, 1:47:47 PM] Leon: Good afternoon all. Leon Persaud. I can do the electrical drawing, Block diagram and i can do the writing of the report.
+[10/2/26, 4:08:01 PM] Deron: Okay
+[10/2/26, 4:08:30 PM] Deron: Deron Josiah
+[10/2/26, 4:16:31 PM] You: Torian Quallis 
+Unsure of whats actually remaining to contribute
+[10/2/26, 4:32:32 PM] Jitns: Jit sharma 
+
+Power calculations
+[10/2/26, 4:33:09 PM] Leon: I can do only Electrical drawing then if you guys wanna focus on the other parts
+[10/2/26, 4:35:44 PM] +592 730 1177: Get started on those calculations so we can begin the design
+[10/2/26, 5:44:22 PM] Jitns: Can I get the specifications for the individual panels and inverters ?
+[10/2/26, 6:46:08 PM] +592 730 1177: Based off of your calculations then we will get to know what size of inverter and solar panels we gonna be using bro
+[10/2/26, 6:47:04 PM] +592 730 1177: Your calculation basically telling us how many panels we gonna need....sizes of battery to sustain power when there is no sunlight and ofc the wattage of inverter we gonna need
+[10/2/26, 6:48:47 PM] +592 665 0289: Troyton phillips 
+Likewise
+[10/2/26, 6:49:06 PM] +592 730 1177: Help jits with the calculation
+[10/2/26, 6:49:14 PM] +592 730 1177: Please
+[10/2/26, 6:50:00 PM] +592 730 1177: For all of those who doesn't have a role just pick something you're interested in and assist the person who already has that task...sounds good?
+[10/2/26, 6:51:34 PM] +592 610 3991: Gn we also need timelines. 
+
+Some aspects of the assignment are dependent another person completing their part.
+[10/2/26, 6:52:25 PM] +592 730 1177: Yes very much so...well everything else falls into place once the calculations have been done
+[10/2/26, 6:52:42 PM] +592 730 1177: So @Jitns when can we have this?
+[10/2/26, 7:07:55 PM] +592 609 2167: I can do the block diagram and help with the report if needed.
+[10/2/26, 7:08:34 PM] Leon: Okay well I will do the electrical drawing and I will assist with the report
+[10/2/26, 7:09:35 PM] +592 609 2167: Oh okay sounds good
+[10/2/26, 7:11:08 PM] +592 730 1177: As we are completing pieces we will send info directly to Trevon for compilation ok
+[10/2/26, 7:12:50 PM] Jitns: Ohh I tought yall wanted to set tht
+[10/2/26, 7:13:02 PM] Jitns: Ill get the info back
+[10/3/26, 12:13:28 AM] Jitns: I did some tonight
+[10/3/26, 12:13:51 AM] Jitns: Should be done by 6pm tmr
+[10/3/26, 1:14:59 AM] Deron: Idk what i gotta do because i volunteered for the electrical drawings but leon said he wants to do all tge drawings
+[10/3/26, 1:15:10 AM] Deron: Can smb give me a new task please
+[10/3/26, 2:11:18 AM] Leon: This message was deleted
+[10/3/26, 9:05:44 AM] +592 730 1177: @sonder
+[10/3/26, 11:33:43 AM] Deron: Ok
+[10/3/26, 11:35:45 AM] Deron: @Leon you need any help with any of the drawings i can do tge block diagrams if you already started doing the electrical drawings and if any is too hard just tell me and I'll draw and send it to yoy
+[10/3/26, 1:57:57 PM] Jitns: https://1drv.ms/w/c/c64a278b95cb30eb/IQD3I1Ac1VlWR5_i9CgIUn3oASID-BtzqbJdflv7eqD4BOk?e=aQdnyQ
+[10/3/26, 1:59:46 PM] Jitns: I did the load calculations for the inverters and panels, all thts missing is the wire sizing and the dc and ac side isolators which is kinda arbitrary
+[10/3/26, 2:00:04 PM] Jitns: My partner is working on the wire sizing and the isolators
+[10/3/26, 2:00:51 PM] +592 730 1177: @~Clyde Robertson we can commence design and cost
+[10/3/26, 2:01:12 PM] +592 730 1177: Anyone else wants to assist please feel free
+[10/3/26, 2:01:37 PM] +592 730 1177: Well do a rough sketch of the design @Leon you're gonna do the next stuff
+[10/3/26, 2:02:06 PM] Jitns: Btw the costs I have there are for materials only, solar panels and rails and the inverter so I was hoping you could estimate labour and stuff
+[10/9/26, 9:55:53 AM] +592 730 1177: Hey guy's good morning
+[10/9/26, 9:56:04 AM] +592 730 1177: Anyone with Autocad experience in here?
+[10/9/26, 9:57:53 AM] Jitns: Yea but I dont have autocad anymore
+[10/9/26, 9:58:27 AM] +592 610 3991: No sorry.
+[10/9/26, 10:00:46 AM] Deron: I know some persons that use autocad in civil and in architectural engineering
+[10/9/26, 10:02:38 AM] Leon: Yeah but i don't have it anymore. My current laptop is too slow to run the Autocad software until next month I'm getting a new laptop
+[10/9/26, 10:11:41 AM] +592 730 1177: Can u get it jit
+[10/9/26, 10:12:19 AM] +592 730 1177: By the end of today I'll submit a word document with raw information you gius come together extract it and place into a very nice power point
+[10/9/26, 10:12:41 AM] Deron: Ok np
+[10/9/26, 10:12:51 AM] +592 730 1177: Each page will have the heading that needs to be on the slide
+[10/9/26, 10:13:06 AM] Deron: I can do the PowerPoint
+[10/9/26, 10:13:36 AM] +592 730 1177: And you guys can decide who will be presenting also
+[10/9/26, 10:14:28 AM] Jitns: Ill check when j get homr
+[10/9/26, 10:14:40 AM] Jitns: If I have the installer
+[10/9/26, 10:14:56 AM] Deron: Miss trim going on bad 😭
+[10/9/26, 10:14:59 AM] +592 730 1177: Ok bro no scene no scene keep me updated
+[10/9/26, 10:15:08 AM] +592 730 1177: I took today to finish 2128
+[10/9/26, 10:15:13 AM] +592 730 1177: 🤣
+[10/9/26, 10:17:22 AM] Deron: Lucky you if you came late she would've cuss up😭
+[10/9/26, 10:31:32 AM] You: Me send the info
+[10/9/26, 10:31:50 AM] You: We'll both work on it
+[10/9/26, 10:32:42 AM] Deron: Ok great
+[10/9/26, 2:46:10 PM] You: yes
+[10/9/26, 2:46:50 PM] You: i can
+[10/9/26, 2:48:02 PM] +592 730 1177: Arite cool
+[10/9/26, 2:48:08 PM] +592 730 1177: You'll have some redesigning to do.for me
+[10/9/26, 2:49:34 PM] +592 730 1177: I already have the schematics you just gotta redesign insert key and label the components
+[10/9/26, 2:49:47 PM] You: i cant get the app cause i use linux but i can probably use the browser version
+other wise i can download and activate it on smone else's laptop
+[10/9/26, 4:05:59 PM] +592 730 1177: Guys
+[10/9/26, 4:06:22 PM] +592 730 1177: So I did a rough presentation ofc with the help of ai
+[10/9/26, 4:06:36 PM] +592 730 1177: U gius can edit and out in our calculation @Jit
+[10/9/26, 4:06:54 PM] +592 730 1177: I'll send it tell me what you guys think
+[10/9/26, 4:07:10 PM] +592 730 1177: And ofc edit the agenda and introduction
+[10/9/26, 4:10:29 PM] +592 730 1177: <document omitted> Group_3_250kW_Redesigned_Blank_Members.pptx
+[10/9/26, 4:10:39 PM] +592 730 1177: I need responses🙄🙄
+[10/9/26, 4:11:10 PM] +592 730 1177: 🤦🏻🤦🏻🤷🏻‍♂️
+[10/9/26, 4:12:10 PM] +592 699 4411: Will check and improve tonight
+[10/9/26, 4:12:25 PM] +592 699 4411: Look good at a glance though
+[10/9/26, 4:12:44 PM] +592 730 1177: Calculations needs to be edited also but the format remains as long as everyone agrees
+[10/9/26, 4:13:01 PM] +592 730 1177: Also the drawings will need to be edited to suit our criteria
+[10/9/26, 4:13:24 PM] +592 730 1177: So guys if we can get this done before the end of Saturday it'll be great
+[10/9/26, 4:13:32 PM] +592 699 4411: Someone please create a  shared document so everyone can input their full name and usi
+[10/9/26, 4:14:14 PM] +592 699 4411: I will start working tonight
+[10/9/26, 4:14:45 PM] +592 730 1177: Soo all the raw details are here just editing with the help of every one else and we good
+[10/9/26, 4:15:51 PM] +592 699 4411: <voice message omitted>
+[10/9/26, 4:16:57 PM] +592 730 1177: <voice message omitted>
+[10/9/26, 4:17:49 PM] Leon: No problem
+[10/9/26, 4:18:08 PM] +592 699 4411: <voice message omitted>
+[10/9/26, 4:19:26 PM] +592 730 1177: @all group call after classes approximately 7:15
+[10/9/26, 4:19:39 PM] +592 730 1177: Please make yourselves available
+[10/9/26, 4:20:50 PM] You: https://docs.google.com/presentation/d/1sgrkgDZMVzIrgEwErUbYNTw0euvXpB7W/edit?usp=sharing&ouid=115447016147512976711&rtpof=true&sd=true
+[10/9/26, 5:18:17 PM] Jitns: Yea can you send as a one drive link so we can work simultaneously
+[10/9/26, 5:44:08 PM] Deron: Okay
+[10/9/26, 5:44:31 PM] Deron: 👍🏽
+[10/9/26, 5:44:50 PM] +592 730 1177: Someone already made it
+[10/9/26, 5:45:41 PM] Deron: Oh alright
+[10/9/26, 5:45:56 PM] Deron: I did the sizing for the wires
+[10/9/26, 5:46:17 PM] +592 730 1177: Lovely bro just open the document and edit where necessary
+[10/9/26, 5:46:39 PM] Deron: But it is on my computer im not home currently as i reach home I'll insert it
+[10/9/26, 5:47:41 PM] Deron: When do we have to present it again ?
+[10/9/26, 5:47:52 PM] +592 730 1177: Sometime next week
+[10/9/26, 5:48:02 PM] +592 730 1177: But I really want us to finish by tomorrow
+[10/9/26, 5:48:09 PM] Deron: Yeah me too
+[10/9/26, 5:48:20 PM] Deron: Tonight tmr the latest
+[10/9/26, 5:48:28 PM] +592 730 1177: Cause next week isnt a easy week I want to personally be studying rather than working on assignments
+[10/9/26, 5:48:37 PM] Deron: Rs
+[10/9/26, 5:48:39 PM] +592 610 3991: This looks god.
+[10/9/26, 5:49:13 PM] +592 730 1177: It's just a sample the guys need to adjust calculations and diagrams to suit our criteria
+[10/9/26, 5:49:25 PM] +592 730 1177: But everything is basically there
+[10/9/26, 6:00:10 PM] You: did class start late or smth?
+[10/9/26, 6:00:56 PM] Deron: Idk
+[10/9/26, 6:01:11 PM] Deron: I joined like 8 mins ago
+[10/9/26, 6:01:11 PM] +592 730 1177: Just a 17 mins
+[10/9/26, 6:01:22 PM] +592 730 1177: He had some connection issues
+[10/9/26, 6:01:30 PM] You: oh ok
+[10/9/26, 6:01:51 PM] +592 730 1177: Just sid a simple plc controlling a motor minor things u didnt miss much
+[10/9/26, 6:02:07 PM] +592 730 1177: And use of auxilary blah blah blah
+[10/9/26, 6:02:09 PM] +592 730 1177: 🤣🤣😂
+[10/9/26, 6:03:10 PM] You: kk
+[10/9/26, 6:06:59 PM] +592 730 1177: @Jitns  I was doing some research can we not just use 2...125kw inverters?
+[10/9/26, 6:07:40 PM] +592 730 1177: Providing it's compatible with 450...50hz
+[10/9/26, 6:13:00 PM] Jitns: For shading
+[10/9/26, 6:13:34 PM] Jitns: If a cloud or something covers lets say a quarter of the panels
+[10/9/26, 6:14:03 PM] Jitns: If we use onky 2 inverters we will loose more than just quarter of the power output
+[10/9/26, 6:14:42 PM] Jitns: Because if one panel is shaded its internal resistance will increase and drop the current of the rest quite signuficantly
+[10/9/26, 6:16:05 PM] Jitns: So if we use more inverters we can maximise the power generation on scattered days
+[10/9/26, 6:16:15 PM] Jitns: Also for redundancy etc
+[10/9/26, 6:17:26 PM] Jitns: I agree 5 might be a bit much but given we have a 250kw system 2x 125 wld be too small and 5x 50 is thr closest round looking number
+[10/9/26, 6:17:26 PM] +592 730 1177: Same way we gotta makesure we match panels with inverter size too
+[10/9/26, 6:17:37 PM] Jitns: Yea thry do
+[10/9/26, 6:17:43 PM] Jitns: Well they should
+[10/9/26, 6:17:57 PM] +592 730 1177: I think so too
+[10/9/26, 6:18:44 PM] +592 730 1177: So we gonna be having 5 strings?
+[10/9/26, 6:19:28 PM] Jitns: No i think its 4 or 8 strings of 11 in series per inverter
+[10/9/26, 6:19:39 PM] Jitns: Ill check the doc and stuff after class I cant rmr
+[10/9/26, 6:20:07 PM] +592 730 1177: Well whatever info is in that doc put it on the power point
+[10/9/26, 6:20:14 PM] +592 730 1177: I'll review and check also
+[10/9/26, 6:23:24 PM] Jitns: Also are we presenting the parts we did or ?
+[10/9/26, 6:34:24 PM] +592 609 2167: Oh okay
+[10/9/26, 6:41:54 PM] +592 730 1177: Well the guys that didn't put emphasis on the research can present
+[10/9/26, 7:03:41 PM] Jitns: "Put emphasis" 😭😭
+[10/9/26, 7:03:54 PM] +592 730 1177: 🤣😂yes put emphasis
+[10/9/26, 7:03:57 PM] +592 730 1177: 🤣
+[10/9/26, 7:11:32 PM] +592 699 4411: Who is group leader
+[10/9/26, 7:11:38 PM] Jitns: No clue
+[10/9/26, 7:11:44 PM] +592 699 4411: Someone volunteer
+[10/9/26, 7:11:53 PM] +592 699 4411: Anyone???
+[10/9/26, 7:11:55 PM] +592 730 1177: I'll stay
+[10/9/26, 7:12:15 PM] +592 730 1177: Yall don't stresss😅🤣
+[10/9/26, 7:12:21 PM] +592 699 4411: Ok make sure to brief us on everything yall discuss
+[10/9/26, 7:12:33 PM] +592 730 1177: Ill voice record
+[10/9/26, 7:12:54 PM] +592 699 4411: Cool
+[10/9/26, 7:13:19 PM] +592 730 1177: He just made a note of the group leaders name😂😂😂
+[10/9/26, 7:13:45 PM] +592 699 4411: And who is that???
+[10/9/26, 7:14:08 PM] +592 730 1177: Me
+[10/9/26, 7:14:15 PM] +592 699 4411: Ok cool
+[10/9/26, 7:14:57 PM] Jitns: Are we meeting on Google meet ?
+[10/9/26, 7:15:17 PM] +592 699 4411: Let us know when you finish so we can do our group call
+[10/9/26, 7:15:36 PM] +592 730 1177: Sure
+[10/9/26, 7:16:13 PM] +592 699 4411: Anyone can work for me. Just let me know so I can join
+[10/9/26, 7:19:27 PM] +592 730 1177: We got 5 labs
+[10/9/26, 7:19:59 PM] +592 730 1177: Mostlikely we gonna finish our exam in December but gonna have to do labs in january
+[10/9/26, 7:20:18 PM] Jitns: In person labs right ?
+[10/9/26, 7:20:25 PM] +592 730 1177: <voice message omitted>
+[10/9/26, 7:20:32 PM] Leon: Okay 👍
+[10/9/26, 7:21:12 PM] +592 730 1177: https://meet.google.com/pah-sdhd-dzs
+[10/9/26, 7:23:57 PM] +592 730 1177: Trevon
+[10/9/26, 7:24:10 PM] +592 730 1177: Please join i gotta make a spin
+[10/9/26, 7:24:35 PM] +592 730 1177: @all what's going on
+[10/9/26, 7:26:10 PM] Deron: Im in a bit of noise my mic will be off for the most part
+[10/9/26, 7:26:44 PM] Deron: I just requested
+[10/9/26, 7:32:00 PM] +592 730 1177: https://1drv.ms/w/c/c64a278b95cb30eb/IQD3I1Ac1VlWR5_i9CgIUn3oASID-BtzqbJdflv7eqD4BOk?e=aQdnyQ
+[10/9/26, 7:32:43 PM] Jitns: https://1drv.ms/w/c/c64a278b95cb30eb/IQD3I1Ac1VlWR5_i9CgIUn3oASID-BtzqbJdflv7eqD4BOk?e=aQdnyQ
+[10/9/26, 7:54:28 PM] +592 730 1177: https://Getintopc.com
+[10/9/26, 7:54:34 PM] +592 730 1177: Autocad can be found here
+[10/9/26, 7:55:12 PM] +592 730 1177: Leon's please is down cna anyone else volunteer?
+[10/9/26, 7:55:15 PM] +592 730 1177: Can*
+[10/9/26, 8:02:43 PM] Jitns: I dont think ill get to spin up a vm to run it by sunday sorry
+[10/9/26, 8:04:37 PM] +592 730 1177: I guess we'll have to stick with hand drawn
+[10/9/26, 8:05:05 PM] Leon: I can do the hand drawn np
+[10/9/26, 8:05:15 PM] Jitns: @Trojan the link you sebd is view only for the pptx
+[10/9/26, 8:05:22 PM] Jitns: And you give edit permissions pls
+[10/9/26, 8:05:37 PM] You: Oh i thought i did
+[10/9/26, 8:05:41 PM] You: Ok gove me a few
+[10/9/26, 8:07:16 PM] You: https://docs.google.com/presentation/d/1sgrkgDZMVzIrgEwErUbYNTw0euvXpB7W/edit?usp=drivesdk&ouid=115447016147512976711&rtpof=true&sd=true
+[10/9/26, 8:07:35 PM] Jitns: Bless
+[10/9/26, 8:50:12 PM] Jitns: We are using so many inverters for several reasons 1. Redundancy
+2. To have many sub arrays, solar panels in series tend to being down the entire string even if the output of one panel is obstructed partially it can cause a whole mppt on the inverter to significantly drop power, we are using 5 inverters with 4 mppt's each so we have 20 sub-arrays to work with this means in practice that we have 20 sections on the roof or wherever the oanels are installed that can operate independently and at their specific maximum power points e.g if one side of the roof is more obstructed than the other in the late afternoon
+[10/9/26, 8:50:54 PM] Jitns: @~Trevon McIntosh 
+I think this should clear uo the confusion, lmk if theres anything else you need
+[10/9/26, 8:52:26 PM] Jitns: Also who is doing the preventative maintenance for the plant ?
+[10/9/26, 8:53:26 PM] +592 699 4411: Can you send me the documents or website links for the info that guided this conclusion.
+[10/9/26, 9:04:06 PM] Jitns: Its not really that its just a well known phenomenon in the solar industry
+[10/9/26, 9:04:28 PM] Jitns: Ill look for a mention of it tho
+[10/9/26, 9:11:20 PM] Deron: Gimme a sec
+[10/9/26, 9:11:37 PM] Deron: I'll see it i can acquire an account or ask a friend
+[10/9/26, 9:12:08 PM] Deron: I have the necessary specs but it's just to get tge software
+[10/9/26, 9:12:40 PM] +592 730 1177: Gonna be a life saver if you can
+[10/9/26, 9:12:45 PM] +592 730 1177: 🤣😂😂
+[10/9/26, 9:13:12 PM] Deron: Yeah ik hopefully i get it 😭
+[10/9/26, 9:19:27 PM] Leon: @Deron see if you can get it here
+[10/9/26, 9:19:44 PM] Leon: I can still do the hand drawn if you cany get it
+[10/9/26, 11:12:12 PM] Deron: Im going to try now and see it i can get it
+[10/9/26, 11:12:22 PM] Deron: Noted
+[10/9/26, 11:15:14 PM] Deron: I see the 2008 version
+[10/9/26, 11:15:20 PM] Deron: Would that work ?
+[10/9/26, 11:16:55 PM] Deron: Oh mb i also see the 2019
+[10/9/26, 11:17:37 PM] Deron: <image omitted>
+[10/9/26, 11:47:30 PM] You: i have access to 2027
+i charge a price for it tho
+[10/9/26, 11:55:07 PM] Deron: After a 8 minute long video it still didnt install 😭
+[10/9/26, 11:55:38 PM] You: <sticker omitted>
+[10/9/26, 11:57:08 PM] +592 730 1177: Bro
+[10/9/26, 11:57:34 PM] You: only 8k
+[10/9/26, 11:57:51 PM] +592 730 1177: 🥲🥲man charging his group members
+[10/9/26, 11:57:57 PM] +592 730 1177: 🤣🤣😂
+[10/10/26, 12:22:14 AM] You: think of it as a trade of needs and wants
+[10/10/26, 12:24:16 AM] +592 730 1177: Ohh think of it as deduction of marks if we don't look presentable
+[10/10/26, 12:24:48 AM] You: exactly
+trade of wants and needs
+[10/10/26, 12:25:18 AM] +592 730 1177: Exactly deduction of marks
+[10/10/26, 12:25:39 AM] +592 730 1177: Trojan you're in charge of doing the diagrams
+[10/10/26, 12:25:50 AM] +592 730 1177: 🥱🥱
+[10/10/26, 12:26:38 AM] +592 730 1177: ?you gonna pay yourself the 8k now
+[10/10/26, 12:27:21 AM] +592 730 1177: Oh and help sanjana with her block diagram too
+[10/10/26, 12:27:30 AM] +592 730 1177: 💀
+[10/10/26, 12:32:27 AM] You: plz for the sketch
+[10/10/26, 12:33:11 AM] Leon: so i have a sketch, just waiting on the wire size and ill modify and send in group
+[10/10/26, 12:33:25 AM] You: 👍
+[10/10/26, 12:40:00 AM] +592 730 1177: 🤣🤣🤣🤣🤣
+[10/10/26, 12:40:05 AM] +592 730 1177: 8k
+[10/10/26, 12:52:36 AM] Deron: I'll send the wire sizing shortly
+[10/10/26, 1:08:42 AM] Deron: who to send it too
+[10/10/26, 1:10:52 AM] Deron: and is the information in this file accurate ? because that is what i used for the sizing of the wires
+[10/10/26, 1:11:12 AM] Deron: this
+[10/10/26, 1:16:39 AM] Deron: [Forwarded] https://1drv.ms/w/c/c64a278b95cb30eb/IQD3I1Ac1VlWR5_i9CgIUn3oASID-BtzqbJdflv7eqD4BOk?e=aQdnyQ
+[10/10/26, 1:16:40 AM] Deron: Because originally i did the sizing using this but i realized you guys sent a different document i reached home kinda late so ik most of you guys are sleeping but if anyone is awake please let me know if i did the correct thing 😭😭 I'll send it to Andwele because i was working with him from before
+[10/10/26, 7:23:04 AM] Jitns: We using this for the sizing
+[10/10/26, 7:23:15 AM] Jitns: This is an ai generated thingy
+[10/10/26, 11:47:19 AM] Deron: Ohhh
+[10/10/26, 11:47:20 AM] Deron: Ok
+[10/10/26, 12:17:17 PM] Jitns: Btw the ac side cables should be able to handle 100 amps
+[10/10/26, 12:29:09 PM] +592 730 1177: So 25-35 mm²
+[10/10/26, 12:39:24 PM] +592 730 1177: How you fius getti g through so far with the diagrams and calculations?
+[10/10/26, 12:40:00 PM] +592 609 2167: Im still working on block diagram
+[10/10/26, 12:40:14 PM] +592 730 1177: Ok cool
+[10/10/26, 12:40:35 PM] +592 730 1177: Everyone else please give me an update before the day is out
+[10/10/26, 12:40:39 PM] +592 609 2167: Yeah probably finish by tdy
+[10/10/26, 12:41:00 PM] +592 730 1177: I am hoping everything except the report can be completed before the day is out
+[10/10/26, 1:18:55 PM] Leon: Okay good
+[10/10/26, 1:28:18 PM] Deron: <document omitted> Wire sizing.docx
+[10/10/26, 1:31:53 PM] Deron: 35 mm^2 is about 138 amps right i went with higher i went with 50 instead about 168 amps and that still leaves a wide margin after temperature and grouping factors, and the voltage drop stays under 1%
+[10/10/26, 1:34:03 PM] Deron: sorry about the lateness of the wire sizing i had to find it back and put everything together since i created a different sizing for this document even tho i realized it was 2 different descriptions
+[10/10/26, 1:40:34 PM] +592 730 1177: So go onto the power point and put in your information
+[10/10/26, 1:43:40 PM] +592 610 3991: Good day everyone
+[10/10/26, 1:43:59 PM] +592 610 3991: What else is outstanding for our assignment?
+[10/10/26, 1:44:47 PM] You: If deron needs help organizing the power point u can help w that
+[10/10/26, 1:45:12 PM] Deron: Yeah
+[10/10/26, 1:45:20 PM] Deron: That would be helpful
+[10/10/26, 1:45:39 PM] +592 610 3991: Will touch base
+[10/10/26, 1:47:18 PM] +592 730 1177: 🫡good skill
+[10/10/26, 1:54:31 PM] Jitns: Prob do 35
+[10/10/26, 1:54:34 PM] Jitns: To stay safe
+[10/10/26, 1:55:01 PM] +592 730 1177: 35 handles 125 amps so let's use that indeed
+[10/10/26, 1:55:58 PM] +592 730 1177: Guys please let me know when all info would've been inserted in the power point so I can review
+[10/10/26, 2:25:43 PM] Leon: This message was deleted
+[10/10/26, 2:34:08 PM] +592 730 1177: <image omitted>
+[10/10/26, 2:34:25 PM] +592 730 1177: Guys how about this for the electrical diagram
+[10/10/26, 2:34:53 PM] +592 730 1177: @Jitns
+[10/10/26, 2:35:02 PM] Leon: This message was deleted
+[10/10/26, 2:43:19 PM] +592 730 1177: <image omitted>
+[10/10/26, 2:43:33 PM] +592 730 1177: Based off of research I calculated the transformer size
+[10/10/26, 2:54:14 PM] +592 730 1177: Also guys we will he connecting on the transformers low voltage side
+[10/10/26, 2:54:32 PM] +592 730 1177: Transformers have a low and high voltage side
+[10/10/26, 2:54:43 PM] +592 730 1177: Low side will be more efficient
+[10/10/26, 2:54:47 PM] +592 730 1177: This message was deleted
+[10/10/26, 2:55:18 PM] +592 730 1177: <image omitted>
+[10/10/26, 2:55:50 PM] +592 730 1177: So we will have  to include this in our reasoning
+[10/10/26, 2:55:58 PM] +592 730 1177: Pertaining the cost who is handling that?
+[10/10/26, 2:58:18 PM] +592 730 1177: <image omitted>
+[10/10/26, 3:15:20 PM] +592 730 1177: <image omitted>
+[10/10/26, 3:19:10 PM] +592 730 1177: <image omitted> The block diagram
+[10/10/26, 3:20:15 PM] +592 730 1177: I just need the values you guys got to input it on the diagrams
+[10/10/26, 3:21:55 PM] Leon: The images i sent has the same values
+[10/10/26, 3:22:54 PM] +592 730 1177: Yeah but we gotta cross check with jits calculations for the sizing of the breakers and transformers
+[10/10/26, 3:23:11 PM] +592 730 1177: Once we get those I can generate a final image
+[10/10/26, 3:28:44 PM] +592 609 2167: These are the values I have so far for the block diagram:
+• 5 × 50 kW Huawei SUN2000-50KTL inverters
+• 440 × 580 W panels total
+• 88 panels per inverter
+• 8 strings × 11 panels per inverter
+• 51.04 kW DC per inverter
+• Total PV capacity = 255.2 kW DC
+• Total inverter capacity = 250 kW AC
+• AC disconnect/isolator per inverter = 415 V, 100 A
+• AC combiner/main bus = 630 A minimum
+• Main AC isolator/MCCB = ≥400 A
+• System = 415 V, 3-phase, 50 Hz
+• Connection = LV side of existing plant transformer
+Transformer/breaker sizing still needs to be cross-checked with Jit.
+[10/10/26, 3:29:22 PM] +592 730 1177: 88 panels per inverter?
+[10/10/26, 3:30:16 PM] +592 609 2167: 8 strings × 11 panels = 88 panels per inverter. With 5 inverters that gives 440 panels total.
+[10/10/26, 3:32:19 PM] +592 609 2167: This table seem to have error
+[10/10/26, 3:32:41 PM] +592 730 1177: 🥲
+[10/10/26, 3:33:01 PM] +592 730 1177: Those aren't accurate
+[10/10/26, 3:33:10 PM] +592 609 2167: <image omitted> So the answer should be something like 51. 04
+[10/10/26, 3:33:28 PM] +592 609 2167: This message was deleted
+[10/10/26, 3:33:30 PM] +592 609 2167: This message was deleted
+[10/10/26, 3:34:56 PM] +592 730 1177: Why is it saying I need access to this link
+[10/10/26, 3:35:16 PM] +592 730 1177: @~Sanjana patil :) can u access this link?
+[10/10/26, 3:35:24 PM] +592 730 1177: If so screenshot the values and send me
+[10/10/26, 3:35:46 PM] +592 609 2167: Yes
+[10/10/26, 3:35:50 PM] +592 609 2167: <image omitted>
+[10/10/26, 3:36:00 PM] Leon: Solar Panels
+Power 580W
+Open circuit Voltage 53.6V
+Short circuit Current 13.8A
+Maximum Power voltage 45V
+Macimum power current 12.9A
+Efficiency 20.75%
+
+String and Array configuration
+Panels per string 11
+Strings per inverter 8
+Panels per inverter 88
+Number of inverters 5
+Total panels 440 
+Total DC power 440 x 580W = 255.2kWp
+
+Inverter 
+Huawei SUN2000-50KTL
+Rated Power 50kW/55kVA
+Number of MPPTS 4
+Number of DC inputs 8
+Max Input Voltage 1100V
+Output Voltage 415V AC
+Ac disconnect rating 100A because of 55kVA
+[10/10/26, 3:36:38 PM] +592 730 1177: So sanjana it's 88 panels in total
+[10/10/26, 3:37:08 PM] +592 730 1177: 8 strings of 11
+[10/10/26, 3:38:32 PM] +592 730 1177: So 88 ×5 is 440
+[10/10/26, 3:40:07 PM] +592 609 2167: Oh i thought it was 88 panels per inverter since 😭
+[10/10/26, 3:40:24 PM] +592 609 2167: Ill do the correction
+[10/10/26, 3:48:54 PM] +592 730 1177: <image omitted>
+[10/10/26, 3:49:17 PM] +592 730 1177: So with all of jits calculation and the other guys cable sizing our diagram should like this
+[10/10/26, 3:49:24 PM] +592 730 1177: @leon
+[10/10/26, 3:49:29 PM] +592 730 1177: What you think
+[10/10/26, 3:53:49 PM] Leon: Yeah bro it's good i can send the exact wiring sizes
+[10/10/26, 3:54:11 PM] +592 730 1177: The diagram i have doesn't have the correct cable sizes?
+[10/10/26, 3:55:04 PM] +592 730 1177: Well just edit my image and put in the correct cable sizes
+[10/10/26, 3:55:34 PM] +592 730 1177: @all tmmrw is the last day I expect all information to be edited in the document
+[10/10/26, 4:11:03 PM] +592 730 1177: @trojan can you replicate this
+[10/10/26, 4:11:26 PM] +592 730 1177: Ofc including the appropriate cable sizing and stuff
+[10/10/26, 4:11:35 PM] You: Bet
+[10/10/26, 4:11:38 PM] You: Bet
+[10/10/26, 4:12:46 PM] +592 730 1177: And also the block diagram
+[10/10/26, 4:13:01 PM] You: Exactly as it is ri?
+[10/10/26, 4:13:27 PM] +592 730 1177: And the amps for the isolators
+[10/10/26, 4:14:05 PM] +592 730 1177: And u dont have to put in All those calculation at the bottom
+[10/10/26, 4:18:19 PM] +592 730 1177: <image omitted>
+[10/10/26, 4:18:33 PM] +592 730 1177: Thus is what youre going to replicate...
+[10/10/26, 4:18:37 PM] +592 730 1177: This*
+[10/10/26, 4:18:48 PM] +592 730 1177: Excluding all the writing st the bottom
+[10/10/26, 4:18:50 PM] +592 730 1177: At*
+[10/10/26, 4:21:42 PM] Jitns: The dc isolator is built into the inverter but that should be fine
+[10/10/26, 4:22:37 PM] Jitns: Yea
+[10/10/26, 4:23:12 PM] +592 730 1177: Jits
+[10/10/26, 4:23:22 PM] Jitns: Yea it is
+[10/10/26, 4:23:26 PM] +592 730 1177: How does the layout look
+[10/10/26, 4:23:35 PM] You: <image omitted> ok jst this
+[10/10/26, 4:23:46 PM] +592 730 1177: Yes
+[10/10/26, 4:23:48 PM] Jitns: And then 5 inverters so 440
+[10/10/26, 4:24:07 PM] +592 730 1177: 🤣
+[10/10/26, 4:24:24 PM] +592 730 1177: For the block diagram
+[10/10/26, 4:24:34 PM] +592 730 1177: This message was deleted
+[10/10/26, 4:24:50 PM] Jitns: Supposed to be 11 not 12
+[10/10/26, 4:24:53 PM] Jitns: Panels per string
+[10/10/26, 4:25:30 PM] Jitns: But other thab tht looks alr
+[10/10/26, 4:25:43 PM] Jitns: Im driving rn cant rlly look properly ill check wheb im home
+[10/10/26, 4:26:58 PM] +592 730 1177: <image omitted>
+[10/10/26, 4:29:06 PM] +592 730 1177: The 96×580 needed to be changed to 88×580
+[10/10/26, 4:29:27 PM] You: kk
+[10/10/26, 4:29:45 PM] +592 730 1177: Same for here ofc
+[10/10/26, 4:30:06 PM] +592 730 1177: Trojan once finished upload to the pp
+[10/10/26, 4:30:33 PM] +592 730 1177: @Jitns when you're home call we need to go through back  all calculations
+[10/10/26, 4:33:33 PM] +592 730 1177: <image omitted> @~Sanjana patil :)
+[10/10/26, 4:33:53 PM] +592 730 1177: <image omitted> @~Clyde Robertson
+[10/10/26, 5:30:11 PM] You: You deleted this message
+[10/10/26, 5:35:41 PM] +592 730 1177: Computer language
+[10/10/26, 5:36:23 PM] You: oh lol didnt see tha there
+[10/10/26, 5:36:24 PM] You: my bad
+[10/10/26, 5:36:32 PM] +592 730 1177: 🤣🤣oh no
+[10/10/26, 6:42:27 PM] Jitns: https://docs.google.com/presentation/d/1sgrkgDZMVzIrgEwErUbYNTw0euvXpB7W/edit?slide=id.p1#slide=id.p1
+[10/10/26, 7:44:59 PM] +592 730 1177: <image omitted>
+[10/10/26, 7:45:12 PM] +592 730 1177: All your parameters are here @trojan
+[10/10/26, 7:45:23 PM] +592 730 1177: Make necessary changes to the block diagram also
+[10/10/26, 7:45:34 PM] You: kk
+[10/10/26, 7:46:57 PM] +592 730 1177: Use specs from here this is the correct updated pne
+[10/10/26, 8:00:10 PM] +592 730 1177: Ameer.. Timothy and ifill?what has been your contribution to the assignment thus far
+[10/10/26, 8:00:43 PM] +592 730 1177: I expect a response before the night is out
+[10/10/26, 8:03:14 PM] +592 600 6398: I asked you if I could assist with the cost, I was waiting to see when you started it, i saw that you guys were discussing the diagrams
+[10/10/26, 8:03:37 PM] +592 730 1177: Leon is working on cost please contact him and assist
+[10/10/26, 8:03:47 PM] +592 600 6398: Alright no problem
+[10/10/26, 8:04:07 PM] +592 709 0161: Alr
+[10/10/26, 8:04:16 PM] +592 730 1177: You're doing cost also?
+[10/10/26, 8:04:32 PM] +592 709 0161: I can assist
+[10/10/26, 8:04:43 PM] +592 730 1177: No you contact sanjana and help her out
+[10/10/26, 8:04:58 PM] +592 730 1177: With her task
+[10/10/26, 8:05:07 PM] +592 709 0161: Alr working still home in the next half hr or so
+[10/10/26, 8:06:03 PM] +592 730 1177: Grewt team up and get these tasks done🫡
+[10/10/26, 8:37:41 PM] +592 730 1177: Change of plans
+[10/10/26, 8:37:58 PM] +592 730 1177: <image omitted> Deal with these
+[10/10/26, 8:38:42 PM] +592 600 6398: Okay then
+[10/10/26, 8:39:31 PM] +592 730 1177: So slides 14 and 15 are in your care
+[10/10/26, 8:40:32 PM] +592 600 6398: 👍
+[10/10/26, 9:40:04 PM] +592 609 2167: Oh mb I thought its 11 and wrong calculate
+[10/10/26, 10:58:57 PM] Jitns: Its 11 times 8 to 88 per inverter
+[10/10/26, 10:59:13 PM] Jitns: And 5 inverters so 440 in total
+[10/10/26, 11:14:16 PM] You: <image omitted> ima forget about this piece (red) and ima merge these 2 (in green)
+[10/10/26, 11:16:54 PM] +592 730 1177: Sure sure
+[10/10/26, 11:17:04 PM] +592 730 1177: Main thing are the components
+[10/10/26, 11:17:19 PM] +592 730 1177: Colour shading ent as much important
+[10/10/26, 11:31:57 PM] You: kk gd
+[10/11/26, 11:32:53 AM] +592 730 1177: @all
+[10/11/26, 11:33:04 AM] +592 730 1177: The assignments almost finished
+[10/11/26, 11:33:17 AM] +592 730 1177: Please attach your name and say what you've done thus far
+[10/11/26, 11:34:05 AM] +592 730 1177: Trevon you can commence your final edit
+[10/11/26, 11:34:18 AM] +592 699 4411: Great. I'll get to work now
+[10/11/26, 11:40:19 AM] +592 730 1177: @trojan the diagrams
+[10/11/26, 12:15:34 PM] You: Will get it to you this after noon
+[10/11/26, 12:15:48 PM] You: Currently in a class
+[10/11/26, 12:17:59 PM] Deron: Deron Josiah 1060022
+[10/11/26, 12:18:10 PM] Deron: Sizing of the wires
+[10/11/26, 2:50:54 PM] +592 609 2167: I finished the net meter slides 14 and 15
+[10/11/26, 2:54:59 PM] +592 609 2167: Sanjana Patil - 1059755
+Net Meter Table
+[10/11/26, 3:10:17 PM] +592 600 6398: I assisted with it also
+[10/11/26, 3:10:18 PM] +592 600 6398: Timothy sukhu - 1058687
+[10/11/26, 3:18:43 PM] +592 730 1177: <image omitted>
+[10/11/26, 3:19:00 PM] +592 730 1177: Why is there still a combiner box in the cable sizing?
+[10/11/26, 3:19:09 PM] +592 730 1177: @Deron
+[10/11/26, 3:19:44 PM] Deron: I didnt put that in the document
+[10/11/26, 3:19:57 PM] +592 730 1177: Please use the table and input your info
+[10/11/26, 3:20:10 PM] +592 730 1177: Take out what needs to be taken out
+[10/11/26, 3:20:16 PM] Deron: Can you send the PP doc in the group please
+[10/11/26, 3:20:18 PM] +592 730 1177: Use electrical diagram as a reference
+[10/11/26, 3:20:23 PM] +592 730 1177: Bro
+[10/11/26, 3:20:35 PM] +592 730 1177: https://docs.google.com/presentation/d/1sgrkgDZMVzIrgEwErUbYNTw0euvXpB7W/edit?slide=id.p32#slide=id.p32
+[10/11/26, 3:21:03 PM] Deron: Phone got cleared
+[10/11/26, 3:21:09 PM] +592 730 1177: 🤦🏻🤦🏻ok
+[10/11/26, 3:21:39 PM] +592 730 1177: We used 2.5mm for the photovoltaic arrays
+[10/11/26, 3:21:49 PM] +592 730 1177: Don't forget this
+[10/11/26, 3:22:30 PM] Deron: so redo the sizing then ? because i did it before i got the electrical drawing
+[10/11/26, 3:24:26 PM] Deron: <image omitted>
+[10/11/26, 3:24:27 PM] Deron: <image omitted> i did the sizing based off this info and smth else but i lost it
+[10/11/26, 3:26:08 PM] +592 730 1177: Yes one your answers match with what's on the drawing no problem
+[10/11/26, 3:26:56 PM] Deron: Noted
+[10/11/26, 3:28:32 PM] +592 609 2167: Did u edit anything?
+[10/11/26, 3:29:05 PM] +592 730 1177: Sanjana did he actually help or is he lying?
+[10/11/26, 3:29:15 PM] +592 730 1177: I won't show no remorse for liers
+[10/11/26, 3:30:01 PM] +592 609 2167: He didn't 😅
+[10/11/26, 3:30:10 PM] +592 730 1177: Thanks for letting me know
+[10/11/26, 3:30:16 PM] +592 730 1177: I'll make a note of that
+[10/11/26, 3:58:57 PM] +592 610 3991: Clyde Robertson - 1060137
+
+Slide 31
+[10/11/26, 4:00:36 PM] +592 763 2277: Andwele Merchant 1059100 isolators
+[10/11/26, 4:12:50 PM] You: Torian Quallis 1059107
+Diagram
+[10/11/26, 4:16:03 PM] +592 730 1177: @ andwele what do you mean by isolators?
+[10/11/26, 4:16:56 PM] Jitns: Jit Sharma 1058761
+
+Calculations
+[10/11/26, 4:18:34 PM] +592 763 2277: I added the model we'll use for the pv array isolator and combiner box i edited the information there since most of it was done when i checked
+[10/11/26, 4:19:15 PM] +592 730 1177: We're not using combiner box
+[10/11/26, 4:19:28 PM] +592 730 1177: We're using a busbar
+[10/11/26, 4:19:52 PM] +592 730 1177: What slide was the pv array tht u added on?
+[10/11/26, 4:19:57 PM] +592 763 2277: Oh i saw it mentioned in a slide and added the model i researched for it
+[10/11/26, 4:20:18 PM] +592 763 2277: 11
+[10/11/26, 4:21:20 PM] +592 730 1177: <image omitted>
+[10/11/26, 4:21:24 PM] +592 730 1177: This is slide 11
+[10/11/26, 4:22:06 PM] +592 763 2277: The imo and the black square was edited by me
+[10/11/26, 4:23:00 PM] +592 763 2277: <document omitted> Isolators.pptx
+[10/11/26, 4:23:00 PM] +592 763 2277: I edited the information from this doc i made
+[10/11/26, 4:25:04 PM] Leon: Leon Persaud 1059128
+I assisted with Cost Analysis
+[10/11/26, 4:26:09 PM] +592 730 1177: @andwele
+[10/11/26, 4:26:17 PM] +592 730 1177: <image omitted>
+[10/11/26, 4:26:32 PM] +592 730 1177: Go back in the document and neat up here it looks clustered
+[10/11/26, 4:30:01 PM] +592 763 2277: Ok
+[10/11/26, 4:30:58 PM] +592 730 1177: <image omitted>
+[10/11/26, 4:31:09 PM] +592 730 1177: Anyone else missing from here?
+[10/11/26, 4:31:15 PM] +592 730 1177: Please indicate
+[10/11/26, 4:33:02 PM] +592 610 3991: lol Darren Nauth “ a lot”🤣🤣
+[10/11/26, 4:33:18 PM] +592 730 1177: Too numerous to mention bro🤣🤣🤣
+[10/11/26, 4:33:31 PM] +592 730 1177: Can't listen all em things
+[10/11/26, 4:33:34 PM] +592 730 1177: 🤣🤣
+[10/11/26, 4:34:16 PM] Deron: Valid tho
+[10/11/26, 4:35:55 PM] +592 730 1177: So andwele slides 11 and 12 to be seated up and page numbers needs to be inserted accordingly
+[10/11/26, 4:36:11 PM] +592 730 1177: And I think that's about it until Trojan inserts his diagrams
+[10/11/26, 4:36:30 PM] +592 730 1177: Good work everyone
+[10/11/26, 4:37:17 PM] +592 730 1177: <image omitted> I'd rather this be in points whose responsible for this?
+[10/11/26, 4:39:46 PM] +592 730 1177: A meeting will be held to discuss the faith of those whom didnt participate @all
+[10/11/26, 4:48:56 PM] +592 665 0289: Troyton phiilips
+[10/11/26, 4:50:35 PM] Jitns: Im missing
+[10/11/26, 4:50:49 PM] +592 730 1177: Oh shit sorry bro🤣🤣
+[10/11/26, 4:51:18 PM] +592 730 1177: Troyton Phillips and genna is the same person
+[10/11/26, 4:51:20 PM] +592 730 1177: ?
+[10/11/26, 4:51:27 PM] +592 665 0289: yuhh
+[10/11/26, 4:51:52 PM] +592 730 1177: Please fix that introduction
+[10/11/26, 4:52:01 PM] +592 730 1177: It looks really wack
+[10/11/26, 5:12:12 PM] +592 730 1177: <image omitted>
+[10/11/26, 5:12:49 PM] +592 699 4411: Leave it. I will fix it
+[10/11/26, 5:13:44 PM] +592 699 4411: I prefer it to be wordy now so I can use your taught and transfer then straight into the write up. The final ppt will not be so wordy
+[10/11/26, 5:14:47 PM] +592 699 4411: I will start editing the ppt at 8pm tonight so please finish all your edits by then. I cant keep waiting on ppl to make changes and I dont want to have to work twice so please ladies and gents. 8pm final edit. Nothing after
+[10/11/26, 5:15:54 PM] +592 730 1177: I agree
+[10/11/26, 5:16:01 PM] +592 730 1177: It's been long enough already
+[10/11/26, 5:17:16 PM] +592 730 1177: Everyone who has outstanding stuff no later than 8 failure to complete well uk the order
+[10/11/26, 5:19:39 PM] Jitns: Noted
+[10/11/26, 5:55:48 PM] - [System notification]
+[10/11/26, 7:04:04 PM] +592 609 2167: Timothy editing more info into Net  meter so all could edit hes name too
+[10/11/26, 7:04:11 PM] +592 609 2167: <sticker omitted>
+[10/11/26, 7:33:59 PM] +592 730 1177: <image omitted> Where
+[10/11/26, 7:37:07 PM] +592 609 2167: Wait did someone put all old info
+[10/11/26, 7:37:16 PM] +592 609 2167: Table *
+[10/11/26, 7:37:32 PM] +592 730 1177: I really don't know wuhhs happening
+[10/11/26, 7:37:55 PM] +592 609 2167: The values are the old one before editing
+[10/11/26, 7:38:01 PM] +592 730 1177: My point
+[10/11/26, 7:38:12 PM] Jitns: <sticker omitted>
+[10/11/26, 7:38:22 PM] +592 730 1177: I fed up
+[10/11/26, 7:38:24 PM] +592 600 6398: Someone had deleted the table, so I had to undo it
+[10/11/26, 7:38:32 PM] +592 730 1177: Bro
+[10/11/26, 7:38:34 PM] +592 730 1177: 🤣🤣🤣
+[10/11/26, 7:38:49 PM] +592 730 1177: @Jitns help
+[10/11/26, 7:38:52 PM] +592 730 1177: 🤣😂😂
+[10/11/26, 7:39:03 PM] +592 600 6398: Anwale saw it when he was editing the doc also, I think he said someone deleted something he did also
+[10/11/26, 7:39:13 PM] +592 609 2167: Im guessing it became the old table 😭
+[10/11/26, 7:39:19 PM] +592 730 1177: Sanjana please insert back your table
+[10/11/26, 7:39:32 PM] +592 609 2167: Yes yes dw 😭
+[10/11/26, 7:40:49 PM] Jitns: Thing funny bad
+[10/11/26, 7:41:02 PM] +592 730 1177: Very hilarious
+[10/11/26, 7:41:13 PM] +592 730 1177: I want go jump off a cliff
+[10/11/26, 7:41:15 PM] +592 730 1177: 😅🤣
+[10/11/26, 7:41:53 PM] +592 609 2167: Btw Make sure if something else change too
+[10/11/26, 7:42:04 PM] +592 730 1177: Like?
+[10/11/26, 7:43:18 PM] +592 609 2167: If someone after me edit their work can be disappear too
+[10/11/26, 7:43:23 PM] +592 609 2167: Just saying lol
+[10/11/26, 7:43:48 PM] +592 730 1177: I think is just the table
+[10/11/26, 7:44:11 PM] +592 609 2167: Oh okay that's good
+[10/11/26, 7:45:22 PM] +592 730 1177: 19:44 and the  introduction hasn't been finished as yet
+[10/11/26, 7:45:51 PM] +592 730 1177: Very interesting
+[10/11/26, 8:04:02 PM] +592 730 1177: @~Ifill is gonna do the introduction
+[10/11/26, 8:18:00 PM] +592 609 2167: So I finished editing
+[10/11/26, 8:20:51 PM] +592 665 0289: ?
+[10/11/26, 8:21:02 PM] +592 665 0289: .
+[10/11/26, 8:21:54 PM] You: can i ask smone to put in the rest of lables in this drawing so i can do the others?
+[10/11/26, 8:26:12 PM] +592 621 6080: I could
+[10/11/26, 8:28:19 PM] You: <document omitted> if u see anything that needs fixing plz tell me
+[10/11/26, 8:29:25 PM] You: <image omitted> reference
+[10/11/26, 8:30:41 PM] You: i forgot to change the clour of the lines and one more connection
+wait leme send it back
+[10/11/26, 8:44:18 PM] You: <document omitted>
