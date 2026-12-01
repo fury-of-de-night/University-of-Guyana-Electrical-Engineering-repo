@@ -1,0 +1,5551 @@
+01:41 I
+21:37 
+
+21:37 >> And on this bus bar we had several
+21:39 
+
+21:39 on this section of the bar breakers and
+21:41 
+
+21:42 this specific circuit breaker was 250
+21:44 
+
+21:44 amps.
+21:45 
+
+21:46 All right?
+21:46 
+
+21:47 And this guy here
+21:49 
+
+21:49 was the guy that was tripping whenever
+21:51 
+
+21:51 you know
+21:52 
+
+21:52 they connected this cooler here
+21:54 
+
+21:54 and turned it on it's only 52 amps.
+21:57 
+
+21:57 He didn't trip that breaker. It should
+21:59 
+
+21:59 have. He didn't trip this breaker. It
+22:01 
+
+22:01 should have.
+22:02 
+
+22:02 He didn't trip the 200 up. It should
+22:04 
+
+22:04 have. But what happened is that this
+22:05 
+
+22:05 means
+22:06 
+
+22:07 was a guy
+22:08 
+
+22:08 that was tripping.
+22:09 
+
+22:09 And visually
+22:12 
+
+22:12 you know you troubleshoot of course to
+22:14 
+
+22:14 troubleshoot all the way back,
+22:15 
+
+22:15 disconnect your loads
+22:17 
+
+22:17 you know all the way back.
+22:19 
+
+22:19 And you come up to this point here and
+22:20 
+
+22:20 at these points there are remember when
+22:22 
+
+22:22 troubleshooting problems
+22:24 
+
+22:24 you You to work safe. If you don't work,
+22:26 
+
+22:26 you know,
+22:28 
+
+22:28 crazy with the with electrical currents,
+22:31 
+
+22:31 three phase in that electrical current.
+22:33 
+
+22:33 Even single phase is even there as
+22:35 
+
+22:35 dangerous too.
+22:37 
+
+22:37 And you have to work with electrical
+22:39 
+
+22:39 gloves. You You know, you have to get
+22:40 
+
+22:40 insulated boots. You have your
+22:41 
+
+22:42 multimeter. You don't just go and start
+22:44 
+
+22:44 tapping and spindling with wires.
+22:46 
+
+22:46 All right?
+22:48 
+
+22:48 You know,
+22:49 
+
+22:49 you'll be shocked the the the the
+22:50 
+
+22:51 craziness out of you if you don't do it
+22:52 
+
+22:52 properly.
+22:53 
+
+22:54 Um so when you get to this point and you
+22:56 
+
+22:57 have to open a live because this here
+22:58 
+
+22:58 was supplying an entire industrial
+23:00 
+
+23:00 operation
+23:02 
+
+23:02 and just dismantle this here, you got to
+23:04 
+
+23:04 make sure that you have your, you know,
+23:05 
+
+23:06 arc flash,
+23:08 
+
+23:08 you know, suit,
+23:09 
+
+23:09 electrical gloves where you have your
+23:11 
+
+23:11 your inner rubber gloves and the outer
+23:13 
+
+23:13 leather gloves to protect the the the
+23:15 
+
+23:15 leather gloves because you're working
+23:16 
+
+23:16 live.
+23:17 
+
+23:17 All right? You have electrical rated
+23:19 
+
+23:19 safety boots, electrically rated.
+23:22 
+
+23:22 All right? Of course, when you come into
+23:23 
+
+23:23 your lab in January, by the way,
+23:26 
+
+23:26 you know, you do not come with a
+23:27 
+
+23:27 slippers or or with any sneakers.
+23:31 
+
+23:31 All right? You will be sent back home.
+23:32 
+
+23:32 If you get back in time, your your marks
+23:34 
+
+23:34 in those labs will be zero. So come
+23:35 
+
+23:36 prepared with electrically rated safety
+23:38 
+
+23:38 boots. You'll be dealing with 415 V.
+23:41 
+
+23:41 All right?
+23:42 
+
+23:43 So that's just a indication. But the
+23:44 
+
+23:44 point I'm trying to make with you here,
+23:46 
+
+23:46 you don't treat this thing here,
+23:47 
+
+23:48 all right, casually.
+23:50 
+
+23:50 You have to take into consideration your
+23:51 
+
+23:52 safety, your personal safety. When you
+23:54 
+
+23:54 remove the panel that's holding these
+23:56 
+
+23:56 breakers, the the face that's holding
+23:58 
+
+23:58 these breakers in the position, you have
+23:59 
+
+23:59 at the back of you
+24:01 
+
+24:01 live bus bar that is
+24:03 
+
+24:03 that is dealing with over two 3,000 A of
+24:06 
+
+24:06 current.
+24:07 
+
+24:07 All right?
+24:09 
+
+24:09 You really don't want to get in touch
+24:11 
+
+24:11 with that accidentally.
+24:13 
+
+24:13 All right? You can trip or tripped over
+24:14 
+
+24:14 something because this is an enclosed
+24:16 
+
+24:16 area.
+24:17 
+
+24:17 There will be something on the ground.
+24:18 
+
+24:18 You have to take all these things into
+24:19 
+
+24:19 consideration.
+24:21 
+
+24:21 This was a guy that was tripping
+24:23 
+
+24:23 visually when this this face was taken
+24:25 
+
+24:25 out.
+24:26 
+
+24:26 You could not have seen anything here,
+24:27 
+
+24:28 difference between any of these circuit
+24:29 
+
+24:29 breakers on that picture there.
+24:32 
+
+24:32 Visually
+24:33 
+
+24:33 in this picture you could see one, two,
+24:35 
+
+24:35 three, four circuit breakers. This is a
+24:36 
+
+24:36 circuit breaker here.
+24:38 
+
+24:38 This is a circuit breaker here.
+24:41 
+
+24:41 And this is a circuit breaker here.
+24:44 
+
+24:44 And this is also a circuit breaker.
+24:46 
+
+24:46 Visually you could not have seen
+24:47 
+
+24:47 anything.
+24:48 
+
+24:48 And in this case unlike another occasion
+24:51 
+
+24:51 you could not have smelled the
+24:52 
+
+24:52 overheating or anything burning.
+24:54 
+
+24:54 All right.
+24:56 
+
+24:56 But when it when we decide to use at
+24:58 
+
+24:58 last [snorts] resort we went to this guy
+24:60 
+
+24:60 here I say listen let's check these
+25:02 
+
+25:02 circuit breakers and see what happens
+25:04 
+
+25:04 and
+25:05 
+
+25:05 see any temperature anomalies.
+25:07 
+
+25:07 Then we realized that listen
+25:09 
+
+25:09 on the main circuit breaker here one of
+25:12 
+
+25:12 the phase are not all if you notice the
+25:14 
+
+25:14 focus point here you're seeing my the
+25:16 
+
+25:16 picture on your screen with a circle.
+25:20 
+
+25:20 >> Yes sir.
+25:21 
+
+25:21 >> no? Right right.
+25:22 
+
+25:22 >> Yes sir.
+25:22 
+
+25:23 >> That focus point there was 130
+25:25 
+
+25:25 ° Celsius.
+25:27 
+
+25:27 All right.
+25:28 
+
+25:28 That's really really hot.
+25:30 
+
+25:30 And this
+25:32 
+
+25:32 that temperature there
+25:34 
+
+25:34 was because even though it was 250 amps
+25:36 
+
+25:37 it was not a case of a overload
+25:40 
+
+25:40 condition where the breaker was being
+25:42 
+
+25:42 overloaded and was asking to deliver
+25:46 
+
+25:46 260
+25:48 
+
+25:48 amps that's an overload condition. That
+25:50 
+
+25:50 was not the case.
+25:52 
+
+25:52 When the clip was done on the three
+25:53 
+
+25:54 phases here
+25:55 
+
+25:55 when you did the clip here on the
+25:56 
+
+25:56 current was 103 amps
+25:60 
+
+25:60 with this guy the cooler on.
+26:02 
+
+26:02 But just like when the cooler on it
+26:03 
+
+26:03 pushes us to 103 amps and what was
+26:05 
+
+26:05 happening that blue phase in the middle
+26:08 
+
+26:08 there
+26:08 
+
+26:09 because of that extra 52 amps was
+26:11 
+
+26:11 overheat because it was a slack
+26:13 
+
+26:13 connection the internal on that circuit
+26:15 
+
+26:15 breaker had failed
+26:16 
+
+26:16 you know through the years
+26:18 
+
+26:18 been there a number of years probably
+26:19 
+
+26:20 over 40 years that been long there.
+26:22 
+
+26:22 And
+26:23 
+
+26:23 it was 103 amps so when the check was
+26:25 
+
+26:25 done that's what I'm saying you have to
+26:27 
+
+26:27 be really when you're troubleshooting
+26:28 
+
+26:29 problems
+26:30 
+
+26:30 you can be deceived sometimes if you
+26:31 
+
+26:31 don't use all the tools in your
+26:33 
+
+26:33 possession.
+26:35 
+
+26:35 So when the current was clipped on the
+26:36 
+
+26:36 three phases, the return current 103 I
+26:39 
+
+26:39 think the maximum on one of the phase
+26:41 
+
+26:41 107 I think one was 102 amps.
+26:45 
+
+26:45 All right?
+26:46 
+
+26:46 On three phases because it's red,
+26:47 
+
+26:48 yellow, blue phases. So my question to
+26:50 
+
+26:50 you that if the circuit breaker was
+26:51 
+
+26:52 rated at 250 amps,
+26:54 
+
+26:55 at 103 amps, you would expect the
+26:57 
+
+26:57 circuit breaker to trip?
+26:59 
+
+26:59 Yes or no?
+27:03 
+
+27:03 Assume everything else is okay.
+27:05 
+
+27:05 No condition of not issues.
+27:08 
+
+27:08 All right?
+27:09 
+
+27:09 The answer I guess
+27:10 
+
+27:11 you would able to answer that very
+27:12 
+
+27:12 quickly. You do not expect
+27:14 
+
+27:14 for a circuit breaker rated at 250 amps,
+27:18 
+
+27:18 right? If you're clipping and you get
+27:19 
+
+27:19 the current that is consumed by the
+27:21 
+
+27:21 load, these are loads
+27:22 
+
+27:23 connected at some point here
+27:24 
+
+27:24 distributing here. Yeah, loads here
+27:27 
+
+27:27 and this load this is a load here.
+27:29 
+
+27:29 All right?
+27:31 
+
+27:31 All these loads consuming power was
+27:33 
+
+27:34 combining to 103 amps.
+27:36 
+
+27:36 The circuit breaker is rated at 250
+27:37 
+
+27:38 amps. There's no way in no form possible
+27:40 
+
+27:40 if there's a good circuit breaker that
+27:42 
+
+27:42 it should be tripping not with this load
+27:44 
+
+27:44 here. We are under the rating of the
+27:46 
+
+27:46 circuit breaker. It is not in an
+27:48 
+
+27:48 overload condition. So if I have clipped
+27:50 
+
+27:51 when it when this was clipped and I
+27:52 
+
+27:52 found that I had 260 amps on my clip-on
+27:55 
+
+27:55 meter.
+27:56 
+
+27:56 All right? You can't use a multimeter
+27:57 
+
+27:58 for that by the way. All right?
+27:60 
+
+28:00 Uh another point here as we on this
+28:02 
+
+28:02 here.
+28:03 
+
+28:03 When you're testing current, all right?
+28:05 
+
+28:05 For those who don't know, not I'm not
+28:08 
+
+28:08 sure that everybody has a
+28:10 
+
+28:10 uh
+28:10 
+
+28:11 had the opportunity in this class in the
+28:12 
+
+28:12 six persons in this class and have the
+28:14 
+
+28:14 opportunity to
+28:15 
+
+28:15 use a multimeter.
+28:17 
+
+28:17 All right? Let me go back through this
+28:19 
+
+28:19 when we did measurements. We have
+28:19 
+
+28:20 voltage which is this this wavy line
+28:22 
+
+28:22 here. That's AC voltage. This is DC
+28:25 
+
+28:25 voltage. We have millivolts DC,
+28:28 
+
+28:28 ohms, continuity test.
+28:31 
+
+28:31 All right? In this case I have a diode
+28:33 
+
+28:33 and capacitor test here. I have current
+28:35 
+
+28:35 here.
+28:36 
+
+28:36 Out in frequency. I have DC current, I
+28:38 
+
+28:38 have AC current and I have hertz. I can
+28:41 
+
+28:41 test current.
+28:43 
+
+28:43 No.
+28:45 
+
+28:45 If I switch this voltmeter to my volt
+28:48 
+
+28:48 scale,
+28:49 
+
+28:49 I can easily
+28:50 
+
+28:50 go ahead and
+28:52 
+
+28:52 with my black lead connected to the
+28:54 
+
+28:54 common
+28:55 
+
+28:55 and this red lead connected to voltage,
+28:58 
+
+28:58 I can go on
+29:00 
+
+29:00 you know on a
+29:03 
+
+29:03 cable live and neutral or between phase
+29:05 
+
+29:05 and phase phase and neutral whatever and
+29:07 
+
+29:07 I can test and I can read volts.
+29:11 
+
+29:11 All right?
+29:12 
+
+29:12 But do not
+29:14 
+
+29:14 for any reason for the guys who have
+29:16 
+
+29:16 never used and I'm suspecting maybe
+29:17 
+
+29:17 persons in the class want to test
+29:19 
+
+29:19 current. All right?
+29:21 
+
+29:21 This is current here, current DC
+29:23 
+
+29:23 current, AC current amps that's A.
+29:27 
+
+29:27 Do not ever make a switch to say hey
+29:29 
+
+29:29 listen let me check the current in my
+29:31 
+
+29:31 circuit.
+29:32 
+
+29:32 And you switch to the current scale and
+29:34 
+
+29:34 you go across the wire, your live and
+29:36 
+
+29:36 your neutral or between your phase and
+29:37 
+
+29:37 test for current.
+29:39 
+
+29:39 That's a no that's a no no. You don't
+29:43 
+
+29:43 test current like that. You can
+29:45 
+
+29:45 seriously injure yourself by creating a
+29:47 
+
+29:47 short circuit in your multimeter and a
+29:49 
+
+29:49 fire.
+29:50 
+
+29:50 All right? And you'll get severely
+29:51 
+
+29:51 shocked.
+29:52 
+
+29:52 All right? When you switch to your
+29:53 
+
+29:53 current scale, whether it be DC or AC,
+29:57 
+
+29:57 all right? You have to remember
+29:60 
+
+29:60 you have to remember something here.
+30:02 
+
+30:02 For testing current,
+30:03 
+
+30:03 you have to test current in series with
+30:06 
+
+30:06 your circuit. All right? If I have this
+30:08 
+
+30:08 say this is my live
+30:10 
+
+30:10 and my neutral here wire,
+30:13 
+
+30:13 have a live and it has the same wire
+30:14 
+
+30:14 neutral.
+30:16 
+
+30:16 All right?
+30:17 
+
+30:17 And let's say I'm using
+30:19 
+
+30:19 in your domestic load here I say 120
+30:22 
+
+30:22 volts here.
+30:24 
+
+30:24 All right?
+30:26 
+
+30:26 I could simply turn
+30:28 
+
+30:28 my multimeter to my AC volt scale. I can
+30:32 
+
+30:32 go to my circuit breaker to my
+30:34 
+
+30:34 my
+30:35 
+
+30:35 connection point to my load and go
+30:37 
+
+30:37 across these two points and measure my
+30:39 
+
+30:39 voltage.
+30:41 
+
+30:41 Yeah, that's that's fair. You can do
+30:43 
+
+30:43 that. That's designed for it as long
+30:44 
+
+30:44 you're in the correct scale common and
+30:47 
+
+30:47 your red is on your voltage
+30:49 
+
+30:49 marking here.
+30:51 
+
+30:51 You cannot say I need to test the
+30:53 
+
+30:53 current in this circuit and switch to my
+30:55 
+
+30:55 current scale,
+30:57 
+
+30:57 all right?
+30:57 
+
+30:57 And come here
+30:59 
+
+30:59 and do this here.
+31:01 
+
+31:01 That's serious short circuit
+31:03 
+
+31:03 you're creating with your multimeter
+31:05 
+
+31:05 when you switch to your ampere scale.
+31:08 
+
+31:08 You do not test like that.
+31:09 
+
+31:09 When you're testing for current,
+31:11 
+
+31:11 you have to break the wire some
+31:13 
+
+31:13 somewhere in between your circuitry and
+31:14 
+
+31:14 you test across here.
+31:16 
+
+31:16 All right? This is for amps here.
+31:19 
+
+31:19 That's how you're going to find current.
+31:21 
+
+31:21 All right? I'm not asking you to go and
+31:22 
+
+31:22 cut the wire
+31:24 
+
+31:24 and connect one end here and here, you
+31:27 
+
+31:27 know.
+31:28 
+
+31:28 All right?
+31:29 
+
+31:29 But just to let you know, you cannot go
+31:31 
+
+31:31 across the live and neutral, whether it
+31:33 
+
+31:33 be AC or DC circuit
+31:35 
+
+31:35 and test for current.
+31:36 
+
+31:36 So when you're switching to current, the
+31:38 
+
+31:38 measuring current, you have to move the
+31:40 
+
+31:40 lead here.
+31:41 
+
+31:41 All right? For those who have not known
+31:43 
+
+31:43 that and switch it to the ampere scale.
+31:45 
+
+31:45 All right? Put that in there and you
+31:47 
+
+31:47 have to go in series of that circuit the
+31:50 
+
+31:50 live the live wire.
+31:52 
+
+31:52 All right? In between there to test for
+31:55 
+
+31:55 current or if you disconnect here
+31:57 
+
+31:57 between here and the load.
+31:58 
+
+31:58 All right? So this is connected to
+31:59 
+
+31:59 something here. You disconnect this wire
+32:02 
+
+32:02 and you connect between here. You don't
+32:03 
+
+32:03 have to cut the wire.
+32:05 
+
+32:05 Of there's cases that you need to do it,
+32:07 
+
+32:07 of course, you have to be done you have
+32:08 
+
+32:08 to be done safely if you're really deep
+32:10 
+
+32:10 into some troubleshooting.
+32:12 
+
+32:12 All right?
+32:13 
+
+32:13 When you're finished when you're
+32:14 
+
+32:14 finished testing current, always move
+32:17 
+
+32:17 your lead back
+32:19 
+
+32:19 to this point here because you can
+32:20 
+
+32:20 accidentally It happened to me once and
+32:23 
+
+32:23 that was the end of that voltmeter and I
+32:25 
+
+32:25 was very lucky not to get burned.
+32:28 
+
+32:28 Then I remember to switch that lead and
+32:29 
+
+32:29 said everybody can make mistake, but now
+32:31 
+
+32:31 that I'm telling you,
+32:32 
+
+32:32 you don't make that mistake. All right?
+32:34 
+
+32:34 Switch this lead back to your voltage
+32:36 
+
+32:36 scale because if for any reason you
+32:38 
+
+32:38 remains in here and you going back the
+32:40 
+
+32:40 next day to test voltage and you go
+32:42 
+
+32:42 across here, you're creating a dead
+32:44 
+
+32:44 short circuit with your voltmeter,
+32:46 
+
+32:46 with a multimeter.
+32:48 
+
+32:48 Am I clear? Ensure you immediately make
+32:50 
+
+32:50 that switch over so you don't forget
+32:52 
+
+32:52 that because the most default
+32:54 
+
+32:54 measurements that you do is voltage.
+32:56 
+
+32:56 Sometimes
+32:57 
+
+32:57 continuity check, you know, whenever so
+32:60 
+
+32:60 often you would do a a a diode check if
+33:02 
+
+33:02 you're doing DC circuits. Am I clear?
+33:06 
+
+33:06 >> Yes, sir.
+33:06 
+
+33:06 >> Yes, sir.
+33:07 
+
+33:07 >> Yes, sir.
+33:07 
+
+33:07 >> Right.
+33:08 
+
+33:08 >> Yes, sir.
+33:08 
+
+33:08 >> The other thing is what why why did I
+33:10 
+
+33:10 get to that point is that
+33:12 
+
+33:12 we are doing some clip ons and we're
+33:13 
+
+33:13 talking about the deceptiveness of some
+33:15 
+
+33:15 troubleshooting. That's why you have to
+33:17 
+
+33:17 exhaust,
+33:18 
+
+33:18 all the options that you have. Let me
+33:21 
+
+33:21 just draw back this circuit breaker
+33:22 
+
+33:22 here.
+33:23 
+
+33:23 All right, the CB at 250 amps.
+33:27 
+
+33:27 All right, live line one, line two, line
+33:29 
+
+33:29 three. This was the circuit breaker that
+33:30 
+
+33:30 you're seeing on your screen.
+33:32 
+
+33:32 When we use a clip on meter, a clip on
+33:34 
+
+33:34 meter is different from a multimeter. A
+33:37 
+
+33:37 clip on meter you're allowed to clip
+33:38 
+
+33:38 across there. It's creating like a
+33:42 
+
+33:42 a current transformer internally
+33:44 
+
+33:44 designed like that. You can clip a
+33:47 
+
+33:47 clip across any of the phases
+33:49 
+
+33:49 with a clamp or
+33:51 
+
+33:51 clip on a clamp on meter clamp
+33:54 
+
+33:54 on
+33:55 
+
+33:55 in in a measurement
+33:58 
+
+33:58 uh
+33:58 
+
+33:58 [snorts] document that you have a mood
+33:60 
+
+33:60 if you go and search online also you can
+34:02 
+
+34:02 see an example where it has a circle.
+34:05 
+
+34:05 That's your meter here.
+34:07 
+
+34:07 All right.
+34:08 
+
+34:08 And this is this is a clamp here.
+34:11 
+
+34:11 It allows you to clamp on the wire and
+34:13 
+
+34:13 you conclude this. In this case here you
+34:15 
+
+34:15 can measure current, your amps.
+34:18 
+
+34:18 All right, on the three phases.
+34:20 
+
+34:20 And I was going to
+34:22 
+
+34:22 finish the story here. All three phases
+34:24 
+
+34:24 was within 103 amps
+34:27 
+
+34:27 to 107 amps.
+34:30 
+
+34:30 All right, with that clip on
+34:32 
+
+34:32 if you're not very careful in in your
+34:34 
+
+34:34 analysis of the issue not using all your
+34:37 
+
+34:37 tools, we will say here listen this
+34:39 
+
+34:39 circuit breaker is not overloaded. I'm
+34:42 
+
+34:42 rated for 250 amps. I'm only getting 103
+34:46 
+
+34:46 amps on our maximum 107 amps on the
+34:48 
+
+34:48 three phases with all the loads in on
+34:52 
+
+34:52 basically all the loads are on,
+34:53 
+
+34:53 everything is running.
+34:55 
+
+34:55 So it can't be and you kind of want to
+34:57 
+
+34:57 be deceived that cannot be you have a
+34:59 
+
+34:59 overload condition that the circuit
+35:01 
+
+35:01 breaker is you know is is at.
+35:03 
+
+35:03 But then
+35:05 
+
+35:05 I'm coming back to my very very good
+35:06 
+
+35:06 friend here. All right.
+35:08 
+
+35:08 You use your tool and when we put this
+35:11 
+
+35:11 here on that circuit breaker on your
+35:12 
+
+35:12 picture back to your screen, it was
+35:14 
+
+35:14 delivering 130 degrees. That's extremely
+35:19 
+
+35:19 hot
+35:20 
+
+35:20 on the blue phase. And you can see the
+35:22 
+
+35:22 color contrast there if you if you look
+35:24 
+
+35:24 there you can see a contrast in the in
+35:25 
+
+35:25 the in the color yes or no on that
+35:28 
+
+35:28 picture in the middle phase. Yes?
+35:30 
+
+35:30 Do you understand by
+35:32 
+
+35:32 by just looking at that you could see a
+35:34 
+
+35:34 >> Yes sir.
+35:34 
+
+35:34 >> you know oranges color there and then
+35:36 
+
+35:36 you get into the the the yellowish um
+35:38 
+
+35:38 form there.
+35:40 
+
+35:40 All right.
+35:41 
+
+35:41 130 degrees and that's serious. This can
+35:44 
+
+35:44 cause spontaneous combustion
+35:46 
+
+35:46 and a serious fire.
+35:48 
+
+35:48 There was one in a picture that I showed
+35:50 
+
+35:50 you guys where the temperature
+35:52 
+
+35:52 one of the circuit one of the cable when
+35:54 
+
+35:54 we were doing cable was 272
+35:57 
+
+35:57 270 degrees Celsius. I think I put away
+35:60 
+
+35:60 that cable now
+36:01 
+
+36:01 when we were dealing with cable with
+36:02 
+
+36:02 that discoloration the this
+36:04 
+
+36:04 the cable with the two the element of
+36:06 
+
+36:06 the copper that was joined improperly
+36:09 
+
+36:09 poorly clamped together plus the this um
+36:11 
+
+36:11 dissimilar metal.
+36:14 
+
+36:14 In this case was 130 degrees. These are
+36:16 
+
+36:16 very very serious condition.
+36:18 
+
+36:18 And what happened here was that
+36:21 
+
+36:21 that high temperature was triggering the
+36:24 
+
+36:24 trip mechanism the thermal mechanism for
+36:25 
+
+36:25 the circuit breaker and causing it to
+36:27 
+
+36:27 trip
+36:28 
+
+36:28 prematurely.
+36:30 
+
+36:30 All right.
+36:32 
+
+36:32 And by what we done is that at somewhere
+36:34 
+
+36:34 at the bottom here you can see there was
+36:35 
+
+36:35 no cable connected here. You may not
+36:37 
+
+36:37 notice it properly but
+36:38 
+
+36:38 visually what we did was was to move
+36:40 
+
+36:40 this here.
+36:41 
+
+36:41 Of course you isolate power you know you
+36:44 
+
+36:44 don't do this live.
+36:46 
+
+36:46 By the way, you start you switch switch
+36:48 
+
+36:48 off your main circuit breaker, you do
+36:50 
+
+36:50 what we call lockout tagout. We do a
+36:52 
+
+36:52 short session on that at the end of this
+36:54 
+
+36:54 course here. Anybody know what is
+36:56 
+
+36:56 lockout
+36:59 
+
+36:59 tagout?
+37:00 
+
+37:00 Everybody anybody heard of it?
+37:02 
+
+37:02 >> Yes, sir.
+37:03 
+
+37:03 >> Yes, sir.
+37:04 
+
+37:04 >> Right.
+37:06 
+
+37:06 All right. So lockout and tagout means
+37:09 
+
+37:09 you put apply a lock to the circuit
+37:12 
+
+37:12 breaker,
+37:13 
+
+37:13 all right? And you put a tag on it to
+37:14 
+
+37:14 say, listen, this is Nathan Chung
+37:17 
+
+37:17 at 2:00 2 2:30 p.m.
+37:20 
+
+37:20 isolate you put you sign your name here.
+37:22 
+
+37:22 He's the guy on this tag here
+37:25 
+
+37:25 assigned to this lock when you lock out
+37:27 
+
+37:27 the circuit breaker. Not all circuit
+37:28 
+
+37:28 breakers easily locked out. The older
+37:31 
+
+37:31 design like that one here, you have to
+37:33 
+
+37:33 put a a a clamp on the the special
+37:35 
+
+37:35 design clamps that they put on the so
+37:37 
+
+37:37 you don't activate it.
+37:39 
+
+37:39 All right? Even though we are right
+37:40 
+
+37:40 there,
+37:42 
+
+37:42 you know, you don't know who hate you or
+37:43 
+
+37:43 not and they can
+37:45 
+
+37:45 create some serious problems. So you I'm
+37:46 
+
+37:46 not saying that's the reason that people
+37:47 
+
+37:47 hate you.
+37:48 
+
+37:48 But the people accidentally turn on a
+37:50 
+
+37:50 circuit breaker. In this case, it was
+37:52 
+
+37:52 very close to main breaker to where the
+37:53 
+
+37:53 sub breaker was.
+37:55 
+
+37:55 But then you could be working in the
+37:56 
+
+37:56 same room
+37:58 
+
+37:58 uh away from the room where you need to
+37:60 
+
+37:60 close off the mains and weight down the
+38:02 
+
+38:02 the sub distribution breakers. You're
+38:05 
+
+38:05 working on it with the disconnecting the
+38:07 
+
+38:07 wire live. You need to lock this out.
+38:09 
+
+38:09 And you keep the key with you, by the
+38:11 
+
+38:11 way.
+38:11 
+
+38:11 All right? Lockout tagout. We deal with
+38:13 
+
+38:13 that when we get to the safety section
+38:15 
+
+38:15 of the course. We have to do that. It's
+38:17 
+
+38:17 a requirement.
+38:20 
+
+38:20 All right. So then you move this cable
+38:22 
+
+38:22 down to the spare sub breaker here. We
+38:23 
+
+38:23 had a breaker with a lower rating but
+38:25 
+
+38:25 enough to handle 103 amps.
+38:27 
+
+38:27 And within half hour, we were able to
+38:29 
+
+38:29 resolve that and that upon that issue
+38:31 
+
+38:31 never reoccur with that breaker tripping
+38:33 
+
+38:33 prematurely.
+38:34 
+
+38:34 But like again, as I said, it's
+38:36 
+
+38:36 troubleshooting. You you have to exhaust
+38:39 
+
+38:39 uh you know,
+38:41 
+
+38:41 you can have all the knowledge,
+38:42 
+
+38:42 electrical knowledge that you have, but
+38:44 
+
+38:44 sometimes if you don't use everything in
+38:47 
+
+38:47 this case, your electrical knowledge
+38:48 
+
+38:48 will tell you that 103 amps is not an
+38:51 
+
+38:51 overload condition.
+38:53 
+
+38:53 But then you resort to your tools
+38:56 
+
+38:56 to aid you in your troubleshooting.
+38:59 
+
+38:59 All right?
+39:00 
+
+39:00 Am I clear?
+39:03 
+
+39:03 >> Yes, sir.
+39:04 
+
+39:04 >> Right, right.
+39:05 
+
+39:05 If you understand that 4.0 GPA would not
+39:08 
+
+39:08 help you,
+39:09 
+
+39:09 you know, in resolving all your
+39:11 
+
+39:11 problems, sometimes you need to sit down
+39:13 
+
+39:13 analyze and make use of all the tools
+39:15 
+
+39:15 and analyze the data that you're
+39:16 
+
+39:16 receiving.
+39:17 
+
+39:17 And in this case, 130 degrees tell you
+39:20 
+
+39:20 there's a problem there right away. And
+39:21 
+
+39:21 when it was changed actually, I want to
+39:23 
+
+39:23 show you the next picture.
+39:25 
+
+39:25 The you need to
+39:28 
+
+39:28 run it against
+39:32 
+
+39:32 All right, you may not this is not a
+39:33 
+
+39:33 clear clean as a picture. That's another
+39:35 
+
+39:35 one, but this is good enough. This one
+39:36 
+
+39:36 here was
+39:37 
+
+39:37 for the 7.5 degrees is what it went to.
+39:41 
+
+39:41 All right, when that
+39:43 
+
+39:43 change happened and during normal
+39:44 
+
+39:44 operation for the 7.5
+39:47 
+
+39:47 You see the difference there?
+39:50 
+
+39:50 So 132
+39:53 
+
+39:53 for the 7 degrees
+39:56 
+
+39:56 and that never happened again.
+39:59 
+
+39:59 All right, so so much for that. I
+40:00 
+
+40:00 promise to show you these pictures. I'm
+40:02 
+
+40:02 just catching up back on a few things I
+40:03 
+
+40:03 was promised that never delivered.
+40:06 
+
+40:06 Um
+40:08 
+
+40:08 the other thing I want to show you here
+40:13 
+
+40:13 that I mentioned to you I never shown
+40:14 
+
+40:14 you was the RCD.
+40:17 
+
+40:17 All right?
+40:21 
+
+40:21 Residual current
+40:23 
+
+40:23 a residual current detector. You have
+40:25 
+
+40:25 your GFCI. All right?
+40:28 
+
+40:28 Common GFCI which is the plug um the
+40:30 
+
+40:30 outlet GFCI outlet that I showed you.
+40:33 
+
+40:33 Those are rated for 110 120, but if you
+40:35 
+
+40:35 go to find a 220 volt outlet that that
+40:39 
+
+40:39 has
+40:41 
+
+40:41 RCD or residual current detectors
+40:44 
+
+40:44 All right, your outlet the regular
+40:46 
+
+40:46 220 volt
+40:48 
+
+40:48 you're You're going to find them.
+40:49 
+
+40:49 But what you could to protect those
+40:50 
+
+40:50 circuits, you could either use your
+40:52 
+
+40:52 circuit breaker,
+40:53 
+
+40:53 all right? Or you can use these gadgets
+40:55 
+
+40:55 here that you can buy
+40:56 
+
+40:56 and put them in series with your main
+40:59 
+
+40:59 your mains. So if you come off of your
+40:60 
+
+40:60 circuit breaker, you can connect this
+41:02 
+
+41:02 here
+41:03 
+
+41:03 and then through this here you can
+41:04 
+
+41:04 handle 220 volts.
+41:06 
+
+41:06 All right? These are just that they'll
+41:07 
+
+41:07 let you know that they are they are a
+41:10 
+
+41:10 220 volts you call them RCDs. 120 volts
+41:14 
+
+41:14 you call them GFCIs,
+41:16 
+
+41:16 ground fault circuit interrupters, by
+41:17 
+
+41:17 the way. All right? The only difference
+41:19 
+
+41:19 in the name is that one is a 220 um
+41:21 
+
+41:21 protection and the one is 120.
+41:24 
+
+41:24 All right?
+41:25 
+
+41:25 So these are gadgets that you have out
+41:27 
+
+41:27 there that will protect your circuit.
+41:30 
+
+41:30 All right? You will not as I tell you
+41:31 
+
+41:31 going to find
+41:33 
+
+41:33 220 outlets with that like you have a
+41:36 
+
+41:36 GFCI protection kind um
+41:39 
+
+41:39 mechanism.
+41:40 
+
+41:40 But you have to either use a circuit
+41:41 
+
+41:41 breaker,
+41:43 
+
+41:43 right?
+41:43 
+
+41:43 With that protection on it, let I show
+41:45 
+
+41:45 you in the in class or you could use
+41:47 
+
+41:47 these here.
+41:49 
+
+41:49 All right? Clear?
+41:51 
+
+41:51 For a 220 volt circuit.
+41:53 
+
+41:53 >> Yes, sir.
+41:56 
+
+41:56 >> All right. So
+41:58 
+
+41:58 today is the day to catch up on these
+41:59 
+
+41:59 things that I wanted to show you. Now
+42:00 
+
+42:00 the next thing I wanted to show you was
+42:02 
+
+42:02 and we able to get that
+42:04 
+
+42:04 it's a little bit cumbersome here, but I
+42:05 
+
+42:05 will show you this here now is your
+42:08 
+
+42:08 we get back to PLC a little bit later on
+42:10 
+
+42:10 in the course.
+42:12 
+
+42:12 I have to do earthing after this here
+42:14 
+
+42:14 and then we get back to PLC
+42:16 
+
+42:16 because I has to prepare you for your
+42:17 
+
+42:17 labs.
+42:19 
+
+42:19 And then you have
+42:20 
+
+42:20 a a a part eight a part question or full
+42:23 
+
+42:23 question in your test.
+42:25 
+
+42:25 Now your your this is your card here.
+42:29 
+
+42:29 And this card here is
+42:31 
+
+42:31 a digital input card.
+42:34 
+
+42:34 Now a digital input card I actually got
+42:35 
+
+42:35 the wires here onto this here
+42:38 
+
+42:38 already here wired up.
+42:40 
+
+42:40 All right?
+42:41 
+
+42:41 So the few pointers here
+42:46 
+
+42:46 in our classroom session we were dealing
+42:48 
+
+42:48 with a card that only draw
+42:50 
+
+42:50 one side
+42:52 
+
+42:52 and a label eight
+42:54 
+
+42:54 bit position 1 2 3 4 5 6
+42:57 
+
+42:57 eight then I have my power
+42:59 
+
+42:59 with two with the power
+43:01 
+
+43:01 and this is fixed regardless of what all
+43:03 
+
+43:03 right
+43:04 
+
+43:04 this is going to always be zero one two
+43:06 
+
+43:06 three four five six seven
+43:10 
+
+43:10 regardless of what what happens here is
+43:12 
+
+43:12 going to be that what is going to change
+43:15 
+
+43:15 is your memory addressing
+43:17 
+
+43:17 all right for that specific card whether
+43:19 
+
+43:19 it be zero dot dot dot one dot dot dot
+43:21 
+
+43:21 or zero to three
+43:23 
+
+43:23 this is going to determine the first
+43:25 
+
+43:25 number in front of these bit positions
+43:28 
+
+43:28 here
+43:29 
+
+43:29 all right
+43:30 
+
+43:30 now this card here
+43:32 
+
+43:32 is a digital input card
+43:34 
+
+43:34 all right
+43:35 
+
+43:35 and this digital input card if you
+43:36 
+
+43:36 notice I have you may not see it clearly
+43:38 
+
+43:38 but you have LED lights on one side
+43:40 
+
+43:40 LED lights on the next
+43:42 
+
+43:42 here and here can you see this on your
+43:44 
+
+43:44 on your on your screen
+43:47 
+
+43:47 >> Yes sir.
+43:48 
+
+43:48 >> right
+43:49 
+
+43:49 now
+43:50 
+
+43:50 what happens there is
+43:52 
+
+43:52 as I mentioned your cards can come in
+43:55 
+
+43:55 different in this case this is an eight
+43:57 
+
+43:57 bit
+43:60 
+
+43:60 a one byte
+44:01 
+
+44:01 card
+44:02 
+
+44:02 all right
+44:04 
+
+44:04 to handle eight inputs
+44:06 
+
+44:06 this guy here
+44:07 
+
+44:07 is 32 bits
+44:11 
+
+44:11 meaning that
+44:13 
+
+44:13 it is subdivided into
+44:16 
+
+44:16 we can handle 32 bits meaning you can
+44:17 
+
+44:17 handle 32 inputs
+44:21 
+
+44:21 all right there's eight here
+44:23 
+
+44:23 I'm not going to draw eight of that
+44:24 
+
+44:24 eight on this side
+44:27 
+
+44:27 eight on that side the question now how
+44:29 
+
+44:29 do you count them
+44:31 
+
+44:31 all right
+44:32 
+
+44:32 so
+44:38 
+
+44:38 this is going to always be
+44:39 
+
+44:39 zero to seven
+44:41 
+
+44:41 always going to be zero to seven here
+44:43 
+
+44:43 always going to be zero to seven here
+44:45 
+
+44:45 always going to be zero to seven here
+44:47 
+
+44:47 all right but when the computer assigned
+44:49 
+
+44:49 you
+44:50 
+
+44:50 the the memory area
+44:52 
+
+44:52 for this card here yes to assign you for
+44:54 
+
+44:54 the 32 inputs, all right?
+44:57 
+
+44:57 So, let's say it was a zero
+44:59 
+
+44:59 dot dot dot
+45:05 
+
+45:05 three.
+45:07 
+
+45:07 All right?
+45:08 
+
+45:08 That was assigned to you by your CPU.
+45:10 
+
+45:10 And by the way, the other thing that I
+45:11 
+
+45:11 wanted to show you, the connection when
+45:13 
+
+45:13 they're on to the
+45:15 
+
+45:15 onto your frame,
+45:16 
+
+45:16 all right? How do they the CPU speak to
+45:18 
+
+45:18 the cards and that are connected to it?
+45:21 
+
+45:21 At the back here,
+45:23 
+
+45:23 all right? If I remove this here,
+45:25 
+
+45:25 you can see it at a different angle.
+45:27 
+
+45:27 There's a gadget here
+45:29 
+
+45:29 that is used to interface between
+45:32 
+
+45:32 these cards. So, you make a connection
+45:34 
+
+45:34 between, in this case, your your input
+45:37 
+
+45:37 card,
+45:38 
+
+45:38 all right? And it's plugged in there,
+45:39 
+
+45:39 electrical contacts there
+45:41 
+
+45:41 to the back
+45:43 
+
+45:43 here.
+45:44 
+
+45:44 And that's how you will not see this if
+45:45 
+
+45:45 you look on your on your PLC rack,
+45:47 
+
+45:47 you're not going to see this electrical
+45:49 
+
+45:49 connection. But in Siemens in this
+45:51 
+
+45:51 design, this is where the electrical
+45:53 
+
+45:53 connection and then then you can expand
+45:55 
+
+45:55 this, another one here, and it
+45:57 
+
+45:57 continues, all right?
+45:59 
+
+45:59 And this is how you're looking at it,
+45:60 
+
+45:60 and that's how they share communication
+46:02 
+
+46:02 signals between the CPU. It's sharing
+46:05 
+
+46:05 communication between the CPU and the
+46:07 
+
+46:07 digital input,
+46:08 
+
+46:08 all right? Similarly, on your
+46:10 
+
+46:10 this here is a different card here.
+46:14 
+
+46:14 This guy here, the white cable here, as
+46:17 
+
+46:17 I mentioned
+46:18 
+
+46:18 in one of the session, in this card,
+46:20 
+
+46:20 this is an analog input card. And I can
+46:24 
+
+46:24 get back to this in a minute. I know I'm
+46:25 
+
+46:25 jumping here, but I need to establish
+46:27 
+
+46:27 one point before I get to the next.
+46:29 
+
+46:29 This is a digital input, all right?
+46:34 
+
+46:34 And this guy here is an analog input,
+46:36 
+
+46:36 this guy here with the white
+46:38 
+
+46:38 here, with all the cables connected,
+46:40 
+
+46:40 is an analog input card. And as I
+46:42 
+
+46:42 mentioned, your input signal
+46:45 
+
+46:45 in industrial systems, your input signal
+46:47 
+
+46:47 can either be digital
+46:50 
+
+46:50 or it could be analog.
+46:53 
+
+46:53 All right? This could be your your
+46:56 
+
+46:56 24 volt
+46:58 
+
+46:58 DC or this be a 0 to 10 volt
+47:02 
+
+47:02 DC or 4 to 20 milliamp
+47:05 
+
+47:05 or a 0 to 20
+47:08 
+
+47:08 milliamp. This is your analog signal.
+47:11 
+
+47:11 All right?
+47:12 
+
+47:12 You You also need to process
+47:15 
+
+47:15 analog signal in industrial application,
+47:17 
+
+47:17 especially in process control.
+47:20 
+
+47:20 And in process control, I going to just
+47:23 
+
+47:23 divert before I get back to the wiring
+47:25 
+
+47:25 the the labeling on that.
+47:27 
+
+47:27 All these cables are bringing in analog
+47:29 
+
+47:29 signals here. You see the difference in
+47:30 
+
+47:30 the color?
+47:31 
+
+47:31 Blue
+47:33 
+
+47:33 24 volt
+47:39 
+
+47:39 or it can even be a thermocouple
+47:41 
+
+47:41 input
+47:41 
+
+47:41 and it will connect here. They could
+47:43 
+
+47:43 connect together and see the back here.
+47:45 
+
+47:45 I can make that connection
+47:46 
+
+47:46 and my my CPU now can talk to
+47:50 
+
+47:50 All right?
+47:52 
+
+47:52 If I turn this around
+47:54 
+
+47:54 this is my CPU and it's on the rack.
+47:55 
+
+47:55 This is my CPU
+47:57 
+
+47:57 digital input analog input. And it can
+47:59 
+
+47:59 have a huge depends on the size of your
+48:02 
+
+48:02 operation
+48:03 
+
+48:03 with a number of cables coming back in.
+48:05 
+
+48:05 So
+48:07 
+
+48:07 analog signals as I mentioned before
+48:12 
+
+48:12 in process control
+48:14 
+
+48:14 getting too cluttered on here. Let me
+48:15 
+
+48:15 just clean up this a little bit here.
+48:19 
+
+48:19 Analog signals
+48:22 
+
+48:22 can come from different places. You can
+48:23 
+
+48:23 have
+48:24 
+
+48:24 temperature.
+48:26 
+
+48:26 You need to measure temperature. You
+48:28 
+
+48:28 need to measure pressure.
+48:30 
+
+48:30 You need to measure flow. The most
+48:31 
+
+48:31 common
+48:33 
+
+48:33 All right? Signals, analog signals
+48:36 
+
+48:36 temperature, pressure, flow.
+48:39 
+
+48:39 And why temperature, why pressure, why
+48:41 
+
+48:41 flow? I give an example in the class if
+48:42 
+
+48:42 you're in the your gas to shore project
+48:46 
+
+48:46 and you need to maintain gas pressure in
+48:47 
+
+48:47 a tank
+48:49 
+
+48:49 you know you need to know first. You
+48:50 
+
+48:50 cannot control
+48:52 
+
+48:52 you cannot control nothing.
+48:55 
+
+48:55 The word is control
+48:57 
+
+48:57 nothing if you don't measure
+48:59 
+
+48:59 what is it that you want to
+49:01 
+
+49:01 measure and your set point, SP is set
+49:04 
+
+49:04 point, what is that that you want to
+49:06 
+
+49:06 attain in your process.
+49:09 
+
+49:09 Your process value is a signal that
+49:12 
+
+49:12 you're getting back
+49:13 
+
+49:13 from your from your your system. And let
+49:15 
+
+49:15 me briefly just take this out for a
+49:16 
+
+49:16 second.
+49:18 
+
+49:18 And I draw again a tank here.
+49:22 
+
+49:22 This is a tank with
+49:24 
+
+49:24 um
+49:27 
+
+49:27 what could we put here? Hot water, just
+49:28 
+
+49:28 an example, making it very simple.
+49:32 
+
+49:32 Hot water, all right?
+49:34 
+
+49:34 You first need to do a few things here.
+49:37 
+
+49:37 If I want to control first
+49:39 
+
+49:39 the level of hot water, this tank rated
+49:41 
+
+49:41 the capacity of this tank, I'm going off
+49:42 
+
+49:42 the board here, is
+49:44 
+
+49:44 1,000 gallons, for example.
+49:49 
+
+49:49 I have 1,000 gallons and I want to
+49:50 
+
+49:50 maintain
+49:52 
+
+49:52 in this tank here 50% of this tank,
+49:55 
+
+49:55 which is going to be 500 gallons
+49:57 
+
+49:57 G. I want to keep the level here
+49:60 
+
+49:60 at all times based on my process,
+50:02 
+
+50:02 all right?
+50:03 
+
+50:03 And at the same time it is hot water, I
+50:06 
+
+50:06 want to maintain a temperature of 80°
+50:10 
+
+50:10 Celsius.
+50:12 
+
+50:12 And at the same time I want to ensure
+50:15 
+
+50:15 that I have a flow going out
+50:18 
+
+50:18 at say 5 m cube. I'm just going to
+50:21 
+
+50:21 reduce this a little bit here.
+50:23 
+
+50:23 5 m cube
+50:25 
+
+50:25 per hour.
+50:26 
+
+50:26 My process required a flow of 5 m cube
+50:30 
+
+50:30 per hour
+50:31 
+
+50:31 into the operation.
+50:33 
+
+50:33 Right away I have
+50:35 
+
+50:35 for me to control and ensure that I have
+50:37 
+
+50:37 80° to ensure that I have 50% of the
+50:40 
+
+50:40 tank level or 500 gallons,
+50:43 
+
+50:43 all right?
+50:43 
+
+50:43 Of water.
+50:45 
+
+50:45 And to ensure that I have 5 m cube of
+50:48 
+
+50:48 water flowing means I have a pump
+50:50 
+
+50:50 somewhere here,
+50:51 
+
+50:51 all right? I have a pump here.
+50:56 
+
+50:56 All right? And it's pumping water out.
+50:59 
+
+50:59 And I want to maintain 5 m cube per hour
+51:01 
+
+51:01 going out.
+51:02 
+
+51:02 Of course water will have to come in,
+51:05 
+
+51:05 and then I have to have a heater
+51:07 
+
+51:07 here. That's a heater.
+51:11 
+
+51:11 I cannot control my process
+51:13 
+
+51:13 if I don't measure
+51:16 
+
+51:16 which is my process value. I have my set
+51:18 
+
+51:18 points. These are all set points.
+51:20 
+
+51:20 All right, my set points
+51:22 
+
+51:22 Let me get back out to the way here.
+51:24 
+
+51:24 My SP or my set points in this case here
+51:28 
+
+51:28 is 500 gallons of of my level
+51:31 
+
+51:31 is equal to 500 gallons.
+51:34 
+
+51:34 My temperature
+51:36 
+
+51:36 is equal to 80 degrees Celsius. My flow
+51:41 
+
+51:41 I want to maintain five meter cube per
+51:44 
+
+51:44 hour.
+51:45 
+
+51:45 Those are my set values. I need to
+51:47 
+
+51:47 maintain that. My process values
+51:50 
+
+51:50 I cannot
+51:51 
+
+51:51 control my process
+51:54 
+
+51:54 unless I measure
+51:56 
+
+51:56 what is in my my tank
+52:01 
+
+52:01 which is the the level
+52:03 
+
+52:03 and the temperature and I measure what
+52:04 
+
+52:04 is coming out of the tank.
+52:06 
+
+52:06 That's your process value.
+52:08 
+
+52:08 And to do that, you need to put in here
+52:11 
+
+52:11 you could do different
+52:13 
+
+52:13 level measurements, by the way.
+52:15 
+
+52:15 You can have a a number of things that's
+52:17 
+
+52:17 available
+52:18 
+
+52:18 instrument out there
+52:19 
+
+52:19 that's available presently to do level
+52:21 
+
+52:21 measurement.
+52:23 
+
+52:23 And I can say I use a pressure
+52:24 
+
+52:24 transmitter, but you're going to
+52:25 
+
+52:25 understand why do you use a pressure
+52:26 
+
+52:26 transmitter to do level.
+52:29 
+
+52:29 You know, I could leave that explanation
+52:30 
+
+52:30 for another time.
+52:32 
+
+52:32 Well, let's say I use a radar.
+52:34 
+
+52:34 All right, a radar measurement. That's
+52:35 
+
+52:35 not to confuse you guys. There's a lot
+52:36 
+
+52:36 of information being shown at you right
+52:38 
+
+52:38 now.
+52:38 
+
+52:38 [snorts]
+52:40 
+
+52:40 I use a radar measuring device on top of
+52:42 
+
+52:42 the tank.
+52:43 
+
+52:43 All right,
+52:44 
+
+52:44 is the electronic instrument. He's
+52:46 
+
+52:46 sending down a a signal, a beam of and
+52:48 
+
+52:48 goes back up
+52:50 
+
+52:50 and is measured what you call TOF, time
+52:52 
+
+52:52 of flight, the distance between the two
+52:54 
+
+52:54 internal based on internal calibration.
+52:56 
+
+52:56 You know what's the tank level.
+52:59 
+
+52:59 I can use that. This guy here will send
+53:01 
+
+53:01 me a four dash 20 milliamp
+53:04 
+
+53:04 signal
+53:05 
+
+53:05 back to my
+53:07 
+
+53:07 my
+53:08 
+
+53:08 analog input card. This is this guy
+53:11 
+
+53:11 here.
+53:14 
+
+53:14 Right? The cable, the white cable will
+53:15 
+
+53:15 carry
+53:16 
+
+53:16 that signal back to my analog input
+53:19 
+
+53:19 card. All right?
+53:22 
+
+53:22 Which is my current signal, whether it
+53:23 
+
+53:23 be between four
+53:25 
+
+53:25 four to 20 mA between four any value
+53:28 
+
+53:28 here between to maximum 20 mA
+53:31 
+
+53:31 All right? 5 6 7 6.5 9.2 18.1
+53:36 
+
+53:36 mA
+53:37 
+
+53:37 is a continuous signal.
+53:39 
+
+53:39 All right?
+53:40 
+
+53:40 Your
+53:42 
+
+53:42 your radar gives you that to and your
+53:44 
+
+53:44 analog input card will take that signal.
+53:46 
+
+53:46 You have to program that input
+53:48 
+
+53:48 to scale it to the to the value that
+53:51 
+
+53:51 will generate your appropriate output.
+53:54 
+
+53:54 Just leave it there.
+53:56 
+
+53:56 Your temperature, you need to have a
+53:57 
+
+53:57 thermocouple or a RTD
+54:00 
+
+54:00 into your tank. We call a RTD resistance
+54:04 
+
+54:04 temperature detector or your
+54:05 
+
+54:05 thermocouple
+54:09 
+
+54:09 which is also going to send out
+54:11 
+
+54:11 another 4-20 mA in case of a RTD.
+54:15 
+
+54:15 Your thermocouple is not going to send
+54:16 
+
+54:16 4-20 mA by the way, sorry.
+54:19 
+
+54:19 All right? This is going to send a there
+54:21 
+
+54:21 are there are different types of
+54:22 
+
+54:22 thermocouple J K different ranges. Those
+54:25 
+
+54:25 are connected directly. Those can
+54:27 
+
+54:27 connect directly into your analog in
+54:29 
+
+54:29 analog input card via the cable, but you
+54:32 
+
+54:32 need to specify whether it's a
+54:34 
+
+54:34 thermocouple or RTD
+54:36 
+
+54:36 and then process that signal.
+54:38 
+
+54:38 All right?
+54:39 
+
+54:39 This is going to be able to give you
+54:41 
+
+54:41 what your temperature. These guys here
+54:43 
+
+54:43 will tell you what your temperature is.
+54:46 
+
+54:46 This pump here that is pumping
+54:49 
+
+54:49 liquid out of the tank and you want to
+54:50 
+
+54:50 measure
+54:52 
+
+54:52 5
+54:53 
+
+54:53 per hour, you have to what we call a
+54:55 
+
+54:55 flow meter.
+54:57 
+
+54:57 All right? Flow
+55:01 
+
+55:01 meter.
+55:02 
+
+55:02 And this guy is going to send out a 4 to
+55:04 
+
+55:04 20 mA
+55:06 
+
+55:06 signal that you need to process.
+55:09 
+
+55:09 All right? To tell you what your flow
+55:11 
+
+55:11 rate is, and you can control that,
+55:12 
+
+55:12 especially if your pump here is via
+55:14 
+
+55:14 variable frequency drive, you can ramp
+55:17 
+
+55:17 up the drive and ramp it down based on
+55:19 
+
+55:19 some closed loop control system that you
+55:20 
+
+55:20 can design.
+55:22 
+
+55:22 All right? But the point I'm going to
+55:23 
+
+55:23 make in saying all this is say that
+55:26 
+
+55:26 your analog signals
+55:29 
+
+55:29 also are processed by your PLC
+55:33 
+
+55:33 as much as your digital signal in your
+55:35 
+
+55:35 DI, and this here is on and off.
+55:38 
+
+55:38 It's either the signal is on or the
+55:40 
+
+55:40 signal is off. It's only two states.
+55:43 
+
+55:43 [snorts]
+55:44 
+
+55:44 Here, in analog signal is a continuous
+55:47 
+
+55:47 signal. Either the current is four, 4.1
+55:51 
+
+55:51 and any value between four and 20
+55:53 
+
+55:53 milliamp that will generate an output.
+55:56 
+
+55:56 Similarly here, the thermocouple is the
+55:57 
+
+55:57 same thing. It sends a millivolt output
+55:59 
+
+55:59 into the into the input card, analog
+56:02 
+
+56:02 input card.
+56:05 
+
+56:05 So the idea is that in analog control
+56:06 
+
+56:06 system you need to have a specific card,
+56:10 
+
+56:10 which is analog input card, and then you
+56:12 
+
+56:12 write your program
+56:13 
+
+56:13 to scale those values and generate the
+56:15 
+
+56:15 appropriate output.
+56:17 
+
+56:17 All right? Because as much as you have
+56:18 
+
+56:18 an analog input, you have an analog
+56:20 
+
+56:20 output, which is also going to be
+56:22 
+
+56:22 sending out.
+56:24 
+
+56:24 Let me clean up this clutter here. I got
+56:26 
+
+56:26 a bad habit to just clutter in the
+56:28 
+
+56:28 board, and sometimes it confuses people.
+56:30 
+
+56:30 I'm not sure if you're confused in you
+56:31 
+
+56:31 right now here.
+56:32 
+
+56:32 You guys are following this here?
+56:37 
+
+56:37 >> Yes, sir.
+56:38 
+
+56:38 >> No?
+56:38 
+
+56:38 >> Yes, sir.
+56:42 
+
+56:42 >> A control loop, a control loop. I'm
+56:45 
+
+56:45 going to draw back the tank. I'm just
+56:46 
+
+56:46 going to draw one one system. I have a
+56:48 
+
+56:48 pump here.
+56:54 
+
+56:54 It's connected
+56:56 
+
+56:56 and it's this pump is connected
+56:58 
+
+56:58 there's a pump with a motor, M. All
+57:00 
+
+57:00 right?
+57:01 
+
+57:01 I need to measure
+57:04 
+
+57:04 I maintain, sorry,
+57:05 
+
+57:05 500 gallons in the tank.
+57:08 
+
+57:08 All right? So for you to measure 500
+57:10 
+
+57:10 gallons, you have to take a signal
+57:12 
+
+57:12 from your pressure from your let say in
+57:14 
+
+57:14 this case a radar. And this is going to
+57:16 
+
+57:16 the analog input card, AI.
+57:19 
+
+57:19 The The Then you of course you have a
+57:21 
+
+57:21 CPU, you have a AO analog output.
+57:25 
+
+57:25 And let's say for example the liquid
+57:26 
+
+57:26 level in this tank here
+57:29 
+
+57:29 is
+57:30 
+
+57:30 up to this point it is 700 gallons.
+57:33 
+
+57:33 And you need to measure 500. The reason
+57:35 
+
+57:35 you know it is 700 gallons, your radar
+57:38 
+
+57:38 is sending out a signal this within the
+57:40 
+
+57:40 range of 20 milliamp where four milliamp
+57:43 
+
+57:43 is when the tank is empty.
+57:46 
+
+57:46 Four milliamp is equal to tank empty.
+57:50 
+
+57:50 And 20 milliamp is your calibration
+57:52 
+
+57:52 value tank
+57:54 
+
+57:54 full.
+57:55 
+
+57:55 That's 100%
+57:58 
+
+57:58 and this is 0% here.
+57:60 
+
+57:60 All right? Tank empty.
+58:01 
+
+58:01 So anything in between the calibrated
+58:03 
+
+58:03 value you your your interpretation from
+58:06 
+
+58:06 the CPU will always know that here
+58:08 
+
+58:08 listen you have 700 gallons because your
+58:10 
+
+58:10 signal here is probably 8.3 milliamp
+58:14 
+
+58:14 going in
+58:16 
+
+58:16 to your AI card.
+58:18 
+
+58:18 A control loop is that your AO
+58:21 
+
+58:21 you have to get an output from your AO
+58:24 
+
+58:24 to your pump.
+58:25 
+
+58:25 All right? And you have to have a
+58:27 
+
+58:27 control another signal from your AO
+58:31 
+
+58:31 to a valve up a line sending in water
+58:34 
+
+58:34 here.
+58:37 
+
+58:37 All right?
+58:38 
+
+58:38 That's a valve there.
+58:40 
+
+58:40 So
+58:43 
+
+58:43 coming this way
+58:44 
+
+58:44 coming this way.
+58:46 
+
+58:46 Let's say now that your tank level is
+58:48 
+
+58:48 700 gallons. You need to maintain 500
+58:51 
+
+58:51 gallons. You need to do a couple things
+58:53 
+
+58:53 here. You need to close this valve here.
+58:55 
+
+58:55 c l o s e
+58:58 
+
+58:58 So this will have to send out of between
+58:59 
+
+58:59 a range of 4 to 20 milliamp one of these
+59:02 
+
+59:02 values.
+59:03 
+
+59:03 All right? To close this valve I need
+59:05 
+
+59:05 because I've exceeded that so I will
+59:07 
+
+59:07 send in this case here I will send 4
+59:09 
+
+59:09 milliamp
+59:11 
+
+59:11 signal to the actuator on this valve
+59:13 
+
+59:13 here,
+59:14 
+
+59:14 all right, this air control actuator,
+59:17 
+
+59:17 close this valve. I don't want any
+59:19 
+
+59:19 liquid coming here. I'm 700 gallons. My
+59:21 
+
+59:21 error, the error here, you know, if you
+59:24 
+
+59:24 work on your on your control system, you
+59:26 
+
+59:26 have an error signal here that is
+59:28 
+
+59:28 generated.
+59:29 
+
+59:29 And this error here,
+59:31 
+
+59:31 it's your control loop. The error here
+59:32 
+
+59:32 is 200 gallons, 200 G.
+59:36 
+
+59:36 All right?
+59:37 
+
+59:37 This is your control loop here. You have
+59:38 
+
+59:38 an error which is your overshoot by 200
+59:41 
+
+59:41 gallons.
+59:43 
+
+59:43 Now what happens here is that your this
+59:45 
+
+59:45 this output here that is going to this
+59:47 
+
+59:47 pump, you need to speed it up because to
+59:49 
+
+59:49 the motor you have of course you have to
+59:51 
+
+59:51 have something that controls the motor,
+59:53 
+
+59:53 which is a variable frequency drive.
+59:55 
+
+59:55 And you could send another 4 to 20
+59:57 
+
+59:57 milliamp here and say, listen,
+59:60 
+
+59:60 I want to speed up this this this motor
+60:03 
+
+60:03 here that you run faster so you can pump
+60:04 
+
+60:04 out water here faster.
+60:06 
+
+60:06 So instead of sending I was running at 7
+60:09 
+
+60:09 milliamps before which is
+60:11 
+
+60:11 sorry, not running at 7 milliamps. The
+60:13 
+
+60:13 current to the drive
+60:15 
+
+60:15 was 7 milliamps. I would say listen, and
+60:18 
+
+60:18 this was generating
+60:20 
+
+60:20 1,200 RPM on my motor.
+60:23 
+
+60:23 I need to increase this here. I will put
+60:25 
+
+60:25 15 milliamp here and I will run my my
+60:28 
+
+60:28 motor to 2,100
+60:31 
+
+60:31 RPM,
+60:33 
+
+60:33 revs per minute.
+60:34 
+
+60:34 So if my motor is speeding up the pump
+60:36 
+
+60:36 here will pump out more water and you
+60:38 
+
+60:38 pump it out faster.
+60:40 
+
+60:40 So that's your control loop, a closed
+60:42 
+
+60:42 loop control system. When your when your
+60:44 
+
+60:44 level starts to drop,
+60:46 
+
+60:46 all right,
+60:47 
+
+60:47 you notice your level is dropping, you
+60:49 
+
+60:49 have to have what we call PID,
+60:51 
+
+60:51 proportional integral control,
+60:53 
+
+60:53 proportional integral derivative control
+60:56 
+
+60:56 assigned to your control loop, meaning
+60:58 
+
+60:58 that as your level starts to drop and
+61:00 
+
+61:00 you're about 600 gallons in your tank,
+61:03 
+
+61:03 you don't need to stay at 15 milliamp to
+61:06 
+
+61:06 your pump.
+61:07 
+
+61:07 Your variable frequency drive to speed
+61:08 
+
+61:08 your pump. You start to reduce that. You
+61:11 
+
+61:11 bring that back to about 11 milliamp.
+61:12 
+
+61:12 You drop back the RPM to about 1,700 RPM
+61:16 
+
+61:16 because you need to slow it down because
+61:18 
+
+61:18 you're reaching a step value of 500. You
+61:20 
+
+61:20 don't want to undershoot and get under.
+61:22 
+
+61:22 They have a oscillating loop, a loop
+61:25 
+
+61:25 like running like this here. You don't
+61:26 
+
+61:26 want that. You want your control loop to
+61:29 
+
+61:29 be steady state. Basically, you're
+61:30 
+
+61:30 trying to maintain what we call in
+61:32 
+
+61:32 control system steady state which is
+61:34 
+
+61:34 your process value, all right, is equal
+61:36 
+
+61:36 to your set value
+61:38 
+
+61:38 or your set point.
+61:40 
+
+61:40 I'm jumping a lot there.
+61:42 
+
+61:42 I hope you guys are following. So when
+61:44 
+
+61:44 you get down to
+61:45 
+
+61:45 550
+61:47 
+
+61:47 gallons here because you have a
+61:48 
+
+61:48 continuous measurement from this radar,
+61:51 
+
+61:51 this here is going to change as you go.
+61:52 
+
+61:52 This is probably about 6.5 milliamp by
+61:55 
+
+61:55 then
+61:56 
+
+61:56 going in. This continuously changing.
+61:59 
+
+61:59 The signals are continuously changing
+62:00 
+
+62:00 because it's process control. The aim is
+62:02 
+
+62:02 500. You start to reduce the current
+62:05 
+
+62:05 coming here which is going to be 9
+62:07 
+
+62:07 milliamps. You bring this from 1700 to
+62:09 
+
+62:09 1400 RPM and all this is happening
+62:14 
+
+62:14 within a few minutes basically of each
+62:16 
+
+62:16 other or or if your control loop cannot
+62:20 
+
+62:20 wait for a few minutes here, all this
+62:21 
+
+62:21 has to happen within seconds. The speed
+62:24 
+
+62:24 of the control loop,
+62:26 
+
+62:26 how fast it reacts
+62:28 
+
+62:28 to the changes. When it gets to 500 RPM,
+62:31 
+
+62:31 uh 500 sorry gallons, you know, you try
+62:34 
+
+62:34 to maintain a value say 8.3 milliamp
+62:37 
+
+62:37 this valve here because you're also
+62:38 
+
+62:38 sending out water. You start to open
+62:40 
+
+62:40 back this valve here.
+62:42 
+
+62:42 This valve start to send them back
+62:43 
+
+62:43 water.
+62:44 
+
+62:44 All right, your heater going to start to
+62:45 
+
+62:45 heat it back. You know, all these need
+62:47 
+
+62:47 to happen in sync.
+62:50 
+
+62:50 But the idea is that your analog input
+62:53 
+
+62:53 signal they're not fixed. They're
+62:54 
+
+62:54 changing
+62:56 
+
+62:56 to attain what you call
+62:58 
+
+62:58 a steady state condition in your control
+62:60 
+
+62:60 loop. And in this case, this is a closed
+63:02 
+
+63:02 loop control, not an open loop control,
+63:05 
+
+63:05 closed loop control. And a closed loop
+63:07 
+
+63:07 control, you have an error signal,
+63:09 
+
+63:09 always an error signal.
+63:11 
+
+63:11 And the error signal is always your set
+63:13 
+
+63:13 point minus your process value.
+63:16 
+
+63:16 So whatever is your set point this case
+63:18 
+
+63:18 is 500 gallons
+63:20 
+
+63:20 minus what your process value initially
+63:22 
+
+63:22 was 700 gallons.
+63:25 
+
+63:25 You have a error signal of 200 gallons.
+63:27 
+
+63:27 That's your error E in your process
+63:29 
+
+63:29 control loop.
+63:30 
+
+63:30 And your process controller in this case
+63:32 
+
+63:32 will be your central processing unit.
+63:35 
+
+63:35 Inside of that control program that
+63:37 
+
+63:37 you're writing need to react to this
+63:40 
+
+63:40 error here
+63:41 
+
+63:41 or to get rid of that error in the
+63:43 
+
+63:43 fastest possible time, all right, by
+63:46 
+
+63:46 applying what we call proportional
+63:47 
+
+63:47 integral and derivative action
+63:50 
+
+63:50 to your system.
+63:52 
+
+63:52 Uh
+63:53 
+
+63:53 All right, I I I I said a lot there.
+63:56 
+
+63:56 It's a quite a bit for you guys to
+63:57 
+
+63:57 understand. I'm hoping that you gather a
+63:59 
+
+63:59 bit of it or if not all. Any question or
+64:02 
+
+64:02 do you guys follow what I'm saying? Are
+64:03 
+
+64:03 you following what I'm saying?
+64:08 
+
+64:08 No?
+64:09 
+
+64:09 >> Yes, sir.
+64:10 
+
+64:10 >> Yes, sir.
+64:11 
+
+64:11 >> All right. We we will do a little bit
+64:12 
+
+64:12 more of this here. We have not finished
+64:14 
+
+64:14 industrial by the way. That's just a The
+64:16 
+
+64:16 reason why I brought that up is because
+64:17 
+
+64:17 I wanted to explain
+64:19 
+
+64:19 the reason why these are white cable and
+64:21 
+
+64:21 this analog input
+64:23 
+
+64:23 and why this one here is a digital
+64:25 
+
+64:25 input.
+64:27 
+
+64:27 All right. And this has multiple signals
+64:28 
+
+64:28 here by the way. So let's go back to the
+64:30 
+
+64:30 the labeling of this this
+64:33 
+
+64:33 fellow here and we close it today
+64:34 
+
+64:34 because it's expanded.
+64:36 
+
+64:36 Already didn't want to go too long on
+64:37 
+
+64:37 this.
+64:38 
+
+64:38 So this is a card, a digital input card.
+64:40 
+
+64:40 This is 32 bits
+64:43 
+
+64:43 bits card and let's say the memory
+64:44 
+
+64:44 address was 0. . . 3. What that is
+64:47 
+
+64:47 telling us here it is that your first
+64:49 
+
+64:49 section of bits here is zero. Let me
+64:52 
+
+64:52 write it here.
+64:55 
+
+64:55 Remember this doesn't change. The first
+64:57 
+
+64:57 bit is zero. These circles here, the
+64:59 
+
+64:59 eight of them, I will put eight
+65:00 
+
+65:00 terminals.
+65:04 
+
+65:04 Eight of them here.
+65:05 
+
+65:05 This is zero. This is bit one, bit two,
+65:08 
+
+65:08 bit three,
+65:10 
+
+65:10 bit four, bit five, bit six, bit seven,
+65:13 
+
+65:13 bit eight.
+65:14 
+
+65:14 The first address in this case here are
+65:16 
+
+65:16 going to be 0.0
+65:18 
+
+65:18 because the addressing was assign your
+65:20 
+
+65:20 memory area 0.3 by the CPU.
+65:23 
+
+65:23 He assigned that.
+65:25 
+
+65:25 Then you go 0.1 0.2 0.3 all to 0.7. You
+65:30 
+
+65:30 have eight bits here on that section of
+65:32 
+
+65:32 the card. All right?
+65:35 
+
+65:35 So on this section of the card here,
+65:37 
+
+65:37 the first section here, eight bits.
+65:40 
+
+65:40 Now the next number you go to is one.
+65:43 
+
+65:43 So remember you still had bit number
+65:44 
+
+65:44 zero, bit number one, bit number two,
+65:48 
+
+65:48 bit number three, bit number four, bit
+65:50 
+
+65:50 number five, bit number six,
+65:52 
+
+65:52 bit number seven here.
+65:54 
+
+65:54 Your second label in terms of our
+65:57 
+
+65:57 circular address is going to be first
+65:59 
+
+65:59 one is 1.0 1.1 1.2 1.3 1.4 1.5 1.6 1.7.
+66:08 
+
+66:08 But you now finish it. You have eight
+66:11 
+
+66:11 more on this side here. Your second
+66:13 
+
+66:13 because there were three dots here.
+66:15 
+
+66:15 All right? Your second address in this
+66:17 
+
+66:17 case you have it same here 0 to 7 0 to
+66:19 
+
+66:19 7.
+66:21 
+
+66:21 All right? Your first one in this case
+66:22 
+
+66:22 here going to be a 2.0 and you go down
+66:25 
+
+66:25 the line to 2.7. The third one you have
+66:28 
+
+66:28 eight bits here, the eight eight bits
+66:31 
+
+66:31 there.
+66:32 
+
+66:32 You have the last address assigned to
+66:33 
+
+66:33 you was a three.
+66:35 
+
+66:35 This is going to be 3.0
+66:38 
+
+66:38 to the last one is 3.7. All right? 3.1
+66:42 
+
+66:42 3.2
+66:43 
+
+66:43 2.1 2.2 and you go down. So it depends
+66:47 
+
+66:47 on your catalog and your nature of your
+66:50 
+
+66:50 project, how many inputs because the
+66:52 
+
+66:52 more inputs you get the more expensive
+66:54 
+
+66:54 is the card.
+66:56 
+
+66:56 But all depends on the size of their
+66:57 
+
+66:57 project. How many inputs does your
+66:58 
+
+66:58 project has?
+67:00 
+
+67:00 And this project here, this is one card
+67:02 
+
+67:02 of five
+67:05 
+
+67:05 different analog input digital input
+67:07 
+
+67:07 card, sorry, with 32 bits. There was a
+67:09 
+
+67:09 project with a five by 32 bits. So you
+67:12 
+
+67:12 can imagine a number of inputs there on
+67:14 
+
+67:14 this single process. I'm above the
+67:16 
+
+67:16 screen was 5 by 32. Each card had 32
+67:19 
+
+67:19 bits, meaning I handle 32 inputs.
+67:23 
+
+67:23 5 2 is 10 3 is 50, 160 inputs in this
+67:26 
+
+67:26 simple process here. And that was only
+67:28 
+
+67:28 digital inputs. There was analog inputs
+67:30 
+
+67:30 also.
+67:32 
+
+67:32 All right?
+67:34 
+
+67:34 So we understand when we see these here
+67:36 
+
+67:36 and we see the single ones what it
+67:38 
+
+67:38 means, all right?
+67:39 
+
+67:39 Any question?
+67:43 
+
+67:43 >> No, sir.
+67:45 
+
+67:45 >> Are you sure?
+67:49 
+
+67:49 >> I noticed that you
+67:53 
+
+67:53 >> Yes, go ahead.
+67:55 
+
+67:55 >> Yeah, I noticed that you started
+67:58 
+
+67:58 the top right
+68:02 
+
+68:02 side of the card is where you started at
+68:04 
+
+68:04 zero then you went down and then you
+68:05 
+
+68:05 came across again to the top
+68:07 
+
+68:07 >> yes, yes, yes.
+68:09 
+
+68:09 Yes, that's correct.
+68:12 
+
+68:12 >> The card dictates how how how we
+68:19 
+
+68:19 Which one would be zero and which one
+68:20 
+
+68:20 would be three?
+68:23 
+
+68:23 So I'm asking if if the card I noticed
+68:25 
+
+68:25 the card had a sticker but I couldn't
+68:27 
+
+68:27 see clearly what was marked here. So on
+68:29 
+
+68:29 the card they tell you which which one
+68:31 
+
+68:31 of the
+68:33 
+
+68:33 which group of eight bit pins
+68:35 
+
+68:35 would be zero
+68:36 
+
+68:36 >> right, right, right. That's a that's a
+68:37 
+
+68:37 that's a very good question. The
+68:39 
+
+68:39 labeling Ah.
+68:41 
+
+68:41 The labeling is is
+68:44 
+
+68:44 is probably they not give justice to the
+68:50 
+
+68:50 to what
+68:51 
+
+68:51 that question was. And that's a good
+68:52 
+
+68:52 question is
+68:53 
+
+68:53 when you look back at the card and the
+68:55 
+
+68:55 question is which one is going to be
+68:56 
+
+68:56 zero, which one will be one, and which
+68:58 
+
+68:58 one is going to be two. All right? We
+68:60 
+
+68:60 started from here, we go here, we come
+69:01 
+
+69:01 here and here. Yes?
+69:03 
+
+69:03 The correct labeling sequence is
+69:06 
+
+69:06 one,
+69:07 
+
+69:07 all right, two,
+69:08 
+
+69:08 three,
+69:09 
+
+69:09 and four in this case here.
+69:13 
+
+69:13 Yeah?
+69:15 
+
+69:15 That answers that question?
+69:18 
+
+69:18 >> Yes, sir.
+69:19 
+
+69:19 Much clearer.
+69:21 
+
+69:21 >> No, this is make it much clearer.
+69:23 
+
+69:23 All right?
+69:25 
+
+69:25 One, two, you start on the first on the
+69:27 
+
+69:27 left you come down 1 2 3 4. All right?
+69:31 
+
+69:31 So if you had a address in if I can
+69:33 
+
+69:33 label this I might as well do it
+69:34 
+
+69:34 correctly. 0 dot dot 3
+69:37 
+
+69:37 To answer that question correctly, all
+69:39 
+
+69:39 right, this is the address here going to
+69:41 
+
+69:41 be the first one is going to be 0.
+69:43 
+
+69:43 0 this is going to be 0.
+69:46 
+
+69:46 to 0.7 the second one going to be 1.0 to
+69:50 
+
+69:50 1.7 your third is going to be 2.0 to 2.7
+69:54 
+
+69:54 your fourth is going to be 3.0 to 3.7
+69:57 
+
+69:57 that's the correct
+69:58 
+
+69:58 If you made any notes you can make that
+69:60 
+
+69:60 correction that's the correct sequence
+70:01 
+
+70:01 of labeling.
+70:03 
+
+70:03 So know which one goes where. 1
+70:06 
+
+70:06 start from the left 1 top bottom then
+70:08 
+
+70:08 you come over here top bottom 1 2 3 4.
+70:12 
+
+70:12 If it was just a if it was just 16-bit
+70:14 
+
+70:14 card it's straightforward with a 16-bit
+70:16 
+
+70:16 card it's going to be 0 this is going to
+70:18 
+
+70:18 be 1 if it was 0 dot dot all right?
+70:21 
+
+70:21 It was a 8-bit card you can't go wrong
+70:23 
+
+70:23 there you're only going to assign 8 bits
+70:25 
+
+70:25 here. Yeah?
+70:27 
+
+70:27 Clear?
+70:29 
+
+70:29 >> Yes sir, thank you.
+70:30 
+
+70:30 >> Good.
+70:32 
+
+70:32 1 2 3 4.
+70:35 
+
+70:35 In fact the card that you're going to be
+70:37 
+
+70:37 using in your lab is going to be a
+70:39 
+
+70:39 32-bit card.
+70:41 
+
+70:41 Uh if make it
+70:42 
+
+70:42 make it even more interested
+70:44 
+
+70:44 it's going to be a DI
+70:46 
+
+70:46 DO.
+70:47 
+
+70:47 There are cards that has one half of the
+70:50 
+
+70:50 card
+70:51 
+
+70:51 is digital input
+70:53 
+
+70:53 and the other half is digital output is
+70:55 
+
+70:55 a combination card you also have those.
+70:57 
+
+70:57 You have cards that is digital input by
+70:59 
+
+70:59 itself
+71:01 
+
+71:01 and the digital input can have
+71:06 
+
+71:06 you can have 8 bits
+71:08 
+
+71:08 16 bits
+71:10 
+
+71:10 32 bits
+71:12 
+
+71:12 DIs. All right?
+71:14 
+
+71:14 You can have the DO similarly 8 16 32
+71:18 
+
+71:18 you can also have cards are called DI
+71:20 
+
+71:20 DO.
+71:21 
+
+71:21 All right where we have the card split
+71:23 
+
+71:23 into two halves here
+71:25 
+
+71:25 all right?
+71:26 
+
+71:26 With the 16 bits here is DI and 16 bits
+71:30 
+
+71:30 on this case here eight and eight.
+71:33 
+
+71:33 All right, eight and eight is digital
+71:35 
+
+71:35 output one card.
+71:37 
+
+71:37 16 out
+71:38 
+
+71:38 16 in on one card. That's when you have
+71:41 
+
+71:41 minimum space. Sometimes they design
+71:42 
+
+71:42 these project these cards and
+71:44 
+
+71:44 manufacture
+71:46 
+
+71:46 and they have limited space inside of
+71:48 
+
+71:48 the panel.
+71:49 
+
+71:49 Instead of using two cards, they use one
+71:51 
+
+71:51 card with a digital input on one half
+71:53 
+
+71:53 and digital output on the other half.
+71:55 
+
+71:55 But just to let you know they are if I
+71:57 
+
+71:57 go through the catalog with you and I
+71:59 
+
+71:59 think it's an opportunity time to show
+71:60 
+
+71:60 you a catalog of what they have
+72:03 
+
+72:03 in terms of cards. So bear with me one
+72:05 
+
+72:05 minute.
+72:06 
+
+72:06 It can be very complicated
+72:08 
+
+72:08 but
+72:09 
+
+72:09 in terms of the catalog if you know what
+72:11 
+
+72:11 you're looking for is very simple. You
+72:14 
+
+72:14 just go to what you want in the catalog.
+72:17 
+
+72:17 And let me pull this up very quickly and
+72:19 
+
+72:19 then we wrap up here for this evening.
+72:23 
+
+72:23 [snorts]
+72:24 
+
+72:24 I'm going to open the the program
+72:28 
+
+72:28 and show you that when you're designing
+72:29 
+
+72:29 your project
+72:31 
+
+72:31 where you look where are you looking for
+72:35 
+
+72:35 your your your
+72:37 
+
+72:37 model numbers very important in your
+72:39 
+
+72:39 hardware configuration.
+72:41 
+
+72:41 All right, let me just share the screen
+72:42 
+
+72:42 here with you.
+72:48 
+
+72:48 All right, this is your hardware here
+72:50 
+
+72:50 before you could
+72:51 
+
+72:51 assign
+72:52 
+
+72:52 into the PLC the CPU of your PLC.
+72:56 
+
+72:56 All right, you see here they have a
+72:58 
+
+72:58 order number here. You guys are seeing
+72:60 
+
+72:60 my screen?
+73:02 
+
+73:02 >> Yes, sir.
+73:03 
+
+73:03 >> Yes, sir.
+73:03 
+
+73:03 >> Right on your right hand side here
+73:06 
+
+73:06 on the right hand side here
+73:09 
+
+73:09 is your catalog. All right,
+73:11 
+
+73:11 that's your catalog there. And if I open
+73:14 
+
+73:14 this catalog, you're going to understand
+73:16 
+
+73:16 if you don't know what you're looking
+73:17 
+
+73:17 for, you can be extremely confused. But
+73:19 
+
+73:19 at least you do it one or two times you
+73:21 
+
+73:21 know what you're looking for and what
+73:23 
+
+73:23 your project requirement is
+73:25 
+
+73:25 and then you go straight to what you
+73:26 
+
+73:26 want. So this is a semantic 300. This is
+73:28 
+
+73:28 a station we are working with.
+73:30 
+
+73:30 All right, this here.
+73:34 
+
+73:34 All right.
+73:35 
+
+73:35 I open this up.
+73:37 
+
+73:37 And in this station here, I can choose
+73:39 
+
+73:39 my CPU here.
+73:41 
+
+73:41 You see there are different type. I will
+73:42 
+
+73:42 choose this CPU.
+73:44 
+
+73:44 right.
+73:46 
+
+73:46 I click the plus button and I have
+73:49 
+
+73:49 sometimes you go hundreds of them. You
+73:51 
+
+73:51 notice here the list is very long, yes?
+73:56 
+
+73:56 But it is the list of CPU.
+73:58 
+
+73:58 But then all I wanted is for my model
+73:60 
+
+73:60 number, you may not see this here, is a
+74:02 
+
+74:02 CPU
+74:03 
+
+74:03 315-2DP.
+74:05 
+
+74:05 That's my model number. That's what I'm
+74:07 
+
+74:07 looking for.
+74:08 
+
+74:08 So I go to 315-2DP,
+74:11 
+
+74:11 which is this guy here.
+74:12 
+
+74:12 And then I have another series of them
+74:14 
+
+74:14 that Siemens produces. You all right?
+74:17 
+
+74:17 Then to know which one I wanted,
+74:19 
+
+74:19 I have to go to the serial number here,
+74:22 
+
+74:22 which is C6ES73152AG10.
+74:27 
+
+74:27 All right? 2AG10
+74:29 
+
+74:29 Q
+74:32 
+
+74:32 No, OABO, sorry. That's the one there.
+74:34 
+
+74:34 And I have to select that. But then I
+74:36 
+
+74:36 have two versions of it.
+74:38 
+
+74:38 And I have to check the version number
+74:40 
+
+74:40 that I have. And I have version
+74:46 
+
+74:46 two.
+74:47 
+
+74:47 All right, 2.2.6. And then when I choose
+74:49 
+
+74:49 this here, I double click, then this
+74:51 
+
+74:51 goes into my project.
+74:52 
+
+74:52 All right? So I don't want to exchange
+74:54 
+
+74:54 it because it's already set up.
+74:56 
+
+74:56 But that's just for the CPU to set up
+74:58 
+
+74:58 your program.
+74:59 
+
+74:59 Then you have to look for
+75:02 
+
+75:02 We get back to this, by the way. Don't
+75:03 
+
+75:03 don't don't panic too much
+75:05 
+
+75:05 uh to the end of the course. We come
+75:06 
+
+75:06 back to to PLCs.
+75:09 
+
+75:09 Um
+75:10 
+
+75:10 I need to look for the analog the
+75:12 
+
+75:12 digital input cards.
+75:14 
+
+75:14 So to look for the digital input card, I
+75:16 
+
+75:16 will go straight because to save me
+75:17 
+
+75:17 time, I know that it's on the SM 300.
+75:20 
+
+75:20 All right? Under this here.
+75:22 
+
+75:22 So I need to see which specific ones. I
+75:24 
+
+75:24 hit the plus button and I go to digital
+75:26 
+
+75:26 input.
+75:27 
+
+75:27 All right? And you see I have a numerous
+75:29 
+
+75:29 number of them here with different
+75:30 
+
+75:30 voltages, different uh
+75:33 
+
+75:33 number of bits here. I have a 16 bit
+75:35 
+
+75:35 here.
+75:36 
+
+75:36 I have a
+75:37 
+
+75:37 32 bit here. I have a 18
+75:40 
+
+75:40 you know.
+75:41 
+
+75:41 Then I have the digital input output
+75:43 
+
+75:43 here
+75:44 
+
+75:44 with another series of them.
+75:46 
+
+75:46 So
+75:47 
+
+75:47 to look for the one that I have here
+75:50 
+
+75:50 which is my digital input
+75:53 
+
+75:53 I am looking for
+75:55 
+
+75:55 1 BLO 00A
+75:58 
+
+75:58 I'm looking for 32 bits.
+76:01 
+
+76:01 All right, I know it's 32 bits. I have
+76:02 
+
+76:02 to go straight under the 32 here this
+76:05 
+
+76:05 series of 32s. You're seeing 32s here?
+76:08 
+
+76:08 Yes?
+76:09 
+
+76:09 Yes or no?
+76:11 
+
+76:11 >> Yes sir.
+76:13 
+
+76:13 >> Yes sir.
+76:13 
+
+76:13 >> right.
+76:14 
+
+76:14 All right. This this here what's here?
+76:15 
+
+76:15 These are the 32s here. Sorry, I know
+76:17 
+
+76:17 I'm jumping
+76:19 
+
+76:19 and you guys have to follow because I've
+76:20 
+
+76:20 seen this before. It's familiar to me.
+76:23 
+
+76:23 You know
+76:24 
+
+76:24 it can be a bit misleading in terms of
+76:25 
+
+76:25 you understand everything here. But if
+76:27 
+
+76:27 you notice there's a number 32 there.
+76:28 
+
+76:28 Yes or no?
+76:32 
+
+76:32 Yes?
+76:32 
+
+76:32 >> Yes sir.
+76:33 
+
+76:33 >> Yes sir.
+76:34 
+
+76:34 >> Right. So what I'm also need to there
+76:35 
+
+76:35 are there are two types of 32 bits. I
+76:38 
+
+76:38 have 124s input
+76:41 
+
+76:41 and I have a AC 200 120 and I have a DC
+76:44 
+
+76:44 24.
+76:45 
+
+76:45 I need now to differentiate which one of
+76:47 
+
+76:47 the two
+76:49 
+
+76:49 24 volts I'm using. Definitely it's not
+76:51 
+
+76:51 a 110 a 120 volt.
+76:54 
+
+76:54 So I have to look for my model number
+76:55 
+
+76:55 which is a I BLO O AA O.
+76:59 
+
+76:59 So I need to look on this here. I click
+77:01 
+
+77:01 on that and see come down at the bottom
+77:02 
+
+77:02 here.
+77:06 
+
+77:06 Here is my model number here.
+77:09 
+
+77:09 I BLO O AA O and I'm just check to make
+77:13 
+
+77:13 sure that's what it is. Yes I BLO O AA
+77:16 
+
+77:16 O.
+77:17 
+
+77:17 That's my you know you got to see it on
+77:19 
+
+77:19 your screen but you have to do that in
+77:20 
+
+77:20 your lab.
+77:21 
+
+77:21 All right? So that's the correct one.
+77:23 
+
+77:23 That's how I know which one I need to
+77:24 
+
+77:24 select.
+77:26 
+
+77:26 But the others are different. You see
+77:27 
+
+77:27 this one is a I B L 80
+77:30 
+
+77:30 This guy here is a I E L. You notice the
+77:33 
+
+77:33 numbers are changing the model numbers
+77:35 
+
+77:35 are changing as click on them?
+77:37 
+
+77:37 Yes or no?
+77:39 
+
+77:39 >> Yes sir.
+77:39 
+
+77:39 >> Yes sir.
+77:41 
+
+77:41 >> Yes sir.
+77:41 
+
+77:41 >> right.
+77:42 
+
+77:42 So that's how you need to select when
+77:44 
+
+77:44 you're designing your project. Remember
+77:46 
+
+77:46 your central processing unit, he don't
+77:48 
+
+77:48 have he's inanimate, he don't have any
+77:50 
+
+77:50 life.
+77:51 
+
+77:51 He's not seeing like you and me.
+77:53 
+
+77:53 He don't know what is connected to him
+77:54 
+
+77:54 at the back here.
+77:57 
+
+77:57 All right, at the back he don't know
+77:58 
+
+77:58 what is connected to him
+77:60 
+
+77:60 unless in your hardware configuration
+78:02 
+
+78:02 screen, which is this screen here,
+78:05 
+
+78:05 in this screen you are putting in your
+78:07 
+
+78:07 modules and that you're using, you have
+78:09 
+
+78:09 to put them in here.
+78:10 
+
+78:10 That's how he knows. Then you compile
+78:12 
+
+78:12 it.
+78:13 
+
+78:13 After you do that, you have to download
+78:15 
+
+78:15 it. You know, you compile it and then
+78:17 
+
+78:17 you download it
+78:19 
+
+78:19 to your program.
+78:21 
+
+78:21 So
+78:23 
+
+78:23 all that you save and you compile and
+78:25 
+
+78:25 then you download it.
+78:26 
+
+78:26 This is your computer screen you're
+78:28 
+
+78:28 working off of here. That's the
+78:29 
+
+78:29 software. You need to connect your cable
+78:32 
+
+78:32 to the CPU
+78:33 
+
+78:33 and then you download everything to the
+78:35 
+
+78:35 CPU. That's how the CPU knows he's
+78:37 
+
+78:37 talking to this specific model
+78:40 
+
+78:40 of input card and by knowing that model
+78:43 
+
+78:43 of the input card, he knows he has to
+78:45 
+
+78:45 assign
+78:46 
+
+78:46 32 bits in the memory addressing. He
+78:48 
+
+78:48 knows he has to assign 32 bits.
+78:51 
+
+78:51 All right, on the memory area that could
+78:53 
+
+78:53 accommodate 32 inputs.
+78:55 
+
+78:55 That's how he knows.
+78:57 
+
+78:57 And you have to do that via the hardware
+78:58 
+
+78:58 configuration
+78:60 
+
+78:60 where you set up your project in there.
+79:03 
+
+79:03 Uh you guys are following? Are you
+79:04 
+
+79:04 clear?
+79:07 
+
+79:07 Any question?
+79:09 
+
+79:09 >> Yes sir.
+79:12 
+
+79:12 >> All right. So this is what we're going
+79:14 
+
+79:14 to do. We're going to stop for today
+79:16 
+
+79:16 and we continue next week uh
+79:19 
+
+79:19 Tuesday.
+79:20 
+
+79:20 We go into
+79:22 
+
+79:22 topic called
+79:24 
+
+79:24 when we finish
+79:26 
+
+79:26 we move on to safety on Factories Act.
+79:30 
+
+79:30 There's a section that we missed at the
+79:31 
+
+79:31 beginning on transmission.
+79:34 
+
+79:34 We deal with we did power generation,
+79:35 
+
+79:35 but we never did transmission. It's a
+79:37 
+
+79:37 very short one.
+79:38 
+
+79:38 We do some transmission on your
+79:40 
+
+79:40 substation.
+79:41 
+
+79:41 And then we get back to industrial and
+79:43 
+
+79:43 hopefully that takes you down to the end
+79:45 
+
+79:45 um when your preparation for your final
+79:47 
+
+79:47 exam in December. We have a few more
+79:49 
+
+79:49 sessions so we just need to move on.
+79:51 
+
+79:51 All right, so if there's no more
+79:52 
+
+79:52 question, remember you have a project
+79:54 
+
+79:54 that you got to work on and submit.
+79:56 
+
+79:56 It's coming up.
+79:58 
+
+79:58 And again your submission
+80:01 
+
+80:01 >> Sorry sir, sorry to interrupt you. Um
+80:03 
+
+80:03 concerning that project, do we have to
+80:05 
+
+80:05 actually build a physical model or like
+80:08 
+
+80:08 um
+80:10 
+
+80:10 do it using one of those softwares?
+80:13 
+
+80:13 >> Which project you talking about? We're
+80:14 
+
+80:14 talking about your circuit circuit?
+80:16 
+
+80:16 >> Yeah.
+80:17 
+
+80:17 Yes sir.
+80:19 
+
+80:19 >> Your circuit, you have to design that.
+80:22 
+
+80:22 All right, you have to actually build
+80:24 
+
+80:24 those circuits. The group that has ring
+80:28 
+
+80:28 group that has radial
+80:30 
+
+80:30 all right, spur
+80:31 
+
+80:31 all those four the four groups one is a
+80:34 
+
+80:34 there are two spur circuits.
+80:36 
+
+80:36 You have to build that, yeah?
+80:39 
+
+80:39 You have to build this is not write up
+80:41 
+
+80:41 anymore. You have to build design and
+80:43 
+
+80:43 build those circuits. There's a
+80:44 
+
+80:44 requirement where you have to have oh
+80:46 
+
+80:46 socket outlets, you have to have circuit
+80:47 
+
+80:47 breakers, you have to have your correct
+80:49 
+
+80:49 cables, you have to have a lighting in
+80:51 
+
+80:51 there, a switch with a light. You have
+80:53 
+
+80:53 to do all your resistance check, all
+80:55 
+
+80:55 your voltage check. You design that, you
+80:58 
+
+80:58 present your
+80:59 
+
+80:59 not more than this is not going to be
+81:00 
+
+81:00 more than 15 minutes. If you don't go
+81:03 
+
+81:03 beyond that there's not too much to
+81:04 
+
+81:04 present.
+81:05 
+
+81:05 The group the whoever is presenting I
+81:07 
+
+81:07 need to see pictures of the entire group
+81:09 
+
+81:09 participating in the design
+81:12 
+
+81:12 of the project and then you do a write
+81:13 
+
+81:13 up and you submit.
+81:15 
+
+81:15 Presentation write up for no first thing
+81:18 
+
+81:18 your design and build
+81:20 
+
+81:20 presentation submission.
+81:24 
+
+81:24 So you have to purchase some material
+81:25 
+
+81:25 there.
+81:26 
+
+81:26 Yep, am I clear with that?
+81:28 
+
+81:28 >> Yes sir, just wanted to clarify that
+81:31 
+
+81:31 before.
+81:32 
+
+81:32 Thank you sir.
+81:33 
+
+81:33 >> Right right. So I need again it is a
+81:36 
+
+81:36 responsibility of the group leader that
+81:38 
+
+81:38 when you submit your project into
+81:40 
+
+81:40 Moodle, your write up into Moodle. The
+81:42 
+
+81:42 names as on your project write-up are
+81:45 
+
+81:45 persons who put participated in that
+81:47 
+
+81:47 project. If nobody participates in a
+81:49 
+
+81:49 project like the previous one,
+81:51 
+
+81:51 your score is going to be zero. All
+81:53 
+
+81:53 right, am I clear with that again?
+81:56 
+
+81:56 >> Yes, sir.
+81:57 
+
+81:57 >> Good.
+81:60 
+
+81:60 So remember again, you have to buy the
+82:02 
+
+82:02 components,
+82:04 
+
+82:04 build,
+82:06 
+
+82:06 design your project,
+82:08 
+
+82:08 put it on a
+82:09 
+
+82:09 piece of board, either whiteboard or
+82:10 
+
+82:10 apply
+82:13 
+
+82:13 very with the requirement that is in
+82:15 
+
+82:15 your Moodle page,
+82:17 
+
+82:17 test it, and you you do a presentation,
+82:20 
+
+82:20 a very short presentation,
+82:22 
+
+82:22 and then you do a submission.
+82:24 
+
+82:24 All right? That's what that project
+82:26 
+
+82:26 entails. Am I clear?
+82:30 
+
+82:30 >> Yes, sir.
+82:31 
+
+82:31 >> Yes, sir.
+82:32 
+
+82:32 >> Yes? Yes, good.
+82:34 
+
+82:34 >> Yes.
+82:35 
+
+82:35 >> One question. Sir, when will we be able
+82:37 
+
+82:37 to go over the paper?
+82:40 
+
+82:40 >> What's that? How you're able to
+82:42 
+
+82:42 >> When are like
+82:44 
+
+82:44 like if we'll be able to go through the
+82:45 
+
+82:45 paper with us, the test paper we had
+82:47 
+
+82:47 previously?
+82:48 
+
+82:48 >> You you we will probably do it on
+82:50 
+
+82:50 another session on another day.
+82:54 
+
+82:54 Just remind me on that though, because
+82:56 
+
+82:56 there is a high probability that By the
+82:58 
+
+82:58 way, the test was very simple. I assume
+83:00 
+
+83:00 everybody get over 90% on that test.
+83:06 
+
+83:06 There's a high probability that there
+83:08 
+
+83:08 may be a question coming back into your
+83:10 
+
+83:10 final exam
+83:11 
+
+83:11 from your paper.
+83:14 
+
+83:14 All right, is it the consensus of the
+83:15 
+
+83:15 class that the test was very simple?
+83:20 
+
+83:20 >> was hard, but it was very long. There
+83:23 
+
+83:23 was a lot to
+83:25 
+
+83:25 It was
+83:26 
+
+83:26 at least
+83:31 
+
+83:31 I wrote as much as I could have.
+83:33 
+
+83:33 >> [laughter]
+83:34 
+
+83:34 >> What's that?
+83:35 
+
+83:35 >> It's a lot. It was it was a lot to
+83:39 
+
+83:39 to put on paper.
+83:41 
+
+83:41 Every single question required a
+83:43 
+
+83:43 detailed answer, more of this, so
+83:45 
+
+83:45 >> All right. So, so Travon, you know, your
+83:48 
+
+83:48 second year, so you're again I welcome
+83:49 
+
+83:49 you to the university.
+83:51 
+
+83:51 All right?
+83:53 
+
+83:53 You have to write fast and you have to
+83:54 
+
+83:54 write sensible stuff in your paper.
+83:56 
+
+83:56 So, that's how you test and you separate
+83:58 
+
+83:58 the men from the boys.
+84:03 
+
+84:03 >> Fair enough, sir. I enjoyed the test.
+84:06 
+
+84:06 >> I it was not difficult. It it the
+84:08 
+
+84:08 questions that of them was long-worded,
+84:11 
+
+84:11 especially the PV question. But when you
+84:13 
+
+84:13 really actually understand that
+84:15 
+
+84:15 question, that's like a class a standard
+84:17 
+
+84:17 four question or a form one question,
+84:19 
+
+84:19 nothing difficult with it.
+84:21 
+
+84:21 Subtraction and addition.
+84:22 
+
+84:22 Similarly, the energy calculation is
+84:25 
+
+84:25 just you the energy calculation I put a
+84:27 
+
+84:27 lot of of of things here that's to keep
+84:30 
+
+84:30 your concentration level going.
+84:32 
+
+84:32 Each section there was a seven or eight
+84:34 
+
+84:34 you have to
+84:35 
+
+84:35 to to work out that add up and design a
+84:37 
+
+84:37 little bit differently so it tests you
+84:39 
+
+84:39 differently.
+84:40 
+
+84:40 All right? To keep you concentrating on
+84:42 
+
+84:42 each one of them.
+84:44 
+
+84:44 You see,
+84:45 
+
+84:45 again in industry, guys who are working
+84:47 
+
+84:47 in industry understand what I'm saying
+84:49 
+
+84:49 is that you're under tremendous pressure
+84:51 
+
+84:51 in industrial especially in
+84:53 
+
+84:53 manufacturing in a plant that is
+84:54 
+
+84:54 electrical engineers to be at some point
+84:57 
+
+84:57 in time in their career.
+84:58 
+
+84:58 There's a lot relying on the shoulders
+85:01 
+
+85:01 of electrical engineers and you have to
+85:02 
+
+85:02 be thinking quickly.
+85:05 
+
+85:05 All right?
+85:06 
+
+85:06 On your feet
+85:07 
+
+85:07 at all hours of the day and the night
+85:10 
+
+85:10 to keep your operation running.
+85:13 
+
+85:13 And the difference between a successful
+85:14 
+
+85:14 operation and a failing operation is the
+85:16 
+
+85:16 difference is made by the electrical
+85:18 
+
+85:18 engineer or the person who has that
+85:20 
+
+85:20 electrical knowledge in that plant,
+85:22 
+
+85:22 believe it or not.
+85:23 
+
+85:23 Yeah? All right. We do to 11:00 we do
+85:27 
+
+85:27 that another day.
+85:30 
+
+85:30 But uh before your final exam, just
+85:32 
+
+85:32 remind me on that. All right? So, that's
+85:34 
+
+85:34 it for this evening guys.
+85:36 
+
+85:36 We reach again next week Tuesday.

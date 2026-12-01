@@ -1,0 +1,6250 @@
+00:00 Good afternoon class. Um it's 5:00 and
+00:04 
+
+00:04 we will begin today's session.
+00:09 
+
+00:09 All right. So
+00:13 
+
+00:13 want to start today's session with a new
+00:15 
+
+00:15 topic
+00:17 
+
+00:17 called
+00:32 
+
+00:32 basically these protection systems also
+00:35 
+
+00:35 make it
+00:38 
+
+00:38 Um as a general topic, protection
+00:42 
+
+00:42 systems
+00:43 
+
+00:43 and protection systems basically
+00:47 
+
+00:47 involves
+00:50 
+
+00:50 fuses
+00:52 
+
+00:52 and earththing in all right [snorts]
+00:55 
+
+00:55 we touch on circuit breakers
+00:58 
+
+00:58 in our last session. some grouping of
+01:00 
+
+01:00 circuit breakers, you know, the air
+01:02 
+
+01:02 circuit breaker, oil, the sulfur hexa
+01:05 
+
+01:05 chloride,
+01:06 
+
+01:06 um vacuum type circuit breakers, which
+01:08 
+
+01:08 are the classes of circuit breakers.
+01:10 
+
+01:10 There are protection also, but we also
+01:12 
+
+01:12 have a protection system
+01:15 
+
+01:15 that deals within
+01:18 
+
+01:18 and fuses.
+01:21 
+
+01:21 It's very common that we, you know, we
+01:24 
+
+01:24 talk about fuse. We know a fuse protects
+01:27 
+
+01:27 a circuit. a fuse would burn if there is
+01:31 
+
+01:31 a
+01:32 
+
+01:32 over current situation.
+01:35 
+
+01:35 So
+01:38 
+
+01:38 in developing this protection system
+01:42 
+
+01:42 apart from earth and [snorts] fuses we
+01:44 
+
+01:44 need to develop
+01:46 
+
+01:46 other means of protecting sensitive
+01:48 
+
+01:48 equipment. Right? So protection system
+01:51 
+
+01:51 we talk about fuse we talk about certain
+01:53 
+
+01:53 breakers proper earthing
+01:57 
+
+01:57 and other means of protecting
+02:01 
+
+02:01 sensitive
+02:03 
+
+02:03 electronic equipment because in the
+02:05 
+
+02:05 industry when we focus on industrial
+02:07 
+
+02:07 manufacturing plants for example All
+02:10 
+
+02:10 right.
+02:20 
+
+02:20 Right. In in manufacturing plants,
+02:29 
+
+02:29 you have very sensitive equipment
+02:33 
+
+02:33 that requires
+02:36 
+
+02:36 protection from over current, over
+02:38 
+
+02:38 voltage.
+02:40 
+
+02:40 brown oats, spikes,
+02:44 
+
+02:44 you know, low voltage
+02:46 
+
+02:46 of that sort.
+02:49 
+
+02:49 And whereas circuit breakers has its own
+02:52 
+
+02:52 function
+02:54 
+
+02:54 in those
+02:57 
+
+02:57 in those plants, fuses has its own
+02:60 
+
+02:60 function.
+03:02 
+
+03:02 own function in terms of protection.
+03:06 
+
+03:06 We have also industries also implement
+03:10 
+
+03:10 things like uninterrupted power supply
+03:13 
+
+03:13 or what we refer to commonly as UPS
+03:17 
+
+03:17 or UPS system.
+03:19 
+
+03:19 Basically where we run our electronics
+03:23 
+
+03:23 or very sensitive equipment off of a
+03:25 
+
+03:25 battery source. All right.
+03:29 
+
+03:29 So it basically
+03:32 
+
+03:32 uses our
+03:34 
+
+03:34 [snorts] alternating current
+03:37 
+
+03:37 charges the battery
+03:39 
+
+03:39 and we run the supply or sensitive
+03:42 
+
+03:42 equipment off of the batteries offer
+03:43 
+
+03:43 some form of protection. There's not a
+03:45 
+
+03:45 [snorts] a fail safe system cuz
+03:50 
+
+03:50 in my experience I've also seen PLC
+03:54 
+
+03:54 programmable logic controllers
+03:57 
+
+03:57 that's connected to PLC uh oh sorry to
+03:59 
+
+03:59 UPS
+04:01 
+
+04:01 that fail.
+04:03 
+
+04:03 So [snorts] but it does help this is you
+04:06 
+
+04:06 know this is not
+04:08 
+
+04:08 guaranteed 100%.
+04:11 
+
+04:11 But it will guarantee that if you have
+04:12 
+
+04:12 it on the raw supply or your main power
+04:14 
+
+04:14 supply in industrial equipment but
+04:16 
+
+04:16 especially you're starting large motors
+04:18 
+
+04:18 in a plant that will send a lot of spike
+04:20 
+
+04:20 through the system or you know the high
+04:22 
+
+04:22 current demand there's a dip it creates
+04:26 
+
+04:26 a lot more havoc on on sensitive
+04:28 
+
+04:28 equipment.
+04:30 
+
+04:30 So
+04:32 
+
+04:32 protection will also have [snorts] UPS.
+04:36 
+
+04:36 We have voltage regulators.
+04:39 
+
+04:39 All right. Also very common the
+04:42 
+
+04:42 regulator voltage and surge surge
+04:44 
+
+04:44 protection.
+04:46 
+
+04:46 So at the outlet this is very common
+04:49 
+
+04:49 that you have a surge protector there
+04:51 
+
+04:51 that you plugged in your computers or
+04:54 
+
+04:54 again sensitive equipment into.
+04:58 
+
+04:58 And those surge protectors will have
+05:00 
+
+05:00 inside of their circuit
+05:03 
+
+05:03 components that will fail
+05:06 
+
+05:06 when there's a surge or spike that comes
+05:10 
+
+05:10 through the system. You know, usually be
+05:13 
+
+05:13 in the form of a verista
+05:16 
+
+05:16 and the verista when when this is
+05:17 
+
+05:17 working it is open circuit.
+05:20 
+
+05:20 When the verista fails a short circuit
+05:24 
+
+05:24 across the verista and then that
+05:26 
+
+05:26 shortcut that short circuit blows the
+05:29 
+
+05:29 fuse.
+05:32 
+
+05:32 Common mistake in surge protection when
+05:34 
+
+05:34 when persons are repairing them they
+05:37 
+
+05:37 find that if they check yes the fuse
+05:39 
+
+05:39 burn on a surge protector easy just
+05:42 
+
+05:42 going to replace the fuse but what
+05:44 
+
+05:44 happens is that they check what caused
+05:47 
+
+05:47 the fuse to burn.
+05:49 
+
+05:49 All right.
+05:51 
+
+05:51 And never check that the barista in the
+05:53 
+
+05:53 circuit is now short shorted. And by
+05:56 
+
+05:56 repairing that fuse
+05:59 
+
+05:59 or replacing it and you plug that in,
+06:02 
+
+06:02 you damage your entire circuitry because
+06:04 
+
+06:04 of that short that was existing
+06:06 
+
+06:06 on the Verista which is designed to work
+06:09 
+
+06:09 the way it is.
+06:11 
+
+06:11 All right. You have frequency variation.
+06:14 
+
+06:14 All right.
+06:16 
+
+06:16 You have a lot of frequency variation.
+06:17 
+
+06:17 we have phase sequence. Now on frequency
+06:21 
+
+06:21 variations
+06:23 
+
+06:23 here you're on your you're expecting
+06:26 
+
+06:26 that [snorts]
+06:30 
+
+06:30 on the utility side or if you're using
+06:32 
+
+06:32 standby generators for example
+06:35 
+
+06:35 your governor control
+06:37 
+
+06:37 would monitor that frequency all right
+06:40 
+
+06:40 and regulate that frequency by adjusting
+06:43 
+
+06:43 the speed of the of the generator.
+06:46 
+
+06:46 So you need to control frequency. You
+06:48 
+
+06:48 don't really do not want variations much
+06:50 
+
+06:50 variation in frequency. All right. And
+06:54 
+
+06:54 that's control on the utility side on
+06:56 
+
+06:56 the generator
+06:57 
+
+06:57 via the governor control system.
+07:01 
+
+07:01 Then we have phase sequence
+07:04 
+
+07:04 errors. All right. And this is a very
+07:06 
+
+07:06 interesting one very useful
+07:10 
+
+07:10 but it's very very interesting. phase
+07:12 
+
+07:12 sequence protection.
+07:16 
+
+07:16 And you'll mostly find this when you're
+07:18 
+
+07:18 doing new installation or major
+07:21 
+
+07:21 modification
+07:23 
+
+07:23 to existing installation.
+07:26 
+
+07:26 All right? meaning that you're adding a
+07:29 
+
+07:29 generator to your bus bar that was
+07:33 
+
+07:33 existing in your in your operation.
+07:36 
+
+07:36 [snorts] And you need to ensure that
+07:38 
+
+07:38 your generator
+07:42 
+
+07:42 red, yellow, blue phases, that's
+07:44 
+
+07:44 three-phase generators or what we refer
+07:46 
+
+07:46 to in parallel as your line one, line
+07:48 
+
+07:48 two, and line three. 415 volts
+07:52 
+
+07:52 that is supplying power.
+07:56 
+
+07:56 Those three phases are correctly
+07:58 
+
+07:58 connected to the bus bar. Red, yellow,
+08:02 
+
+08:02 blue phases or line one, line two, and
+08:05 
+
+08:05 line three. All right. Now what happens
+08:08 
+
+08:08 now is in in in in more I've seen it in
+08:12 
+
+08:12 more recent in installation newer
+08:14 
+
+08:14 installation phrase the phase sequence
+08:16 
+
+08:16 they are a a device basically that the
+08:19 
+
+08:19 manufacturers now manufacture phase
+08:22 
+
+08:22 sequence devices to protect against such
+08:26 
+
+08:26 errors in the system. Meaning that
+08:29 
+
+08:29 before your main circuit breaker,
+08:32 
+
+08:32 all right, could close that's coming
+08:34 
+
+08:34 from your bus bar
+08:37 
+
+08:37 to the main circuit breaker. All right,
+08:40 
+
+08:40 before that breaker to close to supply
+08:41 
+
+08:41 power to the equipment, the phase
+08:44 
+
+08:44 sequence relay, something referred to as
+08:46 
+
+08:46 a phase sequence relay, will monitor
+08:49 
+
+08:49 that the phases are correct.
+08:52 
+
+08:52 And unless the phases are correct, it
+08:54 
+
+08:54 will not allow
+08:57 
+
+08:57 the circuit breaker to close and create
+09:00 
+
+09:00 serious problems in your operation.
+09:03 
+
+09:03 Meaning that you don't want to switch
+09:04 
+
+09:04 between your live your L1 and the L2 or
+09:07 
+
+09:07 switch between your live and new sorry
+09:10 
+
+09:10 your red or your blue phase or your
+09:13 
+
+09:13 yellow or blue phase.
+09:15 
+
+09:15 You know
+09:17 
+
+09:17 the reason why
+09:20 
+
+09:20 those are that's very critical in
+09:21 
+
+09:21 industrial application phase sequence
+09:23 
+
+09:23 protection.
+09:26 
+
+09:26 You have screw compressors for example,
+09:30 
+
+09:30 screw compressors that could only run
+09:32 
+
+09:32 like ammonia compressors, big air
+09:34 
+
+09:34 compressors
+09:36 
+
+09:36 that
+09:38 
+
+09:38 the principal operation that uses a
+09:40 
+
+09:40 screw
+09:41 
+
+09:41 screw type principle to generate the air
+09:45 
+
+09:45 or to compress the air
+09:48 
+
+09:48 and if you run them in the wrong
+09:52 
+
+09:52 direction meaning that it's very common
+09:55 
+
+09:55 I go on my screen. All right. It's very
+09:57 
+
+09:57 common that usually with motos, if I
+10:00 
+
+10:00 refer first to motors,
+10:03 
+
+10:03 this is your line power here from your
+10:06 
+
+10:06 generator. L1, L2, L3, your red, yellow,
+10:10 
+
+10:10 blue face. The old convention,
+10:19 
+
+10:19 your red, yellow, blue faces. and we are
+10:22 
+
+10:22 supplying power
+10:24 
+
+10:24 and and this power is going to a motor
+10:27 
+
+10:27 M.
+10:29 
+
+10:29 And if you're connecting your source to
+10:30 
+
+10:30 the motor, the motor is supposed to to
+10:33 
+
+10:33 rotate clockwise
+10:35 
+
+10:35 and you find that your motor is rotating
+10:37 
+
+10:37 anticlockwise.
+10:39 
+
+10:39 All right. Usually what you would do is
+10:42 
+
+10:42 you switch the faces that you connect to
+10:45 
+
+10:45 your motor. All right. Into your
+10:48 
+
+10:48 terminal box. So you interchange the
+10:51 
+
+10:51 main the supply phases. If you're
+10:54 
+
+10:54 working in the opposite direction, you
+10:56 
+
+10:56 connect this switch the phase and then
+10:58 
+
+10:58 of course you'll start to get the motor
+10:60 
+
+10:60 rotating in the correct direction.
+11:03 
+
+11:03 That's very common. If for example you
+11:05 
+
+11:05 never label your cable properly, not
+11:08 
+
+11:08 very common, sorry. If you don't label
+11:09 
+
+11:09 cable properly and you make a connection
+11:11 
+
+11:11 and you find that motor running in the
+11:13 
+
+11:13 wrong direction, you could get away with
+11:15 
+
+11:15 it with a motor.
+11:18 
+
+11:18 But with screw compressors,
+11:21 
+
+11:21 all right, that only allows you to run
+11:23 
+
+11:23 in one direction. And if you ever
+11:25 
+
+11:25 reverse the phases on that, you wreck
+11:28 
+
+11:28 that compressor.
+11:30 
+
+11:30 Then is when you have your phase
+11:31 
+
+11:31 sequence really
+11:33 
+
+11:33 that that is of extreme importance
+11:38 
+
+11:38 in a plant and the operation
+11:42 
+
+11:42 and I can speak of one incident for you
+11:45 
+
+11:45 guys just for just for for you know we
+11:48 
+
+11:48 emphasize this point here.
+11:51 
+
+11:51 I remember a couple years ago
+11:55 
+
+11:55 there was a German company that
+11:58 
+
+11:58 that we were working with to build a
+12:00 
+
+12:00 brand new plant we call a green field
+12:02 
+
+12:02 project, new manufacturing plant. All
+12:05 
+
+12:05 right.
+12:08 
+
+12:08 And
+12:10 
+
+12:10 it was we had the plant running
+12:14 
+
+12:14 before we could have switch over to the
+12:15 
+
+12:15 utility.
+12:17 
+
+12:17 All right. [snorts]
+12:19 
+
+12:19 We made sure that we connect everything
+12:20 
+
+12:20 connect up. We had a generator running
+12:22 
+
+12:22 the operation because the utility
+12:23 
+
+12:23 section of the plant
+12:26 
+
+12:26 the wiring for that was never complete.
+12:27 
+
+12:27 This is a multi-million dollar
+12:29 
+
+12:29 operation.
+12:31 
+
+12:31 So every phase on the generator that
+12:33 
+
+12:33 we're supplying, we're running the plant
+12:34 
+
+12:34 off of a generator was a one megawatt
+12:37 
+
+12:37 generator. All right. Everything was
+12:41 
+
+12:41 fine. supply the main distribution um
+12:45 
+
+12:45 system
+12:46 
+
+12:46 line one L2 L3 everything good
+12:49 
+
+12:49 compressors everything running fine
+12:53 
+
+12:53 at this stage of the project when the
+12:56 
+
+12:56 contractor had finished the utility side
+12:59 
+
+12:59 of the wiring
+13:01 
+
+13:01 basically and they're ready to connect
+13:05 
+
+13:05 the utility all right power
+13:10 
+
+13:10 and let me start up the operation.
+13:12 
+
+13:12 Basically, we close the breaker. The
+13:14 
+
+13:14 main breaker from the bus bar, we close
+13:17 
+
+13:17 the breaker. But after the after the
+13:19 
+
+13:19 main bus bar, it goes into a control
+13:21 
+
+13:21 room.
+13:22 
+
+13:22 Into this control room, we have the
+13:24 
+
+13:24 distribution board. It goes to another
+13:26 
+
+13:26 isolating isolating breaker. But here we
+13:30 
+
+13:30 have a phase sequence
+13:32 
+
+13:32 relay.
+13:34 
+
+13:34 The Germans had wired this in a phase
+13:38 
+
+13:38 sequence really. And from here on all
+13:40 
+
+13:40 equipment basically are connected.
+13:42 
+
+13:42 Multi-million dollars worth of
+13:43 
+
+13:43 equipment.
+13:46 
+
+13:46 And so the generator was disconnected.
+13:50 
+
+13:50 All right. Utility power went into the
+13:52 
+
+13:52 bar.
+13:54 
+
+13:54 All right. Let's say this was utility
+13:56 
+
+13:56 here. 415 volts threephase.
+14:01 
+
+14:01 And this breaker close
+14:04 
+
+14:04 and nothing happened in the plant.
+14:06 
+
+14:06 There's nothing happening. No power to
+14:09 
+
+14:09 the equipment, nothing.
+14:11 
+
+14:11 We tested there was power present at one
+14:14 
+
+14:14 point. All right. And start to
+14:16 
+
+14:16 troubleshoot the system.
+14:19 
+
+14:19 And when you look at the phase sequence
+14:21 
+
+14:21 relay, it was showing an error or there
+14:25 
+
+14:25 was a red light there. Basically tells
+14:26 
+
+14:26 you there's an error when you run
+14:28 
+
+14:28 through the manual.
+14:30 
+
+14:30 There's an error.
+14:32 
+
+14:32 You know at this point in time again as
+14:34 
+
+14:34 engineers to be at some point in time in
+14:37 
+
+14:37 your career you would be under
+14:40 
+
+14:40 pressure
+14:42 
+
+14:42 all right to deliver
+14:45 
+
+14:45 power or to restore equipment to an
+14:49 
+
+14:49 operation. All right.
+14:53 
+
+14:53 Now in a case like this here for your
+14:57 
+
+14:57 experience
+14:59 
+
+14:59 you don't rush
+15:01 
+
+15:01 into anything. Trust your equipment.
+15:04 
+
+15:04 Trust your devices.
+15:07 
+
+15:07 All right? And start to troubleshoot and
+15:09 
+
+15:09 eliminate elim eliminate your errors
+15:13 
+
+15:13 professionally.
+15:15 
+
+15:15 You know you see a red light on a phase
+15:16 
+
+15:16 sequence really not because your
+15:19 
+
+15:19 managers are there. Fortunately, but by
+15:21 
+
+15:21 the way, we made the switch over on the
+15:22 
+
+15:22 weekend. I had too many people around
+15:24 
+
+15:24 there,
+15:26 
+
+15:26 you know, to plenty noise, took a time,
+15:29 
+
+15:29 and it started to investigate the reason
+15:30 
+
+15:30 why.
+15:32 
+
+15:32 All right, you read your manual and you
+15:35 
+
+15:35 you look back through and see exactly
+15:37 
+
+15:37 where your problem is. Problem is right
+15:39 
+
+15:39 here. Your main breaker is not closing.
+15:41 
+
+15:41 You have a fair sequence relay error.
+15:45 
+
+15:45 And you may want to doubt and say, "Hey,
+15:47 
+
+15:47 listen. under pressure you can you you
+15:51 
+
+15:51 know you if you're not sure about
+15:52 
+
+15:52 yourself
+15:54 
+
+15:54 you know that's why you have to
+15:55 
+
+15:55 professionally
+15:57 
+
+15:57 understand your plant understand your
+15:58 
+
+15:58 operation
+16:00 
+
+16:00 and don't be misguided by people around
+16:03 
+
+16:03 you I'm going to I mean for few of you
+16:05 
+
+16:05 guys who probably working there may be
+16:07 
+
+16:07 men who's not working in manufacturing
+16:09 
+
+16:09 operations
+16:12 
+
+16:12 the worst time is when they have people
+16:13 
+
+16:13 around you on a plant stop who have
+16:17 
+
+16:17 absolutely ly no knowledge of electrical
+16:20 
+
+16:20 systems
+16:22 
+
+16:22 but want the system to operate
+16:25 
+
+16:25 and in that way they they put tremendous
+16:29 
+
+16:29 pressure on engineers
+16:31 
+
+16:31 to ensure that the plant operates. This
+16:34 
+
+16:34 was not the case then, but they have
+16:36 
+
+16:36 seen many other cases
+16:39 
+
+16:39 where these things happen.
+16:42 
+
+16:42 And just an advice to you guys to let
+16:45 
+
+16:45 you know that you do not rush into, hey,
+16:50 
+
+16:50 listen, this phase sequence relay is
+16:52 
+
+16:52 faulty. Let me disconnect it, bypass
+16:55 
+
+16:55 this phase sequence relay. I'm just
+16:58 
+
+16:58 giving an example. It could be other
+16:59 
+
+16:59 situations
+17:01 
+
+17:01 but I've given an example here where you
+17:04 
+
+17:04 need to trust your electrical instinct
+17:07 
+
+17:07 and
+17:09 
+
+17:09 properly professionally
+17:12 
+
+17:12 troubleshoot problems. All right.
+17:16 
+
+17:16 under pressure,
+17:19 
+
+17:19 you may be started to mistrust or so I
+17:22 
+
+17:22 say not trust your instrument.
+17:27 
+
+17:27 Especially if there's a lot of noise in
+17:29 
+
+17:29 the background, people chirping, talking
+17:33 
+
+17:33 and say, "Hey, listen. Take this out of
+17:36 
+
+17:36 the circuit
+17:39 
+
+17:39 and let's see what happens." But first
+17:41 
+
+17:41 you need to ask yourself why the
+17:44 
+
+17:44 designer
+17:45 
+
+17:45 in protection system
+17:48 
+
+17:48 added
+17:50 
+
+17:50 a phase
+17:54 
+
+17:54 sequence
+17:56 
+
+17:56 protection in system.
+18:00 
+
+18:00 All right. Why did they add that? If it
+18:02 
+
+18:02 was not needed
+18:05 
+
+18:05 then it will not have been there.
+18:08 
+
+18:08 All right.
+18:10 
+
+18:10 So
+18:14 
+
+18:14 to make this
+18:18 
+
+18:18 shorten my explanation not to belabor
+18:21 
+
+18:21 the point here.
+18:24 
+
+18:24 All right.
+18:26 
+
+18:26 Is I repeat as I tell you trust
+18:30 
+
+18:30 your equipment
+18:32 
+
+18:32 until
+18:34 
+
+18:34 you have 100%
+18:37 
+
+18:37 verified
+18:39 
+
+18:39 that the instrument or your equipment
+18:42 
+
+18:42 has failed.
+18:45 
+
+18:45 Don't rush into something. This here is
+18:49 
+
+18:49 multi-million dollars. I think it was
+18:52 
+
+18:52 around 25 million
+18:55 
+
+18:55 USD operation. No.
+19:00 
+
+19:00 Yeah, somewhere around there. Multiply
+19:02 
+
+19:02 that by 200 probably about $230 to
+19:06 
+
+19:06 exchange rate now
+19:09 
+
+19:09 and you understand the extent of the
+19:11 
+
+19:11 investment on brand new equipment.
+19:17 
+
+19:17 So what happens is that in for the check
+19:21 
+
+19:21 trusting that this phase sequence relay
+19:23 
+
+19:23 is there for a purpose
+19:25 
+
+19:25 and start to to reverse
+19:29 
+
+19:29 your checks means basically you have
+19:31 
+
+19:31 power here fine up to before the
+19:34 
+
+19:34 breaker. All right but not after the
+19:38 
+
+19:38 breaker because your phase sequence
+19:40 
+
+19:40 really is protecting your $25 million
+19:43 
+
+19:43 investment here. You go back through
+19:46 
+
+19:46 your cabling.
+19:49 
+
+19:49 Isolate this here. Terminate that
+19:51 
+
+19:51 breaker there protection.
+19:54 
+
+19:54 Open the back of the main. This is a new
+19:56 
+
+19:56 bus bar panel. Reopen this panel. Of
+19:59 
+
+19:59 course, you have to work safety again.
+20:01 
+
+20:01 You don't you you don't you don't work,
+20:03 
+
+20:03 you know,
+20:05 
+
+20:05 any ad hoc,
+20:08 
+
+20:08 you know, lacadical way. I just open the
+20:11 
+
+20:11 panel without any protection. You don't
+20:12 
+
+20:12 have electrical gloves, you know,
+20:14 
+
+20:14 electrical safety protection and your
+20:15 
+
+20:15 your boots are not electrically rated.
+20:18 
+
+20:18 You have to when you're working with
+20:19 
+
+20:19 high current or current, you have to
+20:22 
+
+20:22 work safe. We reopen this panel here to
+20:25 
+
+20:25 reook at what the contractor would have
+20:27 
+
+20:27 done here.
+20:30 
+
+20:30 All right. And start to trace back the
+20:33 
+
+20:33 phases.
+20:36 
+
+20:36 All right. on the connection here.
+20:40 
+
+20:40 And then to realize that
+20:42 
+
+20:42 on the bus bar, the main bus bar and
+20:47 
+
+20:47 this is a by the way a reputable
+20:50 
+
+20:50 electrical contractor.
+20:53 
+
+20:53 So you have first of all under the
+20:55 
+
+20:55 pressure to doubt
+20:57 
+
+20:57 whether the contractor has done
+20:59 
+
+20:59 something wrong. And this is where as I
+21:02 
+
+21:02 said your pressure as engineers. All
+21:04 
+
+21:04 right. Trust your equipment first until
+21:06 
+
+21:06 you eliminate the faults and don't rush
+21:10 
+
+21:10 into making judgments without you
+21:12 
+
+21:12 analyze the problem carefully. I can't
+21:15 
+
+21:15 help but emphasize that the fact that it
+21:18 
+
+21:18 was a top rated contractor will tell you
+21:22 
+
+21:22 that hey listen whatever he have done
+21:24 
+
+21:24 here is fine and good.
+21:27 
+
+21:27 In this case, I went back through the
+21:30 
+
+21:30 entire circuit.
+21:32 
+
+21:32 All right?
+21:34 
+
+21:34 And I start to check back each one of
+21:36 
+
+21:36 the phase coming from here here up to
+21:38 
+
+21:38 this point and realizing that on the
+21:41 
+
+21:41 main bus bar
+21:44 
+
+21:44 they had a switch.
+21:47 
+
+21:47 All right. In two of the phases on the
+21:50 
+
+21:50 main bus, the cables would interchange.
+21:54 
+
+21:54 All right.
+21:55 
+
+21:55 Instead of red, yellow, blue, the other
+21:59 
+
+21:59 yellow, red, blue onto the mains here.
+22:03 
+
+22:03 All right.
+22:06 
+
+22:06 And it was to the natural eye an obvious
+22:11 
+
+22:11 error because the cables were labeled
+22:14 
+
+22:14 colorcoded.
+22:16 
+
+22:16 All right. It's colorcoded.
+22:19 
+
+22:19 So that's why you have to be careful
+22:21 
+
+22:21 when you're doing these things here. So
+22:22 
+
+22:22 this was a an error that was unex
+22:26 
+
+22:26 unacceptable. This was a huge error and
+22:29 
+
+22:29 this is multiple cables here. Of course
+22:32 
+
+22:32 is is this was over 1500 amps. These
+22:35 
+
+22:35 wires were supposed to be carrying
+22:36 
+
+22:36 multiple copper cables. They had to undo
+22:39 
+
+22:39 this of of course undo all these here.
+22:42 
+
+22:42 Redo the connection to go back to the
+22:44 
+
+22:44 sequence of red, yellow, blue to follow
+22:47 
+
+22:47 the phases sequence here on the utility
+22:50 
+
+22:50 cable.
+22:52 
+
+22:52 All right,
+22:54 
+
+22:54 we powered up this. We after they
+22:57 
+
+22:57 completed, we double check before I
+22:58 
+
+22:58 throw this brake on. Again,
+23:01 
+
+23:01 you start to not trust these people
+23:03 
+
+23:03 anymore. All the connections making all
+23:06 
+
+23:06 the plugs are at the bolts and
+23:07 
+
+23:07 everything are tightened up properly.
+23:10 
+
+23:10 All right. And all the cables basically
+23:13 
+
+23:13 probably five cables per fails. All of
+23:16 
+
+23:16 them was transferred over properly.
+23:18 
+
+23:18 Throw on the breaker. Of course, you
+23:20 
+
+23:20 close up your panel, throw on the
+23:22 
+
+23:22 breaker. I head back all the way back
+23:24 
+
+23:24 here to check that your phase sequence
+23:27 
+
+23:27 really now is green. All right.
+23:31 
+
+23:31 So, with this green is allow your main
+23:34 
+
+23:34 breaker to close.
+23:36 
+
+23:36 All right. Means that your faces are
+23:38 
+
+23:38 correct. Your red, yellow, blue face in
+23:40 
+
+23:40 the sequences it should be is correct
+23:42 
+
+23:42 now. And only then we could have closed
+23:44 
+
+23:44 this breaker and power up this
+23:46 
+
+23:46 operation.
+23:48 
+
+23:48 Now
+23:50 
+
+23:50 the consequences here that if this
+23:52 
+
+23:52 relay, this phase sequence relay was
+23:54 
+
+23:54 bypassed and you would have sent
+23:56 
+
+23:56 incorrect phases to for example and that
+23:60 
+
+23:60 and that plant had
+24:02 
+
+24:02 an ammonia compressor brand new. You had
+24:06 
+
+24:06 two air compressors brand new,
+24:10 
+
+24:10 right? Air compressors and all three of
+24:12 
+
+24:12 them were screwed compressor.
+24:16 
+
+24:16 All right. If those would have started
+24:18 
+
+24:18 with a wrong sphere sequence, that would
+24:20 
+
+24:20 have been the end of three compressors
+24:22 
+
+24:22 within a minute of operation. All right?
+24:26 
+
+24:26 Because you cannot reverse the phase and
+24:28 
+
+24:28 run those compressors. You're going to
+24:29 
+
+24:29 wreck them.
+24:31 
+
+24:31 So, protection system, I'm I'm sure I'm
+24:33 
+
+24:33 hoping I'm getting through to a few
+24:35 
+
+24:35 persons here. All right?
+24:38 
+
+24:38 Protection systems are very very
+24:39 
+
+24:39 important. All right. when you talk
+24:42 
+
+24:42 about fuses and that's part of one of
+24:44 
+
+24:44 the the protection system you're dealing
+24:46 
+
+24:46 with fuse we we did share I did share
+24:48 
+
+24:48 some information on fuse before um in
+24:52 
+
+24:52 mood I believe that upload is there
+24:55 
+
+24:55 your correct rating of fuses we talked
+24:58 
+
+24:58 about correct rating of cables
+25:02 
+
+25:02 the other other faults here line to line
+25:05 
+
+25:05 to neutral
+25:07 
+
+25:07 and three-phase faults well these are
+25:09 
+
+25:09 all associated with with a gain
+25:11 
+
+25:11 incorrect wiring.
+25:13 
+
+25:13 All right, your line to neutral. When
+25:16 
+
+25:16 you're doing wiring, you don't want to
+25:17 
+
+25:17 mix up a line and a neutral. Connect a
+25:19 
+
+25:19 line to a neutral. All right, and assume
+25:22 
+
+25:22 that that neutral wire is, as it says,
+25:24 
+
+25:24 neutral. There's the balance system,
+25:26 
+
+25:26 that neutral wire should be carrying
+25:28 
+
+25:28 zero current.
+25:30 
+
+25:30 But I remember one thing touching a
+25:31 
+
+25:31 neutral wire and get shocked not
+25:33 
+
+25:33 realizing that that was a mis incorrect
+25:35 
+
+25:35 installation where a life and a neutral
+25:37 
+
+25:37 was connected somewhere downstream.
+25:40 
+
+25:40 You cannot trust these wires. Again,
+25:42 
+
+25:42 when you're working in a plant, an
+25:43 
+
+25:43 operation, sometimes you learn the hard
+25:46 
+
+25:46 way. All right? So, at that point with a
+25:50 
+
+25:50 neutral wire, it was I didn't had on
+25:52 
+
+25:52 electrical gloves.
+25:54 
+
+25:54 You're assuming that somebody would have
+25:56 
+
+25:56 done a correct installation and that
+25:58 
+
+25:58 installation was done properly. So
+25:60 
+
+26:00 again, you cannot trust even the people.
+26:02 
+
+26:02 You have to work professionally.
+26:05 
+
+26:05 All right? And ensure that in new
+26:07 
+
+26:07 installation and even on on rewiring of
+26:09 
+
+26:09 a plant or even of of after a fault and
+26:12 
+
+26:12 you have reconnected a motor or
+26:14 
+
+26:14 something that you as a engineer
+26:17 
+
+26:17 verify before you throw on your switch
+26:20 
+
+26:20 that the installation is correct. It is
+26:22 
+
+26:22 your responsibility.
+26:25 
+
+26:25 All right. When the plant employs you,
+26:28 
+
+26:28 it is your responsibility to ensure that
+26:32 
+
+26:32 professionally
+26:34 
+
+26:34 having trained
+26:36 
+
+26:36 All right. I'm going through
+26:38 
+
+26:38 courses
+26:40 
+
+26:40 that you make the right decision. A
+26:43 
+
+26:43 right decision is that you ensure that
+26:45 
+
+26:45 your wiring is correct, your protection
+26:47 
+
+26:47 system is good, you know, and it's
+26:51 
+
+26:51 active and functioning
+26:53 
+
+26:53 before you power up your plant or your
+26:55 
+
+26:55 power up sections of your plant or that
+26:57 
+
+26:57 area that was faulted and cor then get
+26:60 
+
+27:00 corrected.
+27:02 
+
+27:02 All right. Am I getting true to you
+27:04 
+
+27:04 guys? Am I clear?
+27:06 
+
+27:06 >> Yes, sir.
+27:07 
+
+27:07 >> Yes, sir.
+27:09 
+
+27:09 >> All right.
+27:10 
+
+27:10 >> Yes, sir.
+27:11 
+
+27:11 >> But then having said all that and
+27:14 
+
+27:14 looking back at some of you guys, your
+27:16 
+
+27:16 script that you I have I've received and
+27:18 
+
+27:18 a few of you guys
+27:20 
+
+27:20 uh you know, I only heard a few few yes
+27:23 
+
+27:23 sers, but you know,
+27:26 
+
+27:26 there are a few here that is wanting
+27:29 
+
+27:29 some explanations.
+27:30 
+
+27:30 All right, I haven't finished marking
+27:32 
+
+27:32 them.
+27:34 
+
+27:34 disappointed in some what I've seen so
+27:36 
+
+27:36 far. But
+27:38 
+
+27:38 nevertheless, you still have time to
+27:40 
+
+27:40 catch up, still have time to ask
+27:42 
+
+27:42 questions. All right?
+27:46 
+
+27:46 And you can still finish the course
+27:47 
+
+27:47 strong.
+27:49 
+
+27:49 Then we have a we talk about protection.
+27:52 
+
+27:52 It was divided here into voltage and
+27:54 
+
+27:54 then the protection is divided here into
+27:56 
+
+27:56 current.
+27:57 
+
+27:57 All right? And when we deal with current
+27:60 
+
+27:60 protection, we talk about overload over
+28:02 
+
+28:02 current. In the previous section in the
+28:05 
+
+28:05 slide there's a definition for overload
+28:08 
+
+28:08 and overcurren and as I tell you in the
+28:10 
+
+28:10 last class that there's a potent there's
+28:14 
+
+28:14 a probability that a short question
+28:17 
+
+28:17 might come and what's the difference
+28:18 
+
+28:18 between overload and overcurren
+28:20 
+
+28:20 all right current
+28:23 
+
+28:23 you have RCD RCBs and fuses and overload
+28:28 
+
+28:28 protection and overload protection I
+28:30 
+
+28:30 I've removed the contacttor and the
+28:32 
+
+28:32 circuit breaker from around where I'm
+28:33 
+
+28:33 right now. But current protection is the
+28:36 
+
+28:36 circuit breaker will provide you that
+28:39 
+
+28:39 protection from your overload situation.
+28:42 
+
+28:42 All right? Where you know a a motor
+28:45 
+
+28:45 might be a bearings might seize or the
+28:48 
+
+28:48 pump may seize up and it's pulling a lot
+28:50 
+
+28:50 more current that the break is rated for
+28:53 
+
+28:53 because of the thermal magnetic trip
+28:55 
+
+28:55 system.
+28:57 
+
+28:57 All right. the the biometallic strip
+28:59 
+
+28:59 that's built in there will overheat and
+29:01 
+
+29:01 eventually will trip and protect your
+29:04 
+
+29:04 your motor. All right. You have fuses
+29:07 
+
+29:07 also for current current. That's the
+29:09 
+
+29:09 reason why you know you have the correct
+29:12 
+
+29:12 rating of fuses in your system 5 amps
+29:15 
+
+29:15 you know 10 amps 1 amp and there in in
+29:18 
+
+29:18 electronic system you go as low as 100
+29:22 
+
+29:22 milliamps. All right. In electronic
+29:25 
+
+29:25 system very very small current those
+29:28 
+
+29:28 fuses there and there's a reason of
+29:30 
+
+29:30 course there's reason for that you know
+29:32 
+
+29:32 that the component in that circuit
+29:34 
+
+29:34 cannot handle ex in excess of this
+29:37 
+
+29:37 current. There's a reason why just like
+29:38 
+
+29:38 there's a reason why you have a phase
+29:41 
+
+29:41 sequence protection in the system.
+29:45 
+
+29:45 There's a reason why you rated your your
+29:47 
+
+29:47 your fuses.
+29:50 
+
+29:50 All right.
+29:51 
+
+29:51 In electronic equipment and also they
+29:54 
+
+29:54 have fuse in old equipment. You still
+29:56 
+
+29:56 have you have fuses in the main main
+29:59 
+
+29:59 panel.
+30:00 
+
+30:00 Not all panels are now fully replaced
+30:03 
+
+30:03 with the circuit breakers. You do have
+30:05 
+
+30:05 panels that do have fuses, main fuses
+30:09 
+
+30:09 that comes in. And of course you're
+30:10 
+
+30:10 going to be higher rating depends on the
+30:12 
+
+30:12 size of the panel in terms of how many
+30:14 
+
+30:14 equipment is connected or machine that
+30:17 
+
+30:17 is connected to that panel.
+30:19 
+
+30:19 You still have fuses there as a main
+30:21 
+
+30:21 form of protection and you have fuses in
+30:24 
+
+30:24 the category what we call fast acting
+30:27 
+
+30:27 fuses meaning that they have to react
+30:30 
+
+30:30 very quickly to isolate the circuit
+30:32 
+
+30:32 meaning they have to to open or burnt as
+30:35 
+
+30:35 I said to isolate the circuit. So when
+30:37 
+
+30:37 you deal with fuses and we think about
+30:39 
+
+30:39 the topic protection we call about
+30:41 
+
+30:41 current all right
+30:44 
+
+30:44 talk about current protection fuses
+30:47 
+
+30:47 circuit breakers these things come into
+30:48 
+
+30:48 play all right and you must ensuring
+30:51 
+
+30:51 that you have those protection in place
+30:55 
+
+30:55 all right so we can beat that down into
+30:60 
+
+31:00 two categories voltage protection
+31:03 
+
+31:03 current protection
+31:05 
+
+31:05 all right
+31:07 
+
+31:07 Then of course we just talk about
+31:08 
+
+31:08 circuit breakers here. We talk about the
+31:10 
+
+31:10 the a few of them here. Air, vacuum,
+31:13 
+
+31:13 oil.
+31:16 
+
+31:16 We have different trip mechanism for for
+31:20 
+
+31:20 circuit breakers. All right. We have
+31:22 
+
+31:22 magnetic trip. We have thermal trip,
+31:24 
+
+31:24 thermal electromagnetic.
+31:27 
+
+31:27 All right. Of course with the thermal
+31:29 
+
+31:29 type they make use of the bimetallic
+31:32 
+
+31:32 strip where we have two dissimilar
+31:34 
+
+31:34 metals where you know when you heat them
+31:39 
+
+31:39 they of course they expand at different
+31:41 
+
+31:41 temperature and by expanding when they
+31:44 
+
+31:44 get hot they're separated out you know
+31:46 
+
+31:46 instead of making contact they open. So
+31:49 
+
+31:49 the biometallic strip
+31:51 
+
+31:51 in the thermal type they employ those
+31:54 
+
+31:54 those those principles but of course the
+31:57 
+
+31:57 details of that is up to you if you read
+31:59 
+
+31:59 you know the trip mechanis what is
+32:01 
+
+32:01 important here the different three
+32:03 
+
+32:03 different types here this class under
+32:05 
+
+32:05 there
+32:06 
+
+32:06 and then the fuses actually this is
+32:12 
+
+32:12 the separate
+32:14 
+
+32:14 slider I believe I added that to m with
+32:17 
+
+32:17 fuses but this is one here they're
+32:18 
+
+32:18 Different types of fuses.
+32:21 
+
+32:21 Standard fuse acting time. You see here
+32:26 
+
+32:26 fast delay.
+32:28 
+
+32:28 All right. You can have delayed before
+32:30 
+
+32:30 it burnt or fast acting fuses. These are
+32:32 
+
+32:32 where the circuit cannot handle any
+32:36 
+
+32:36 instantaneous over overload situation or
+32:40 
+
+32:40 overcurren situation.
+32:43 
+
+32:43 All right.
+32:44 
+
+32:44 So you need those those fuses to
+32:47 
+
+32:47 separate that electronic equipment.
+32:56 
+
+32:56 You have different construction.
+32:59 
+
+32:59 Of course you guys would have seen this.
+33:00 
+
+33:00 You have classes of fus. The
+33:02 
+
+33:02 construction we did the topic here is
+33:03 
+
+33:03 fuses.
+33:05 
+
+33:05 All right. Classes. You have true pips
+33:08 
+
+33:08 polymer trip mechanism pre-arching time
+33:10 
+
+33:10 arcing times.
+33:14 
+
+33:14 It's basically things here to read. Now
+33:15 
+
+33:15 this is an example in your right hand
+33:17 
+
+33:17 side here of the different types of
+33:18 
+
+33:18 fuse. You would have seen the these
+33:20 
+
+33:20 types here where they let me point this
+33:23 
+
+33:23 down here. These are very common. You
+33:25 
+
+33:25 could also see this in your car. These
+33:28 
+
+33:28 are very but they also use in in
+33:29 
+
+33:29 electronic equipment. You see very very
+33:32 
+
+33:32 common there too. All right.
+33:35 
+
+33:35 This is an example of a verista but you
+33:37 
+
+33:37 also have fuse. Sorry this may be a
+33:39 
+
+33:39 fuse. You have fuse like this on circuit
+33:41 
+
+33:41 board. But on circuit boards you will
+33:44 
+
+33:44 see I was mentioning your and up top
+33:46 
+
+33:46 here
+33:48 
+
+33:48 on your protection system voltage
+33:50 
+
+33:50 protection these surge protectors here.
+33:54 
+
+33:54 All right. Surge protectors very
+33:58 
+
+33:58 commonly they will carry
+34:01 
+
+34:01 Vista and they shape similarly to this.
+34:04 
+
+34:04 You also have fuses like these here
+34:05 
+
+34:05 shaped similar to these here in your
+34:08 
+
+34:08 electronic circuit boards. But the
+34:10 
+
+34:10 verses also with this orange color
+34:14 
+
+34:14 similar shape when they're good they
+34:17 
+
+34:17 test open across the legs. When they are
+34:19 
+
+34:19 faulty they're shorted across here with
+34:21 
+
+34:21 your when you run it check with your
+34:23 
+
+34:23 continuity check with your multimeter
+34:26 
+
+34:26 they read short. All right. All right.
+34:28 
+
+34:28 So, this is the picture just to
+34:30 
+
+34:30 visually. I don't expect you going to
+34:31 
+
+34:31 draw this in your final exam. A fuse or
+34:34 
+
+34:34 so. I'm not expect you to do that, but
+34:36 
+
+34:36 it's good to have a visual of these
+34:38 
+
+34:38 things, you know,
+34:41 
+
+34:41 could put a name to a picture.
+34:47 
+
+34:47 All right. So, we talk about overload
+34:48 
+
+34:48 condition and protection from excessive
+34:50 
+
+34:50 current flow. And these here are the
+34:53 
+
+34:53 circuit breakers.
+34:55 
+
+34:55 with those current setting here on
+34:57 
+
+34:57 circuit breakers
+34:59 
+
+34:59 is where you can actually set those
+35:01 
+
+35:01 range the current range for your motor.
+35:05 
+
+35:05 All right, these are the settings. This
+35:08 
+
+35:08 one here, you're not going to see that
+35:10 
+
+35:10 clearly, but on the circuit breaker, you
+35:12 
+
+35:12 see here, this has gone from 15 to 45
+35:15 
+
+35:15 amps. So, you have a range and the arrow
+35:17 
+
+35:17 is pointing to where you want to. So you
+35:20 
+
+35:20 turn this with a screwdriver, you can
+35:21 
+
+35:21 set it based on the motor, you can set
+35:24 
+
+35:24 it to 27 amps. If you turn it on and the
+35:26 
+
+35:26 arrow pointing in that direction.
+35:28 
+
+35:28 So what happened when these are
+35:30 
+
+35:30 overloads, all right, the overload that
+35:32 
+
+35:32 is connected to motor for motor
+35:33 
+
+35:33 protection circuit.
+35:37 
+
+35:37 They designed the manufacturer would
+35:39 
+
+35:39 design it with a range. All right. to
+35:42 
+
+35:42 allow you to use it for, you know,
+35:46 
+
+35:46 multiple different three-phase. In this
+35:48 
+
+35:48 case, it's a three-phase system,
+35:49 
+
+35:49 three-phase motor protection.
+35:56 
+
+35:56 I'd say there's overcurren overload
+35:58 
+
+35:58 situation there,
+36:01 
+
+36:01 the effects of short circuit.
+36:04 
+
+36:04 And then we can look to another very
+36:06 
+
+36:06 important
+36:10 
+
+36:10 very important section of protection
+36:13 
+
+36:13 that we call earthing. All right. Any
+36:17 
+
+36:17 question? Any question up to this point?
+36:24 
+
+36:24 No question.
+36:24 
+
+36:24 >> No sir. No sir. No sir. No sir. Right.
+36:29 
+
+36:29 But but as we get to right
+36:34 
+
+36:34 another protection system very important
+36:36 
+
+36:36 as we talk about here
+36:40 
+
+36:40 let's say I'm going draw here an example
+36:42 
+
+36:42 of I have a machine
+36:46 
+
+36:46 here connected I I want to make see if I
+36:48 
+
+36:48 can stop sharing this I want to show you
+36:50 
+
+36:50 something if I can quickly pull this
+36:52 
+
+36:52 picture up.
+36:54 
+
+36:54 I want to show you something here.
+36:56 
+
+36:56 Maybe I can find it.
+36:60 
+
+36:60 If you have any question, you can ask
+37:01 
+
+37:01 them in the ask. In the meantime, I'm
+37:03 
+
+37:03 looking for a a picture of
+37:09 
+
+37:09 Oh, there they are. I got them here.
+37:34 
+
+37:34 All right. So what I'm going to share
+37:35 
+
+37:35 with you here
+37:38 
+
+37:38 as we enter this topic and is applicable
+37:41 
+
+37:41 also to other parts of this
+37:46 
+
+37:46 discussion and previous discussion. So,
+37:49 
+
+37:49 let me share these pictures with you so
+37:52 
+
+37:52 you can get a better idea what I'm
+37:54 
+
+37:54 talking about here.
+38:01 
+
+38:01 All right. Just confirm for me that
+38:03 
+
+38:03 you're seeing an electrical panel
+38:06 
+
+38:06 with a lot of gadgets in there.
+38:09 
+
+38:09 >> Yes, sir.
+38:10 
+
+38:10 >> Yes, sir.
+38:10 
+
+38:10 >> Yes, sir.
+38:11 
+
+38:11 >> Yes, sir.
+38:12 
+
+38:12 >> Right.
+38:14 
+
+38:14 Right. So if you notice here and the
+38:18 
+
+38:18 emphasis here not to confuse you that
+38:20 
+
+38:20 the panel look very impressive and you
+38:23 
+
+38:23 know it's got a quite a bit of and a
+38:25 
+
+38:25 number of pieces of gadgets here that
+38:29 
+
+38:29 not not many of you will be familiar
+38:30 
+
+38:30 with. That's not the intention here. If
+38:34 
+
+38:34 you look at the back of this panel here
+38:36 
+
+38:36 I'm going to just come down to the back
+38:37 
+
+38:37 here. Notice there are cables all the
+38:39 
+
+38:39 way away. The cables for all these
+38:42 
+
+38:42 devices here are at the back of this
+38:45 
+
+38:45 panel. Are you noticing that?
+38:49 
+
+38:49 >> Yes, sir.
+38:50 
+
+38:50 >> You go the conduits here. You know, all
+38:53 
+
+38:53 passes through here for a very nice and
+38:55 
+
+38:55 neat installation. This was a German
+38:57 
+
+38:57 built machine. All right. All the cables
+39:01 
+
+39:01 will pass through here, you know, and it
+39:03 
+
+39:03 going around to the back. Similarly here
+39:06 
+
+39:06 the cables that I'm I'm I'm really
+39:09 
+
+39:09 pointing out here these are 30 volts DC
+39:13 
+
+39:13 these are 24 volts here 24 volts 20 30
+39:17 
+
+39:17 volts here 30 on this line here all
+39:20 
+
+39:20 right and these here are 24 volts here
+39:22 
+
+39:22 with these BNR PLC here this is a PLC
+39:25 
+
+39:25 here PLC all right semens with similar
+39:31 
+
+39:31 model uh uh make to what you're going to
+39:34 
+
+39:34 be using in your lab. All right. And
+39:37 
+
+39:37 this is a BNR an Austrian made
+39:42 
+
+39:42 PLC
+39:44 
+
+39:44 fast [snorts]
+39:45 
+
+39:45 processing speed. This one here. Now
+39:50 
+
+39:50 the idea here is as I said
+39:54 
+
+39:54 is is not to confuse you but to let you
+39:57 
+
+39:57 know that any for any reason or
+39:59 
+
+39:59 instances all right that these cables
+40:03 
+
+40:03 at the back of this machine all right
+40:09 
+
+40:09 is touching the frame of this machine.
+40:13 
+
+40:13 All right,
+40:16 
+
+40:16 it's touching the frame of that machine.
+40:19 
+
+40:19 And this is more in the high voltage
+40:21 
+
+40:21 side of the machine. The same panel,
+40:24 
+
+40:24 same electrical panel. But here is
+40:27 
+
+40:27 basically you have the high voltage. All
+40:29 
+
+40:29 right. These are some DC drives here.
+40:32 
+
+40:32 All right. Direct current drives
+40:35 
+
+40:35 or DC motors. They control DC motors.
+40:40 
+
+40:40 And these are 415 volts. This is a again
+40:44 
+
+40:44 you can see all these high voltage 415
+40:46 
+
+40:46 volts cable going through the back of
+40:47 
+
+40:47 the panel. All right.
+40:57 
+
+40:57 Is this a similar one here?
+40:60 
+
+40:60 Let me focus on this here. Right now
+41:05 
+
+41:05 if for any reason
+41:08 
+
+41:08 all right any reason that
+41:11 
+
+41:11 these high voltage here these cables for
+41:13 
+
+41:13 any reason touch the frame
+41:15 
+
+41:15 [clears throat]
+41:16 
+
+41:16 this is the machine machine here I'm
+41:18 
+
+41:18 just going to emphasize it with a
+41:19 
+
+41:19 drawing and you have you have three
+41:22 
+
+41:22 phases L1 L2 L3 4 and 15 volts and
+41:25 
+
+41:25 there's one of them that's touching the
+41:27 
+
+41:27 frame for any reason for the insulation
+41:31 
+
+41:31 over the years broken down and it's
+41:33 
+
+41:33 touching the frame of that machine.
+41:36 
+
+41:36 All right. And this machine here is not
+41:39 
+
+41:39 grounded.
+41:41 
+
+41:41 There's no grounding on this machine for
+41:43 
+
+41:43 any reason. Grounded not necessarily
+41:45 
+
+41:45 mean at the point of the machine only.
+41:47 
+
+41:47 All right. I'm talking about the earth
+41:49 
+
+41:49 the earth where you supply power to this
+41:51 
+
+41:51 machine here three-phase neutral and
+41:54 
+
+41:54 earth that you didn't make that
+41:56 
+
+41:56 connection and the earth that machine
+41:59 
+
+41:59 frame that goes back to your main panel.
+42:03 
+
+42:03 All right. All the way back to your main
+42:05 
+
+42:05 panel. All right. Main distribution
+42:07 
+
+42:07 panel here.
+42:09 
+
+42:09 If this is noted and one of this phase
+42:12 
+
+42:12 is touching this machine
+42:15 
+
+42:15 frame.
+42:16 
+
+42:16 All right. And there's no way to sync
+42:18 
+
+42:18 that current.
+42:21 
+
+42:21 Meaning that there's no way for that
+42:23 
+
+42:23 stray or short circuit. In this case, I
+42:25 
+
+42:25 will call it a short circuit current.
+42:29 
+
+42:29 There's way for that short circuit
+42:32 
+
+42:32 current to flow. So you're present on
+42:34 
+
+42:34 the frame of this machine here. All
+42:37 
+
+42:37 right.
+42:41 
+
+42:41 And we have this fell here who's the
+42:43 
+
+42:43 operator,
+42:45 
+
+42:45 you know.
+42:47 
+
+42:47 touch this machine here. This this short
+42:50 
+
+42:50 circuit current is existing and it's
+42:53 
+
+42:53 been existing for more than x time. All
+42:56 
+
+42:56 right, I'll just use greater than x
+42:59 
+
+42:59 minute. I use minute for example. All
+43:02 
+
+43:02 right, the short circuit current still
+43:04 
+
+43:04 present and he touches that
+43:08 
+
+43:08 there's a high probability or a risk
+43:10 
+
+43:10 that he's going to get severely shot.
+43:13 
+
+43:13 There's a great potential difference
+43:15 
+
+43:15 between him and this machine here that
+43:18 
+
+43:18 415 volts is existing and he was at
+43:21 
+
+43:21 zero. So you had a you know that
+43:23 
+
+43:23 potential difference there.
+43:26 
+
+43:26 So when we talk about you have to bear
+43:29 
+
+43:29 in mind
+43:31 
+
+43:31 all right that you need to and we said
+43:35 
+
+43:35 this before
+43:37 
+
+43:37 get rid of this short circuit current.
+43:39 
+
+43:39 short circuit current. I'm just going to
+43:41 
+
+43:41 use abbreviation here.
+43:44 
+
+43:44 You need to get rid of that short
+43:46 
+
+43:46 circuit current
+43:49 
+
+43:49 issue. You may not solve the problem,
+43:53 
+
+43:53 but you want to ensure that when this
+43:55 
+
+43:55 short circuit current is present
+43:59 
+
+43:59 that your protection system
+44:03 
+
+44:03 that the design kicks in.
+44:06 
+
+44:06 How does that work? The question is now
+44:08 
+
+44:08 if you have a earth here all right and
+44:12 
+
+44:12 this is of course your main power is
+44:13 
+
+44:13 going through a circuit breaker here and
+44:15 
+
+44:15 you and for any reason any one of these
+44:18 
+
+44:18 phase is touching the machine of 415
+44:20 
+
+44:20 volts present there
+44:23 
+
+44:23 you are sinking current to earth
+44:26 
+
+44:26 all right
+44:28 
+
+44:28 and that's the reason also why
+44:31 
+
+44:31 your earth
+44:34 
+
+44:34 resistance
+44:37 
+
+44:37 must be very
+44:41 
+
+44:41 high. It's correct.
+44:46 
+
+44:46 Theory
+44:48 
+
+44:48 following.
+44:50 
+
+44:50 Yes.
+44:52 
+
+44:52 Smith.
+44:53 
+
+44:53 >> Yes.
+44:53 
+
+44:53 >> Yes, sir. Can you hear me, sir?
+44:57 
+
+44:57 >> No, sir.
+44:59 
+
+44:59 >> All right,
+44:59 
+
+44:59 >> sir.
+45:00 
+
+45:00 >> You should not be very high. Your earth
+45:03 
+
+45:03 resistance must be as low
+45:06 
+
+45:06 as possible which is you want it to get
+45:08 
+
+45:08 as less than say 0 2 ohms.
+45:13 
+
+45:13 All right to earth.
+45:16 
+
+45:16 You want that pathway
+45:19 
+
+45:19 not to stop
+45:22 
+
+45:22 current flow. And that's why you have
+45:24 
+
+45:24 resistance. the words resistance. High
+45:27 
+
+45:27 resistance meaning you're stopping or
+45:29 
+
+45:29 you're preventing the electrons from
+45:32 
+
+45:32 flowing. There's a barrier. When dealing
+45:35 
+
+45:35 with earththing, you want that to be as
+45:38 
+
+45:38 low as possible
+45:41 
+
+45:41 so that you sync the short circuit
+45:43 
+
+45:43 current the ground as fast as possible.
+45:47 
+
+45:47 So that this circuit breaker here
+45:52 
+
+45:52 in your trip mechanism whether it be
+45:54 
+
+45:54 thermal or electromagnetic or the
+45:56 
+
+45:56 combination of thermal electromagnetic
+45:60 
+
+45:60 senses this high rush of current and
+46:03 
+
+46:03 create an overheating condition and
+46:07 
+
+46:07 trips.
+46:10 
+
+46:10 All right. But you have a high
+46:12 
+
+46:12 resistance to the current that goes to
+46:14 
+
+46:14 ground.
+46:16 
+
+46:16 This guy here would not going to
+46:17 
+
+46:17 overheat and this is your protection for
+46:20 
+
+46:20 your circuit circuit breaker and in
+46:23 
+
+46:23 combination in conjunction with your
+46:27 
+
+46:27 all right
+46:29 
+
+46:29 in combination with your
+46:32 
+
+46:32 will allow the circuit breaker to trip
+46:34 
+
+46:34 and isolate power because of the short
+46:38 
+
+46:38 of the phase to the frame. So this guy
+46:41 
+
+46:41 here, your good friend
+46:44 
+
+46:44 will not have to face a potential
+46:46 
+
+46:46 difference of 415 volts
+46:49 
+
+46:49 and get shocked.
+46:51 
+
+46:51 All right. So earthing is very very
+46:54 
+
+46:54 important. That brings us to the reason
+46:56 
+
+46:56 why you do earthing. All right? And
+46:59 
+
+46:59 earththing is not a case of where
+47:02 
+
+47:02 you run over to the hardware store.
+47:05 
+
+47:05 All right? you're doing your electrical
+47:07 
+
+47:07 installation
+47:10 
+
+47:10 and there's a choice of copper rod and
+47:12 
+
+47:12 there's a choice of a galvanized piece
+47:14 
+
+47:14 of pipe.
+47:16 
+
+47:16 One is $10,000
+47:19 
+
+47:19 and one is $200.
+47:21 
+
+47:21 And you buy the galvanized pipe. I just
+47:24 
+
+47:24 I just need to drive this down into the
+47:26 
+
+47:26 earth. and you take a a hose clamp and
+47:29 
+
+47:29 you connect your or wire and you have
+47:31 
+
+47:31 merrily go along and tap yourself on the
+47:34 
+
+47:34 back that I saved $9,800.
+47:38 
+
+47:38 All right, I'm sure that's not going to
+47:40 
+
+47:40 happen to you guys.
+47:43 
+
+47:43 All right,
+47:44 
+
+47:44 electrically
+47:46 
+
+47:46 that's not a good practice.
+47:49 
+
+47:49 Cheap is not always good.
+47:52 
+
+47:52 All right. The reason why your copper
+47:54 
+
+47:54 and the galvanized pipe which I've seen
+47:57 
+
+47:57 this reason I'm use this. I'm seeing
+47:58 
+
+47:58 this happening many many places in
+48:00 
+
+48:00 Guyana. All right. This is high
+48:04 
+
+48:04 resistance
+48:06 
+
+48:06 high R or high ohms. Copper is low
+48:11 
+
+48:11 very good conduct of electricity.
+48:13 
+
+48:13 All right. You may carry the price but
+48:17 
+
+48:17 you may not save your finger from burn
+48:19 
+
+48:19 you touch a microwave or you touch a
+48:20 
+
+48:20 fridge. that there's a fault
+48:25 
+
+48:25 in a domestic or even industrial
+48:26 
+
+48:26 application.
+48:28 
+
+48:28 All right? So you do an investment
+48:32 
+
+48:32 and do it properly.
+48:35 
+
+48:35 You you earthing and the reason why you
+48:38 
+
+48:38 you do a proper earth as I mentioned is
+48:41 
+
+48:41 to prevent that short circuit current
+48:43 
+
+48:43 from existing for too long in a
+48:46 
+
+48:46 situation like this here.
+48:50 
+
+48:50 All right. You want to sync that current
+48:51 
+
+48:51 to ground and ground you always refer to
+48:54 
+
+48:54 the earth as zero potential.
+48:58 
+
+48:58 All right?
+49:00 
+
+49:00 Meaning that and then you have to me
+49:02 
+
+49:02 when you put down that earth rod you put
+49:05 
+
+49:05 it down in a area that is moist. It's
+49:09 
+
+49:09 preferably a moist area rocky area. And
+49:12 
+
+49:12 I will show you and I share a picture
+49:13 
+
+49:13 with you just now. All right. On this
+49:16 
+
+49:16 requirement now this is this is science.
+49:18 
+
+49:18 These are not this is not an art. All
+49:21 
+
+49:21 right. There's a science behind these
+49:23 
+
+49:23 things here. You must understand that.
+49:27 
+
+49:27 All right. It's not a question of you
+49:29 
+
+49:29 know this is an art or how you do it in
+49:31 
+
+49:31 this way or it is a or being a miser
+49:36 
+
+49:36 and work with a cheap. It's a science
+49:38 
+
+49:38 and you must understand as electrical
+49:40 
+
+49:40 engineers to be follow the correct
+49:43 
+
+49:43 principle.
+49:44 
+
+49:44 All right. and understand the reason why
+49:48 
+
+49:48 you're doing what you're doing.
+49:50 
+
+49:50 All right? And don't compromise on these
+49:52 
+
+49:52 things here. It's very very important.
+49:55 
+
+49:55 All right? You spend this money and you
+49:58 
+
+49:58 do it properly. It's a moist area. You
+50:00 
+
+50:00 do a proper connection.
+50:03 
+
+50:03 All right? You got a proper lug and
+50:05 
+
+50:05 connect your wire on top here. Not
+50:07 
+
+50:07 necessarily a host clamp
+50:10 
+
+50:10 for $50.
+50:12 
+
+50:12 All right? they don't have a proper
+50:14 
+
+50:14 electrical connection there and the
+50:16 
+
+50:16 reason is similar reason to a machine in
+50:19 
+
+50:19 your home all these appliances
+50:21 
+
+50:21 when you earth these appliances
+50:24 
+
+50:24 especially I've heard many cases where
+50:25 
+
+50:25 people get electrocuted with the
+50:27 
+
+50:27 refrigerator
+50:29 
+
+50:29 all right because it's a wet it's very
+50:31 
+
+50:31 moist and then the compressors at the
+50:33 
+
+50:33 back and there cables all over the place
+50:35 
+
+50:35 and any short circuit between the
+50:36 
+
+50:36 compressor coil and the frame of the
+50:38 
+
+50:38 compressor you have three electricity
+50:40 
+
+50:40 here you know you want to Make sure that
+50:43 
+
+50:43 theyed correct cable sizes. And the
+50:45 
+
+50:45 reason when this is ored properly and
+50:47 
+
+50:47 this ised properly, you got some good
+50:49 
+
+50:49 resistance less than 2.3 ohms. All
+50:53 
+
+50:53 right. Or the earth to neutral terminals
+50:58 
+
+50:58 that when there's a short circuit here,
+50:59 
+
+50:59 the circuit breaker that's protecting
+51:01 
+
+51:01 this fridge and the wire that's
+51:02 
+
+51:02 connected to the fridge, that circuit
+51:03 
+
+51:03 there will trip.
+51:07 
+
+51:07 All right? And prevent that short
+51:08 
+
+51:08 circuit current from existing around the
+51:10 
+
+51:10 frame of the fridge. The principle
+51:12 
+
+51:12 remains the same. Am I clear?
+51:18 
+
+51:18 >> Yes sir. Yes sir. Yes sir.
+51:21 
+
+51:21 >> Yes sir.
+51:22 
+
+51:22 >> Good.
+51:23 
+
+51:23 >> All right. So on this machines here
+51:29 
+
+51:29 it's a lot electrical parts here with
+51:33 
+
+51:33 potential of one cable touching the
+51:35 
+
+51:35 frame of the machine.
+51:37 
+
+51:37 All right.
+51:41 
+
+51:41 And that brings us all to another point
+51:44 
+
+51:44 where we talk about earthing.
+51:48 
+
+51:48 But there's another point that we call
+51:50 
+
+51:50 bonding.
+51:54 
+
+51:54 All right. In your notes, you have a a
+51:56 
+
+51:56 difference in earth and bonding.
+51:59 
+
+51:59 But in bonding,
+52:01 
+
+52:01 the principles is is a little bit
+52:05 
+
+52:05 different. You're not sinking current.
+52:08 
+
+52:08 But bonding is it let's say a machine is
+52:11 
+
+52:11 laid out and you have different parts of
+52:12 
+
+52:12 the machine and different conductive
+52:15 
+
+52:15 metal area. What you want to do is to
+52:18 
+
+52:18 bond this area. Sometimes you open the
+52:20 
+
+52:20 electrical panel and you see here I've
+52:24 
+
+52:24 not seen that on this one here where
+52:26 
+
+52:26 they have connections from one side to
+52:28 
+
+52:28 the next.
+52:30 
+
+52:30 your bonding
+52:33 
+
+52:33 and the reason and the difference
+52:34 
+
+52:34 between earththing
+52:37 
+
+52:37 as you want to equalize the potential
+52:39 
+
+52:39 between this section of the panel to
+52:42 
+
+52:42 this section of the panel
+52:45 
+
+52:45 must be at the same potential.
+52:49 
+
+52:49 All right, that's when you bond it. You
+52:52 
+
+52:52 don't want that here you have 20 volts
+52:54 
+
+52:54 existing on the frame and here you have
+52:56 
+
+52:56 zero volts. So if you you're touching
+52:58 
+
+52:58 here, you're touching the side of the
+52:59 
+
+52:59 panel, there's a potential difference
+53:00 
+
+53:00 here. That's still a shock situation.
+53:03 
+
+53:03 You want to equalize that
+53:06 
+
+53:06 helping to protect you will be also your
+53:08 
+
+53:08 earthing. But your bonding is where you
+53:10 
+
+53:10 have the equal potential over your
+53:12 
+
+53:12 conductive surface of your machines.
+53:15 
+
+53:15 All right? It's a clear and distinct
+53:18 
+
+53:18 difference between the two.
+53:21 
+
+53:21 Good. Now in earthing again we're going
+53:25 
+
+53:25 to stay on this point here for for a few
+53:28 
+
+53:28 minutes more.
+53:29 
+
+53:29 All right. In earthing there are
+53:31 
+
+53:31 different ways
+53:33 
+
+53:33 in industrial application
+53:36 
+
+53:36 of earthing
+53:38 
+
+53:38 your plant or the supply of earth to
+53:41 
+
+53:41 your operation. I'm dealing here with
+53:44 
+
+53:44 commercial industrial. Of course I deal
+53:45 
+
+53:45 with your your home. All right. Between
+53:49 
+
+53:49 your galvanized rod or a piece of metal
+53:51 
+
+53:51 pipe. All right. At time I remember
+53:54 
+
+53:54 seeing a piece of metal pipe driven down
+53:55 
+
+53:55 into the, you know, a piece of uh mild
+53:58 
+
+53:58 steel pipe went down there and a little
+54:00 
+
+54:00 bit of wire wrap up and a whole clamp on
+54:02 
+
+54:02 it. You know,
+54:06 
+
+54:06 you practices. It's up to you guys to
+54:09 
+
+54:09 make sure that these practices don't
+54:10 
+
+54:10 continue. Yeah. So, there are different
+54:14 
+
+54:14 types of earthing. So we understand
+54:16 
+
+54:16 first the reason you to earth you need
+54:20 
+
+54:20 to sync your short circuit current in
+54:22 
+
+54:22 the very least resistive pathway low
+54:24 
+
+54:24 resistance to ground. All right.
+54:29 
+
+54:29 So I'm going to stop sharing this
+54:31 
+
+54:31 picture before I develop the different
+54:33 
+
+54:33 principed.
+54:49 
+
+54:49 I believe I did that a couple weeks ago.
+54:57 
+
+54:57 I'm going to head on to the end of this
+54:59 
+
+54:59 slide here
+55:01 
+
+55:01 and I purposely connected these pictures
+55:03 
+
+55:03 for you.
+55:08 
+
+55:08 All right.
+55:10 
+
+55:10 Now
+55:11 
+
+55:11 before we get to different types of
+55:14 
+
+55:14 earththing.
+55:17 
+
+55:17 All right. different principle.
+55:20 
+
+55:20 We mention the word moist.
+55:24 
+
+55:24 All right. And we mentioned things like
+55:26 
+
+55:26 low resistance.
+55:30 
+
+55:30 Yes. Seion Smith theory.
+55:34 
+
+55:34 Yes or no? Low resistance. You heard
+55:36 
+
+55:36 that word before?
+55:39 
+
+55:39 >> Right.
+55:40 
+
+55:40 >> Yes, sir.
+55:40 
+
+55:40 >> Henry theory. You heard that before?
+55:44 
+
+55:44 >> Yes, sir. You hear?
+55:46 
+
+55:46 >> All right.
+55:47 
+
+55:47 >> Right. A few minutes ago you learned
+55:49 
+
+55:49 that. All right. You talk about moist
+55:52 
+
+55:52 low resistance.
+55:53 
+
+55:53 All right. And we in the topic called
+55:55 
+
+55:55 earthing.
+55:57 
+
+55:57 Sometimes they are regulations
+56:02 
+
+56:02 in country that stipulate
+56:07 
+
+56:07 in your electrical code that stipulate
+56:11 
+
+56:11 that your earth resistance.
+56:14 
+
+56:14 And that's why we like when you do your
+56:16 
+
+56:16 project at least to do some test to show
+56:19 
+
+56:19 your neutral earth. What's the
+56:20 
+
+56:20 resistance between your neutral earth
+56:22 
+
+56:22 when you wire up your circuit? It's a
+56:24 
+
+56:24 reason. All right.
+56:26 
+
+56:26 They specify that your resistance, your
+56:29 
+
+56:29 earth resistance must be of x ohms. And
+56:33 
+
+56:33 I'm not in mega ohms anymore. I'm
+56:35 
+
+56:35 talking about ohms. Low resistance.
+56:38 
+
+56:38 Least
+56:41 
+
+56:41 destru least. And the word is still
+56:43 
+
+56:43 resistance to the flow of electrons.
+56:46 
+
+56:46 You want in this case to move these
+56:49 
+
+56:49 electrons or sink these electrons to
+56:52 
+
+56:52 ground as fast as possible to get rid of
+56:56 
+
+56:56 and I can repeat for a numerous number
+56:58 
+
+56:58 of times your short circuit current that
+57:02 
+
+57:02 exists that should not have been there
+57:04 
+
+57:04 because it's an anomaly.
+57:07 
+
+57:07 But because you're building a protection
+57:09 
+
+57:09 system, you must cater for these things.
+57:12 
+
+57:12 that your cable might be damaged, your
+57:14 
+
+57:14 motor might be shortcircuited or the
+57:16 
+
+57:16 insulation resistance of the motor has
+57:18 
+
+57:18 burnt out and is touching the earth to
+57:19 
+
+57:19 the frame and then that feedbacks to the
+57:21 
+
+57:21 panel. numerous different reason or
+57:25 
+
+57:25 water in the panel
+57:27 
+
+57:27 that could create a short circuit
+57:29 
+
+57:29 current and you must understand that you
+57:32 
+
+57:32 based on experience over the years
+57:34 
+
+57:34 engineers would have designed and
+57:35 
+
+57:35 developed systems
+57:37 
+
+57:37 to help to avoid not to you to relive a
+57:41 
+
+57:41 situation says that I get shocked best
+57:43 
+
+57:43 of the potential earth system in my my
+57:45 
+
+57:45 machine or in my home it's too late it's
+57:48 
+
+57:48 already there all right so the
+57:51 
+
+57:51 stipulating in regulations that your
+57:53 
+
+57:53 resistance must be of x ohms and you
+57:55 
+
+57:55 know say probably use a word 26 in this
+57:57 
+
+57:57 case 26.5 maybe ohms one place that I
+58:02 
+
+58:02 know all right stipulate that your earth
+58:05 
+
+58:05 resistance will be about 26.5 ohms
+58:08 
+
+58:08 all right
+58:10 
+
+58:10 and we must be moist it must be low and
+58:12 
+
+58:12 the reason why it's moist meaning you
+58:15 
+
+58:15 don't have to go every day and throw a
+58:16 
+
+58:16 bucket of water over it but you don't
+58:17 
+
+58:17 want to put it down in a very rocky area
+58:21 
+
+58:21 you
+58:22 
+
+58:22 where you have this high resistance. So,
+58:25 
+
+58:25 you're no longer like at zero potential.
+58:27 
+
+58:27 You don't have opportunity for you to
+58:29 
+
+58:29 sink those electrons to ground as fast
+58:31 
+
+58:31 as you can. And instead of 26 ohms,
+58:33 
+
+58:33 you're all up in 1,000 ohms. And I will
+58:35 
+
+58:35 show you in a measurement. I think I
+58:37 
+
+58:37 share a picture maybe not before we show
+58:39 
+
+58:39 a picture where you do this resistance
+58:41 
+
+58:41 check. There's one picture that I have
+58:43 
+
+58:43 on this slide, but there's another one
+58:44 
+
+58:44 that I need to show you where you do
+58:46 
+
+58:46 these checks.
+58:48 
+
+58:48 So,
+58:50 
+
+58:50 in this picture that you're looking on
+58:51 
+
+58:51 your screen and I want you to notice
+58:53 
+
+58:53 something onto the right of the screen
+58:56 
+
+58:56 here. You notice something here? I
+58:59 
+
+58:59 circle some area there. Yeah.
+59:02 
+
+59:02 >> Yes, sir.
+59:03 
+
+59:03 >> Right. That's a rocky area. It's
+59:05 
+
+59:05 limestone. All right.
+59:08 
+
+59:08 And this is a this is a concrete top
+59:10 
+
+59:10 here. And this is a a cliff wall
+59:12 
+
+59:12 basically with limestone. And this is an
+59:16 
+
+59:16 electrical this is a manufacturing plant
+59:18 
+
+59:18 basically.
+59:19 
+
+59:19 So in testing and again that's why it's
+59:24 
+
+59:24 very important the government electrical
+59:25 
+
+59:25 body ensure that under your electrical
+59:30 
+
+59:30 code you know you stipulate and you
+59:33 
+
+59:33 enforce these things here.
+59:36 
+
+59:36 All right for industrial systems and so
+59:38 
+
+59:38 that your resistance must be of x value.
+59:42 
+
+59:42 All right.
+59:44 
+
+59:44 And then you do it is in the it is in
+59:49 
+
+59:49 the interest of the company
+59:52 
+
+59:52 good companies.
+59:54 
+
+59:54 All right. I will say also with good
+59:56 
+
+59:56 engineers
+59:59 
+
+59:59 that you ensure that you meet the
+60:01 
+
+60:01 requirement. Yeah.
+60:04 
+
+60:04 So this case here the resistance was
+60:06 
+
+60:06 above what it was supposed to be because
+60:09 
+
+60:09 of the rocky area there.
+60:11 
+
+60:11 So what happens is that the they the
+60:14 
+
+60:14 there was an excavation done. All right.
+60:17 
+
+60:17 They basically cut into the rock and go
+60:19 
+
+60:19 on the ground
+60:21 
+
+60:21 and then put in layers of I don't think
+60:24 
+
+60:24 I shared the drawing on on the layers.
+60:28 
+
+60:28 Yeah. You can actually see the pit here
+60:29 
+
+60:29 on this picture. That's nice. You can
+60:31 
+
+60:31 see this picture here. Yes.
+60:35 
+
+60:35 >> Yes, sir.
+60:36 
+
+60:36 >> Right. Right. Right. It it cost money.
+60:39 
+
+60:39 All right. And then they added uh orin
+60:42 
+
+60:42 material here, different layers of it.
+60:45 
+
+60:45 They put in a a mesh there's a copper uh
+60:49 
+
+60:49 um
+60:51 
+
+60:51 we call copper mesh that they put down
+60:54 
+
+60:54 there and they do different layers and
+60:57 
+
+60:57 then they added GM
+60:60 
+
+60:60 and the abbreviation GM which is ground
+61:03 
+
+61:03 enhancement material. They're expensive
+61:06 
+
+61:06 but it's worth it. All right. You can
+61:09 
+
+61:09 notice when the when these art mesh went
+61:11 
+
+61:11 down the copper mesh there the me the
+61:14 
+
+61:14 this is the art enhancement
+61:17 
+
+61:17 material was poured on it and it was two
+61:19 
+
+61:19 earth mesh that was placed in parallel
+61:22 
+
+61:22 on different layers. All right it's one
+61:25 
+
+61:25 of them there see a picture where they
+61:27 
+
+61:27 come up with but there were basically
+61:29 
+
+61:29 two connected to the bottom and came up
+61:31 
+
+61:31 with one cable. All right.
+61:34 
+
+61:34 All that to enhance
+61:38 
+
+61:38 the earthing on that operation.
+61:42 
+
+61:42 Yes. And the test that came back
+61:46 
+
+61:46 from that
+61:48 
+
+61:48 after that work was done. Now the design
+61:51 
+
+61:51 was such that
+61:53 
+
+61:53 I think I don't have a picture of the
+61:55 
+
+61:55 final design here but what happens just
+61:58 
+
+61:58 to let you know that to enhance the
+62:02 
+
+62:02 moist moist moisture gathering
+62:08 
+
+62:08 principle then when they cover this area
+62:11 
+
+62:11 here this entire top here with with with
+62:14 
+
+62:14 concrete all right they leave a a
+62:18 
+
+62:18 pathway here we left a pathway Here you
+62:21 
+
+62:21 see like you have a grill here with
+62:24 
+
+62:24 design like that with some drain points
+62:27 
+
+62:27 into that area there. So there's a path
+62:30 
+
+62:30 basically a mesh area here covered they
+62:32 
+
+62:32 could you know with with grated um
+62:35 
+
+62:35 covering. So water that comes off of the
+62:38 
+
+62:38 cliff face and all here would flow
+62:41 
+
+62:41 through this channel and get on there
+62:42 
+
+62:42 because when you cover this here with
+62:44 
+
+62:44 cement on top of course there's no way
+62:46 
+
+62:46 for for water to get down there. But it
+62:49 
+
+62:49 was designed
+62:50 
+
+62:50 such that when water come off the f the
+62:53 
+
+62:53 cliff face it gets on on here and more
+62:55 
+
+62:55 moist it is is better for your
+62:57 
+
+62:57 grounding.
+62:58 
+
+62:58 All right.
+62:60 
+
+62:60 Why are we saying or I'm showing you all
+63:03 
+
+63:03 these things so you to understand that
+63:05 
+
+63:05 you do not take for granted. All right.
+63:08 
+
+63:08 The result on this here was when we did
+63:11 
+
+63:11 a check on this. This is one test.
+63:14 
+
+63:14 This came back at
+63:18 
+
+63:18 10 ohms.
+63:21 
+
+63:21 All right. This was
+63:24 
+
+63:24 way below the requirement which is very
+63:25 
+
+63:25 good. The lower the resistance is all
+63:28 
+
+63:28 right is better. And this here was a a
+63:30 
+
+63:30 specific meter that was used. So let me
+63:32 
+
+63:32 just zoom this up a little bit so that
+63:34 
+
+63:34 you appreciate that as we talk about
+63:36 
+
+63:36 thermal imaging camera. I'm not
+63:39 
+
+63:39 expecting you guys to go and buy a
+63:40 
+
+63:40 thermal imaging camera to go and buy
+63:42 
+
+63:42 this meter here. That's not what the
+63:44 
+
+63:44 expectation is. All right. But just to
+63:46 
+
+63:46 let you know that these things exist.
+63:49 
+
+63:49 All right. In the field
+63:52 
+
+63:52 art
+63:55 
+
+63:55 ground clamp,
+63:57 
+
+63:57 right? So fluke and it's called orc
+63:59 
+
+63:59 ground clamp. So when they clip that
+64:01 
+
+64:01 there, the resistance came back at 10.1.
+64:03 
+
+64:03 The requirement for this operation I
+64:05 
+
+64:05 think of this country the electric code
+64:08 
+
+64:08 has stated I believe was 26 I have that
+64:10 
+
+64:10 stated somewhere I think it's 26 ohms so
+64:13 
+
+64:13 this was basically reaching meeting that
+64:15 
+
+64:15 requirement let me see if I have that
+64:17 
+
+64:17 result somewhere 25 ohms or less I said
+64:20 
+
+64:20 26 I'm one short all right the national
+64:24 
+
+64:24 electrical code was 25 ohms or less
+64:28 
+
+64:28 before it was not
+64:31 
+
+64:31 it was not 25 you see some readings here
+64:34 
+
+64:34 43 46 43
+64:39 
+
+64:39 after the test that came down
+64:41 
+
+64:41 drastically so they can be within
+64:44 
+
+64:44 compliance of the electrical code
+64:47 
+
+64:47 it's very important that we we
+64:48 
+
+64:48 understand and we must follow these
+64:51 
+
+64:51 codes there are reason for them so in
+64:54 
+
+64:54 order to let me get back here I was
+64:57 
+
+64:57 talking about moist and the reason why
+64:58 
+
+64:58 we must go the extra length to ensure
+65:01 
+
+65:01 that we have low resistance good moist
+65:03 
+
+65:03 area and we meet in the electrical code.
+65:05 
+
+65:05 All right.
+65:09 
+
+65:09 In oring
+65:11 
+
+65:11 there in the industrial system and
+65:13 
+
+65:13 across the world
+65:15 
+
+65:15 there are different principle which
+65:17 
+
+65:17 utility company and electrical
+65:19 
+
+65:19 industrial commercial residential
+65:24 
+
+65:24 wiring
+65:26 
+
+65:26 uses different oring
+65:30 
+
+65:30 principle and I'm talking about
+65:32 
+
+65:32 different oring principle we're not
+65:34 
+
+65:34 talking about oring where different
+65:36 
+
+65:36 principle of sinking that or ro the
+65:38 
+
+65:38 ground or the or mesh
+65:39 
+
+65:39 or whether we use copper, we use
+65:42 
+
+65:42 galvanized or we use mild steel. All
+65:44 
+
+65:44 right, that's not what that is. The
+65:47 
+
+65:47 principle we're talking about here is
+65:50 
+
+65:50 from our transformer.
+65:54 
+
+65:54 All right,
+65:56 
+
+65:56 from the utility company, if I put a dot
+65:58 
+
+65:58 here,
+66:00 
+
+66:00 all right, I put a dot there. separating
+66:03 
+
+66:03 utility
+66:05 
+
+66:05 meaning this is where they're supplying
+66:06 
+
+66:06 power to the operation or to your homes.
+66:11 
+
+66:11 All right. And the substation
+66:12 
+
+66:12 transformer for example
+66:15 
+
+66:15 the neutral is coming off of this
+66:16 
+
+66:16 transformer here. This is your neutral
+66:18 
+
+66:18 here in a balanced network and neutral
+66:21 
+
+66:21 current to zero where the three phases
+66:23 
+
+66:23 balance.
+66:26 
+
+66:26 There are different ways of supplying
+66:31 
+
+66:31 the earth. So this is utility and let's
+66:34 
+
+66:34 say this is a plant here just to make it
+66:35 
+
+66:35 easy and and short. That's your plant.
+66:40 
+
+66:40 There are different
+66:43 
+
+66:43 methods of supplying
+66:45 
+
+66:45 your PE.
+66:48 
+
+66:48 All right. We have N usual lettering.
+66:51 
+
+66:51 Now that is very common
+66:54 
+
+66:54 when we dealing with earth.
+66:57 
+
+66:57 You have P E, we have
+67:02 
+
+67:02 N and we have T.
+67:06 
+
+67:06 And the point is now what is meaning or
+67:09 
+
+67:09 what those lettering means when we're
+67:12 
+
+67:12 dealing within
+67:18 
+
+67:18 you're supplying in here
+67:21 
+
+67:21 right away. This here is your neutral.
+67:26 
+
+67:26 So N like I said this is your neutral
+67:30 
+
+67:30 wire
+67:32 
+
+67:32 that is coming from the supply.
+67:36 
+
+67:36 Then we have your PE
+67:41 
+
+67:41 very important
+67:43 
+
+67:43 your protective conductor
+67:52 
+
+67:52 and T we refer to as terra. All right. T
+67:57 
+
+67:57 E R R A or your earth.
+68:03 
+
+68:03 So we have P for your protective
+68:06 
+
+68:06 conductor,
+68:10 
+
+68:10 neutral and terror.
+68:13 
+
+68:13 So don't
+68:15 
+
+68:15 let this confuse you.
+68:18 
+
+68:18 It's very simple abbreviations.
+68:20 
+
+68:20 So we know that we neutral is coming
+68:22 
+
+68:22 from for example we talk about earthing
+68:25 
+
+68:25 here. We talk about different principle
+68:27 
+
+68:27 of earthing. All right follow carefully.
+68:32 
+
+68:32 And we're supplying a neutral but at the
+68:34 
+
+68:34 same time in the plant this plant
+68:37 
+
+68:37 require your your he requires E let's
+68:42 
+
+68:42 say let me take out this here your P
+68:45 
+
+68:45 part all right your protective conductor
+68:48 
+
+68:48 but the question is where is this plant
+68:52 
+
+68:52 taking the earth from?
+68:58 
+
+68:58 Is the earth coming from the utility?
+69:03 
+
+69:03 Is the earth coming from the plant
+69:05 
+
+69:05 itself?
+69:09 
+
+69:09 Or is it from both?
+69:14 
+
+69:14 So then we come to some principle where
+69:17 
+
+69:17 how do we supply
+69:20 
+
+69:20 the earth?
+69:23 
+
+69:23 So let's say now we have a system
+69:27 
+
+69:27 principle one where we call a T
+69:30 
+
+69:30 N system.
+69:33 
+
+69:33 All right terra
+69:36 
+
+69:36 and neutral.
+69:39 
+
+69:39 All right we have TN
+69:42 
+
+69:42 terror which is earth and then a
+69:44 
+
+69:44 neutral.
+69:47 
+
+69:47 The question is if the earth is coming
+69:50 
+
+69:50 from utility or it's coming from plant.
+69:53 
+
+69:53 So we can see it that at this point here
+69:58 
+
+69:58 if I sink this here to ground.
+70:01 
+
+70:01 All right
+70:03 
+
+70:03 at the plant
+70:05 
+
+70:05 and I supply
+70:11 
+
+70:11 my neutral wire to the plant and the
+70:15 
+
+70:15 plant decide that he's going to do his
+70:17 
+
+70:17 own earththing or an isolated earth.
+70:20 
+
+70:20 He's going to put his own earththing.
+70:22 
+
+70:22 Then it's no longer T and N. We got a T
+70:28 
+
+70:28 and T system. But let's say now that the
+70:31 
+
+70:31 plant this here decided that they're
+70:33 
+
+70:33 going to send
+70:35 
+
+70:35 to the operation.
+70:38 
+
+70:38 All right,
+70:40 
+
+70:40 we're going to send a neutral and we're
+70:43 
+
+70:43 going to send an earth
+70:46 
+
+70:46 to
+70:48 
+
+70:48 the plant. Then we come into a system
+70:51 
+
+70:51 where I'm going to take this out here.
+70:53 
+
+70:53 I'm just going to take out this heading.
+70:54 
+
+70:54 I need a space here.
+70:58 
+
+70:58 We're going back now that we need to
+70:59 
+
+70:59 supply neutral
+71:02 
+
+71:02 and earth. So the TN could either be now
+71:06 
+
+71:06 separated into my third letter.
+71:10 
+
+71:10 either I combine
+71:14 
+
+71:14 C
+71:18 
+
+71:18 or and I'm going to take this out here
+71:20 
+
+71:20 and I'm going to add another letter
+71:21 
+
+71:21 called S
+71:24 
+
+71:24 separate.
+71:28 
+
+71:28 All right. So I added a few more here.
+71:32 
+
+71:32 Important that you understand
+71:35 
+
+71:35 the principle here. So I have two
+71:37 
+
+71:37 options here in my terra and neutral is
+71:40 
+
+71:40 my system I'm using
+71:43 
+
+71:43 and whether I am separating
+71:47 
+
+71:47 the earth from the neutral or I am
+71:53 
+
+71:53 combining
+71:57 
+
+71:57 the neutral and the earth
+72:02 
+
+72:02 in separating the neutral and the earth.
+72:06 
+
+72:06 If I use that, this becomes a system
+72:08 
+
+72:08 called T on your screen, your computer
+72:12 
+
+72:12 screen, your T NS
+72:16 
+
+72:16 system
+72:18 
+
+72:18 where I'm now supplying this earth. Are
+72:24 
+
+72:24 we all right or let's take take it out
+72:25 
+
+72:25 here and put T here. All right, I can
+72:28 
+
+72:28 still use Earth. They use Earth in the
+72:29 
+
+72:29 in the drawing. where from the utility
+72:32 
+
+72:32 company at the utility transformer
+72:35 
+
+72:35 closest to the transformer
+72:37 
+
+72:37 they have linked the neutral and the
+72:39 
+
+72:39 earth and they separately send these
+72:41 
+
+72:41 here to the operation.
+72:45 
+
+72:45 So in this case I have a T end which is
+72:48 
+
+72:48 a turn neutral.
+72:51 
+
+72:51 All right earth to neutral there but I
+72:54 
+
+72:54 have them separated.
+72:58 
+
+72:58 If I have them combined
+73:02 
+
+73:02 all right
+73:04 
+
+73:04 it becomes a issue where I have a
+73:06 
+
+73:06 neutral and my earth is combined
+73:10 
+
+73:10 and I'm supplying that. This is an
+73:13 
+
+73:13 example of TNC. See, I'm just going to
+73:15 
+
+73:15 pull this down here. Just pull it. It's
+73:16 
+
+73:16 a TNC combined.
+73:20 
+
+73:20 Let's pull you a picture here
+73:29 
+
+73:29 where your neutral and the earth is
+73:30 
+
+73:30 combined
+73:32 
+
+73:32 and you send that to the plant.
+73:37 
+
+73:37 You have a neutral and earth combined
+73:38 
+
+73:38 going to the plant. There's a problem
+73:40 
+
+73:40 with this connection.
+73:42 
+
+73:42 If this cable for example is broken
+73:44 
+
+73:44 anywhere here,
+73:46 
+
+73:46 your operation may be in serious
+73:48 
+
+73:48 deficiencies.
+73:50 
+
+73:50 All right. It's not very common that we
+73:54 
+
+73:54 use the TNC. It's not always common that
+73:56 
+
+73:56 there's older applications you'll find
+73:58 
+
+73:58 that I'm not saying that they know still
+74:00 
+
+74:00 exists where you combine
+74:04 
+
+74:04 on one wire and you supply that to the
+74:07 
+
+74:07 operation.
+74:10 
+
+74:10 very common that we do this here or we
+74:14 
+
+74:14 do a TN we can do both a TN cs
+74:21 
+
+74:21 all right and let's do some drawing
+74:23 
+
+74:23 there that's another one let me use
+74:24 
+
+74:24 separate TNS TN combine now we have a TN
+74:34 
+
+74:34 which come first C and N
+74:38 
+
+74:38 Yes.
+74:42 
+
+74:42 So what this is telling us if we're
+74:43 
+
+74:43 going to interpret the different type of
+74:46 
+
+74:46 earthing is
+74:48 
+
+74:48 terror and neutral
+74:50 
+
+74:50 whether we separate them and supply a
+74:54 
+
+74:54 neutral and earth to the operation
+74:58 
+
+74:58 or we combine them
+75:01 
+
+75:01 and we send a neutral and the earth on
+75:03 
+
+75:03 one wire out and not just operation to
+75:06 
+
+75:06 the to the out from the utility company
+75:09 
+
+75:09 whether to the to the village to the
+75:11 
+
+75:11 manufacture mfacturing plant wherever.
+75:14 
+
+75:14 All right. Or we could do the combine
+75:16 
+
+75:16 and the separated.
+75:18 
+
+75:18 Then there's another we mentioned before
+75:20 
+
+75:20 the TNT
+75:22 
+
+75:22 where the plant does it separate
+75:26 
+
+75:26 earththing.
+75:28 
+
+75:28 All right. And there's a drawing for
+75:30 
+
+75:30 each one of them there. And again I'm
+75:32 
+
+75:32 just a just a clarification. I'm not
+75:34 
+
+75:34 going to expect you to draw this circuit
+75:36 
+
+75:36 here. Just bear in mind that you go and
+75:38 
+
+75:38 start the practices here is therefore
+75:41 
+
+75:41 just an example when the wiring and I
+75:42 
+
+75:42 expect you to draw that
+75:45 
+
+75:45 but I may ask you to draw a TNS system
+75:50 
+
+75:50 which is this one here.
+75:53 
+
+75:53 I may ask you to draw this here or show
+75:55 
+
+75:55 an example of one or system or say
+75:57 
+
+75:57 listen what what's a TNS system and show
+76:00 
+
+76:00 a drawing of one.
+76:03 
+
+76:03 All right. So, just so bear that in mind
+76:05 
+
+76:05 before you go on and you start
+76:07 
+
+76:07 practicing everything. And there may not
+76:08 
+
+76:08 be some of this. This is just a
+76:09 
+
+76:09 reference. All right. I'm not going to
+76:12 
+
+76:12 go beyond the TNS. Maybe a TNC but not a
+76:16 
+
+76:16 TNS.
+76:18 
+
+76:18 All right. These are the ones if you're
+76:20 
+
+76:20 going to reproduce any drawing would be
+76:21 
+
+76:21 these here. All right.
+76:27 
+
+76:27 Not this here.
+76:30 
+
+76:30 All right. Am I clear? But these are
+76:31 
+
+76:31 these are the very important ones. This
+76:32 
+
+76:32 came directly off of your NFC your the
+76:35 
+
+76:35 the manual the the the code electrical
+76:38 
+
+76:38 code that I've uploaded into Moodle this
+76:41 
+
+76:41 was taken directly from there. So
+76:43 
+
+76:43 something that's very very important. So
+76:46 
+
+76:46 in our thing go back to the basics
+76:50 
+
+76:50 whether we supply the neutral and earth
+76:53 
+
+76:53 and one wire from the utility company
+76:55 
+
+76:55 substation transformer
+76:58 
+
+76:58 or we supply them separate.
+77:01 
+
+77:01 All right. And whether the plant has a
+77:04 
+
+77:04 TN with the combined neutral and earth
+77:07 
+
+77:07 or the TN with the separating the
+77:09 
+
+77:09 neutral and the earth.
+77:11 
+
+77:11 Neutral and earth. T is earth. This is
+77:14 
+
+77:14 combined. C mean you're combining this T
+77:17 
+
+77:17 and the N. Separate mean the separating
+77:19 
+
+77:19 the T and the N. All right. Am I clear
+77:22 
+
+77:22 up to this point?
+77:24 
+
+77:24 >> Yes, sir.
+77:26 
+
+77:26 Yes, sir. Yes, sir.
+77:30 
+
+77:30 Yes, sir.
+77:32 
+
+77:32 any question?
+77:36 
+
+77:36 >> No sir,
+77:45 
+
+77:45 >> no question.
+77:47 
+
+77:47 >> Sorry. Can you say um which system
+77:49 
+
+77:49 Guyana uses whether is TNCS or TT?
+77:53 
+
+77:53 >> What's that? Run it again. Shimar,
+77:57 
+
+77:57 >> can you say which um system Diana uses
+78:00 
+
+78:00 whether is TNCS or TT
+78:07 
+
+78:07 some I can't I can't answer that
+78:10 
+
+78:10 straight right now. There are some
+78:12 
+
+78:12 industry,
+78:14 
+
+78:14 some industry that I will say this here
+78:17 
+
+78:17 that use a TNC
+78:19 
+
+78:19 based on where that supply is coming
+78:20 
+
+78:20 from and some uses TNS and some use TNS.
+78:27 
+
+78:27 I could say that it can vary
+78:30 
+
+78:30 based on which industry is receiving
+78:32 
+
+78:32 power from which source.
+78:36 
+
+78:36 Common is your TNS. By the way, this is
+78:39 
+
+78:39 also but TNC is not that that common.
+78:44 
+
+78:44 You just exist though.
+78:46 
+
+78:46 S and TNCS also you do also have TNT
+78:51 
+
+78:51 but you can vary based on where the
+78:54 
+
+78:54 earth is coming from on the supply for
+78:56 
+
+78:56 that area that industry.
+78:60 
+
+78:60 I can't say that the country uses and
+79:02 
+
+79:02 standardized as TNS because our our
+79:04 
+
+79:04 country is very unusual 50 60 Hz 110 240
+79:09 
+
+79:09 you know generator power ship all these
+79:12 
+
+79:12 here I can't say but I can able to tell
+79:14 
+
+79:14 you on a few industry what those
+79:17 
+
+79:17 earthing systems that they have employed
+79:24 
+
+79:24 it's not a straight answer for you but
+79:26 
+
+79:26 that's the best I could do right now
+79:29 
+
+79:29 >> yes I No problem. Thanks.
+79:37 
+
+79:37 All right.
+79:42 
+
+79:42 There's not much more to earth except I
+79:44 
+
+79:44 want to show you one more picture of
+79:47 
+
+79:47 different earth tests that can be done.
+79:50 
+
+79:50 All right. And let me share that with
+79:52 
+
+79:52 you so you can appreciate that just so
+79:53 
+
+79:53 with the clamp-on meter which is a very
+79:56 
+
+79:56 simple one. All right. There are some
+79:58 
+
+79:58 regulations that stipulate that you do
+80:02 
+
+80:02 both and I will share this one here with
+80:04 
+
+80:04 you. Just bear with me one minute here.
+80:06 
+
+80:06 Let me pull this up.
+82:09 
+
+82:09 It's taking me a few minutes here to
+82:11 
+
+82:11 search through,
+82:14 
+
+82:14 but I think it's worth waiting a few
+82:16 
+
+82:16 minutes more.
+85:40 
+
+85:40 All right. So,
+85:43 
+
+85:43 sort of delay this class. I
+85:46 
+
+85:46 have to separate out these pictures
+85:47 
+
+85:47 here. And I promise to show you that in
+85:50 
+
+85:50 our next session.
+85:52 
+
+85:52 I really kind of lay my hand on that.
+85:55 
+
+85:55 But the point I was going to make is
+85:59 
+
+85:59 there are
+86:01 
+
+86:01 different
+86:02 
+
+86:02 methods
+86:04 
+
+86:04 of
+86:07 
+
+86:07 checking your earth resistance.
+86:11 
+
+86:11 All right. As I said, there are some
+86:13 
+
+86:13 electrical codes
+86:15 
+
+86:15 that stipulate that you have to use
+86:19 
+
+86:19 both. The one with a clamp on and the
+86:22 
+
+86:22 one with the electrode. Basically, if I
+86:25 
+
+86:25 draw that, I can I can I need to show
+86:27 
+
+86:27 you a physical picture of it. That would
+86:29 
+
+86:29 have been a little bit more impressive.
+86:32 
+
+86:32 Is a is a basically a different meter.
+86:34 
+
+86:34 The one that you have is a fluke just
+86:36 
+
+86:36 now. Earth resistance meter.
+86:40 
+
+86:40 All right. You connect one end to your
+86:42 
+
+86:42 earth electrode. Like for example, I
+86:44 
+
+86:44 show you there.
+86:46 
+
+86:46 You know, this is your earth here. One
+86:49 
+
+86:49 end is clipped on here. and you have
+86:52 
+
+86:52 another electrode connected
+86:55 
+
+86:55 X meters away. All right. So you
+86:59 
+
+86:59 basically testing
+87:02 
+
+87:02 all right that there and you have a
+87:05 
+
+87:05 reading your earth resistance here and
+87:08 
+
+87:08 they still have to meet the electrical
+87:09 
+
+87:09 code let's say for example less than or
+87:11 
+
+87:11 equal to 25 ohms
+87:14 
+
+87:14 all right in the case that I shown you
+87:16 
+
+87:16 the guys use a clamp-on meter all right
+87:20 
+
+87:20 and tested the earth that was connected
+87:21 
+
+87:21 the earth cable was connected to this
+87:23 
+
+87:23 pole here with a clamp-on meter in this
+87:26 
+
+87:26 case using a different meter and the X
+87:28 
+
+87:28 distance apart. All right. From that,
+87:31 
+
+87:31 you have to measure that. You make one
+87:33 
+
+87:33 end connection to your earth electrode
+87:36 
+
+87:36 and there's a pole that you drive down
+87:38 
+
+87:38 into the ground. Electrode that you
+87:40 
+
+87:40 drive down into the ground. And you
+87:42 
+
+87:42 connect that to this instrument here.
+87:44 
+
+87:44 And then you measure the resistance
+87:47 
+
+87:47 there. And you have to do it on more
+87:49 
+
+87:49 than one point.
+87:51 
+
+87:51 All right? The same distance apart.
+87:54 
+
+87:54 And that will give you the equivalent of
+87:56 
+
+87:56 what you're looking for based on the
+87:58 
+
+87:58 electrical code. But let you know that
+87:60 
+
+87:60 these tests exist and in it is
+88:04 
+
+88:04 requirement and certain well I wouldn't
+88:06 
+
+88:06 say certain it's supposed to be in the
+88:07 
+
+88:07 electrical code as a requirement. Yes.
+88:10 
+
+88:10 And these are tests that you get done
+88:12 
+
+88:12 and you can use that. In this case a
+88:13 
+
+88:13 clampon meter will not work here. All
+88:16 
+
+88:16 right. You have to use the earth
+88:20 
+
+88:20 resistance meter that has electrodes
+88:23 
+
+88:23 that you drive down into growing. You
+88:24 
+
+88:24 connect them with wire to that meter and
+88:26 
+
+88:26 then to your company or to the
+88:28 
+
+88:28 commercial application, industrial
+88:30 
+
+88:30 application, the earth rod. And this is
+88:32 
+
+88:32 the earth that supplies the earth to the
+88:34 
+
+88:34 plant. Yes.
+88:36 
+
+88:36 Unfortunately, I I I only look at that
+88:39 
+
+88:39 picture a few days ago, but um I can't
+88:42 
+
+88:42 show that to you now. When I find it, I
+88:44 
+
+88:44 will show that to you in the next class.
+88:46 
+
+88:46 All right. So, a few pointers here. I've
+88:51 
+
+88:51 been looking at I was trying to
+88:52 
+
+88:52 correlate
+88:54 
+
+88:54 basically the results that I've seen
+88:57 
+
+88:57 on your tests and and just a reminder
+89:01 
+
+89:01 that I do monitor your
+89:04 
+
+89:04 not I do but Zoom does for me diligently
+89:09 
+
+89:09 monitor your attendance on a daily
+89:12 
+
+89:12 basis. a class that has close to 50 53
+89:17 
+
+89:17 persons and I have 30 an average of 25
+89:20 
+
+89:20 30 persons in class. All right, give an
+89:23 
+
+89:23 example of what happens when I see
+89:25 
+
+89:25 results the way I'm seeing it. Some of
+89:27 
+
+89:27 the results I'm seeing in the test. It's
+89:30 
+
+89:30 not a beatd down on you but guys you
+89:31 
+
+89:31 need to important that you do not miss
+89:35 
+
+89:35 classes.
+89:37 
+
+89:37 If you have a question.
+89:39 
+
+89:39 All right.
+89:41 
+
+89:41 If you have a question, I always open up
+89:44 
+
+89:44 the the session for
+89:47 
+
+89:47 for questions to be asked. So if you're
+89:50 
+
+89:50 not clear to ask them, don't be afraid.
+89:55 
+
+89:55 So theory,
+89:58 
+
+89:58 what is theory? I could picking on you
+89:60 
+
+89:60 because I see some one page and a half
+90:01 
+
+90:01 answers on your paper.
+90:04 
+
+90:04 So don't be afraid. And if there is a
+90:06 
+
+90:06 need for
+90:07 
+
+90:07 >> all right and this may be applicable to
+90:09 
+
+90:09 a few students
+90:11 
+
+90:11 >> or any additional session
+90:15 
+
+90:15 remember 22 your course 2128 is a three
+90:19 
+
+90:19 credit course is one of the simplest
+90:21 
+
+90:21 course that you should aim for to get an
+90:22 
+
+90:22 A in all right
+90:26 
+
+90:26 so
+90:28 
+
+90:28 don't take it for granted if there's any
+90:30 
+
+90:30 student in the class who needs some
+90:31 
+
+90:31 extra session
+90:33 
+
+90:33 and I could see that for a few that you
+90:35 
+
+90:35 definitely need haven't finished marking
+90:37 
+
+90:37 but you will get your marks very soon
+90:41 
+
+90:41 and there are some things that you want
+90:42 
+
+90:42 to review before your final exam you're
+90:44 
+
+90:44 not clear you're afraid to ask the
+90:46 
+
+90:46 questions in class I understand an
+90:49 
+
+90:49 atmosphere with 30 40 people you don't
+90:51 
+
+90:51 want to you know people feel that you
+90:52 
+
+90:52 don't know where you know you don't know
+90:53 
+
+90:53 what you're doing you know should you
+90:55 
+
+90:55 know be embarrassed to ask a question in
+90:57 
+
+90:57 class I understand that
+90:59 
+
+90:59 if you feel that you need some extra
+91:01 
+
+91:01 session to review some topics that we
+91:04 
+
+91:04 completed that you missed or you have
+91:06 
+
+91:06 done but you still could not follow
+91:08 
+
+91:08 clearly.
+91:09 
+
+91:09 Don't be afraid to mention that in the
+91:11 
+
+91:11 chat or to pass through your class rep
+91:14 
+
+91:14 or come send directly to me and we you
+91:16 
+
+91:16 can reach and we say we put aside an
+91:20 
+
+91:20 hour week from now to final exam then we
+91:24 
+
+91:24 could do some review sessions.
+91:26 
+
+91:26 Am I clear to to the class for this
+91:29 
+
+91:29 year? You don't have to answer me now in
+91:31 
+
+91:31 terms of who are these people or if you
+91:33 
+
+91:33 require that additional help.
+91:37 
+
+91:37 >> All right.
+91:38 
+
+91:38 >> Yes, sir.
+91:39 
+
+91:39 >> Good.
+91:39 
+
+91:39 >> Yes, sir. Clear.
+91:40 
+
+91:40 >> Yes, sir.
+91:42 
+
+91:42 >> Good. All right. So, I will leave that
+91:45 
+
+91:45 open to you guys.
+91:47 
+
+91:47 Uh the next session we're going to be
+91:48 
+
+91:48 doing is
+91:50 
+
+91:50 um safety. We have to cover safety. I
+91:53 
+
+91:53 have to do a a section on transmission
+91:56 
+
+91:56 and then we go back to industrial
+91:58 
+
+91:58 systems.
+91:59 
+
+91:59 All right. And after that there's a few
+92:01 
+
+92:01 weeks more to your final exam.
+92:04 
+
+92:04 So we can go through some we have to
+92:06 
+
+92:06 review the test first of all.
+92:09 
+
+92:09 All right. I have to review these
+92:11 
+
+92:11 questions
+92:13 
+
+92:13 as I promised
+92:15 
+
+92:15 and then you'll be preparing for your
+92:17 
+
+92:17 final exam. So just remember it's one of
+92:19 
+
+92:19 the simpler course for you to get an A
+92:20 
+
+92:20 in and for you to get the A you need to
+92:24 
+
+92:24 put in some extra work for some of you.
+92:27 
+
+92:27 All right.
+92:28 
+
+92:28 But I want to ask a question now. Do we
+92:30 
+
+92:30 are we moving too fast in this class? I
+92:32 
+
+92:32 mean is it that the sessions are we are
+92:35 
+
+92:35 rushing the sessions? Is this is that
+92:37 
+
+92:37 what they is what the feedback is? You
+92:40 
+
+92:40 guys can tell me now.
+92:47 
+
+92:47 No. Yes. H John.
+92:54 
+
+92:54 Sorry, I think we're going at a fair
+92:55 
+
+92:55 pace, but
+92:57 
+
+92:57 >> yeah. Yeah, Trafan, I will I I will let
+92:60 
+
+92:60 you not answer that one. I will exempt
+93:02 
+
+93:02 you from that answer.
+93:06 
+
+93:06 All right,
+93:08 
+
+93:08 >> sir. Sir, for me, sir, I just I just I
+93:11 
+
+93:11 just didn't have time to study, sir. Uh
+93:13 
+
+93:13 but your teaching method is is is okay,
+93:15 
+
+93:15 sir. Just But um yeah, work and
+93:20 
+
+93:20 everything, sir.
+93:22 
+
+93:22 Sorry about that.
+93:24 
+
+93:24 >> All right. Good. Good. Good. Dash.
+93:27 
+
+93:27 Trick.
+93:29 
+
+93:29 Chandria.
+93:31 
+
+93:31 Andria. Are we moving too fast in the
+93:34 
+
+93:34 class
+93:36 
+
+93:36 for you?
+93:40 
+
+93:40 Yes. No.
+93:42 
+
+93:42 Well, sir, um I following some sir
+93:50 
+
+93:50 make
+93:51 
+
+93:51 >> right but remember whenever I ask a
+93:53 
+
+93:53 question in class if you're clear if you
+93:55 
+
+93:55 need to repeat anything don't be afraid
+93:58 
+
+93:58 you know when when the guys you know a
+93:60 
+
+94:00 few of the guys or I say few when the
+94:04 
+
+94:04 others are following and you are not
+94:05 
+
+94:05 following it doesn't mean that
+94:09 
+
+94:09 you have to remain the same way all
+94:11 
+
+94:11 Right? You ask your questions and you be
+94:15 
+
+94:15 clear.
+94:17 
+
+94:17 Ask questions and he will ask some good
+94:19 
+
+94:19 questions. That's why he said this
+94:20 
+
+94:20 question is not for him. So he wanted to
+94:23 
+
+94:23 be clear. You must also and the others
+94:25 
+
+94:25 must also ensure that you have the same
+94:28 
+
+94:28 attitude. All right? not to disturb him
+94:31 
+
+94:31 when I'm talking but when the
+94:32 
+
+94:32 opportunity arise to ask the questions
+94:35 
+
+94:35 because at the end of the day out out in
+94:37 
+
+94:37 the field it is very competitive and the
+94:40 
+
+94:40 class is 54 persons and oil and gas if
+94:44 
+
+94:44 you have to get in oil and gas with a
+94:46 
+
+94:46 guess I'm just strain a little bit here
+94:47 
+
+94:47 it pays a little bit better than most
+94:49 
+
+94:49 industry they don't take you with a GPA
+94:52 
+
+94:52 less than I think 3.7 3.75
+94:56 
+
+94:56 GPA
+94:58 
+
+94:58 you understand you really want to be
+95:00 
+
+95:00 competitive out there. And to be
+95:03 
+
+95:03 competitive, you have to, you know, make
+95:04 
+
+95:04 sure that you ask your questions, you
+95:07 
+
+95:07 want to learn, you have that
+95:10 
+
+95:10 burning desire that this is a three
+95:11 
+
+95:11 credit course. This is the easy course
+95:13 
+
+95:13 of the whole lot.
+95:15 
+
+95:15 All right? And I must be able to get an
+95:17 
+
+95:17 A here. And I must be able to graduate
+95:20 
+
+95:20 with a 3.75
+95:22 
+
+95:22 so I can work on one of those FPSOs. You
+95:25 
+
+95:25 know, there's two more coming. One in
+95:27 
+
+95:27 January, one just started up a few days
+95:28 
+
+95:28 ago. Each one of them requires about
+95:30 
+
+95:30 five six engineers. So the space are
+95:32 
+
+95:32 limited.
+95:34 
+
+95:34 Yeah. Chandria
+95:37 
+
+95:37 Madana Alstein.
+95:39 
+
+95:39 >> Yes sir. Yes sir.
+95:40 
+
+95:40 >> Am I serious? Is this a Madonna Alstein
+95:42 
+
+95:42 here?
+95:45 
+
+95:45 >> Yeah.
+95:46 
+
+95:46 >> So you so you you don't be afraid. All
+95:49 
+
+95:49 right. So don't be afraid to to ask your
+95:52 
+
+95:52 questions and make yourself competitive.
+95:55 
+
+95:55 All right. So you get out there, put
+95:58 
+
+95:58 your target 3.75 4.0
+96:01 
+
+96:01 GPA so that when I get out there,
+96:05 
+
+96:05 you know,
+96:07 
+
+96:07 I'm an asset to any company instead of
+96:10 
+
+96:10 becoming a liability. I'm not pulling on
+96:12 
+
+96:12 anybody here, but I just say there's a
+96:14 
+
+96:14 lot of opportunity still exists
+96:17 
+
+96:17 to a in 2128.
+96:21 
+
+96:21 All right. But the what I'm trying to
+96:24 
+
+96:24 emphasize in you guys when we finish a
+96:26 
+
+96:26 lesson, ensure that you are crystal
+96:29 
+
+96:29 clear.
+96:31 
+
+96:31 All right. I cannot get clearer than
+96:34 
+
+96:34 that.
+96:36 
+
+96:36 Yes. Uh there is a and your attendance
+96:38 
+
+96:38 is important. You're going to miss a
+96:40 
+
+96:40 class. There is a Sajana S. Is correct
+96:44 
+
+96:44 the name there?
+96:46 
+
+96:46 notices you also sus is a class rep. Let
+96:51 
+
+96:51 me see who else is there.
+96:54 
+
+96:54 All right, good. So that's about it.
+96:59 
+
+96:59 You guys let me know if you need a few
+97:01 
+
+97:01 extra sessions before final exam and
+97:03 
+
+97:03 there any topic that you need to go
+97:06 
+
+97:06 through. And this session is is not open
+97:08 
+
+97:08 to the persons who already
+97:12 
+
+97:12 fully understand what's happening. All
+97:14 
+
+97:14 right. This because you don't want to
+97:16 
+
+97:16 drag again. You want if upset of persons
+97:20 
+
+97:20 need help at that level. You want to
+97:23 
+
+97:23 stay at that level so we can spend some
+97:24 
+
+97:24 more time instead of be said yes we
+97:27 
+
+97:27 understand and the others are frightened
+97:28 
+
+97:28 afraid to say yes they understand also
+97:31 
+
+97:31 or said no I don't understand and the
+97:33 
+
+97:33 class move on and they're left behind.
+97:35 
+
+97:35 All right. So it's those few that I'm
+97:37 
+
+97:37 talking to that require that extra help.
+97:39 
+
+97:39 Am I clear with that?
+97:43 
+
+97:43 Yes sir.
+97:45 
+
+97:45 >> Good listen.
+97:46 
+
+97:46 >> All right. So having said all that we
+97:49 
+
+97:49 reach again. Um so remember you have
+97:51 
+
+97:51 your project to finish. Um
+97:55 
+
+97:55 we have a quiz coming up. It may be next
+97:58 
+
+97:58 week a short quiz. It may be a zoom
+98:00 
+
+98:00 questions that we be asking a few quick
+98:02 
+
+98:02 questions and you guys will have to
+98:04 
+
+98:04 answer them 10:15. So make sure that
+98:06 
+
+98:06 you're on time. You'll be first thing at
+98:08 
+
+98:08 5:00.
+98:10 
+
+98:10 All right. you come in late, you miss
+98:13 
+
+98:13 the beginning. All right? So, ensure
+98:15 
+
+98:15 that you're there sometime next week.
+98:18 
+
+98:18 So, that's it. That's enough for today,
+98:19 
+
+98:19 guys. We continue on
+98:22 
+
+98:22 on Tuesday,
+98:25 
+
+98:25 Friday, sorry, Friday of this week.
+98:32 
+
+98:32 >> Good, sir. Thank you. Right. Right.
