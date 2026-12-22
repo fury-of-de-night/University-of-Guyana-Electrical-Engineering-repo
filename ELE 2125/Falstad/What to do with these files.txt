@@ -1,0 +1,2 @@
+When wanting to see the circuits work in real time upload these files into Falstad.com Circuit Simulator
+File >> Open File >> [one of these files] >> interact
