@@ -22,9 +22,28 @@ flowchart LR
 ### 2. Number-system conversion (5 marks)
 
 Convert from one number system to the other:
+a) \((23)_{10}=(\underline{\qquad})_8\)
+
+Convert decimal 23 to octal.
+
+b) \((11010101)_2=(\underline{\qquad})_{10}\)
+
+Convert binary 11010101 to decimal.
+
+c) \((45)_8=(\underline{\qquad})_{16}\)
+
+Convert octal 45 to hexadecimal.
+
+d) \((ADE2)_{16}=(\underline{\qquad})_{10}\)
+
+Convert hexadecimal ADE2 to decimal.
+
+e) \((1101111011)_2=(\underline{\qquad})_{16}\)
+
+Convert binary 1101111011 to hexadecimal.
 
 - **a)** $(23)_{10}=(\underline{\hspace{2em}})_8$
-- **b)** $(11010101)_2=(\underline{\hspace{2em}})_{10}$
+- **b)** $(11010101)_{2}=(\underline{\hspace{2em}})_{10}$
 - **c)** $(45)_8=(\underline{\hspace{2em}})_{16}$
 - **d)** $(\mathrm{ADE2})_{16}=(\underline{\hspace{2em}})_{10}$
 - **e)** $(1101111011)_2=(\underline{\hspace{2em}})_{16}$
