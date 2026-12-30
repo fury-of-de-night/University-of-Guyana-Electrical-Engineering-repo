@@ -6,6 +6,10 @@ A student-maintained collection of University of Guyana electrical engineering c
 
 The [Study Preferences & Teaching Guide](STUDY_PREFERENCES.md) explains the preferred teaching and learning approach for this archive. Its central principle is **why before how**: build physical intuition, connect theory to real equipment, derive rather than merely memorize formulas, and use practical troubleshooting to make concepts repeatable.
 
+## Understanding course codes
+
+The first digit indicates the academic year and the second digit indicates the semester. For example, ELE 2227 is Year 2, Semester 2, and ELE 3123 is Year 3, Semester 1. The last two digits are assumed to identify the individual course; their exact meaning is not needed to navigate this archive and has not been verified.
+
 ## Course materials
 
 | Course | What you'll find |
@@ -15,6 +19,15 @@ The [Study Preferences & Teaching Guide](STUDY_PREFERENCES.md) explains the pref
 | [ELE 2127 — Electrical Machines I](ELE%202127/) | Course outlines, electrical machinery and transformer reference material, and annotated notes. |
 | [ELE 2128 — Power Systems and Measurements](ELE2128%20-%20Power%20Systems%20and%20Measurements/) | Lecture recordings/transcripts and resources on generation, measurements, protection, earthing, PLCs, sensors, VFDs, and solar PV. |
 | [EMT 2106 — Engineering Mathematics](EMT2106/) | Engineering mathematics reference material. |
+| [CSE 1201 — Introduction to Programming](CSE%201201/) | Course outline/material. |
+| [ELE 2227 — Electrical Machines II](ELE%202227/) | Course outline and assignment. |
+| [ELE 3123 — Renewable Energy Technology II](ELE%203123/) | Course outline/material. |
+| [ELE 3124](ELE%203124/) | Course outline. |
+| [ELE 3126 — Signals and Systems](ELE%203126/) | Course outline. |
+| [ELE 3228](ELE%203228/) | Course outline. |
+| [EMN 2203](EMN%202203/) | Course outline. |
+| [EST 2200](EST%202200/) | Course outline. |
+| [PHY 2207 — Wave Optics and Thermodynamics](PHY%202207/) | Course outline/material. |
 
 Additional folders for [ELE 2123](ELE2123/), [ELE 2201](ELE%202201/), [CSE 2201](CSE%202201/), and [Math 2202](Math%202202/) have index pages or a smaller selection of files.
 
